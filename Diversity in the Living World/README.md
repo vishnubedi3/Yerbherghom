@@ -4,7 +4,7 @@ A question-only record for the science chapter **Diversity in the Living World**
 
 ## Question count
 
-**Total questions recorded: 7**
+**Total questions recorded: 8**
 
 ## Question records
 
@@ -15,5 +15,6 @@ A question-only record for the science chapter **Diversity in the Living World**
 - [Question 05](Question%2005.md)
 - [Question 06](Question%2006.md)
 - [Question 07](Question%2007.md)
+- [Question 08](Question%2008.md)
 
 Each question is stored in its own numbered Markdown file in this folder. Questions are recorded verbatim; answers are not added.

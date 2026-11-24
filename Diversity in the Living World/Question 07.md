@@ -1,3 +1,3 @@
 # Question 07
 
-Write two advantages of classification.
+State two advantages of biological classification.

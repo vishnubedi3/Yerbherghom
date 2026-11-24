@@ -1,3 +1,3 @@
 # Question 01
 
-Define the term biodiversity and name the person who coined the term and in which year.
+Define biodiversity. Identify the person who coined the term and state the year in which it was coined.

@@ -1,3 +1,3 @@
 # Question 10
 
-Who described the idea of evolution in his book` The Origin of Species' published in 1839?
+Who proposed the idea of evolution in the book *The Origin of Species*, published in 1839?

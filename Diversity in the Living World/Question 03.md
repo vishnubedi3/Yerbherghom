@@ -1,3 +1,3 @@
 # Question 03
 
-Describe binomial nomenclature in brief.
+Briefly describe binomial nomenclature.

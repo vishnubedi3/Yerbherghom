@@ -1,3 +1,3 @@
 # Question 06
 
-Describe classification in sense with diversity.
+Explain the concept of biological classification in relation to biodiversity.

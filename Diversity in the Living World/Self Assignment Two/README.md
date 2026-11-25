@@ -2,7 +2,7 @@
 
 Science chapter: **Diversity in the Living World**
 
-**Total questions: 4**
+**Total questions: 5**
 
 ## Question records
 
@@ -10,5 +10,6 @@ Science chapter: **Diversity in the Living World**
 - [Question 02](Question%2002.md)
 - [Question 03](Question%2003.md)
 - [Question 04](Question%2004.md)
+- [Question 05](Question%2005.md)
 
 Each question is stored in its own numbered Markdown file.

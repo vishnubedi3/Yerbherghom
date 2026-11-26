@@ -5,5 +5,6 @@
 3. [Question 03](Question%2003.md)
 4. [Question 04](Question%2004.md)
 5. [Question 05](Question%2005.md)
+6. [Question 06](Question%2006.md)
 
-**Total: 5 questions**
+**Total: 6 questions**

@@ -2,4 +2,10 @@
 
 **Source question label:** 10
 
-Which flower structure develops into the fruit after fertilisation: ovule, ovary, anther, or stigma?
+Which structure in a flower develops into the fruit after fertilisation?
+
+**Options:**
+- (a) Ovule
+- (b) Ovary
+- (c) Anther
+- (d) Stigma

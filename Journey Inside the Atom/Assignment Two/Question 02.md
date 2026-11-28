@@ -2,4 +2,10 @@
 
 **Source question label:** Question 6
 
-Identify the conclusion Rutherford's experiment led to about atomic structure, from four options describing electrons, nucleus, empty space, and charge distribution.
+What conclusion did Rutherford’s experiment support about atomic structure?
+
+**Options:**
+- (a) Atoms contain only electrons.
+- (b) Atoms have a small, dense, positively charged nucleus.
+- (c) Atoms contain no empty space.
+- (d) Electrons are embedded in a sphere of positive charge.

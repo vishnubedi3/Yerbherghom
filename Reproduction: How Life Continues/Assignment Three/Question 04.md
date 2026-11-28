@@ -2,4 +2,10 @@
 
 **Source question label:** 4
 
-What is the name of the female gamete in humans? (MCQ with options a–d)
+What is the female gamete in humans called?
+
+**Options:**
+- (a) Sperm
+- (b) Ovum
+- (c) Zygote
+- (d) Embryo

@@ -2,4 +2,10 @@
 
 **Source question label:** 3
 
-Which statement correctly explains why animal Cell X swells in pure water and Cell Y shrinks in concentrated salt solution? Options: (i) salt molecules entered Cell Y causing shrinkage; (ii) water entered Cell X and more water left Cell Y than salt entered it; (iii) water moved into Cell X and out of Cell Y through the membrane; (iv) solute movement caused osmosis in both cells.
+Two similar animal cells are placed in different solutions: Cell X in pure water and Cell Y in concentrated salt solution. X swells and Y shrinks. Which statement explains these observations?
+
+**Options:**
+- (i) Salt molecules enter Cell Y and cause it to shrink.
+- (ii) Water enters Cell X, while more water leaves Cell Y than salt solution enters it.
+- (iii) Water enters Cell X and leaves Cell Y through the cell membrane.
+- (iv) Solute movement causes osmosis in both cells.

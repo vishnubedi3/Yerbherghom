@@ -2,4 +2,10 @@
 
 **Source question label:** Question 7
 
-Identify the subatomic particle with a negative charge: proton, neutron, electron, or nucleus.
+Which subatomic particle has a negative charge?
+
+**Options:**
+- (a) Proton
+- (b) Neutron
+- (c) Electron
+- (d) Nucleus

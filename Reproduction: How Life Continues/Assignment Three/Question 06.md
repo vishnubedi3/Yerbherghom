@@ -2,6 +2,10 @@
 
 **Source question label:** 6
 
-Choose the correct option for a question about a plant structure; the prompt is largely unreadable. [source partly unreadable]
+In gymnosperms, where is the ovule found?
 
-_Source text is partly unreadable in the archived copy; no missing wording has been guessed._
+**Options:**
+- (a) Fruit
+- (b) Flower
+- (c) Cone
+- (d) Stem

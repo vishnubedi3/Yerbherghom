@@ -2,4 +2,10 @@
 
 **Source question label:** 1
 
-Which option(s) of cell organelle pairs are correctly categorised as present in plant cells versus absent in animal cells? Options: (i) Leucoplast / Cell wall; (ii) Mitochondria / Ribosome; (iii) Cell wall / Golgi apparatus; (iv) Lysosome / Endoplasmic reticulum.
+Which option correctly pairs an organelle present in plant cells with a structure absent in animal cells?
+
+**Options:**
+- (i) Leucoplast — cell wall.
+- (ii) Mitochondria — ribosome.
+- (iii) Cell wall — Golgi apparatus.
+- (iv) Lysosome — endoplasmic reticulum.

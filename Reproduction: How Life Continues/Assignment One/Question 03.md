@@ -2,4 +2,10 @@
 
 **Source question label:** 3
 
-In a flower, which part produces pollen grains: stigma, ovary, anther, or ovule?
+In a flower, where are pollen grains produced?
+
+**Options:**
+- (a) Stigma
+- (b) Ovary
+- (c) Anther
+- (d) Ovule

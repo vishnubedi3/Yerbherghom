@@ -2,4 +2,10 @@
 
 **Source question label:** 5
 
-Which animal commonly shows external fertilisation: lizard, bird, frog, or mammal?
+Which animal commonly shows external fertilisation?
+
+**Options:**
+- (a) Lizard
+- (b) Bird
+- (c) Frog
+- (d) Mammal

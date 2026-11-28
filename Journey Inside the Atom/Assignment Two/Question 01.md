@@ -2,4 +2,10 @@
 
 **Source question label:** Question 5
 
-Identify the scientist who proposed the plum-pudding model of the atom: Dalton, Thomson, Rutherford, or Bohr.
+Which scientist proposed the plum-pudding model of the atom?
+
+**Options:**
+- (a) Dalton
+- (b) Thomson
+- (c) Rutherford
+- (d) Bohr

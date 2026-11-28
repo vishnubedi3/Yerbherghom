@@ -2,4 +2,10 @@
 
 **Source question label:** Question 1
 
-Identify which option is a homogeneous mixture: sand and water, salt solution, oil and water, or soil.
+Which of the following is a homogeneous mixture?
+
+**Options:**
+- (a) Sand and water
+- (b) Salt solution
+- (c) Oil and water
+- (d) Soil

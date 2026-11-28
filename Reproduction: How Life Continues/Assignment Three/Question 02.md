@@ -2,6 +2,10 @@
 
 **Source question label:** 2
 
-Identify the process involving the fusion of male and female gametes, choosing from the given options. [source partly unreadable]
+The fusion of male and female gametes is called:
 
-_Source text is partly unreadable in the archived copy; no missing wording has been guessed._
+**Options:**
+- (a) Fertilisation
+- (b) Pollination
+- (c) Germination
+- (d) Budding

@@ -2,4 +2,10 @@
 
 **Source question label:** 4
 
-Which option is an example of cross-pollination: pollen transfer within the same flower, between flowers of the same plant, between plants of the same type, or from stigma to ovary?
+Which option describes cross-pollination?
+
+**Options:**
+- (a) Pollen transfer within the same flower.
+- (b) Pollen transfer between two flowers on the same plant.
+- (c) Pollen transfer from one plant to another plant of the same type.
+- (d) Pollen transfer from stigma to ovary.

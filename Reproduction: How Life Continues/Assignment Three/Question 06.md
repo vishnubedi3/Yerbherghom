@@ -1,11 +1,6 @@
-# Question 06
+In gymnosperms, the ovule is found in:
 
-**Source question label:** 6
-
-In gymnosperms, where is the ovule found?
-
-**Options:**
-- (a) Fruit
-- (b) Flower
-- (c) Cone
-- (d) Stem
+(a) Fruit
+(b) Flower
+(c) Cone
+(d) Stem

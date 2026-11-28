@@ -1,7 +1,6 @@
-# Question 42
+Compare sexual reproduction in plants and animals on the basis of:
 
-**Source question label:** 42
-
-Explain the process of fertilisation in human beings in detail, including the roles of (i) ovary and ovum, (ii) and (iii) partly unreadable, and (iv) hormones involved. [source partly unreadable]
-
-_Source text is partly unreadable in the archived copy; no missing wording has been guessed._
+(i) Formation of gametes
+(ii) Site of fertilisation
+(iii) Examples
+(iv) Advantages.

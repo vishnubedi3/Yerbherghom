@@ -1,9 +1,9 @@
 # Assignment Three
 
 **Questions:** 43  
-**Source:** Sexual Reproduction assignment photo
+**Source:** Sexual Reproduction assignment photo (IMG-20261014-WA0000.jpg)
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source photograph. Multiple-choice options, short-answer prompts, sub-parts and the internal choice in the final section are retained. No answers are included.
 
 ## Questions
 
@@ -49,4 +49,3 @@ The files below contain concise summaries of the source prompts, not verbatim re
 - [Question 40](Question%2040.md)
 - [Question 41](Question%2041.md)
 - [Question 42](Question%2042.md)
-- [Question 43](Question%2043.md)

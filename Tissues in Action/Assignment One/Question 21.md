@@ -1,5 +1,1 @@
-# Question 21
-
-**Source question label:** 21
-
-Explain how cork acts as a protective tissue.
+How does the cork act as a protective tissue?

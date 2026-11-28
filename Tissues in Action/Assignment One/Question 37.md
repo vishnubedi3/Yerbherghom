@@ -1,5 +1,7 @@
-# Question 37
+Give one term for each of the following:
 
-**Source question label:** 37
-
-Give one term for each of the following: (i) structure that carries impulses away from a neuron; (ii) meristematic tissue that increases girth in plants; (iii) space between cells of connective tissue; (iv) small pores on a plant leaf epidermis; (v) protective covering of various animal organs.
+(i) Structure that takes impulses away from a neuron.
+(ii) Meristematic tissue that increases the girth in plants.
+(iii) Space found between the cells of the connective tissue.
+(iv) Small pores found on the epidermis of a plant leaf.
+(v) Protective covering of various organs in animals.

@@ -1,5 +1,1 @@
-# Question 29
-
-**Source question label:** 29
-
-State the role of the epidermis in plants.
+What is the role of epidermis in plants?

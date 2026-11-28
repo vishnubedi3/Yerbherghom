@@ -1,5 +1,2 @@
-# Question 30
-
-**Source question label:** 30
-
-(i) Name the living component common to both complex permanent plant tissues and state its function. (ii) State any two ways these tissues differ functionally.
+(i) Name the living component common to both complex permanent tissues found in plants. State its function.
+(ii) State any two ways in which these tissues differ functionally from each other.

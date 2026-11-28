@@ -1,5 +1,4 @@
-# Question 35
+Differentiate between:
 
-**Source question label:** 35
-
-Differentiate between: (a) simple tissue and complex tissue; (b) parenchyma, collenchyma and sclerenchyma.
+(a) Simple tissue and complex tissue
+(b) Parenchyma, collenchyma and sclerenchyma

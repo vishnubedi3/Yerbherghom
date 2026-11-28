@@ -1,5 +1,6 @@
-# Question 13
+Name the following:
 
-**Source question label:** 13
-
-Name the tissues that: (a) form the inner lining of the mouth; (b) connect muscle to bone in humans; (c) transport food in plants; (d) store fat in the body.
+a) Tissue that forms the inner lining of our mouth.
+b) Tissue that connects muscle to bone in human.
+c) Tissue that transports food in plants.
+d) Tissue that stores fat in our body.

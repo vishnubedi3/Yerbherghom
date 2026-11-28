@@ -3,7 +3,7 @@
 **Questions:** 37  
 **Source:** Tissue assignment PDF
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source PDF, including sub-parts. No answers are included.
 
 ## Questions
 

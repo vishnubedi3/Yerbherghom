@@ -1,5 +1,1 @@
-# Question 25
-
-**Source question label:** 25
-
-Define cork and mention its uses.
+What is cork? Mention its uses.

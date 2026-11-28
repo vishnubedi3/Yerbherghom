@@ -1,5 +1,2 @@
-# Question 32
-
-**Source question label:** 32
-
-(i) Justify, with two examples, the statement that epidermal cells are protective in nature. (ii) Name the structure in a neuron that receives impulses.
+(i) “Epidermal cells are protective in nature.” Justify and support your answer with two examples.
+(ii) Name the structure that receives impulse in a neuron.

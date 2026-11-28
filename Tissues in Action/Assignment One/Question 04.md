@@ -1,5 +1,1 @@
-# Question 04
-
-**Source question label:** 4
-
-Name the meristematic tissue responsible for increasing the thickness of plants.
+Name the meristematic tissue which increases the thickness of plants.

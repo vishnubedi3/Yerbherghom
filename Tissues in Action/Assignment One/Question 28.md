@@ -1,5 +1,1 @@
-# Question 28
-
-**Source question label:** 28
-
-Explain the utility of tissues in multicellular organisms.
+What is the utility of the tissues in multi-cellular organisms?

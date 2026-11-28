@@ -1,5 +1,3 @@
-# Question 36
-
-**Source question label:** 36
-
-(i) Name the plant tissue found in the coconut husk. (ii) Identify the chemical responsible for its stiffness. (iii) Give three ways it differs from parenchymatous cells.
+(i) Name the plant tissue found in the husk of a coconut.
+(ii) Identify the chemical that is responsible for its stiffness.
+(iii) Give three ways in which it differs from parenchymatous cells.

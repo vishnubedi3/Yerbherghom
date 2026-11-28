@@ -1,9 +1,9 @@
 # Assignment Three
 
 **Questions:** 50  
-**Source:** 50-question Cell assignment photo
+**Source:** 50-question Cell assignment photo (IMG-20260924-WA0000.jpg)
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the complete prompts transcribed from the source photograph. All 50 numbered questions are retained, including diagrams, comparisons and the case-based sub-parts. No answers are included.
 
 ## Questions
 

@@ -1,5 +1,1 @@
-# Question 35
-
-**Source question label:** 35
-
-Explain the structure and functions of the endoplasmic reticulum.
+Explain the structure and functions of endoplasmic reticulum.

@@ -1,9 +1,9 @@
 # Assignment Two
 
 **Questions:** 50  
-**Source:** 50-question Tissues assignment photo
+**Source:** 50-question Tissues assignment photo (IMG-20260924-WA0038.jpg)
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source photograph. The original sections, application prompts and diagram question are retained. No answers are included.
 
 ## Questions
 

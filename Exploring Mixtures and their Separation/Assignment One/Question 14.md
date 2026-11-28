@@ -1,5 +1,1 @@
-# Question 14
-
-**Source question label:** Question 26
-
-Identify a property that can separate ammonium chloride from common salt in a sample and explain the method.
+A sample contains ammonium chloride and common salt. Which property can be used to separate them? Explain the method.

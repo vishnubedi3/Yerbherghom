@@ -1,5 +1,1 @@
-# Question 10
-
-**Source question label:** Question 16
-
-Differentiate a solution, suspension, and colloid based on particle size and visibility.
+Differentiate between a solution, suspension and colloid on the basis of particle size and visibility.

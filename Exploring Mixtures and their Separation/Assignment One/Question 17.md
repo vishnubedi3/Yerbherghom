@@ -1,5 +1,6 @@
-# Question 17
+A student is given a mixture containing sand, common salt and water. The student first separates the insoluble solid and then obtains salt from the solution.
 
-**Source question label:** Section E — Case question 1
-
-Identify the first method for separating sand from salt water, what remains on the filter, how to recover salt from the filtrate, and why filtration cannot separate dissolved salt.
+(a) Which method should be used first?
+(b) What remains on the filter paper?
+(c) Which method can be used to obtain salt from the filtrate?
+(d) Why is the first method not suitable for separating dissolved salt?

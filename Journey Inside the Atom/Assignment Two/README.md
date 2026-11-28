@@ -3,7 +3,7 @@
 **Questions:** 20  
 **Source:** Class IX Science Worksheet — Unit 5 and Unit 8 (atomic structure section)
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included.
+The question files contain the full prompts transcribed from the source worksheet. Multiple-choice options, assertion–reason statements, case-based sub-parts and application prompts are retained. No answers are included.
 
 ## Questions
 

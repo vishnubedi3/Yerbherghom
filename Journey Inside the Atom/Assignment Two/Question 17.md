@@ -1,5 +1,6 @@
-# Question 17
+A student is asked to compare the historical atomic models.
 
-**Source question label:** Section E — Case question 2
-
-Arrange the atomic models chronologically, identify the discovery showing atoms are divisible, name the experiment supporting the nuclear model, and state Bohr’s contribution to atomic theory.
+(a) Arrange these models chronologically.
+(b) Which discovery showed that atoms are divisible?
+(c) Which experiment supported the nuclear model?
+(d) What important feature did Bohr add to the atomic model?

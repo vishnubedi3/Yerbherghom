@@ -1,11 +1,6 @@
-# Question 02
+Rutherford’s experiment led to the conclusion that an atom has:
 
-**Source question label:** Question 6
-
-What conclusion did Rutherford’s experiment support about atomic structure?
-
-**Options:**
-- (a) Atoms contain only electrons.
-- (b) Atoms have a small, dense, positively charged nucleus.
-- (c) Atoms contain no empty space.
-- (d) Electrons are embedded in a sphere of positive charge.
+(a) Only electrons
+(b) A small, dense, positively charged nucleus
+(c) No empty space
+(d) Electrons embedded in positive charge

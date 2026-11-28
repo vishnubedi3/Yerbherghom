@@ -1,5 +1,1 @@
-# Question 15
-
-**Source question label:** Question 27
-
-Explain how to separate two miscible liquids with sufficiently different boiling points and state the principle involved.
+How would you separate a mixture of two miscible liquids having sufficiently different boiling points? Explain the principle involved.

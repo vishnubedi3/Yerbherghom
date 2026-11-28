@@ -1,5 +1,1 @@
-# Question 18
-
-**Source question label:** Question 33
-
-Design a separation scheme for a mixture of iron filings, sand, common salt, and water, and state the principle behind each step.
+Design a separation scheme for a mixture containing iron filings, sand, common salt and water. Mention the principle behind each step.

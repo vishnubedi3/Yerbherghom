@@ -1,0 +1,1 @@
+Describe the structure and functions of mitochondria. Why are they called the powerhouse of the cell?

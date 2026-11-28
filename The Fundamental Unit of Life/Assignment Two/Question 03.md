@@ -1,11 +1,9 @@
-# Question 03
+Look at the diagram of a cell in Fig. Identify the parts labelled from (a) to (g) and correctly match them with their functions given below:
 
-**Source question label:** 3
-
-Two similar animal cells are placed in different solutions: Cell X in pure water and Cell Y in concentrated salt solution. X swells and Y shrinks. Which statement explains these observations?
-
-**Options:**
-- (i) Salt molecules enter Cell Y and cause it to shrink.
-- (ii) Water enters Cell X, while more water leaves Cell Y than salt solution enters it.
-- (iii) Water enters Cell X and leaves Cell Y through the cell membrane.
-- (iv) Solute movement causes osmosis in both cells.
+(i) Controlling all the activities of a cell.
+(ii) Site of cellular respiration.
+(iii) Storage organelle that also provides rigidity to the cell.
+(iv) Separates the cell contents from surroundings.
+(v) Provides structural rigidity to the cell.
+(vi) Packs and stores materials received from ER.
+(vii) Helps in manufacturing food.

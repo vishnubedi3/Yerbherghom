@@ -1,5 +1,1 @@
-# Question 16
-
-**Source question label:** 16
-
-Are ATP molecules consumed during osmosis?
+Are ATP molecules consumed in the process of osmosis?

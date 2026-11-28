@@ -1,5 +1,1 @@
-# Question 18
-
-**Source question label:** 18
-
-Which organelle is the 'power plant' of the eukaryotic cell, and what are its functions in brief?
+Which organelle is the “power plant” of a eukaryotic cell? Write its functions briefly.

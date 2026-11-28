@@ -1,9 +1,9 @@
 # Assignment Two
 
-**Questions:** 15  
+**Questions:** 16  
 **Source:** cell assignment.pdf
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source PDF, including the original sub-parts, case studies, tables and internal choice. No answers are included.
 
 ## Questions
 
@@ -22,3 +22,4 @@ The files below contain concise summaries of the source prompts, not verbatim re
 - [Question 13](Question%2013.md)
 - [Question 14](Question%2014.md)
 - [Question 15](Question%2015.md)
+- [Question 16](Question%2016.md)

@@ -1,5 +1,1 @@
-# Question 02
-
-**Source question label:** 2
-
-Which biomolecules are present in the plasma membrane?
+Name the biomolecules present in the plasma membrane.

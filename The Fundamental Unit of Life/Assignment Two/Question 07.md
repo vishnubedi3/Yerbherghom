@@ -1,5 +1,9 @@
-# Question 07
+A student observed the cells of an onion peel under a microscope. The cells appeared rectangular in shape and had a rigid outer covering. He could also observe the nucleus, cytoplasm and vacuole inside the cells.
 
-**Source question label:** 7
+(i) Name the rigid outer covering of a plant cell.
+(ii) Write one major function of the nucleus.
+(iii) Write one difference between a plant cell and an animal cell.
 
-State the presence or absence of chromosome, nucleus, mitochondria, Golgi complex and chromoplasts in bacterial cells and animal cells.
+**OR**
+
+Write one function of the vacuole.

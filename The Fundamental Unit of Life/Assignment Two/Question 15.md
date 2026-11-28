@@ -1,5 +1,1 @@
-# Question 15
-
-**Source question label:** 15
-
-Describe the structure and functions of mitochondria and explain why they are called the powerhouse of the cell.
+State Cell Theory. Name the scientists who formulated it. What is contact inhibition and how does its failure cause cancer? What role does Programmed Cell Death (PCD) play in the body?

@@ -1,11 +1,1 @@
-# Question 01
-
-**Source question label:** 1
-
-Which option correctly pairs an organelle present in plant cells with a structure absent in animal cells?
-
-**Options:**
-- (i) Leucoplast — cell wall.
-- (ii) Mitochondria — ribosome.
-- (iii) Cell wall — Golgi apparatus.
-- (iv) Lysosome — endoplasmic reticulum.
+Two students, Renu and Rohit, were having a discussion on the plastids. Renu emphasised that all parts of the plants, even roots, contain plastids. However, Rohit did not agree with the statement and told her that plastids are absent in plant roots since the roots are underground and do not need to perform photosynthesis. Who is correct? Justify your answer.

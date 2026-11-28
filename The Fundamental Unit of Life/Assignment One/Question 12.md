@@ -1,5 +1,4 @@
-# Question 12
+What is the main function of each of the following organelles?
 
-**Source question label:** 12
-
-State the main function of each of the following: (a) ribosome, (b) cell wall.
+(a) Ribosome
+(b) Cell wall

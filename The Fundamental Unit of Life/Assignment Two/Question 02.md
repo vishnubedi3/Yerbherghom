@@ -1,7 +1,8 @@
-# Question 02
+Which of the following option(s) of the pairs of cell organelles are correctly placed under the given categories?
 
-**Source question label:** 2
-
-Identify the cell parts labelled (a) to (g) in the given cell diagram [source unclear: diagram not supplied] and match them with the functions (i) controlling cell activities, (ii) site of cellular respiration, (iii) storage organelle giving rigidity, (iv) separating cell contents from surroundings, (v) structural rigidity, (vi) packing and storing materials from ER, (vii) manufacturing food.
-
-_Source text is partly unreadable in the archived copy; no missing wording has been guessed._
+| Option | Present in the plant cells | Absent in the animal cells |
+|---|---|---|
+| (i) | Leucoplast | Cell wall |
+| (ii) | Mitochondria | Ribosome |
+| (iii) | Cell wall | Golgi apparatus |
+| (iv) | Lysosome | Endoplasmic reticulum |

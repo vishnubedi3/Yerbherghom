@@ -4,6 +4,8 @@
 
 The archive contained 186 entries: 87 PDFs, 98 image attachments, and one WhatsApp text export. The repository indexes 12 assignment folders and 395 individual question-summary files across six chapters. No answers were added. Question files are concise summaries, not verbatim reproductions of the source sheets.
 
+**Original archive:** [WhatsApp Chat with Needed](https://drive.google.com/file/d/1YnHiQJ9dj6mut0qKsFdQoO_aZ_AsirH_/view?usp=drivesdk)
+
 ## Imported as school assignments
 
 - The Fundamental Unit of Life: two text-based cell assignment sheets and one 50-question photo assignment

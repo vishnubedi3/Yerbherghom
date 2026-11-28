@@ -1,11 +1,6 @@
-# Question 01
+Which of the following organisms reproduces by budding?
 
-**Source question label:** 1
-
-Which organism reproduces by budding?
-
-**Options:**
-- (a) Amoeba
-- (b) Hydra
-- (c) Mould
-- (d) Potato
+(a) Amoeba
+(b) Hydra
+(c) Mould
+(d) Potato

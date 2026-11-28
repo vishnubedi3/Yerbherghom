@@ -1,11 +1,6 @@
-# Question 06
+In humans, the chromosome number in a sperm cell is:
 
-**Source question label:** 6
-
-How many chromosomes are present in a human sperm cell?
-
-**Options:**
-- (a) 46
-- (b) 44
-- (c) 23 pairs
-- (d) 23
+(a) 46
+(b) 44
+(c) 23 pairs
+(d) 23

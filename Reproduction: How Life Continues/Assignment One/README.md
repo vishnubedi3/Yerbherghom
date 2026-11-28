@@ -3,7 +3,7 @@
 **Questions:** 25  
 **Source:** Reproduction: How Life Continues — Assignment 2 PDF
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source PDF. Section structure, marks-independent sub-parts, and internal choices are retained. No answers are included.
 
 ## Questions
 

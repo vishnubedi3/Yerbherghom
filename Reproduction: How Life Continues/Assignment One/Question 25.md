@@ -1,5 +1,8 @@
-# Question 25
+Read the following situation carefully and answer the questions that follow.
 
-**Source question label:** 25
+In humans, a girl is born with many immature eggs in her ovaries. After puberty, usually one mature egg is released from an ovary approximately once a month. At the same time, the lining of the uterus undergoes changes to prepare for a possible fertilisation.
 
-Human reproduction scenario (girl born with immature eggs; monthly ovulation; uterine lining changes): (a) name for release of mature egg from ovary; (b) structure the egg travels through from ovary toward uterus; (c) where fertilisation normally occurs; (d) what happens to the uterine lining if the egg is not fertilised, with explanation.
+(a) Name the release of the mature egg from the ovary.
+(b) Through which structure does the egg travel from the ovary towards the uterus?
+(c) Where does fertilisation normally occur?
+(d) What happens to the uterine lining if the egg is not fertilised? Explain.

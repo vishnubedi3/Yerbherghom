@@ -1,5 +1,8 @@
-# Question 24
+Read the following situation carefully and answer the questions that follow.
 
-**Source question label:** 24
+A farmer wants to produce a large number of healthy banana plants having the same desirable characteristics as a selected parent plant. He uses tissue culture to produce plantlets from the shoot tip of a healthy plant.
 
-Banana tissue culture scenario (farmer produces identical plants from a shoot tip): (a) type of reproduction involved; (b) why plants resemble the parent; (c) role of the shoot tip or apical meristem; (d) two advantages of tissue culture mentioned in the chapter.
+(a) What type of reproduction is involved in this method?
+(b) Why are the resulting plants expected to have characteristics similar to the parent plant?
+(c) What is the role of the shoot tip or apical meristem in tissue culture?
+(d) State two advantages of tissue culture mentioned in the chapter.

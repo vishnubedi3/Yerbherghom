@@ -1,5 +1,5 @@
-# Question 16
+Explain any three methods of vegetative propagation described in the chapter.
 
-**Source question label:** 16
+**OR**
 
-Either (i) explain any three vegetative propagation methods described in the chapter, or (ii) explain how tissue culture is useful in banana farming.
+Explain how tissue culture is useful in banana farming.

@@ -1,5 +1,1 @@
-# Question 15
-
-**Source question label:** 15
-
-State two differences between human sperm cells and egg cells.
+State two differences between sperm and egg cells in humans.

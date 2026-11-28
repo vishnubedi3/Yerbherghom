@@ -1,5 +1,1 @@
-# Question 12
-
-**Source question label:** 12
-
-Explain why asexually produced offspring are generally genetically identical to the parent.
+Why are the offspring produced by asexual reproduction generally genetically identical to the parent?

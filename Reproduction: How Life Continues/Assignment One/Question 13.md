@@ -1,5 +1,1 @@
-# Question 13
-
-**Source question label:** 13
-
-Explain why meiosis is necessary in sexual reproduction.
+Why is meiosis necessary in sexual reproduction?

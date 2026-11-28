@@ -1,5 +1,5 @@
-# Question 22
+Explain the structure and functions of the male and female reproductive systems in human beings.
 
-**Source question label:** 22
+**OR**
 
-Either (i) explain the structure and functions of the male and female human reproductive systems, or (ii) explain how gametes form in humans and how chromosome number is maintained across generations.
+Explain how gametes are formed in human beings and how the chromosome number is maintained from one generation to the next.

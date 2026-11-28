@@ -1,5 +1,1 @@
-# Question 19
-
-**Source question label:** 19
-
-Explain fertilisation in flowering plants, from pollen arrival on the stigma to zygote formation.
+Explain the process of fertilisation in flowering plants from the arrival of pollen on the stigma up to the formation of the zygote.

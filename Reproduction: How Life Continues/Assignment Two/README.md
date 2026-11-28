@@ -1,9 +1,9 @@
 # Assignment Two
 
 **Questions:** 50  
-**Source:** Asexual Reproduction assignment photo
+**Source:** Asexual Reproduction assignment photo (IMG-20261009-WA0002.jpg)
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source photograph. The original sections, question types and application-based prompts are retained. No answers are included.
 
 ## Questions
 

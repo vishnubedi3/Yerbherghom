@@ -2,7 +2,7 @@
 
 ## Processing result
 
-The original archive contained 186 entries: 87 PDFs, 98 image attachments, and one WhatsApp text export. The repository indexes **12 school-assignment folders and 396 individual question files** across six chapters. The school-assignment question files now contain the complete question prompts transcribed from the source PDFs and photographs; they are not topic summaries. No answers or answer key were added.
+The original archive contained 186 entries: 87 PDFs, 98 image attachments, and one WhatsApp text export. The repository indexes **12 school-assignment folders containing 396 individual question files** across six chapters. The four existing self-assignment folders contribute another 40 question files, bringing the repository total to **436 individual question files**. The school-assignment files contain complete question prompts transcribed from the source PDFs and photographs; they are not topic summaries. No answers or answer key were added.
 
 **Original archive:** [WhatsApp Chat with Needed](https://drive.google.com/file/d/1YnHiQJ9dj6mut0qKsFdQoO_aZ_AsirH_/view?usp=drivesdk)
 

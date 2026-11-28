@@ -1,5 +1,7 @@
 # Yērbherghom
 
+This repository stores assignment questions as individual Markdown files. School-assignment folders contain the complete question prompts transcribed from the original PDFs and photographs, not shortened question summaries. Answers are not included.
+
 ## Chapter assignments
 
 - [The Fundamental Unit of Life](./The%20Fundamental%20Unit%20of%20Life/README.md)

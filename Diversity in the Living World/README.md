@@ -11,4 +11,4 @@ Science chapter: **Diversity in the Living World**
 - [Self Assignment One](./Self%20Assignment%20One/README.md) — 10 questions
 - [Self Assignment Two](./Self%20Assignment%20Two/README.md) — 10 questions
 - [Self Assignment Three](./Self%20Assignment%20Three/README.md) — 10 questions
-- [Self Assignment Four](./Self%20Assignment%20Four/README.md) — 2 questions
+- [Self Assignment Four](./Self%20Assignment%20Four/README.md) — 3 questions

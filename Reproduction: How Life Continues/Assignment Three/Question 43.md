@@ -1,5 +1,6 @@
-# Question 43
+Compare sexual reproduction in plants and animals on the basis of:
 
-**Source question label:** 43
-
-Compare sexual reproduction in plants and animals on the basis of (i) formation of gametes, (ii) site of fertilisation, (iii) examples, and (iv) advantages.
+(i) Formation of gametes
+(ii) Site of fertilisation
+(iii) Examples
+(iv) Advantages.

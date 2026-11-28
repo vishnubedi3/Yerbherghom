@@ -1,6 +1,6 @@
-Compare sexual reproduction in plants and animals on the basis of:
+Explain the process of fertilisation in human beings in detail. Include the roles of the following:
 
-(i) Formation of gametes
-(ii) Site of fertilisation
-(iii) Examples
-(iv) Advantages.
+- Ovary and ovum
+- Fallopian tube
+- Uterus and placenta
+- Hormones involved.

@@ -8,5 +8,7 @@
 - [Question 06](./Question%2006.md)
 - [Question 07](./Question%2007.md)
 - [Question 08](./Question%2008.md)
+- [Question 09](./Question%2009.md)
+- [Question 10](./Question%2010.md)
 
-**Total: 8 questions**
+**Total: 10 questions**

@@ -1,9 +1,9 @@
 # Assignment One
 
 **Questions:** 50  
-**Source:** 50-question atomic structure assignment photo
+**Source:** 50-question atomic-structure assignment photo (IMG-20260924-WA0001.jpg)
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the full prompts transcribed from the source photograph. The original five-section sequence, concept questions, numerical questions and application prompts are retained. No answers are included.
 
 ## Questions
 

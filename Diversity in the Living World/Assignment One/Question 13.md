@@ -1,5 +1,15 @@
-# Question 13
+A researcher studies 60 organisms. Their classification records show:
 
-**Source question label:** 13
+- All 60 belong to the same kingdom.
+- 30 belong to Family A and 30 belong to Family B.
+- Family A contains four genera, while Family B contains two genera.
+- Every genus contains two species.
 
-60 organisms all belong to one kingdom, split equally into Family A (4 genera) and Family B (2 genera), with each genus containing 2 species and organisms equally distributed among genera. Calculate: (1) total number of genera; (2) total number of species; (3) number of organisms per genus; and (4) explain why species is a more specific category than genus. [4 marks]
+Assume that organisms are distributed equally among the genera.
+
+Answer the following:
+
+1. How many genera are present altogether?
+2. How many species are present altogether?
+3. How many organisms are present in each genus?
+4. Explain why species is considered a more specific category than genus.

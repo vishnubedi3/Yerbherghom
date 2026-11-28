@@ -3,7 +3,7 @@
 **Questions:** 15  
 **Source:** Diversity in the Living World assignment PDF
 
-The files below contain concise summaries of the source prompts, not verbatim reproductions. No answers are included. Any unreadable source text is explicitly flagged.
+The question files contain the complete question prompts transcribed from the source PDF. Original question structure, sub-parts, data and tables are retained. No answers are included.
 
 ## Questions
 

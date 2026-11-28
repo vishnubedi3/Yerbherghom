@@ -1,5 +1,3 @@
-# Question 07
+Robert H. Whittaker used several characteristics to classify organisms into five kingdoms.
 
-**Source question label:** 7
-
-Explain any three criteria Robert H. Whittaker used to classify organisms into five kingdoms. [3 marks]
+Explain any three criteria used in his classification system.

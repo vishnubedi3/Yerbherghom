@@ -1,5 +1,3 @@
-# Question 03
+Arrange the following taxonomic categories in ascending order, beginning with the smallest category:
 
-**Source question label:** 3
-
-Arrange the taxonomic categories Kingdom, Family, Species, Class, Genus, Phylum and Order in ascending order, starting with the smallest. [2 marks]
+Kingdom, Family, Species, Class, Genus, Phylum, Order.

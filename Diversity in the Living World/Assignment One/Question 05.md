@@ -1,5 +1,3 @@
-# Question 05
+The two-kingdom classification system divided organisms into Plantae and Animalia.
 
-**Source question label:** 5
-
-Explain three important limitations of the two-kingdom classification system (Plantae and Animalia) that led to the development of more comprehensive systems. [3 marks]
+Explain three important limitations of this system that led scientists to develop more comprehensive classification systems.

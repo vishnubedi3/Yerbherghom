@@ -1,5 +1,3 @@
-# Question 02
+A student writes the scientific name of mango as “mangifera Indica”.
 
-**Source question label:** 2
-
-Identify the two errors in the scientific name written as 'mangifera Indica' for mango, rewrite it correctly, and state the two principal rules for writing scientific names. [2 marks]
+Identify both errors and rewrite the name correctly. State the two principal rules governing the presentation of a scientific name.

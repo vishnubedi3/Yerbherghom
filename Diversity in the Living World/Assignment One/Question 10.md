@@ -1,5 +1,9 @@
-# Question 10
+A student makes the following statement:
 
-**Source question label:** 10
+“The two-kingdom classification system was sufficient because every living organism could be placed either under plants or animals.”
 
-Evaluate the student's claim that the two-kingdom system was sufficient because all organisms could be placed under plants or animals. Explain: (1) why bacteria cannot be properly described by plant or animal traits; (2) why fungi do not fit comfortably in Plantae; (3) how the five-kingdom system improves classification. [4 marks]
+Evaluate this statement. In your answer:
+
+1. Explain why bacteria cannot be appropriately described using the traditional characteristics of either plants or animals.
+2. Explain why fungi do not fit comfortably into Plantae.
+3. Explain how the five-kingdom system improves classification.

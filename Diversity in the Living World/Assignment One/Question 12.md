@@ -1,5 +1,13 @@
-# Question 12
+A biologist discovers an unfamiliar organism and records these observations:
 
-**Source question label:** 12
+- It is eukaryotic.
+- It consists of a single cell.
+- It has no true tissue organisation.
+- It obtains nutrition through photosynthesis.
+- It possesses chlorophyll.
 
-An unknown organism is eukaryotic, unicellular, lacks true tissue organisation, photosynthesises and has chlorophyll; a student places it in Plantae for photosynthesis. (1) Identify the more appropriate kingdom; (2) explain why photosynthesis alone is insufficient for placement in Plantae; (3) identify two characteristics that distinguish it from typical Plantae. [4 marks]
+A student classifies it under Plantae because it performs photosynthesis.
+
+1. Identify the more appropriate kingdom.
+2. Explain why photosynthesis alone is insufficient to place an organism in Plantae.
+3. Which two characteristics are particularly useful in distinguishing this organism from typical members of Plantae?

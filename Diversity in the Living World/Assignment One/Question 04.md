@@ -1,5 +1,5 @@
-# Question 04
+A scientist classifies plants primarily according to their medicinal uses. Another scientist groups organisms according to several natural characteristics and their similarities.
 
-**Source question label:** 4
-
-Based on two scientists' approaches (classification by medicinal use vs. grouping by natural characteristics): (1) identify the two classification systems described; (2) state which provides a more comprehensive basis for classification; (3) state one limitation of classification based mainly on human convenience. [3 marks]
+1. Identify the two systems of classification described.
+2. Which system provides a more comprehensive basis for biological classification?
+3. State one limitation of classification based primarily on human convenience.

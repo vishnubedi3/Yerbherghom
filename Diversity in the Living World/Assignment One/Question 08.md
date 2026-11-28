@@ -1,5 +1,6 @@
-# Question 08
+Identify the most appropriate kingdom for each organism using the descriptions below. Give one reason for each answer.
 
-**Source question label:** 8
-
-For four organism descriptions (A: single prokaryotic cell; B: unicellular eukaryote moving by pseudopodia; C: multicellular, absorbs nutrients from dead organic matter; D: multicellular, has chlorophyll and makes its own food), identify the most appropriate kingdom for each and give one reason. [3 marks]
+A. An organism consisting of a single prokaryotic cell.
+B. A unicellular eukaryotic organism that moves using pseudopodia.
+C. A multicellular organism that obtains nutrients by absorbing them from dead and decaying organic matter.
+D. A multicellular organism possessing chlorophyll and preparing its own food.

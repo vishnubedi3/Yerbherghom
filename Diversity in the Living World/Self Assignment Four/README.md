@@ -6,5 +6,6 @@
 - [Question 04](./Question%2004.md)
 - [Question 05](./Question%2005.md)
 - [Question 06](./Question%2006.md)
+- [Question 07](./Question%2007.md)
 
-**Total: 6 questions**
+**Total: 7 questions**

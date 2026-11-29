@@ -1,0 +1,1 @@
+The motion of a freely falling object is an example of: (a) uniform motion (b) uniform circular motion (c) uniformly accelerated motion (d) random motion

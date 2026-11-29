@@ -1,0 +1,1 @@
+Retardation refers to: (a) negative acceleration (b) zero velocity (c) positive velocity (d) zero acceleration

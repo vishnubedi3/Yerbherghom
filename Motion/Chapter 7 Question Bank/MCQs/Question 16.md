@@ -1,0 +1,1 @@
+A car moves at constant speed. Which statement must be true? (a) its velocity is constant (b) its acceleration is zero (c) it is uniformly accelerating (d) it is decelerating

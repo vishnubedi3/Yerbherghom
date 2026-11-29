@@ -1,0 +1,1 @@
+Distance equals displacement in magnitude when: (a) the path is curved (b) the object turns (c) motion is along a straight path without changing direction (d) velocity is zero

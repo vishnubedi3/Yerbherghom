@@ -1,0 +1,1 @@
+Which of these cannot be negative? (a) displacement (b) velocity (c) speed (d) acceleration

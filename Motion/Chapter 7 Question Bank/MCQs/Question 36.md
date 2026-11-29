@@ -1,0 +1,1 @@
+The motion of a pendulum is: (a) rectilinear (b) random (c) oscillatory (d) circular

@@ -1,0 +1,1 @@
+What does the slope of a velocity–time graph indicate? (a) displacement (b) distance (c) acceleration (d) speed

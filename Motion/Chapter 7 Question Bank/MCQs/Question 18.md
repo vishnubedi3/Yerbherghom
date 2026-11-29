@@ -1,0 +1,1 @@
+Which graph represents an object at rest? (a) a sloping velocity–time line (b) a horizontal distance–time line (c) a steep curved distance–time line (d) a steep velocity–time line

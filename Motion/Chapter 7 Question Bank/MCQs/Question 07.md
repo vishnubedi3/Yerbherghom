@@ -1,0 +1,1 @@
+A body moving with uniform velocity has: (a) constant acceleration (b) zero acceleration (c) increasing speed (d) decreasing speed

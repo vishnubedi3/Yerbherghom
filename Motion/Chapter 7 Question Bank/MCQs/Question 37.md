@@ -1,0 +1,1 @@
+What is the CGS unit of speed? (a) m/s (b) cm/s (c) km/h (d) cm/h

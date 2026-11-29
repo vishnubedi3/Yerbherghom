@@ -1,0 +1,1 @@
+When a car increases its speed in the chosen positive direction, its acceleration is: (a) zero (b) negative (c) positive (d) always zero

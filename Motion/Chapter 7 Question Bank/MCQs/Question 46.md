@@ -1,0 +1,1 @@
+A boy walks 4 km east and then 3 km west. What is his displacement? (a) 1 km east (b) 7 km east (c) 5 km east (d) 3.5 km east

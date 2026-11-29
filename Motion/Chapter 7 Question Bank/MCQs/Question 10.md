@@ -1,0 +1,1 @@
+Acceleration is zero when: (a) speed increases (b) speed decreases (c) velocity changes (d) velocity remains constant

@@ -1,0 +1,1 @@
+A car covers 60 km in 2 hours. What is its average speed? (a) 25 km/h (b) 30 km/h (c) 40 km/h (d) 20 km/h

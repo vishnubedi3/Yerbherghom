@@ -1,0 +1,1 @@
+Which quantity is zero in one complete revolution of uniform circular motion? (a) speed (b) velocity (c) acceleration (d) displacement

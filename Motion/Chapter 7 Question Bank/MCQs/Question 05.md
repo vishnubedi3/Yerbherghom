@@ -1,0 +1,1 @@
+Which of these is not a vector quantity? (a) displacement (b) acceleration (c) speed (d) velocity

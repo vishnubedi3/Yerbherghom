@@ -1,0 +1,1 @@
+If an object starts from rest and has constant acceleration, its displacement is proportional to: (a) t (b) t² (c) 1/t (d) t³

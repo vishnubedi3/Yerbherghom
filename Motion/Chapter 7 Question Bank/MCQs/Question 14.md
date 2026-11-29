@@ -1,0 +1,1 @@
+Which quantity is defined as the rate of change of velocity? (a) speed (b) acceleration (c) force (d) displacement

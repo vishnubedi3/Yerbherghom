@@ -1,0 +1,1 @@
+An object covers 100 m in 10 s. What is its average speed? (a) 10 m/s (b) 5 m/s (c) 15 m/s (d) 20 m/s

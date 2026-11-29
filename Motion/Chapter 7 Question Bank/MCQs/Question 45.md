@@ -1,0 +1,1 @@
+Uniform acceleration means that: (a) velocity changes unequally in equal time intervals (b) acceleration decreases (c) velocity changes by equal amounts in equal time intervals (d) the body is stationary

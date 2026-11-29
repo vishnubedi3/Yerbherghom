@@ -1,0 +1,1 @@
+A straight-line velocity–time graph with a non-zero slope indicates: (a) uniform acceleration (b) variable speed only (c) oscillation (d) no motion

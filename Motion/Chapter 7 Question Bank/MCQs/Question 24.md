@@ -1,0 +1,1 @@
+Which quantity can have a negative value? (a) distance (b) speed (c) displacement (d) time

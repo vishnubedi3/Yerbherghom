@@ -1,0 +1,1 @@
+If an object returns to its starting position, its net displacement is: (a) equal to distance (b) zero (c) greater than distance (d) negative

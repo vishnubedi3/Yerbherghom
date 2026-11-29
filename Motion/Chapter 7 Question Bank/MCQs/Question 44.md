@@ -1,0 +1,1 @@
+What is the SI unit of velocity? (a) m²/s (b) m/s (c) km/h (d) cm/s

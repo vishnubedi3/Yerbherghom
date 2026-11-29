@@ -1,0 +1,1 @@
+A train starts from rest and accelerates at 2 m/s² for 10 s. What distance does it cover? (a) 100 m (b) 50 m (c) 200 m (d) 20 m

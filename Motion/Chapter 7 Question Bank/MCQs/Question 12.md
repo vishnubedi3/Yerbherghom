@@ -1,0 +1,1 @@
+A car travels at 60 km/h for half an hour. How far does it travel? (a) 60 km (b) 20 km (c) 30 km (d) 40 km

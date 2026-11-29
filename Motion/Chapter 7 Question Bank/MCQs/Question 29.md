@@ -1,0 +1,1 @@
+Velocity is best described as: (a) distance per unit time (b) speed with a specified direction (c) always negative (d) acceleration

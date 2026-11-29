@@ -1,0 +1,1 @@
+What physical quantity is represented by the area under a velocity–time graph? (a) displacement (b) acceleration (c) time (d) speed

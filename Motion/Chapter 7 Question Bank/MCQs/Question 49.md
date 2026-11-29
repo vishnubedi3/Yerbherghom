@@ -1,0 +1,1 @@
+If a body covers equal distances in equal time intervals, it has: (a) non-uniform speed (b) uniform speed (c) no motion (d) variable speed

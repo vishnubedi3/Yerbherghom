@@ -1,0 +1,1 @@
+Which of the following is a scalar quantity? (a) velocity (b) force (c) acceleration (d) speed

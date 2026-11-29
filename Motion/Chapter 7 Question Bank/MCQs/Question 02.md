@@ -1,0 +1,1 @@
+An object is said to be in motion when it: (a) changes shape (b) moves only in a straight line (c) changes position with time relative to a reference point (d) moves in a circle

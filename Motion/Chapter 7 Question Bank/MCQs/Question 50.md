@@ -1,0 +1,1 @@
+Which graph represents uniform acceleration? (a) a straight sloping velocity–time line (b) a horizontal distance–time line (c) a curved distance–time line (d) both (a) and (c)

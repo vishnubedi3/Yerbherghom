@@ -1,0 +1,1 @@
+An object moving along a circular path is undergoing: (a) rest (b) linear motion (c) vibratory motion (d) accelerated motion

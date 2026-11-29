@@ -1,0 +1,1 @@
+What does the slope of a distance–time graph represent? (a) speed (b) acceleration (c) distance (d) time

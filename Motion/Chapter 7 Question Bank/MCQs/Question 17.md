@@ -1,0 +1,1 @@
+When an object's velocity changes, its motion is described as: (a) rest (b) uniform motion (c) accelerated motion (d) stationary

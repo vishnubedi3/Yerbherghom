@@ -1,0 +1,1 @@
+A car travels 10 m east and then 10 m west. What is its displacement? (a) 20 m (b) 10 m (c) 0 m (d) 5 m

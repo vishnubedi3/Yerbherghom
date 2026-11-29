@@ -1,0 +1,1 @@
+Displacement may be: (a) only positive (b) only negative (c) positive, negative or zero (d) only zero

@@ -1,0 +1,1 @@
+A body moves around a circle at constant speed. Its acceleration is: (a) zero (b) constant in direction (c) variable in direction (d) always absent

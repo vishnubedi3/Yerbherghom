@@ -1,0 +1,1 @@
+If velocity decreases along the chosen positive direction, the body has: (a) zero acceleration (b) positive acceleration (c) retardation (d) constant speed

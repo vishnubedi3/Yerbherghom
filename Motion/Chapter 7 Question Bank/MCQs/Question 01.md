@@ -1,0 +1,1 @@
+Which unit is used for speed in the SI system? (a) km/h (b) m/s (c) cm/s (d) m/h

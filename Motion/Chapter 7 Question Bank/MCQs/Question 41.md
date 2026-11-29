@@ -1,0 +1,1 @@
+Which option is not a type of motion? (a) linear (b) circular (c) vibratory (d) energy

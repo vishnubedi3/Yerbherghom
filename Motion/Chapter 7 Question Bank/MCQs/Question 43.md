@@ -1,0 +1,1 @@
+What is the shape of a distance–time graph for uniform motion? (a) parabola (b) curve (c) straight line (d) zigzag

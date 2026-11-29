@@ -1,0 +1,1 @@
+Which situation is an example of uniform acceleration? (a) a car on a crowded road (b) an object in free fall (c) a pendulum's motion (d) a car turning

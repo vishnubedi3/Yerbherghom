@@ -1,0 +1,1 @@
+Uniform motion means motion at: (a) increasing speed (b) decreasing speed (c) constant speed (d) a curved path only

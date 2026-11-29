@@ -1,0 +1,1 @@
+Which expression is not one of the standard equations of uniformly accelerated motion? (a) v = u + at (b) s = ut + ½at² (c) v² = u² + 2as (d) F = ma

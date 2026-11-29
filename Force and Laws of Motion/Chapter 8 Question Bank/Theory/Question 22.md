@@ -1,0 +1,1 @@
+When a horse pulls a cart, the forces between them are equal and opposite. Explain why the cart can nevertheless move.

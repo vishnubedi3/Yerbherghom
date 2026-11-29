@@ -1,0 +1,1 @@
+What happens to an object's state of motion when an unbalanced force acts on it?

@@ -1,0 +1,1 @@
+Define inertia. On what factor does it depend?

@@ -1,0 +1,1 @@
+State Newton's second law of motion.

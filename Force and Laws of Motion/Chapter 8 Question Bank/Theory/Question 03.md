@@ -1,0 +1,1 @@
+State Newton's first law of motion.

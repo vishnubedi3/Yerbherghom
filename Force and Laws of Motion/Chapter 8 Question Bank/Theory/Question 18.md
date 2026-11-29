@@ -1,0 +1,1 @@
+Why is Newton's first law also called the law of inertia?

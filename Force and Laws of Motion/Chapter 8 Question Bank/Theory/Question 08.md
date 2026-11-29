@@ -1,0 +1,1 @@
+Why do passengers tend to move forward when a moving bus stops suddenly?

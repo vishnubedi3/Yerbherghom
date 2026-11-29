@@ -1,0 +1,1 @@
+Write the mathematical expression for Newton's second law of motion.

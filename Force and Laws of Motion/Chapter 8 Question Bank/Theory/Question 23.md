@@ -1,0 +1,1 @@
+List the effects that a force can have on an object.

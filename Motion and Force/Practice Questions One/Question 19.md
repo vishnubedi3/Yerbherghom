@@ -1,0 +1,1 @@
+A force of 50 N acts on a 10 kg body that is initially at rest. Find its acceleration and its velocity after 4 seconds.

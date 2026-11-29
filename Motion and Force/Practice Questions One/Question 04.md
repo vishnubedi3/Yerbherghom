@@ -1,0 +1,1 @@
+Differentiate between speed and velocity, using suitable examples.

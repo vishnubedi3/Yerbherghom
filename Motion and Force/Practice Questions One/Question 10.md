@@ -1,0 +1,1 @@
+A body moving at 10 m/s accelerates uniformly at 2 m/s² for 5 seconds. Calculate its final velocity and distance travelled.

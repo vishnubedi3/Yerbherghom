@@ -1,0 +1,1 @@
+Define force. Explain how a force can change an object's state of motion.

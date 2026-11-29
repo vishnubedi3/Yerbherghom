@@ -1,14 +1,14 @@
-# Motion
+# Describing Motion Around Us
 
-Class 9 Physics — Chapter 7.
+NCERT Grade 9 Science — Chapter 4.
 
-## Chapter 7 Question Bank
+## Chapter 4 Question Bank
 
-- [Multiple-Choice Questions](./Chapter%207%20Question%20Bank/MCQs/README.md) — 50 MCQs
-- [Short Answer](./Chapter%207%20Question%20Bank/Short%20Answer/README.md) — 41 questions
-- [Numericals](./Chapter%207%20Question%20Bank/Numericals/README.md) — 50 problems
+- [Multiple-Choice Questions](./Chapter%204%20Question%20Bank/MCQs/README.md) — 50 MCQs
+- [Short Answer](./Chapter%204%20Question%20Bank/Short%20Answer/README.md) — 41 questions
+- [Numericals](./Chapter%204%20Question%20Bank/Numericals/README.md) — 50 problems
 
-**Chapter 7 source-bank total: 141 questions.** One firearm-related projectile prompt was excluded from the 51-question numerical section.
+**Chapter 4 source-bank total: 141 questions.**
 
 ## Additional archive sets
 
@@ -19,4 +19,4 @@ Class 9 Physics — Chapter 7.
 - [Additional Practice Worksheet](./Additional%20Practice%20Worksheet/README.md) — 4 distinct questions
 - [Half-Yearly Examination Set One](./Half-Yearly%20Examination%20Set%20One/README.md) — 3 legible questions
 
-**Total Motion question files: 189.**
+**Total Describing Motion Around Us question files: 189.**

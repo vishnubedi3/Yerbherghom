@@ -1,4 +1,6 @@
-# Atoms and Molecules
+# Atomic Foundations of Matter
+
+NCERT Grade 9 Science — Chapter 9.
 
 ## Question sets
 

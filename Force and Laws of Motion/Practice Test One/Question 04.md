@@ -1,0 +1,1 @@
+State Newton's first law of motion. Explain why it is called the law of inertia.

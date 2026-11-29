@@ -1,0 +1,1 @@
+Which object has the greatest inertia? (a) 2 kg (b) 5 kg (c) 10 kg (d) 1 kg

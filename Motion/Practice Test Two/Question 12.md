@@ -1,0 +1,1 @@
+Give a real-world situation in which an object travels a non-zero distance but has zero displacement.

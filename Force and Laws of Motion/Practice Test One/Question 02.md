@@ -1,0 +1,1 @@
+Newton's third law of motion describes which relationship? (a) inertia (b) force and acceleration (c) action and reaction (d) momentum only

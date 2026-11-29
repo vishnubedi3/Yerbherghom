@@ -1,0 +1,1 @@
+A 10 kg body accelerates at 3 m/s². Calculate the force acting on it.

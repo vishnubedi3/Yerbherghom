@@ -1,0 +1,1 @@
+A 2 kg object moving at a constant velocity of 10 m/s enters a rough surface. A frictional force of 7 N and an additional opposing force of 3 N act on it. How far does it travel before coming to rest?

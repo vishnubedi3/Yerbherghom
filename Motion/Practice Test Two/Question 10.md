@@ -1,0 +1,1 @@
+Distinguish between scalar and vector physical quantities. Give one example of each.

@@ -1,0 +1,1 @@
+Draw and explain velocity–time graphs for (a) uniform motion, (b) uniform acceleration and (c) uniform retardation.

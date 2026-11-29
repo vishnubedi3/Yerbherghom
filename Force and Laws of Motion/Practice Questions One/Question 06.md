@@ -1,0 +1,1 @@
+State Newton's third law of motion. Give three everyday examples.

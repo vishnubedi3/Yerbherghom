@@ -1,0 +1,1 @@
+An athlete completes one full lap of a circular track of diameter 140 m in 40 seconds. Determine the distance travelled and the magnitude of displacement after 2 minutes 20 seconds.

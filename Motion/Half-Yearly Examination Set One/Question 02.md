@@ -1,0 +1,1 @@
+Define uniform acceleration and non-uniform acceleration. Draw velocity–time graphs for both.

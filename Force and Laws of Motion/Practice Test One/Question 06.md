@@ -1,0 +1,1 @@
+A 500 g ball moves at 8 m/s. Calculate its momentum. If it is brought to rest in 0.2 seconds, calculate the magnitude of the average force.

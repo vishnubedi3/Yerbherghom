@@ -1,0 +1,1 @@
+A sailor jumps from a small boat towards the shore. Does the boat move? If so, state its direction and explain why.

@@ -1,0 +1,1 @@
+A runner completes one full lap of a 400 m circular track. Find the distance travelled and displacement after one complete lap.

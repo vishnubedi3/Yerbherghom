@@ -1,0 +1,1 @@
+A 2 kg object moving at 10 m/s experiences a 6 N force in the direction of motion for 5 seconds. Calculate (a) its acceleration, (b) its final velocity and (c) its change in momentum.

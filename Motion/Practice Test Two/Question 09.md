@@ -1,0 +1,1 @@
+Uniform circular motion is an example of: (a) non-accelerated motion (b) accelerated motion with constant velocity (c) accelerated motion with constant speed (d) motion with variable speed

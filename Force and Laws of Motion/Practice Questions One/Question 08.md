@@ -1,0 +1,1 @@
+A body of mass 10 kg moves at 5 m/s. Calculate its momentum.

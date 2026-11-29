@@ -1,0 +1,1 @@
+State two differences between distance and displacement.

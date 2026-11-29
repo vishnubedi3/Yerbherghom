@@ -1,0 +1,1 @@
+Can the magnitude of displacement be greater than the distance travelled? Explain why or why not.

@@ -1,0 +1,1 @@
+Define inertia and explain how it depends on the mass of a body. Also state Newton's first law of motion.

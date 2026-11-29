@@ -1,0 +1,1 @@
+A car travels 120 km in 3 hours. Calculate its average speed.

@@ -1,0 +1,1 @@
+What is inertia? Explain its three types with suitable everyday examples.

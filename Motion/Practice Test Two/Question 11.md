@@ -1,0 +1,1 @@
+State the difference between uniform and non-uniform motion, with an everyday example of each.

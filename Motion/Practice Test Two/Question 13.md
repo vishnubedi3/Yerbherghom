@@ -1,0 +1,1 @@
+An object is thrown vertically upwards at 20 m/s. Calculate its maximum height and the total time taken to return to the ground. Take g = 10 m/s².

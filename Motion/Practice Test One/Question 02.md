@@ -1,0 +1,1 @@
+A body moving with uniform velocity has which kind of acceleration? (a) constant acceleration (b) zero acceleration (c) increasing acceleration (d) decreasing speed

@@ -1,0 +1,1 @@
+A car travelling at 20 m/s is brought to rest in 5 seconds. Calculate (a) its acceleration and (b) the distance travelled before stopping.

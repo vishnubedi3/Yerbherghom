@@ -1,0 +1,1 @@
+Define distance and displacement. Give one example of each.

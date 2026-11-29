@@ -1,0 +1,1 @@
+Derive the equation v = u + at using a velocity–time graph.

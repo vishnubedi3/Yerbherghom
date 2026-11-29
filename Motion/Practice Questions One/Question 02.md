@@ -1,0 +1,1 @@
+Explain uniform motion and non-uniform motion. Give one example of each.

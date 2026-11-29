@@ -1,0 +1,1 @@
+A student runs 300 m along a straight track, turns back and runs 100 m along the same path. (a) Find the total distance and the magnitude of displacement. (b) If the total time is 50 seconds, calculate the average velocity.

@@ -1,0 +1,1 @@
+A cricket ball of mass 150 g moving at 20 m/s is hit and moves in the opposite direction at 30 m/s. If contact lasts 0.01 seconds, calculate (a) the change in momentum and (b) the magnitude of the average force.

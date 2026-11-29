@@ -1,0 +1,1 @@
+The slope of a distance–time graph represents which quantity? (a) acceleration (b) speed (c) force (d) momentum

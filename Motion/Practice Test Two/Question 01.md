@@ -1,0 +1,1 @@
+A particle travels along a semicircular path of radius R. Find the ratio of the distance travelled to the magnitude of its displacement.

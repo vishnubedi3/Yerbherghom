@@ -1,0 +1,1 @@
+Explain why a separating funnel is suitable for separating oil and water. State the physical property on which the method depends.

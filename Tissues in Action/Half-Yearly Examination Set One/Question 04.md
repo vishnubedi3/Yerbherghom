@@ -1,0 +1,1 @@
+Which connective tissue can be present between the bones of an inflamed knee joint to provide a smoother surface and ease movement? (a) blood (b) areolar tissue (c) ligament (d) cartilage

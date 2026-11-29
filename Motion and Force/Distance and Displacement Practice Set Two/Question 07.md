@@ -1,0 +1,1 @@
+A cyclist rides 10 km north and then 10 km south, returning to the starting point. Calculate the total distance and final displacement.

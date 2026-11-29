@@ -1,0 +1,1 @@
+When a ball is thrown vertically upwards, in which direction does gravitational force act? (a) upwards (b) downwards (c) sideways (d) no direction

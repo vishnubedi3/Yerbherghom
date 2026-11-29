@@ -1,0 +1,1 @@
+Explain why meristematic cells generally lack vacuoles.

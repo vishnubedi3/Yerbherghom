@@ -1,0 +1,1 @@
+Two forces that are equal in magnitude and opposite in direction are described as: (a) balanced (b) unbalanced (c) accelerating (d) resisted

@@ -1,0 +1,1 @@
+Explain inertia of motion and give an everyday example.

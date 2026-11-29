@@ -1,0 +1,1 @@
+Which of the following quantities cannot be zero for a moving body? (a) displacement (b) average velocity (c) distance (d) acceleration

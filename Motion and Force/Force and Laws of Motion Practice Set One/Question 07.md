@@ -1,0 +1,1 @@
+An applied force can change an object's: (a) direction (b) shape (c) speed (d) all of these

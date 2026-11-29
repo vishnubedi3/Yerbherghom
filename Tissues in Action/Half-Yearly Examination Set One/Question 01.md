@@ -1,0 +1,1 @@
+Which type of joint allows no movement? (a) ball-and-socket joint (b) fixed joint (c) hinge joint (d) pivot joint

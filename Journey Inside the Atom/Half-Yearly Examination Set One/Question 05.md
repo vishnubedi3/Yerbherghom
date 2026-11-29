@@ -1,0 +1,1 @@
+State the main observations of Rutherford's gold-foil experiment and explain how they led to the idea of a small, dense nucleus. Also state one limitation of Rutherford's model and one feature Bohr introduced to explain atomic stability.

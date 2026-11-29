@@ -1,6 +1,8 @@
 # Yērbherghom
 
-This repository stores complete question prompts as individual Markdown files. Each question file contains a full task, not a topic summary. Wording may be lightly paraphrased from the source archive while preserving the original task, data, options and sub-parts. No answers are included.
+This repository stores complete question prompts as individual Markdown files. Each question file contains a full task, not a topic summary. Wording may be lightly paraphrased from the source archives while preserving the original task, data, options and sub-parts. No answers are included.
+
+**Current inventory: 658 individual question files across nine chapters.**
 
 ## Chapters
 

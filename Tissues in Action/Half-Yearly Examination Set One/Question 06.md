@@ -1,0 +1,1 @@
+Coconut husk fibres are tough and fibrous. Identify the tissue that provides this mechanical strength, and explain why living parenchyma would not provide the same support.

@@ -1,0 +1,1 @@
+Why do athletes run for some distance before making a long jump?

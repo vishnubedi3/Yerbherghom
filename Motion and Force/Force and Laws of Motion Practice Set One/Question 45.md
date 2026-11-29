@@ -1,0 +1,1 @@
+A car of mass 1,000 kg accelerates at 2 m/s². Calculate the net force required.

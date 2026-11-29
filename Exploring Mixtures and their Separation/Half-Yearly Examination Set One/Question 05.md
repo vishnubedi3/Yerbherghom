@@ -1,0 +1,1 @@
+A student dissolves salt completely in water. (a) Is the mixture homogeneous or heterogeneous? (b) Identify the solute. (c) Which method can recover solid salt? (d) Why is filtration unsuitable for separating dissolved salt from water?

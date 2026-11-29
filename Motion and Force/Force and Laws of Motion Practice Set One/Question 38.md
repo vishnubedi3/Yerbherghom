@@ -1,0 +1,1 @@
+A 2 kg object moving at 4 m/s experiences a 6 N force in the direction of the force. Find the acceleration produced.

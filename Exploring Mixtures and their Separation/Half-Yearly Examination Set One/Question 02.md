@@ -1,0 +1,1 @@
+Which separation technique is based on a solid changing directly into vapour and then being recovered as a solid on cooling?

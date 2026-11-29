@@ -1,0 +1,1 @@
+Which separation method can be used to separate oil and water? Explain the property that makes this method suitable.

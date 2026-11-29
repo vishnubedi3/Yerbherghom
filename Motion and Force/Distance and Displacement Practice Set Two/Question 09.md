@@ -1,0 +1,1 @@
+Explain why distance is a scalar quantity while displacement is a vector quantity.

@@ -1,0 +1,1 @@
+What is the maximum number of electrons that can be accommodated in the K shell of an atom?

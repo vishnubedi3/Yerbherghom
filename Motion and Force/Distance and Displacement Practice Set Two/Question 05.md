@@ -1,0 +1,1 @@
+Can the magnitude of an object's displacement ever be greater than the distance it travels? Explain your reasoning.

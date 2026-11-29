@@ -1,0 +1,1 @@
+Cylindrical muscle fibres that show alternating light and dark bands belong to which type of muscle? (a) smooth (b) cardiac (c) skeletal (d) tendon

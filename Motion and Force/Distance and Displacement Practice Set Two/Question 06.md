@@ -1,0 +1,1 @@
+A boy walks 30 m south and then 40 m east. Find (a) the total distance and (b) the magnitude of the displacement.

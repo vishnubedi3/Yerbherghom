@@ -1,0 +1,1 @@
+A 1.5 kg object experiences a net force of 6 N. Calculate its acceleration.

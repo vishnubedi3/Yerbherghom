@@ -1,0 +1,1 @@
+A train starts from rest and accelerates uniformly until it reaches 54 km/h in 10 s. Calculate (i) its acceleration and (ii) the distance travelled during this time.

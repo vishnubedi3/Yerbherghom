@@ -1,0 +1,1 @@
+A boy pushes a cart of mass 10 kg with a force of 25 N. Calculate the cart's acceleration.

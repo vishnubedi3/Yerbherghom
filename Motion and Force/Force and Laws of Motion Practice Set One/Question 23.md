@@ -1,0 +1,1 @@
+When a horse pulls a cart, the cart pulls the horse with an equal and opposite force. Explain why the cart can still move.

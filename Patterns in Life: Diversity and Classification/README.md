@@ -12,6 +12,6 @@ NCERT Grade 9 Science — Chapter 12.
 - [Self Assignment Two](./Self%20Assignment%20Two/README.md) — 10 questions
 - [Self Assignment Three](./Self%20Assignment%20Three/README.md) — 10 questions
 - [Self Assignment Four](./Self%20Assignment%20Four/README.md) — 10 questions
-- [Self Assignment Five](./Self%20Assignment%20Five/README.md) — 2 questions
+- [Self Assignment Five](./Self%20Assignment%20Five/README.md) — 3 questions
 
-**Total: 57 questions.**
+**Total: 58 questions.**

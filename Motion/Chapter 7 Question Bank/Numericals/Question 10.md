@@ -1,0 +1,1 @@
+A cyclist travels 4 km from A to B and then 3 km at right angles to AB. Find the total distance and the magnitude of the resultant displacement.

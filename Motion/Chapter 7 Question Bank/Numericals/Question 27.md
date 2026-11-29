@@ -1,0 +1,1 @@
+A body moves upwards at a uniform velocity of 10 m/s. How far does it travel in 2 s?

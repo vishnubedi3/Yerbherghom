@@ -1,0 +1,1 @@
+An object starts from rest, travels 20 m in the first 2 s and 160 m in the next 4 s. Find its velocity 7 s after it started.

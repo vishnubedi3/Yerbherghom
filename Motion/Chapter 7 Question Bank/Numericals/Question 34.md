@@ -1,0 +1,1 @@
+An object moves at a uniform speed of 15 m/s. Find the distance it covers in 2.5 minutes.

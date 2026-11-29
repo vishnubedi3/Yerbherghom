@@ -1,0 +1,1 @@
+A body moves at a uniform velocity of 20 m/s for 5 s and then decelerates uniformly at 2 m/s² for 5 s. Find its final velocity and total distance.

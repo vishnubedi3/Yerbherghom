@@ -1,0 +1,1 @@
+A jet starts from rest and accelerates at 3 m/s² for 35 s before take-off. Calculate the minimum runway length and its take-off velocity.

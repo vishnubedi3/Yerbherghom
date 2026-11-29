@@ -1,0 +1,1 @@
+An object has initial velocity 10 m/s and uniform acceleration 0.5 m/s². Calculate its velocity and distance travelled after 10 s.

@@ -1,0 +1,1 @@
+A body travels distance S₁ at velocity V₁ and distance S₂ at velocity V₂ in the same direction. Determine its average velocity.

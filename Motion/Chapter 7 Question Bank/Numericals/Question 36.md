@@ -1,0 +1,1 @@
+A body has uniform acceleration of 2 m/s² and covers 24 m in 4 s. Find its initial velocity.

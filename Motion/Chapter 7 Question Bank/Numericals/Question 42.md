@@ -1,0 +1,1 @@
+A body falls from a height of 150 m. Calculate its speed just before reaching the ground. Take g = 9.8 m/s².

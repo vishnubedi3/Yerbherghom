@@ -1,0 +1,1 @@
+A body falls from a height of 100 m. Calculate its speed just before impact. Take g = 9.8 m/s².

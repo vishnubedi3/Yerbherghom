@@ -1,0 +1,1 @@
+A body accelerates uniformly at 4 m/s² and covers 32 m in 4 s. Find its initial velocity.

@@ -1,0 +1,1 @@
+A taxi's odometer reads 1052 km at the start and 1088 km after a 30-minute journey. Calculate its average speed.

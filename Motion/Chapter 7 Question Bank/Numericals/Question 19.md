@@ -1,0 +1,1 @@
+A body has an initial velocity of 2 m/s and uniform acceleration of 3 m/s². Find its velocity after travelling 77 m.

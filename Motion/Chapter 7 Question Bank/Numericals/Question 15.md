@@ -1,0 +1,1 @@
+A boy runs 500 m north in 2 min 10 s, then turns back and runs 200 m in 1 min. Find (i) average speed and magnitude of average velocity during the first part and (ii) both averages for the entire journey.

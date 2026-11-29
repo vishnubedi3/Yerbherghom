@@ -1,0 +1,1 @@
+A car moving at 72 km/h is brought to rest over 100 m. Calculate its retardation and the time required to stop.

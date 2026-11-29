@@ -1,0 +1,1 @@
+A velocity–time graph for a cyclist is provided. Use it to determine (i) acceleration, (ii) velocity at the specified time and (iii) distance travelled in 15 s.

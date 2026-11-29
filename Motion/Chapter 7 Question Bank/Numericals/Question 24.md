@@ -1,0 +1,1 @@
+A ball is thrown vertically upwards at 15 m/s. Calculate the maximum height it reaches.

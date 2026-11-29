@@ -1,0 +1,1 @@
+A stone is projected horizontally at 20 m/s from a height of 50 m. Calculate its horizontal range. Take g = 9.8 m/s².

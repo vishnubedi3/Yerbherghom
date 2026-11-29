@@ -1,0 +1,1 @@
+An object moves at a uniform speed of 20 m/s and covers 120 m in 6 s. Determine its acceleration.

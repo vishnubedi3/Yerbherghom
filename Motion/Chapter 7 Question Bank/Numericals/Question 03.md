@@ -1,0 +1,1 @@
+A train travels at 30 km/h for the first 15 minutes, 40 km/h for the next 15 minutes and 60 km/h for the final 30 minutes. Calculate its average speed.

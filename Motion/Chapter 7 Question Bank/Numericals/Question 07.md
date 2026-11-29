@@ -1,0 +1,1 @@
+An electron has an initial speed of 5 × 10³ m/s and accelerates at 10¹² m/s² in an electric field. Find the time required to double its speed and the distance covered in that time.

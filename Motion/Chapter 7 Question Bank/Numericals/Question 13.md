@@ -1,0 +1,1 @@
+Ram walks 4 km from A to B, then turns back and travels 2 km to C. Find the total distance and the magnitude of the displacement.

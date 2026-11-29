@@ -1,0 +1,1 @@
+A body starts from rest and accelerates uniformly at 2 m/s². Determine its velocity and displacement after 10 s.

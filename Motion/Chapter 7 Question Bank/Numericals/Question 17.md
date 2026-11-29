@@ -1,0 +1,1 @@
+An object is dropped from rest and falls with an acceleration of 10 m/s². Find its speed after 2 s.

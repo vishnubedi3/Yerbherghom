@@ -1,0 +1,1 @@
+A body falls from rest and covers 49 m in 3.1 s. Calculate its acceleration.

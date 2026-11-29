@@ -1,0 +1,1 @@
+An object is projected at 25 m/s at an angle of 60° to the horizontal. Calculate its maximum height. Take g = 9.8 m/s².

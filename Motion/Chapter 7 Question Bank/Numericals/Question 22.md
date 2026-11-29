@@ -1,0 +1,1 @@
+Two objects are dropped simultaneously from heights of 150 m and 100 m. Find the difference between their heights after 2 s and explain how this difference changes with time.

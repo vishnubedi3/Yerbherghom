@@ -1,0 +1,1 @@
+An object accelerates uniformly at 4 m/s² for 12 s, then moves at a uniform velocity of 40 m/s for 8 s. Calculate the total distance travelled.

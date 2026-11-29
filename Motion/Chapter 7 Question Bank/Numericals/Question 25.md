@@ -1,0 +1,1 @@
+An object is projected vertically upwards at 25 m/s. Find its velocity after 4 s.

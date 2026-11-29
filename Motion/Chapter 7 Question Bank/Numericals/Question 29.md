@@ -1,0 +1,1 @@
+A ball is thrown vertically upwards at 18 m/s. What is its acceleration 2 s after being thrown?

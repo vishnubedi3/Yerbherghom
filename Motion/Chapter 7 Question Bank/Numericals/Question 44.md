@@ -1,0 +1,1 @@
+An object moves at 15 m/s for 10 s, then accelerates uniformly at 2 m/s² for 5 s. Calculate its final velocity and total distance travelled.

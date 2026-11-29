@@ -1,0 +1,1 @@
+A train accelerates uniformly from rest to 80 km/h in 10 minutes. Calculate its acceleration and the distance covered.

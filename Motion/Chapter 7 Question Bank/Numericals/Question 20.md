@@ -1,0 +1,1 @@
+An athlete completes one lap of a circular track of diameter 50 m in 10 s. Find the distance covered and displacement after 45 s.

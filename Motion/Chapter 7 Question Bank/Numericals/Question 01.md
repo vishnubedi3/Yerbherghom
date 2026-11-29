@@ -1,0 +1,1 @@
+A body travels from A to B at 40 m/s and returns from B to A at 60 m/s. Find its average speed and average velocity for the complete trip.

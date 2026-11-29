@@ -1,0 +1,1 @@
+A ball is thrown vertically upward at 19.6 m/s from the top of a tower and reaches the ground after 6 s. Find the tower's height.

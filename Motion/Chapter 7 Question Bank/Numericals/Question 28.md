@@ -1,0 +1,1 @@
+An object is thrown vertically downwards at 12 m/s. Find its velocity after 3 s. Take g = 9.8 m/s².

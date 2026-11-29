@@ -1,0 +1,1 @@
+An object has an initial velocity of 5 m/s and accelerates at 2 m/s². Find its velocity after 8 s.

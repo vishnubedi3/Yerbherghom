@@ -1,0 +1,1 @@
+A boy walks 3 m east and then 4 m north. Calculate the distance travelled and the magnitude of the displacement.

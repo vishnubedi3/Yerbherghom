@@ -1,0 +1,1 @@
+An object covers one half of its total distance at speed V₁ and the other half at speed V₂. Derive an expression for its average speed.

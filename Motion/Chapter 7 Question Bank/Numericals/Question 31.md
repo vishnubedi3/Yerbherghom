@@ -1,0 +1,1 @@
+An object is projected vertically upwards at 30 m/s. Find its velocity after 5 s. Take g = 9.8 m/s².

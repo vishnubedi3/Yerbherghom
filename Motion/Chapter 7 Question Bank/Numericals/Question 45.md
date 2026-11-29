@@ -1,0 +1,1 @@
+An object accelerates uniformly at 3 m/s² for 10 s, then continues at a uniform velocity of 30 m/s for 5 s. Find its total distance.

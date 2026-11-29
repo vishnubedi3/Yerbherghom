@@ -1,0 +1,1 @@
+A car covers the first half of a journey's duration at 50 km/h and the second half at 60 km/h. Find its average speed.

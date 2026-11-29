@@ -1,0 +1,1 @@
+A stone is dropped from a height of 80 m. Calculate its speed just before reaching the ground. Take g = 9.8 m/s².

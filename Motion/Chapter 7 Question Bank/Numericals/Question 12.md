@@ -1,0 +1,1 @@
+An athlete runs along a circular track of radius 100 m and completes three-quarters of a lap. Calculate the distance travelled and the magnitude of the displacement.

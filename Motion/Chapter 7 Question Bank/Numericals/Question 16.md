@@ -1,0 +1,1 @@
+A train travels 20 km at 60 km/h and another 20 km at 80 km/h. Calculate its average speed.

@@ -1,0 +1,1 @@
+A force of 10 N acts on a body of mass 2.5 kg. Calculate the acceleration produced.

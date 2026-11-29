@@ -1,0 +1,1 @@
+State the law of conservation of momentum and prove it for a straight-line collision between two bodies.

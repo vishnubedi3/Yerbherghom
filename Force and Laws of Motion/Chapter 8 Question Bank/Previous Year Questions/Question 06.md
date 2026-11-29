@@ -1,0 +1,1 @@
+A person of mass 60 kg jumps from a stationary boat of mass 240 kg at 5 m/s. Determine the velocity of the boat.

@@ -1,0 +1,1 @@
+A 1,000 kg car changes its speed from 36 km/h to 72 km/h in 5 s. Calculate the net force.

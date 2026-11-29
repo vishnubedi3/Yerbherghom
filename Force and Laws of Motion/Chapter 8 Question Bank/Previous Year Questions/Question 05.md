@@ -1,0 +1,1 @@
+Explain Newton's three laws of motion and give a suitable example for each.

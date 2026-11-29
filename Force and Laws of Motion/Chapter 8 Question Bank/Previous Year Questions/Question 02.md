@@ -1,0 +1,1 @@
+A body of mass 2 kg moves at 4 m/s. Calculate its momentum.

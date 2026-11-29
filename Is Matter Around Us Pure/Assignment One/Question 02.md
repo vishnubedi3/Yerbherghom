@@ -1,0 +1,1 @@
+Name a suitable separation technique for each mixture: (a) butter from curd and (b) different pigments in a flower-petal extract.

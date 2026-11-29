@@ -1,0 +1,1 @@
+Define distillation. State the kind of liquid mixtures that can be separated by this method.

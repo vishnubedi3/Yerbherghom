@@ -1,0 +1,1 @@
+When blue ink is heated on a watch glass, what do you think evaporates from it?

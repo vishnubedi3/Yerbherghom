@@ -1,0 +1,1 @@
+What is fractional distillation? Explain the purpose of the fractionating column.

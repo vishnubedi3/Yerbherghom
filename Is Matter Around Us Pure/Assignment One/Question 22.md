@@ -1,0 +1,1 @@
+At 293 K, 36 g of sodium chloride is dissolved in 100 g of water to make a saturated solution. Calculate the concentration of the solution.

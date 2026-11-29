@@ -1,0 +1,1 @@
+Why is sodium classified as a metal whereas carbon is classified as a non-metal?

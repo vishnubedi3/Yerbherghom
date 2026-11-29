@@ -1,0 +1,1 @@
+Which separation process does a washing machine use to remove water from wet clothes during its spin cycle?

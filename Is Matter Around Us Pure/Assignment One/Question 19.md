@@ -1,0 +1,1 @@
+Calculate the volumes of ethyl alcohol and water needed to prepare 250 mL of a 60% volume-by-volume alcohol solution.

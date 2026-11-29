@@ -1,0 +1,1 @@
+From this list, identify the substances that are not compounds: (a) chlorine gas, (b) potassium chloride, (c) iron, (d) iron sulphide, (e) aluminium, (f) iodine, (g) carbon, (h) carbon monoxide and (i) sulphur powder.

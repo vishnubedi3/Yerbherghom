@@ -1,0 +1,1 @@
+Classify each process as a physical or chemical change: burning candle wax, melting candle wax, mixing iron filings with sand, burning wood, breaking chalk, burning paper and cutting paper.

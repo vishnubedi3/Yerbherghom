@@ -1,0 +1,1 @@
+Choose a suitable separation technique for each: (a) pigments in a flower-petal extract, (b) butter from curd, (c) oil from water, (d) tea leaves from tea, (e) iron pins from sand, (f) wheat grains from husk and (g) fine mud particles suspended in water.

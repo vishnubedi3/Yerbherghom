@@ -1,0 +1,1 @@
+Explain why melting wax is a physical change whereas burning wax is a chemical change.

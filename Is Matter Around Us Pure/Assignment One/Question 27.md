@@ -1,0 +1,1 @@
+Classify each as a physical or chemical change: (a) cooking food, (b) boiling water, (c) cutting trees, (d) dissolving salt in water, (e) digestion of food and (f) melting ice.

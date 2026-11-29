@@ -1,0 +1,1 @@
+Identify which entries in this list are not compounds: chlorine gas, potassium chloride, iron powder, iron sulphide, aluminium foil, iodine vapour, graphite, carbon monoxide, sulphur powder and diamond.

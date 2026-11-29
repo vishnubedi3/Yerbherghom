@@ -1,0 +1,1 @@
+Identify the chemical changes in this list: (a) plant growth, (b) rusting of iron, (c) mixing iron filings with sand, (d) cooking food, (e) digestion of food, (f) freezing water and (g) burning a candle.

@@ -1,0 +1,1 @@
+State one characteristic property of a colloid.

@@ -1,0 +1,1 @@
+Why should ink not be heated directly during its separation?

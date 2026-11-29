@@ -1,0 +1,1 @@
+Which method can separate a mixture of naphthalene and common salt?

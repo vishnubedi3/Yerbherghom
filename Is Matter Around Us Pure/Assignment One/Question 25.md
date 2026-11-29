@@ -1,0 +1,1 @@
+Classify each sample as a colloid or a true solution: (a) vinegar, (b) muddy water, (c) mist and (d) aluminium paint.

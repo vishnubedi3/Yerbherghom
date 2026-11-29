@@ -1,0 +1,1 @@
+What residue remains on a watch glass when blue ink is heated?

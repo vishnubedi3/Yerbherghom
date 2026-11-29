@@ -1,0 +1,1 @@
+Calculate the momentum of a 5 kg object moving at 3 m/s.

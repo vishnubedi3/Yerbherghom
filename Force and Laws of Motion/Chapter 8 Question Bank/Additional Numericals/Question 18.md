@@ -1,0 +1,1 @@
+A 0.1 kg ball moving at 10 m/s hits a wall and rebounds at the same speed in the opposite direction. Calculate the change in momentum and impulse magnitude.

@@ -1,0 +1,1 @@
+A 10 kg object changes velocity from 2 m/s to 8 m/s in 3 s. Find its acceleration and the net force.

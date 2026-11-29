@@ -1,0 +1,1 @@
+Find the force required to accelerate a 1.5 kg object at 3 m/s².

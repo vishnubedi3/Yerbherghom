@@ -1,0 +1,1 @@
+A 0.2 kg body moves at 10 m/s. Find its momentum.

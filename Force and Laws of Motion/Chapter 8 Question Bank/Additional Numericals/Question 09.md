@@ -1,0 +1,1 @@
+An object of mass 4 kg moving at 5 m/s is brought to rest in 2 s. Calculate the retarding force.

@@ -1,0 +1,1 @@
+A 100 N force acts on a 50 kg body for 4 s from rest. Calculate its final velocity and momentum.

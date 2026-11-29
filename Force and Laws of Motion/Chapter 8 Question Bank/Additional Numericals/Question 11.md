@@ -1,0 +1,1 @@
+A force of 15 N produces an acceleration of 5 m/s². Find the mass of the body.

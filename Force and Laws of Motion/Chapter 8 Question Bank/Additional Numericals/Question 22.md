@@ -1,0 +1,1 @@
+A 4,000 kg truck moves at 20 m/s. Calculate (a) its momentum, (b) the average force required to stop it in 10 s and (c) its average acceleration.

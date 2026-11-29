@@ -1,0 +1,1 @@
+A 3 kg body accelerates at 5 m/s². Find the net force acting on it.

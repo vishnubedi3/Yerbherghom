@@ -1,0 +1,1 @@
+A force of 20 N produces an acceleration of 4 m/s². Calculate the mass of the body.

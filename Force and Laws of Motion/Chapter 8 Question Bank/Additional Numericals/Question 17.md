@@ -1,0 +1,1 @@
+An initially 5 m/s object of mass 2 kg experiences a constant 8 N force for 3 s in the direction of motion. Find its final velocity.

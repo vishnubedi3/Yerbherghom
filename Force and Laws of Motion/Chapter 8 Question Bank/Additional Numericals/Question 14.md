@@ -1,0 +1,1 @@
+A 1,200 kg car increases its velocity from 10 m/s to 20 m/s in 4 s. Calculate the net force.

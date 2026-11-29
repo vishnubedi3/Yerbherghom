@@ -1,0 +1,1 @@
+A person pushes a 50 kg box with a force of 80 N. Find its acceleration, then find the acceleration if the box's mass is halved while the applied force remains the same.

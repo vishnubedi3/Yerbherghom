@@ -1,0 +1,1 @@
+A bat exerts a force of 25 N on a ball for 0.1 s. Calculate the impulse.

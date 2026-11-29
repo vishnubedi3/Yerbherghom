@@ -1,0 +1,1 @@
+A cyclist and bicycle have a combined mass of 80 kg. Find the force needed to accelerate them at 1.5 m/s².

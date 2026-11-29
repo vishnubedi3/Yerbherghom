@@ -1,0 +1,1 @@
+A 10 kg object starts from rest. Calculate the force needed to produce an acceleration of 0.5 m/s².

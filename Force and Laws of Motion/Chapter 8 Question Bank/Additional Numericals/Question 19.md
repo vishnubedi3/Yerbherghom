@@ -1,0 +1,1 @@
+A 1 kg object moving at 10 m/s comes to rest in 5 s. Calculate the average retarding force.

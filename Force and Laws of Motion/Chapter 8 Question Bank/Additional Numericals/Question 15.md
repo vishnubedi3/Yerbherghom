@@ -1,0 +1,1 @@
+A 6 kg object accelerates at 0.5 m/s² for 4 s from rest. Find the force and its final velocity.

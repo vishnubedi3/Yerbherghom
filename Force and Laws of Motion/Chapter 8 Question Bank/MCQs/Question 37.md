@@ -1,0 +1,1 @@
+A car moves at constant velocity in a straight line. Its net force is: (a) positive (b) zero (c) negative (d) infinite

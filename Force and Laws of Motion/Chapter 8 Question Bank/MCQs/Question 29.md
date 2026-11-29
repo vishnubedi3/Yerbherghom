@@ -1,0 +1,1 @@
+Newton's second law provides a quantitative definition of: (a) force (b) momentum (c) mass (d) inertia

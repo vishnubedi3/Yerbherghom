@@ -1,0 +1,1 @@
+Two forces that are equal and opposite are described as: (a) balanced (b) unbalanced (c) accelerated (d) resisted

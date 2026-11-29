@@ -1,0 +1,1 @@
+A 10 kg object moves at 2 m/s. Its momentum is: (a) 20 kg·m/s (b) 10 kg·m/s (c) 12 kg·m/s (d) 5 kg·m/s

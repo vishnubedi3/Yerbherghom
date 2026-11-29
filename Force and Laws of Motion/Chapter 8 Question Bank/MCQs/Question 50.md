@@ -1,0 +1,1 @@
+When two bodies collide in an isolated system, their total momentum is: (a) always zero (b) conserved (c) lost (d) doubled

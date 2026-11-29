@@ -1,0 +1,1 @@
+One newton produces an acceleration of 1 m/s² in: (a) 1 g (b) 10 g (c) 1 kg (d) 10 kg

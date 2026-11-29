@@ -1,0 +1,1 @@
+A rocket moves upward due to: (a) pressure alone (b) explosion alone (c) action and reaction (d) its weight

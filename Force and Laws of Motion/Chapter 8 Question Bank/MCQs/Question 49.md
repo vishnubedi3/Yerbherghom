@@ -1,0 +1,1 @@
+A body accelerates at 2 m/s² under a force of 10 N. Its mass is: (a) 20 kg (b) 5 kg (c) 10 kg (d) 2 kg

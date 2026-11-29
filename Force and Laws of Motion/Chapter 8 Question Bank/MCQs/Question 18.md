@@ -1,0 +1,1 @@
+Which is an example of Newton's third law? (a) sliding on ice (b) a trolley stopping (c) rocket propulsion (d) none of these

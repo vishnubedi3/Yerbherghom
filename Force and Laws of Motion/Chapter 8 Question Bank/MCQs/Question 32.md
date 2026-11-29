@@ -1,0 +1,1 @@
+Force is a: (a) scalar (b) vector (c) tensor only (d) quantity with no direction

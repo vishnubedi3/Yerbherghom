@@ -1,0 +1,1 @@
+A force acting on a unit mass produces: (a) weight (b) acceleration (c) velocity (d) momentum

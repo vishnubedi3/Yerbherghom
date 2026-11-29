@@ -1,0 +1,1 @@
+Impulse is equal to: (a) momentum × time (b) force × time (c) mass × time (d) velocity × time

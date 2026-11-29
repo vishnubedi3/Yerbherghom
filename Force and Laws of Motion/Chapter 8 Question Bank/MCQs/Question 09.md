@@ -1,0 +1,1 @@
+When a force acts on an object, it may: (a) change direction (b) change shape (c) change speed (d) do all of these

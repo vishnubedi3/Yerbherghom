@@ -1,0 +1,1 @@
+A 2 kg body moves at 3 m/s. Its momentum is: (a) 6 kg·m/s (b) 5 kg·m/s (c) 3 kg·m/s (d) 9 kg·m/s

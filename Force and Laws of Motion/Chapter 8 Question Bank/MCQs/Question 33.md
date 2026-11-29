@@ -1,0 +1,1 @@
+A heavy object has greater: (a) velocity (b) inertia (c) acceleration (d) speed

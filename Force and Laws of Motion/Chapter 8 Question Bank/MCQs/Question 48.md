@@ -1,0 +1,1 @@
+Force per unit area is called: (a) pressure (b) impulse (c) inertia (d) velocity

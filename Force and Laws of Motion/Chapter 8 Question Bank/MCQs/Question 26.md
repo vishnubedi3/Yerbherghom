@@ -1,0 +1,1 @@
+When a moving vehicle stops suddenly, passengers tend to move forward due to: (a) acceleration (b) inertia (c) force (d) momentum

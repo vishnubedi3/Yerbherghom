@@ -1,0 +1,1 @@
+The SI unit of acceleration is: (a) m/s (b) m/s² (c) N (d) m²/s

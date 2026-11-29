@@ -1,0 +1,1 @@
+Change in momentum is equal to: (a) impulse (b) velocity (c) weight (d) force

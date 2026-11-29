@@ -1,0 +1,1 @@
+Inertia is an object's tendency to: (a) move faster (b) resist a change in its state of rest or motion (c) gain speed (d) lose mass

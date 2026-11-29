@@ -1,0 +1,1 @@
+An object's momentum is zero when its: (a) velocity is zero (b) force is zero (c) mass is zero (d) acceleration is zero

@@ -1,0 +1,1 @@
+The rate of change of momentum is: (a) acceleration (b) velocity (c) force (d) mass

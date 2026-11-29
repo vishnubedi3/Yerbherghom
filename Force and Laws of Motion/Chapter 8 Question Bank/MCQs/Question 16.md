@@ -1,0 +1,1 @@
+Inertia depends on: (a) speed (b) acceleration (c) mass (d) force

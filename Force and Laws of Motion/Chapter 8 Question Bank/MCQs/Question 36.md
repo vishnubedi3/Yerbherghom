@@ -1,0 +1,1 @@
+Newton's third law concerns: (a) inertia (b) action and reaction (c) force alone (d) motion alone

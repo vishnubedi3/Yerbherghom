@@ -1,0 +1,1 @@
+Force is equal to: (a) mass × acceleration (b) mass ÷ acceleration (c) change in momentum ÷ time (d) both (a) and (c)

@@ -1,0 +1,1 @@
+The SI unit of force is: (a) kg (b) m/s (c) N (d) J

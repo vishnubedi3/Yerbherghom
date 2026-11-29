@@ -1,0 +1,1 @@
+A high-speed object with a given mass has: (a) low inertia (b) high force (c) high momentum (d) zero acceleration

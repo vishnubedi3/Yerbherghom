@@ -1,0 +1,1 @@
+A body remains at rest or continues moving uniformly unless acted upon by: (a) velocity (b) acceleration (c) an external force (d) momentum

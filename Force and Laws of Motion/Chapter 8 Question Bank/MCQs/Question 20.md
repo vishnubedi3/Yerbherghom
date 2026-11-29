@@ -1,0 +1,1 @@
+For the same mass, a larger net force produces: (a) smaller acceleration (b) greater acceleration (c) no change (d) no acceleration

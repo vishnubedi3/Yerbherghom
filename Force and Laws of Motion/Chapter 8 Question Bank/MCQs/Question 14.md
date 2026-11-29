@@ -1,0 +1,1 @@
+A 5 kg body moves at 2 m/s. Its momentum is: (a) 10 kg·m/s (b) 7 kg·m/s (c) 2.5 kg·m/s (d) 5 kg·m/s

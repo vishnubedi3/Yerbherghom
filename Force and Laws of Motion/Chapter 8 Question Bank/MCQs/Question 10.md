@@ -1,0 +1,1 @@
+Action and reaction forces act: (a) on the same body (b) on different bodies (c) only on the heavier body (d) in the same direction

@@ -1,0 +1,1 @@
+Newton's first law is also known as the law of: (a) momentum (b) acceleration (c) inertia (d) force

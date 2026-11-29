@@ -1,0 +1,1 @@
+A goalkeeper moves their hands backward while stopping a fast ball in order to: (a) increase acceleration (b) reduce the average force (c) reduce the stopping time (d) change direction

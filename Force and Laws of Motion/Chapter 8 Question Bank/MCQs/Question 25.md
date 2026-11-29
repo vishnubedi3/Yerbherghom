@@ -1,0 +1,1 @@
+When a person jumps from a boat to the shore, the boat moves: (a) forward (b) backward (c) upward (d) downward

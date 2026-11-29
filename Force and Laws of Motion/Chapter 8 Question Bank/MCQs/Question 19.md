@@ -1,0 +1,1 @@
+Without an unbalanced force, a moving body will: (a) stop (b) turn (c) accelerate (d) continue at uniform velocity

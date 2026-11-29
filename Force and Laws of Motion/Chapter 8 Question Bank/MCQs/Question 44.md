@@ -1,0 +1,1 @@
+A fielder moves their hands backward while catching a ball to: (a) increase force (b) reduce impulse (c) reduce the average force (d) apply more force

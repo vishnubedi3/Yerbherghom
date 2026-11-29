@@ -1,0 +1,1 @@
+Total momentum before and after a collision in an isolated system remains: (a) increased (b) decreased (c) conserved (d) lost

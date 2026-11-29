@@ -1,0 +1,1 @@
+Which of these is a vector quantity? (a) distance (b) speed (c) force (d) mass

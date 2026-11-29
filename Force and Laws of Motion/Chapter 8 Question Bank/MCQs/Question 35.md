@@ -1,0 +1,1 @@
+Which type of force can change an object's shape? (a) contact force (b) muscular force (c) unbalanced force (d) balanced force

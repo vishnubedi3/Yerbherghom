@@ -1,0 +1,1 @@
+Frictional force generally acts: (a) in the direction of relative motion (b) opposite to relative motion (c) perpendicular to the surface (d) vertically

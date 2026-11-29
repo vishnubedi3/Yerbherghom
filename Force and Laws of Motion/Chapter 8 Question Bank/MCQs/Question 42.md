@@ -1,0 +1,1 @@
+A force can cause: (a) only a speed change (b) only a direction change (c) changes in speed and/or direction (d) no effect

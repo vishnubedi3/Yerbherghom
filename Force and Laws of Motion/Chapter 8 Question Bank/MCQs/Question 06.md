@@ -1,0 +1,1 @@
+When a ball is thrown vertically upward, gravity acts: (a) upward (b) downward (c) sideways (d) in no direction

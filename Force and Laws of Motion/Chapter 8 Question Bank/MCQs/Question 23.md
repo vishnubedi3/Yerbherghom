@@ -1,0 +1,1 @@
+A 5 N force acts on a 1 kg mass. Its acceleration is: (a) 2 m/s² (b) 5 m/s² (c) 10 m/s² (d) 1 m/s²

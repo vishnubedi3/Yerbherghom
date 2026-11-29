@@ -1,1 +1,0 @@
-Momentum is the product of: (a) mass and speed (b) force and velocity (c) mass and velocity (d) acceleration and time

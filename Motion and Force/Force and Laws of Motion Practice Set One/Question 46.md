@@ -1,1 +1,0 @@
-Calculate the momentum of a 5 kg object moving at 10 m/s.

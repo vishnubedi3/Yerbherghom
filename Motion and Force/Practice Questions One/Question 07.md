@@ -1,1 +1,0 @@
-A car moving at 15 m/s is brought uniformly to rest in 5 seconds. Calculate its acceleration and the distance travelled.

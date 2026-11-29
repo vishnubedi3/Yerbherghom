@@ -1,1 +1,0 @@
-Explain inertia of direction and give an everyday example.

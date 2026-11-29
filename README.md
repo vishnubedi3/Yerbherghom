@@ -1,8 +1,8 @@
 # Yērbherghom
 
-This repository stores complete question prompts as individual Markdown files. Each question file contains a full task, not a topic summary. Wording may be lightly paraphrased from the source archives while preserving the original task, data, options and sub-parts. No answers are included.
+This repository stores complete question prompts as individual Markdown files. Each question file contains a full task, not a topic summary. Wording may be lightly normalised or paraphrased from source archives while preserving the task, data, options and sub-parts. No answers or answer keys are included.
 
-**Current inventory: 658 individual question files across nine chapters.**
+**Current inventory: 936 individual question files across ten chapters.**
 
 ## Chapters
 
@@ -14,6 +14,7 @@ This repository stores complete question prompts as individual Markdown files. E
 - [Journey Inside the Atom](./Journey%20Inside%20the%20Atom/README.md)
 - [Atoms and Molecules](./Atoms%20and%20Molecules/README.md)
 - [Is Matter Around Us Pure?](./Is%20Matter%20Around%20Us%20Pure/README.md)
-- [Motion and Force](./Motion%20and%20Force/README.md)
+- [Motion](./Motion/README.md)
+- [Force and Laws of Motion](./Force%20and%20Laws%20of%20Motion/README.md)
 
 [Archive classification, source inventory and review notes](./Archive%20Classification.md)

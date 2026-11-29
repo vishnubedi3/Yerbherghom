@@ -1,1 +1,0 @@
-A body starts from rest and reaches 20 m/s in 5 seconds. Calculate its acceleration.

@@ -1,1 +1,0 @@
-Which of these objects has the greatest inertia? (a) bicycle (b) bus (c) train (d) scooter

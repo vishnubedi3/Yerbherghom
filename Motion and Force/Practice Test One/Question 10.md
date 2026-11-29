@@ -1,1 +1,0 @@
-Why does a passenger tend to fall forward when a moving bus stops suddenly? Explain using Newton's laws.

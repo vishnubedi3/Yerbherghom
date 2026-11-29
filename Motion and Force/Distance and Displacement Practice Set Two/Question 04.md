@@ -1,1 +1,0 @@
-A car travels 20 km east and then 15 km north. Calculate the magnitude of its displacement.

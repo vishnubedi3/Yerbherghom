@@ -1,1 +1,0 @@
-Inertia depends primarily on an object's: (a) speed (b) acceleration (c) mass (d) direction

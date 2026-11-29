@@ -1,1 +1,0 @@
-A force acting on a unit mass produces which quantity? (a) weight (b) acceleration (c) velocity (d) momentum

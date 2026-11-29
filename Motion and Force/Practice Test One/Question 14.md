@@ -1,1 +1,0 @@
-State Newton's Second Law of Motion and derive the relation F = ma for a body of constant mass.

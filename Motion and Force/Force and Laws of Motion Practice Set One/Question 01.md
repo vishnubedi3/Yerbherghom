@@ -1,1 +1,0 @@
-Which is the SI unit of force? (a) kilogram (b) metre per second (c) newton (d) joule

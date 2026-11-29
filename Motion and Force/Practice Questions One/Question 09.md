@@ -1,1 +1,0 @@
-A train starts from rest and accelerates uniformly at 0.5 m/s² for 20 seconds. Find its final velocity and the distance travelled.

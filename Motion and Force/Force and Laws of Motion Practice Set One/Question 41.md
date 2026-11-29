@@ -1,1 +1,0 @@
-An 8 N force acts on a body of mass 4 kg. Find its acceleration.

@@ -1,1 +1,0 @@
-An object has momentum 30 kg·m/s and mass 6 kg. Calculate its velocity.

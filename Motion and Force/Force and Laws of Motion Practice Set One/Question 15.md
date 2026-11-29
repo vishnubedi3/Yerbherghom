@@ -1,1 +1,0 @@
-The change in momentum of an object is equal to its: (a) impulse (b) velocity (c) weight (d) mass

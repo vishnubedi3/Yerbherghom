@@ -1,1 +1,0 @@
-Why does a cricket player move their hands backwards while catching a fast-moving ball?

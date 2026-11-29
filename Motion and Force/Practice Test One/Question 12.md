@@ -1,1 +1,0 @@
-A ball of mass 500 g moves at 8 m/s. Calculate its momentum. If it is brought to rest in 0.2 seconds, calculate the magnitude of the force applied.

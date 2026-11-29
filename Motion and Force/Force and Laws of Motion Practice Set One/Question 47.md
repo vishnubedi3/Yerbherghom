@@ -1,1 +1,0 @@
-A ball of mass 2 kg moves at 6 m/s. Find its momentum.

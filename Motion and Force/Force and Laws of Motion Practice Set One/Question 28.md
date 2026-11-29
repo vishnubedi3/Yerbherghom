@@ -1,1 +1,0 @@
-For the same change in momentum, how does increasing the time of impact affect the average force?

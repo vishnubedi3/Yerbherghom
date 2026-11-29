@@ -1,1 +1,0 @@
-A force of 5 N acts on a body of mass 2 kg. Find the acceleration produced.

@@ -1,1 +1,0 @@
-A net force of 20 N produces an acceleration of 10 m/s². Calculate the mass of the object.

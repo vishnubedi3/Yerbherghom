@@ -1,1 +1,0 @@
-A body of mass 3 kg has momentum 12 kg·m/s. Find its velocity.

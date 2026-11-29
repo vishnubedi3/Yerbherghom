@@ -1,1 +1,0 @@
-Why is uniform circular motion considered accelerated motion even when the object's speed remains constant?

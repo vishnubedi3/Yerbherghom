@@ -1,1 +1,0 @@
-A force of 12 N produces an acceleration of 3 m/s². Find the mass of the object.

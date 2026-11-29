@@ -1,1 +1,0 @@
-Why are passengers advised to wear seat belts in a moving car? Explain using the concept of inertia.

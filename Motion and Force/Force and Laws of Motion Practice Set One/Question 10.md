@@ -1,1 +1,0 @@
-One newton is the force that gives a 1 kg body an acceleration of: (a) 1 m/s² (b) 1 m/s (c) 1 kg m/s (d) 1 m²/s

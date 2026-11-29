@@ -1,1 +1,0 @@
-For a moving object, the numerical ratio of the magnitude of average velocity to average speed is always: (a) less than 1 (b) equal to 1 (c) greater than 1 (d) equal to or less than 1.

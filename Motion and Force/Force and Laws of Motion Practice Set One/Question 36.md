@@ -1,1 +1,0 @@
-A body of mass 0.5 kg accelerates at 4 m/s². Find the force acting on it.

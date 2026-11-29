@@ -1,1 +1,0 @@
-Is force a scalar or a vector quantity? Justify your answer.

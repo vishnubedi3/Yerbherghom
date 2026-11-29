@@ -1,0 +1,1 @@
+A rocket ejects gas at 2,000 m/s at a mass rate of 0.5 kg/s. Calculate the thrust.

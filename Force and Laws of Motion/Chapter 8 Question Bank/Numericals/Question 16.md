@@ -1,0 +1,1 @@
+Find the momentum of a 5 kg body moving at 10 m/s.

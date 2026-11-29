@@ -1,0 +1,1 @@
+A 1.5 kg hammer moving at 5 m/s comes to rest in 0.01 s after striking a nail. Find the average force.

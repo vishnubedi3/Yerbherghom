@@ -1,0 +1,1 @@
+A 2 kg object experiences a force for 5 s, changing its velocity from 1 m/s to 6 m/s. Calculate the force.

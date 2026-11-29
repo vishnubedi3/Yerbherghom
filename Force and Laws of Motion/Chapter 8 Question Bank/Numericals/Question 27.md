@@ -1,0 +1,1 @@
+A 0.25 kg ball rebounds from a wall with a change in velocity of 10 m/s. Calculate the magnitude of the impulse.

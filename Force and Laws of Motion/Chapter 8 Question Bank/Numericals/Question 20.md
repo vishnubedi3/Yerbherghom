@@ -1,0 +1,1 @@
+A 4 kg body changes velocity from 3 m/s to 7 m/s. Find the change in momentum.

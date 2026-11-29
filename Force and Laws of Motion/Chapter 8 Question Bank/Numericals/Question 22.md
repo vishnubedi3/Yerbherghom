@@ -1,0 +1,1 @@
+A 4 kg body changes velocity from 8 m/s to 2 m/s in 3 s. Calculate the net force.

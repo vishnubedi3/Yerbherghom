@@ -1,0 +1,1 @@
+A cricket bat changes a 0.15 kg ball's velocity from 5 m/s to 20 m/s in 0.01 s. Find the average force.

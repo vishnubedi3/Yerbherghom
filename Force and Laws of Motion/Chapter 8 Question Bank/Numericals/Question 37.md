@@ -1,0 +1,1 @@
+A person throws a stone backward from a stationary boat. Describe the boat's motion and explain using conservation of momentum.

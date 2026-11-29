@@ -1,0 +1,1 @@
+A 10 kg cart is pushed with a force of 25 N. Find its acceleration.

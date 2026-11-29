@@ -1,0 +1,1 @@
+A 50 kg person jumps from a stationary boat of mass 250 kg at 3 m/s. Calculate the boat's recoil velocity.

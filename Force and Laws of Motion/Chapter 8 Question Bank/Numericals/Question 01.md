@@ -1,0 +1,1 @@
+A 10 kg body accelerates at 2 m/s². Calculate the net force acting on it.

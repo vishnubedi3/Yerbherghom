@@ -1,0 +1,1 @@
+A 6 kg body changes velocity from 5 m/s to 10 m/s in 2 s. Find the net force.

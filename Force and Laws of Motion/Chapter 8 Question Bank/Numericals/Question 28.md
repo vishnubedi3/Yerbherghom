@@ -1,0 +1,1 @@
+A 20 N force acts on a body for 0.2 s. Find the change in momentum.

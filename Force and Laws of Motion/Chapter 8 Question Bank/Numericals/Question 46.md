@@ -1,0 +1,1 @@
+Find the force needed to stop a 3 kg body moving at 12 m/s in 3 s.

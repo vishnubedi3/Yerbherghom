@@ -1,0 +1,1 @@
+A 0.5 kg ball strikes a wall at 6 m/s and rebounds at the same speed in the opposite direction. Find the change in momentum.

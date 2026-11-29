@@ -1,0 +1,1 @@
+A machine of mass 10 kg ejects a 0.2 kg ball at 20 m/s. Calculate the recoil velocity of the machine.

@@ -1,0 +1,1 @@
+An 8 N force acts on a 4 kg body. Calculate its acceleration.

@@ -1,0 +1,1 @@
+Two people of masses 60 kg and 80 kg push away from each other on ice. Find the ratio of the magnitudes of their accelerations.

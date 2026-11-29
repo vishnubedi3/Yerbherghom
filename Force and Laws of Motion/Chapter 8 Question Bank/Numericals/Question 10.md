@@ -1,0 +1,1 @@
+Find the net force on a 5 kg object accelerating at 1.5 m/s².

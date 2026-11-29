@@ -1,0 +1,1 @@
+A 2 kg trolley moving at 3 m/s hits a wall and stops in 0.4 s. Calculate the average force.

@@ -1,0 +1,1 @@
+A boy pushes a wall with a force of 30 N. State the magnitude and direction of the reaction force acting on him.

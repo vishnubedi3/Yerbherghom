@@ -1,0 +1,1 @@
+A 2 kg mass is acted on by a force of 5 N. Find its acceleration.

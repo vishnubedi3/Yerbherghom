@@ -1,0 +1,1 @@
+A 100 N force acts on a 25 kg body. Find the acceleration.

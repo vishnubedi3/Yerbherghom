@@ -1,0 +1,1 @@
+A 2 kg body moving at 3 m/s is brought to rest by a constant 6 N force. Find the time taken.

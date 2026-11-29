@@ -1,0 +1,1 @@
+A 0.2 kg ball strikes a wall and returns with a velocity change of 12 m/s. Calculate the impulse magnitude.

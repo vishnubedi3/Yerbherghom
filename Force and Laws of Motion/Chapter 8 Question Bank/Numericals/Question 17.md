@@ -1,0 +1,1 @@
+A 2 kg ball moves at 6 m/s. Calculate its momentum.

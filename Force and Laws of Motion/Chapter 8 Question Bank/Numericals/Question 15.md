@@ -1,0 +1,1 @@
+A 1,000 kg car accelerates at 2 m/s². Calculate the net force.

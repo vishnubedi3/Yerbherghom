@@ -1,0 +1,1 @@
+A 60 kg person jumps from a boat of mass 240 kg at 5 m/s. Determine the boat's velocity using conservation of momentum.

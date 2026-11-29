@@ -1,0 +1,1 @@
+Compare the momenta of a 1,000 kg truck and a 100 kg bicycle moving at the same speed. Which has greater momentum?

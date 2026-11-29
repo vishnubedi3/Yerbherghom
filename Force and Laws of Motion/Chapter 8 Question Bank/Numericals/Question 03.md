@@ -1,0 +1,1 @@
+Calculate the force required to accelerate a 4 kg body at 3 m/s².

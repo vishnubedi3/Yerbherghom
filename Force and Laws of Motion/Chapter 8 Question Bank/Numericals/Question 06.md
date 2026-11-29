@@ -1,0 +1,1 @@
+A 0.5 kg body accelerates at 4 m/s². Calculate the force.

@@ -1,0 +1,1 @@
+A force of 10 N is applied to a 2 kg body. Calculate the acceleration.

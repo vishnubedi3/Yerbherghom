@@ -1,0 +1,1 @@
+A 0.3 kg ball moving at 20 m/s rebounds from a wall at the same speed in the opposite direction. Calculate the impulse magnitude.

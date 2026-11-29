@@ -1,0 +1,1 @@
+A 1,200 kg car increases its speed from 36 km/h to 72 km/h in 10 s. Calculate the net force.

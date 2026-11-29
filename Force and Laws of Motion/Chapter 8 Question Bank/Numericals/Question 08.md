@@ -1,0 +1,1 @@
+A 6 N force acts on a 2 kg object moving at 4 m/s. Find the acceleration due to the force.

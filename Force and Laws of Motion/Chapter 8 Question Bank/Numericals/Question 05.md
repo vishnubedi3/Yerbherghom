@@ -1,0 +1,1 @@
+A 10 N force acts for 2 s and changes a body's velocity from 2 m/s to 10 m/s. Find the body's mass.

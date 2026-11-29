@@ -1,0 +1,1 @@
+A 0.4 kg ball moving at 15 m/s is stopped by a wall in 0.02 s. Calculate the average force.

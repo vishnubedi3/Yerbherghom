@@ -1,0 +1,1 @@
+An 18 N force acts for 3 s and changes a body's velocity by 6 m/s. Calculate its mass.

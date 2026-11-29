@@ -1,0 +1,1 @@
+A 15 N force acts on a 3 kg body. Calculate its acceleration.

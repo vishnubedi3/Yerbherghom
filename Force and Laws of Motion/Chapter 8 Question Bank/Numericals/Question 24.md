@@ -1,0 +1,1 @@
+A 10 N force acts for 4 s. Calculate the impulse.

@@ -1,0 +1,1 @@
+A 150 kg scooter travels at 10 m/s and is slowed with a deceleration of 2 m/s². How long will it take to stop?

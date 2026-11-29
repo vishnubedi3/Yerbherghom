@@ -1,0 +1,1 @@
+A 3 kg body has momentum 12 kg·m/s. Calculate its velocity.

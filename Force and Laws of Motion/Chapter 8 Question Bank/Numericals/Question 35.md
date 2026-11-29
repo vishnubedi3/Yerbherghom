@@ -1,0 +1,1 @@
+A 0.15 kg ball hits the ground at 10 m/s and rebounds at 8 m/s. Calculate its change in momentum.

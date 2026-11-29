@@ -1,0 +1,1 @@
+What is the main function of simple squamous epithelium?

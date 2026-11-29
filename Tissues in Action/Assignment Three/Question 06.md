@@ -1,0 +1,1 @@
+Where in the animal body is simple squamous epithelium found?

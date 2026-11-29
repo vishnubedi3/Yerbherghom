@@ -1,0 +1,1 @@
+What feature is common to the different types of connective tissue?

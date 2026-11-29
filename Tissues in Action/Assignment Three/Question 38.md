@@ -1,0 +1,1 @@
+Identify the muscle tissue involved in each action: (a) locomotion, (b) changing pupil size through iris movement, (c) peristalsis in the oesophagus, (d) heartbeat and (e) movement of blood through blood vessels.

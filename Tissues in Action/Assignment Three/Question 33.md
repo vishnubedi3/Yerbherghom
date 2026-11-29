@@ -1,0 +1,1 @@
+Where is areolar tissue found? State its functions.

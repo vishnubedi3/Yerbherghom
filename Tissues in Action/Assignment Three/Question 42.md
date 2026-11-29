@@ -1,0 +1,1 @@
+Do all cells respond to stimuli, or is this ability limited to nerve cells? Explain.

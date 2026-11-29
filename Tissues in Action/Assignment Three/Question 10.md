@@ -1,0 +1,1 @@
+Describe the shape of cuboidal epithelial cells and name locations where they are found.

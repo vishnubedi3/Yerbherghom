@@ -1,0 +1,1 @@
+State the identifying features of striated muscle when viewed under a microscope.

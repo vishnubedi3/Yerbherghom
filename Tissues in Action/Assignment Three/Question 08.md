@@ -1,0 +1,1 @@
+What is stratified epithelium? State where it occurs in the body.

@@ -1,0 +1,1 @@
+Name the fat-storing tissue, describe where it is located and explain how it helps the body.

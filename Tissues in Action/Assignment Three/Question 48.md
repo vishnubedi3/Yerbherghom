@@ -1,0 +1,1 @@
+Differentiate between voluntary and involuntary muscles. Give one example of each.

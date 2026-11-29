@@ -1,0 +1,1 @@
+Where is cardiac muscle found, and what is its function?

@@ -1,0 +1,1 @@
+What happens to the nervous system in a person affected by polio?

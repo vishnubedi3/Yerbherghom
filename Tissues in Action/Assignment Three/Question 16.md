@@ -1,0 +1,1 @@
+Where is glandular columnar epithelium found, and what does it do?

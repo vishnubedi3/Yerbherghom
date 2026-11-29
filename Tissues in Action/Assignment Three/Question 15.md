@@ -1,0 +1,1 @@
+Which epithelial tissues occur in the respiratory tract and intestinal lining? Explain how they differ.

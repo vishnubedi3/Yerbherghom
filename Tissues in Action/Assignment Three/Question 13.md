@@ -1,0 +1,1 @@
+How can columnar epithelium be identified, and where is it located?

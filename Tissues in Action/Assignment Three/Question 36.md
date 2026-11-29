@@ -1,0 +1,1 @@
+Why are striated muscles also called skeletal muscles?

@@ -1,0 +1,1 @@
+State the type of intercellular matrix found in each: (a) blood, (b) lymph, (c) bone, (d) cartilage, (e) tendons and (f) ligaments.

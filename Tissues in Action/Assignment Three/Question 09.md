@@ -1,0 +1,1 @@
+What is the main purpose of stratified epithelium?

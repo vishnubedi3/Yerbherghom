@@ -1,0 +1,1 @@
+Which muscle tissue has features of both striated and unstriated muscle?

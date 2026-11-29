@@ -1,0 +1,1 @@
+Describe the shape of cells in simple squamous epithelium.

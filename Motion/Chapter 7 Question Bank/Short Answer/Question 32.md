@@ -1,0 +1,1 @@
+Why is acceleration due to gravity assigned a negative sign for upward motion under the usual sign convention?

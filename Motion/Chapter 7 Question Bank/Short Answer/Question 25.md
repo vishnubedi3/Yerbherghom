@@ -1,0 +1,1 @@
+Give two differences between scalar and vector quantities.

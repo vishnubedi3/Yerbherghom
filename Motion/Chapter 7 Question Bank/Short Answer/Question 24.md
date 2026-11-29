@@ -1,0 +1,1 @@
+What is the acceleration of an object thrown vertically upwards at its highest point?

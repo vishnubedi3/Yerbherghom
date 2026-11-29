@@ -1,0 +1,1 @@
+Explain how motion can be relative to the observer.

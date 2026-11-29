@@ -1,0 +1,1 @@
+Can the magnitude of displacement exceed the distance travelled? Justify your answer.

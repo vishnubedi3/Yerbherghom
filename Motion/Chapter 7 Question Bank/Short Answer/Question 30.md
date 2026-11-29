@@ -1,0 +1,1 @@
+State one situation in which each of the three equations of motion is useful.

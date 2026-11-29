@@ -1,0 +1,1 @@
+What is non-uniform acceleration? Give an example.

@@ -1,0 +1,1 @@
+What does a horizontal line parallel to the time axis on a velocity–time graph indicate?

@@ -1,0 +1,1 @@
+What is uniform motion, and how does it differ from non-uniform motion? Give examples.

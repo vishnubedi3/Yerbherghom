@@ -1,0 +1,1 @@
+Define average speed and write its formula.

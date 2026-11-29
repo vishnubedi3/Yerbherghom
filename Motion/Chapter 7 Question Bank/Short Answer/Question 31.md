@@ -1,0 +1,1 @@
+What kind of motion is exhibited by an object in free fall?

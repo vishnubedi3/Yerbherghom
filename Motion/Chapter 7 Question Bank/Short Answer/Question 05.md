@@ -1,0 +1,1 @@
+Define velocity. How is it different from speed?

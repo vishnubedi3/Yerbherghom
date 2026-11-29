@@ -1,0 +1,1 @@
+State the condition under which displacement equals distance travelled.

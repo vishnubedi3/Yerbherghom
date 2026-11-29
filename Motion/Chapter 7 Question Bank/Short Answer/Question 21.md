@@ -1,0 +1,1 @@
+State the relation among distance, speed and time.

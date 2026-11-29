@@ -1,0 +1,1 @@
+What is the acceleration of a body moving with uniform velocity?

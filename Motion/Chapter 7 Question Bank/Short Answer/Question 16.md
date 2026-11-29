@@ -1,0 +1,1 @@
+Can an object have zero velocity at an instant and still have acceleration? Give an example.

@@ -1,0 +1,1 @@
+What does the area under a velocity–time graph represent?

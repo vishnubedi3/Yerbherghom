@@ -1,0 +1,1 @@
+A car's velocity increases from 5 m/s to 20 m/s in 3 s. Calculate its acceleration.

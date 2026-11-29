@@ -1,0 +1,1 @@
+What is the initial velocity of a body that starts from rest?

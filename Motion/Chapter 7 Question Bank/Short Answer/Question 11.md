@@ -1,0 +1,1 @@
+Write the three equations for uniformly accelerated motion.

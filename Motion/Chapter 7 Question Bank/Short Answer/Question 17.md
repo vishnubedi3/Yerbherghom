@@ -1,0 +1,1 @@
+Under what condition does the magnitude of average velocity equal average speed?

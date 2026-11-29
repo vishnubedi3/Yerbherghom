@@ -1,0 +1,1 @@
+Give one example each of translational, rotational and oscillatory motion.

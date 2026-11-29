@@ -1,0 +1,1 @@
+Why can the motion of a train along a straight track be treated as one-dimensional?

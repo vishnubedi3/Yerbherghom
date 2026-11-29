@@ -1,0 +1,1 @@
+If a body's displacement is zero, must the distance travelled also be zero? Explain.

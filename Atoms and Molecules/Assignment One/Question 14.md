@@ -1,0 +1,1 @@
+Two samples of a compound contain these masses: Sample A has 2.4 g carbon and 6.4 g oxygen; Sample B has 3.0 g carbon and 8.0 g oxygen. Use the data to test whether they support the law of constant proportions.

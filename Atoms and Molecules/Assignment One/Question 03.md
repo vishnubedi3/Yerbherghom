@@ -1,0 +1,1 @@
+Explain the difference between an atom and a molecule. Give one example of each.

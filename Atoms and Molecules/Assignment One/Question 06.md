@@ -1,0 +1,1 @@
+Write the chemical formula for each compound: (a) hydrogen chloride, (b) hydrogen sulphide, (c) magnesium chloride and (d) calcium nitrate.

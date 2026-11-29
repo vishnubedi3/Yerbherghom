@@ -1,0 +1,1 @@
+Classify each of these as an atom, a molecule of an element, a molecule of a compound, or a formula unit of an ionic compound: He, O₂, H₂O and NaCl.

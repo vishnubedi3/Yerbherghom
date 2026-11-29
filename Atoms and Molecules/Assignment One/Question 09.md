@@ -1,0 +1,1 @@
+Calculate the formula-unit mass of: (a) NaCl, (b) MgO and (c) CaCO₃.

@@ -1,0 +1,1 @@
+Calculate the molecular mass of: (a) H₂O, (b) NH₃, (c) CO₂ and (d) H₂SO₄. Use the atomic masses supplied in the source sheet.

@@ -1,0 +1,1 @@
+Magnesium and oxygen form magnesium oxide in a mass ratio of 3:2. If 21 g of magnesium is mixed with 20 g of oxygen, calculate the mass of oxygen that reacts and the mass that remains unreacted.

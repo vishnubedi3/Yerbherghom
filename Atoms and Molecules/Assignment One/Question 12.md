@@ -1,0 +1,1 @@
+Magnesium reacts completely with oxygen to form magnesium oxide. If 7.2 g of magnesium combines with 4.8 g of oxygen, calculate the mass of magnesium oxide produced.

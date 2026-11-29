@@ -1,0 +1,1 @@
+Write the chemical formula for each compound: (a) ammonium carbonate, (b) copper(II) sulphate, (c) potassium permanganate and (d) potassium dichromate.

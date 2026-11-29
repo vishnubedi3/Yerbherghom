@@ -1,0 +1,1 @@
+For CO₂, NaCl, H₂O and MgO, state whether molecular mass or formula-unit mass is the appropriate term. Give a reason for each classification.

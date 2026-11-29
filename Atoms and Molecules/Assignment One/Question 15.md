@@ -1,0 +1,1 @@
+Calcium ions have a 2+ charge and phosphate ions have a 3− charge. Explain how the formula Ca₃(PO₄)₂ is obtained and show that the compound has no overall electrical charge.

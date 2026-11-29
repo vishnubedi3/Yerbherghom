@@ -1,0 +1,1 @@
+For each formula, state how many atoms of every element it contains and calculate the total number of atoms in one formula unit: (a) Al₂(SO₄)₃ and (b) (NH₄)₂CO₃.

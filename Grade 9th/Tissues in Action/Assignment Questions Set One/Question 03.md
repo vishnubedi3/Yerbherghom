@@ -1,0 +1,1 @@
+Based on ability to divide, plant tissues may be classified as _____________ and _____________ tissues

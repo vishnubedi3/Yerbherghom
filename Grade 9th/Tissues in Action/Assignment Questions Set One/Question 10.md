@@ -1,0 +1,1 @@
+____________ is the parenchyma with large number of chloroplasts.

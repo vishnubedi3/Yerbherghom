@@ -1,0 +1,1 @@
+Why do plant tissue require less amount of energy in comparison to animal tissues?

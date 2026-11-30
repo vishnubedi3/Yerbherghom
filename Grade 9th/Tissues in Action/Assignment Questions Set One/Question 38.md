@@ -1,0 +1,1 @@
+Where do you find collenchyma tissues in plants?

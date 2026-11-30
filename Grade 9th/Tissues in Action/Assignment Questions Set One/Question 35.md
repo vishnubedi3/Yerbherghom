@@ -1,0 +1,1 @@
+What is the structure and nature of Parenchyma tissue?

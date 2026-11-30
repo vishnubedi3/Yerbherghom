@@ -1,0 +1,1 @@
+Why do plants have more dead tissues as compared to animals?

@@ -1,0 +1,1 @@
+Why do animals tissues require more energy as compared to plant tissues?

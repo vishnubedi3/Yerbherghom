@@ -1,0 +1,1 @@
+Meristematic cells possess the power of cell _____________ .

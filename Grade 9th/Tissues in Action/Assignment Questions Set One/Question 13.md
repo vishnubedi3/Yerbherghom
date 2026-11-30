@@ -1,0 +1,1 @@
+Tracheids are _____________ (living/dead) cells _____________ (with/without) protoplasts.

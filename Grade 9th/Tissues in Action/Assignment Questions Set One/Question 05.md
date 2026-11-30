@@ -1,0 +1,1 @@
+Permanent tissues are those which have lost the capacity to _____________ .

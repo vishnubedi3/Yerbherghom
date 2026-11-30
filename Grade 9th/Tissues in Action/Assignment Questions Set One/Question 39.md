@@ -1,0 +1,1 @@
+Which tissue primarily attributes to easy bending of various parts of plants (like stem, leaves)?

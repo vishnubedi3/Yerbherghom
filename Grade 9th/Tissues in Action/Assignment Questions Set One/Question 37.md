@@ -1,0 +1,1 @@
+What are the identifying features of collenchyma tissue?

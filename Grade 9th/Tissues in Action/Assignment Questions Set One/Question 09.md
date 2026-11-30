@@ -1,0 +1,1 @@
+The cell walls of ____ (Paren/ Collen/ Scleren) tissue are made up of cellulose hemicelluloses and pectin.

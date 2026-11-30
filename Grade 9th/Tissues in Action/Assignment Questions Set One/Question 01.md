@@ -1,0 +1,1 @@
+Differentiation results in _____________ (division/ summation/integration) of labour.

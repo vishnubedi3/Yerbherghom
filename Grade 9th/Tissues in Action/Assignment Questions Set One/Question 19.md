@@ -1,0 +1,1 @@
+Explain the statement 'Tissues exhibit division of labour'. Give examples.

@@ -1,0 +1,1 @@
+(Parenchyma/ Collenchyma/ Sclerenchyma) _____________ is a widely distributed, simple plant tissue.

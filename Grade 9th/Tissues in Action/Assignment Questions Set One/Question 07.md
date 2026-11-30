@@ -1,0 +1,1 @@
+(Parenchyma/ Collenchyma/ Sclerenchyma) _____________ is a strong and flexible mechanical tissue.

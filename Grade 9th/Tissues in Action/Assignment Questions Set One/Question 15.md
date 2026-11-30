@@ -1,0 +1,1 @@
+Epithelial cells have _____________ (little/large) intercellular substances.

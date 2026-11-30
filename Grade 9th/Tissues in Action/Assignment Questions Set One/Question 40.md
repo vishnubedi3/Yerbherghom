@@ -1,0 +1,1 @@
+Which plant tissues are often called as stone cells?

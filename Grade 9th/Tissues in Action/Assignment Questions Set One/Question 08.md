@@ -1,0 +1,1 @@
+___________ and _________ are the conducting tissues or vascular tissues, also called complex tissues.

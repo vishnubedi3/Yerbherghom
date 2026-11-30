@@ -1,0 +1,1 @@
+Why do meristematic cells lack vacoules?

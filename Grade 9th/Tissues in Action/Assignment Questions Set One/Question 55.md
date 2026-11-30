@@ -1,0 +1,1 @@
+Which plant tissue is considered to have played an important role in survival of terrestrial plants?

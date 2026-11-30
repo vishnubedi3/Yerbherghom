@@ -1,0 +1,1 @@
+Usually Shrubs & herbs grow in open places and are exposed to forceful winds. But they do not break.Why?

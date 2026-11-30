@@ -1,0 +1,1 @@
+Which Phloem cellular element has tubular structure with perforated walls?

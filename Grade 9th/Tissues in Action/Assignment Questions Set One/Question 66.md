@@ -1,0 +1,1 @@
+If a potted plant is covered with a glass jar, water vapours appear on the wall of glass jar. Explain why?

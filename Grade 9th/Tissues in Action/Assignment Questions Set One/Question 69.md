@@ -1,0 +1,1 @@
+Differentiate between sclerenchyma and parenchyma tissues. Draw well labelled diagram.

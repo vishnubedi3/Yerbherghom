@@ -1,0 +1,1 @@
+Why are Xylem and Phloem are called vascular or conducting tissues?

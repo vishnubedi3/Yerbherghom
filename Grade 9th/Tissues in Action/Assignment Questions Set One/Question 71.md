@@ -1,0 +1,1 @@
+List the characteristics of cork. How are they formed? Mention their role.

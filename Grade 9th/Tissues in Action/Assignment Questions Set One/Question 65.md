@@ -1,0 +1,1 @@
+Why are Xylem and Phloem known as complex permanent tissues?

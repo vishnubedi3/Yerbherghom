@@ -1,0 +1,1 @@
+Is xylem (or phloem) homogenous tissue or heterogeneous tissue?

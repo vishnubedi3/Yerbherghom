@@ -1,0 +1,1 @@
+Why are Xylem and Phloem called as vascular tissues?

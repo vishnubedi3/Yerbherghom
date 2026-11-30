@@ -1,0 +1,1 @@
+Are Collenchyma tissues present in roots of the plants?

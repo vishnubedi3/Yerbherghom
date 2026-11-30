@@ -1,0 +1,1 @@
+Why the cell walls of collenchyma tissues are unevenly thickened?

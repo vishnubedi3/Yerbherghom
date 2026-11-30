@@ -1,0 +1,1 @@
+What is the primary surface tissue of the entire plant?

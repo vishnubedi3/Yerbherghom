@@ -1,0 +1,2 @@
+A particle is moving in a circular path of radius r. What would its displacement be after half a circle?
+The source image contains four multiple-choice options, but their symbols are not reliably legible in OCR.

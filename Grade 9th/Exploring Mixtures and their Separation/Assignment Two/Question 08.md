@@ -1,0 +1,1 @@
+Why is gold alloyed with copper or silver for the purpose of making ornaments?

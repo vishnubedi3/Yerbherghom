@@ -1,0 +1,1 @@
+If 25 g of sugar is dissolved in 75 g of water, calculate the mass-by-mass percentage of the solution.

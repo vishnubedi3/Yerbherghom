@@ -1,1 +1,8 @@
-Assertion: The area under a velocity–time graph represents displacement. Reason: Displacement equals velocity multiplied by time for every type of motion. Choose the correct relationship: (a) both are true and the reason explains the assertion (b) both are true but the reason does not explain the assertion (c) the assertion is true but the reason is false (d) the assertion is false but the reason is true.
+The position-time graphs for four objects A, B, C and D moving along a straight line are given in Figure A. Which object has a net force acting on it?
+
+(a) Object A
+(b) Object B
+(c) Object C
+(d) Object D
+
+[The original graph is part of the examination figure and is not reproduced in the OCR text.]

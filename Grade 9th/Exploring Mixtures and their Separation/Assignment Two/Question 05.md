@@ -1,0 +1,1 @@
+While diluting a solution of salt in water, a student by mistake added acetone (boiling point −56°C). What technique can be employed to get back the acetone? Justify your choice.

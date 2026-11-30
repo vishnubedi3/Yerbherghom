@@ -1,0 +1,1 @@
+Action of heat on blue vitriol is a physical as well as a chemical change. Justify.

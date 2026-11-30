@@ -1,0 +1,1 @@
+Name the technique used to separate: (1) butter from curd, (2) salt from seawater, and (3) camphor from salt.

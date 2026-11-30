@@ -1,1 +1,3 @@
-Two blocks P and Q are on a smooth horizontal surface. Opposite forces of 4 N and 5 N act on block P, while block Q moves with constant velocity. Which statement is correct? (a) P experiences a net force and Q does not (b) P does not experience a net force and Q does (c) both experience a net force (d) neither experiences a net force.
+The velocity-time graph of an object of mass 10 kg moving along a straight line is shown in the original examination paper. Calculate the force acting on the object by using the graph.
+
+[The graph image is not reproduced in the OCR text.]

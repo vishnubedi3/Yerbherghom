@@ -1,0 +1,1 @@
+A student runs from the ground floor to the fourth floor of a school building to collect a book and then comes down to their classroom on the second floor. If the height of each floor is 3 m, find: (i) the total vertical distance travelled and (ii) their displacement from the starting point.

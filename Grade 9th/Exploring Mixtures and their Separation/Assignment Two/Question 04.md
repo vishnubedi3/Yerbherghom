@@ -1,0 +1,1 @@
+Salt can be recovered from its solution by evaporation. Suggest some other technique for the same.

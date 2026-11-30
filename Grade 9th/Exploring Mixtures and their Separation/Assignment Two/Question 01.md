@@ -1,0 +1,1 @@
+Calculate the mass of glucose and the mass of water required to make 200 g of a 25% solution of glucose.

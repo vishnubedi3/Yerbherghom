@@ -1,0 +1,1 @@
+Rohan studies science from 6 PM to 7:30 PM at home. Consider the tip of the minute hand of the wall clock. During the given time interval, what are its: (i) distance travelled, (ii) displacement, (iii) speed, and (iv) velocity? The length of the minute hand is 7 cm.

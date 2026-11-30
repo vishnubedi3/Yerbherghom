@@ -1,1 +1,1 @@
-Which separation method can be used to separate oil and water? Explain the property that makes this method suitable.
+What is meant by the concentration of a solution? Write the expression for mass-by-mass percentage.

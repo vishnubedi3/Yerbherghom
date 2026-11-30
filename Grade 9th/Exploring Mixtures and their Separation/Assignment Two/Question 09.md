@@ -1,0 +1,1 @@
+Calculate the mass of sodium sulphate required to prepare its 20% (mass-percent) solution in 100 g of water.

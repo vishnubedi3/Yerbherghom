@@ -1,0 +1,1 @@
+State Newton's Second Law of Motion and derive the relation F = ma.

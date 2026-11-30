@@ -1,0 +1,1 @@
+A 2 kg object moving with a velocity of 10 m/s is acted upon by a force of 6 N in the direction of motion for 5 s. Calculate: (a) acceleration, (b) final velocity, and (c) change in momentum.

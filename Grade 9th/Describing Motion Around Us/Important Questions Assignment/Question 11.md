@@ -1,0 +1,1 @@
+A body starts from rest and accelerates at 2 m/s² for 10 s. Find its final velocity and distance travelled.

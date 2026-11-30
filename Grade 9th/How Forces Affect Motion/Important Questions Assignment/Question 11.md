@@ -1,0 +1,1 @@
+How does a gun recoil when a bullet is fired? Explain using Newton's laws of motion.

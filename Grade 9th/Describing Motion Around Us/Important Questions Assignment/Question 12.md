@@ -1,0 +1,1 @@
+A cyclist moving at 15 m/s applies brakes and stops in 5 s. Find the retardation and distance travelled.

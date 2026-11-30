@@ -1,0 +1,1 @@
+What does the slope of a velocity-time graph represent? What does the area under a velocity-time graph represent?

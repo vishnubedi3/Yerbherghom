@@ -1,0 +1,1 @@
+A body travels 20 m in the first 5 s and 40 m in the next 5 s. Is its motion uniform? Justify your answer.

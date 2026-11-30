@@ -1,0 +1,1 @@
+A ball of mass 500 g is moving with a velocity of 20 m/s. Calculate its momentum.

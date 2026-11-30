@@ -1,0 +1,1 @@
+Name the cell organelle that is absent in an animal cell but present in a plant cell. Give its functions also.

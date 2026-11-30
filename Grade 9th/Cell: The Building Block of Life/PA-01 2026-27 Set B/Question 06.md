@@ -1,0 +1,1 @@
+Why are high concentrations of salt and sugar used in food preservation? Explain briefly.

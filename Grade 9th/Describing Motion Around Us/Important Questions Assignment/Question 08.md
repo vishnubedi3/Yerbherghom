@@ -1,0 +1,1 @@
+A train moving at 20 m/s comes to rest in 10 s. Find its acceleration.

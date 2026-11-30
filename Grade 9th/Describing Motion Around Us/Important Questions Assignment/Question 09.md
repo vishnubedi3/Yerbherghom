@@ -1,0 +1,1 @@
+State the three equations of uniformly accelerated motion.

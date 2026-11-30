@@ -1,0 +1,1 @@
+A force of 50 N produces an acceleration of 5 m/s² in a body. Find its mass.

@@ -1,0 +1,1 @@
+What is force? Explain its effects on the state of motion of an object.

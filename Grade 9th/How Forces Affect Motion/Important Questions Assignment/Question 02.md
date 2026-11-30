@@ -1,0 +1,1 @@
+State Newton's First Law of Motion. Why is it also called the law of inertia?

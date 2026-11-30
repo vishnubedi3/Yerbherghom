@@ -1,0 +1,1 @@
+A force of 20 N acts on a body of mass 5 kg. Calculate its acceleration.

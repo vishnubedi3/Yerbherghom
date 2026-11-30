@@ -1,0 +1,1 @@
+Explain inertia of rest with two everyday examples.

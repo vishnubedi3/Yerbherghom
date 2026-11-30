@@ -1,0 +1,1 @@
+What outcome do you expect if all the mitochondria are removed from a eukaryotic cell?

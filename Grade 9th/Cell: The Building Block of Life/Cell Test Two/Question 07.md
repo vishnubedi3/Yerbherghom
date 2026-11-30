@@ -1,0 +1,1 @@
+What does the term plasmolysed mean when used to describe a cell ?

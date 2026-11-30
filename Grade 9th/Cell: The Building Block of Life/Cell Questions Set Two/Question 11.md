@@ -1,0 +1,1 @@
+What are chromatin, chromosomes, DNA, and genes? How are they related?

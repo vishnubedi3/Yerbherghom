@@ -1,0 +1,1 @@
+What is the primary chemical component of the plant cell wall ?

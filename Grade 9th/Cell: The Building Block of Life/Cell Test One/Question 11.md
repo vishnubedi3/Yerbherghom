@@ -1,0 +1,1 @@
+What is the nucleoid in prokaryotic cells ? How is it diﬀerent from the nucleus of eukaryotic cells ?

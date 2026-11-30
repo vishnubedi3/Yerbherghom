@@ -1,0 +1,1 @@
+Why are lysosomes called the clean-up system of the cell?

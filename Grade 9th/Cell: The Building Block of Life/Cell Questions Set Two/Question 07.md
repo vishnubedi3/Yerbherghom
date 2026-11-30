@@ -1,0 +1,1 @@
+Why is the cell membrane described as selectively permeable?

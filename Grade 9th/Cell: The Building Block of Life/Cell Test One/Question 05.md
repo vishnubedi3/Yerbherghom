@@ -1,0 +1,1 @@
+Name the molecule that acts as the energy currency of the cell .

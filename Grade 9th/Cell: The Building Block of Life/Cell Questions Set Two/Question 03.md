@@ -1,0 +1,1 @@
+Name the two main lenses used in a light microscope.

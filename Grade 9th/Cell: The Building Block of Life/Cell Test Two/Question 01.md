@@ -1,0 +1,1 @@
+Name the following : ( a ) Kitchen of a cell ; ( b ) Power house of cell .

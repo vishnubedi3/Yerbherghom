@@ -1,0 +1,1 @@
+What cell organelle is responsible for release of energy as ATP ?

@@ -1,0 +1,1 @@
+Why does a potato piece swell in plain water but shrink in a salt solution ?

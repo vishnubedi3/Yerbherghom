@@ -1,6 +1,6 @@
 # Assignment Two
 
-Science chapter: **Assignment Two**
+Science chapter: **Journey Inside the Atom**
 
 **Total questions: 20**
 

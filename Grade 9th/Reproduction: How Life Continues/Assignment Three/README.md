@@ -1,6 +1,6 @@
 # Assignment Three
 
-Science chapter: **Assignment Three**
+Science chapter: **Reproduction: How Life Continues**
 
 **Total questions: 43**
 

@@ -1,6 +1,6 @@
 # Assignment Two
 
-Science chapter: **Assignment Two**
+Science chapter: **Tissues in Action**
 
 **Total questions: 50**
 

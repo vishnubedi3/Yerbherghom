@@ -1,6 +1,6 @@
 # Assignment One
 
-Science chapter: **Assignment One**
+Science chapter: **Atomic Foundations of Matter**
 
 **Total questions: 15**
 

@@ -1,6 +1,6 @@
 # Additional Practice Worksheet
 
-Science chapter: **Additional Practice Worksheet**
+Science chapter: **How Forces Affect Motion**
 
 **Total questions: 5**
 

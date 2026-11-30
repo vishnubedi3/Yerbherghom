@@ -1,6 +1,6 @@
 # Distance and Displacement Worksheet
 
-Science chapter: **Distance and Displacement Worksheet**
+Science chapter: **Describing Motion Around Us**
 
 **Total questions: 11**
 

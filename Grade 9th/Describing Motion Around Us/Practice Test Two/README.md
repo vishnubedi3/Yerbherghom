@@ -1,6 +1,6 @@
 # Practice Test Two
 
-Science chapter: **Practice Test Two**
+Science chapter: **Describing Motion Around Us**
 
 **Total questions: 13**
 

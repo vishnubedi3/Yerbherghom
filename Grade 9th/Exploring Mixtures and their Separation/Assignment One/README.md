@@ -1,6 +1,6 @@
 # Assignment One
 
-Science chapter: **Assignment One**
+Science chapter: **Exploring Mixtures and their Separation**
 
 **Total questions: 19**
 

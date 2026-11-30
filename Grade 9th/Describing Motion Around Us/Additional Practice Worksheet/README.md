@@ -1,6 +1,6 @@
 # Additional Practice Worksheet
 
-Science chapter: **Additional Practice Worksheet**
+Science chapter: **Describing Motion Around Us**
 
 **Total questions: 4**
 

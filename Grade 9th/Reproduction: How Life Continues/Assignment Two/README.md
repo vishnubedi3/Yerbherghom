@@ -1,6 +1,6 @@
 # Assignment Two
 
-Science chapter: **Assignment Two**
+Science chapter: **Reproduction: How Life Continues**
 
 **Total questions: 50**
 

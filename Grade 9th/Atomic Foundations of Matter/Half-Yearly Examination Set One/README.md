@@ -1,6 +1,6 @@
 # Half-Yearly Examination Set One
 
-Science chapter: **Half-Yearly Examination Set One**
+Science chapter: **Atomic Foundations of Matter**
 
 **Total questions: 1**
 

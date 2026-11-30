@@ -1,6 +1,6 @@
 # Practice Questions One
 
-Science chapter: **Practice Questions One**
+Science chapter: **Describing Motion Around Us**
 
 **Total questions: 10**
 

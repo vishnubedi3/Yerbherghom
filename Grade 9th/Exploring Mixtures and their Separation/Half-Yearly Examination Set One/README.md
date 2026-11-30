@@ -1,6 +1,6 @@
 # Half-Yearly Examination Set One
 
-Science chapter: **Half-Yearly Examination Set One**
+Science chapter: **Exploring Mixtures and their Separation**
 
 **Total questions: 5**
 

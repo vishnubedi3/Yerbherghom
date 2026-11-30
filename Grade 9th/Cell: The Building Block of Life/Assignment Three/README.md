@@ -1,6 +1,6 @@
 # Assignment Three
 
-Science chapter: **Assignment Three**
+Science chapter: **Cell: The Building Block of Life**
 
 **Total questions: 50**
 

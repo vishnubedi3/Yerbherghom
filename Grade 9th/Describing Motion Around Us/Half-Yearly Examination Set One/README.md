@@ -1,6 +1,6 @@
 # Half-Yearly Examination Set One
 
-Science chapter: **Half-Yearly Examination Set One**
+Science chapter: **Describing Motion Around Us**
 
 **Total questions: 3**
 

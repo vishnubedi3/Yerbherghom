@@ -1,6 +1,6 @@
 # Assignment One
 
-Science chapter: **Assignment One**
+Science chapter: **Patterns in Life: Diversity and Classification**
 
 **Total questions: 15**
 

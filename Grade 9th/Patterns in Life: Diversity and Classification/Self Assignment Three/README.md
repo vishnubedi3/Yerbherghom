@@ -1,6 +1,6 @@
 # Self Assignment Three
 
-Science chapter: **Self Assignment Three**
+Science chapter: **Patterns in Life: Diversity and Classification**
 
 **Total questions: 10**
 

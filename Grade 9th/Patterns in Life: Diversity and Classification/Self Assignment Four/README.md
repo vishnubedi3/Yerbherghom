@@ -1,6 +1,6 @@
 # Self Assignment Four
 
-Science chapter: **Self Assignment Four**
+Science chapter: **Patterns in Life: Diversity and Classification**
 
 **Total questions: 10**
 

@@ -1,6 +1,6 @@
 # Half-Yearly Examination Set One
 
-Science chapter: **Half-Yearly Examination Set One**
+Science chapter: **How Forces Affect Motion**
 
 **Total questions: 5**
 

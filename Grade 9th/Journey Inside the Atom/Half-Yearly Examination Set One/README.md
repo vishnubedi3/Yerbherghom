@@ -1,6 +1,6 @@
 # Half-Yearly Examination Set One
 
-Science chapter: **Half-Yearly Examination Set One**
+Science chapter: **Journey Inside the Atom**
 
 **Total questions: 5**
 

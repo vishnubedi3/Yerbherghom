@@ -1,6 +1,6 @@
 # Self Assignment Two
 
-Science chapter: **Self Assignment Two**
+Science chapter: **Patterns in Life: Diversity and Classification**
 
 **Total questions: 10**
 

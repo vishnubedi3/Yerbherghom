@@ -1,6 +1,6 @@
 # Practice Questions One
 
-Science chapter: **Practice Questions One**
+Science chapter: **How Forces Affect Motion**
 
 **Total questions: 9**
 

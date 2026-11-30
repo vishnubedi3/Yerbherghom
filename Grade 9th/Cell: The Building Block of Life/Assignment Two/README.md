@@ -1,11 +1,10 @@
 # Assignment Two
 
-**Questions:** 16  
-**Source:** cell assignment.pdf
+Science chapter: **Assignment Two**
 
-The question files contain the full prompts transcribed from the source PDF, including the original sub-parts, case studies, tables and internal choice. No answers are included.
+**Total questions: 16**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -23,3 +22,5 @@ The question files contain the full prompts transcribed from the source PDF, inc
 - [Question 14](Question%2014.md)
 - [Question 15](Question%2015.md)
 - [Question 16](Question%2016.md)
+
+Each question is stored in its own numbered Markdown file.

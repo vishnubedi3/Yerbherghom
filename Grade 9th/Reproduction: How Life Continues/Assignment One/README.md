@@ -1,11 +1,10 @@
 # Assignment One
 
-**Questions:** 25  
-**Source:** Reproduction: How Life Continues — Assignment 2 PDF
+Science chapter: **Assignment One**
 
-The question files contain the full prompts transcribed from the source PDF. Section structure, marks-independent sub-parts, and internal choices are retained. No answers are included.
+**Total questions: 25**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -32,3 +31,5 @@ The question files contain the full prompts transcribed from the source PDF. Sec
 - [Question 23](Question%2023.md)
 - [Question 24](Question%2024.md)
 - [Question 25](Question%2025.md)
+
+Each question is stored in its own numbered Markdown file.

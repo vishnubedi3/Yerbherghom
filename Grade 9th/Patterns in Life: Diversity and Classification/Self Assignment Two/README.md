@@ -1,6 +1,6 @@
 # Self Assignment Two
 
-Science chapter: **Diversity in the Living World**
+Science chapter: **Self Assignment Two**
 
 **Total questions: 10**
 

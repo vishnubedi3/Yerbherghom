@@ -1,11 +1,10 @@
-# Assignment One — Is Matter Around Us Pure?
+# Assignment One
 
-**Questions:** 39  
-**Source:** `is matter around us pure .pdf` (Rudraksha Academy, 22 September 2026)
+Science chapter: **Is Matter Around Us Pure?**
 
-Each file contains a complete question prompt, including its lists, numerical data and case-based sub-parts. Wording has been lightly paraphrased while preserving the source's tasks. No answers are included.
+**Total questions: 39**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -46,3 +45,5 @@ Each file contains a complete question prompt, including its lists, numerical da
 - [Question 37](Question%2037.md)
 - [Question 38](Question%2038.md)
 - [Question 39](Question%2039.md)
+
+Each question is stored in its own numbered Markdown file.

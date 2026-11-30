@@ -1,11 +1,10 @@
 # Assignment Three
 
-**Questions:** 43  
-**Source:** Sexual Reproduction assignment photo (IMG-20261014-WA0000.jpg)
+Science chapter: **Assignment Three**
 
-The question files contain the full prompts transcribed from the source photograph. Multiple-choice options, short-answer prompts, sub-parts and the internal choice in the final section are retained. No answers are included.
+**Total questions: 43**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -50,3 +49,5 @@ The question files contain the full prompts transcribed from the source photogra
 - [Question 41](Question%2041.md)
 - [Question 42](Question%2042.md)
 - [Question 43](Question%2043.md)
+
+Each question is stored in its own numbered Markdown file.

@@ -1,11 +1,10 @@
 # Assignment One
 
-**Questions:** 15  
-**Source:** Diversity in the Living World assignment PDF
+Science chapter: **Assignment One**
 
-The question files contain the complete question prompts transcribed from the source PDF. Original question structure, sub-parts, data and tables are retained. No answers are included.
+**Total questions: 15**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -22,3 +21,5 @@ The question files contain the complete question prompts transcribed from the so
 - [Question 13](Question%2013.md)
 - [Question 14](Question%2014.md)
 - [Question 15](Question%2015.md)
+
+Each question is stored in its own numbered Markdown file.

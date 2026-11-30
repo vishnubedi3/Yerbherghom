@@ -1,11 +1,10 @@
-# Assignment Three — Animal Tissues
+# Assignment Three
 
-**Questions:** 48  
-**Source:** `1785577608795_ANIMAL TISSUE.pdf`
+Science chapter: **Assignment Three**
 
-Each file contains one complete question prompt, including all requested comparisons and sub-parts. Wording has been lightly paraphrased for clarity while preserving the source's scope. No answers are included.
+**Total questions: 48**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -55,3 +54,5 @@ Each file contains one complete question prompt, including all requested compari
 - [Question 46](Question%2046.md)
 - [Question 47](Question%2047.md)
 - [Question 48](Question%2048.md)
+
+Each question is stored in its own numbered Markdown file.

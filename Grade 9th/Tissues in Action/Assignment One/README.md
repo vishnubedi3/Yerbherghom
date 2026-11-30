@@ -1,11 +1,10 @@
 # Assignment One
 
-**Questions:** 37  
-**Source:** Tissue assignment PDF
+Science chapter: **Assignment One**
 
-The question files contain the full prompts transcribed from the source PDF, including sub-parts. No answers are included.
+**Total questions: 37**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -44,3 +43,5 @@ The question files contain the full prompts transcribed from the source PDF, inc
 - [Question 35](Question%2035.md)
 - [Question 36](Question%2036.md)
 - [Question 37](Question%2037.md)
+
+Each question is stored in its own numbered Markdown file.

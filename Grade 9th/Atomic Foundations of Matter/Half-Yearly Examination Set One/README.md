@@ -1,5 +1,11 @@
 # Half-Yearly Examination Set One
 
-1 individual question prompts transcribed and lightly paraphrased from the source while preserving the task, values, options and sub-parts. No answers are included.
+Science chapter: **Half-Yearly Examination Set One**
 
-**Source:** New Doc 09-25-2026 16.02.pdf, Chemistry section.
+**Total questions: 1**
+
+## Question records
+
+- [Question 01](Question%2001.md)
+
+Each question is stored in its own numbered Markdown file.

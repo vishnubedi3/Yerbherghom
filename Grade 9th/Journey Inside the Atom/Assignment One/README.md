@@ -1,11 +1,10 @@
 # Assignment One
 
-**Questions:** 50  
-**Source:** 50-question atomic-structure assignment photo (IMG-20260924-WA0001.jpg)
+Science chapter: **Assignment One**
 
-The question files contain the full prompts transcribed from the source photograph. The original five-section sequence, concept questions, numerical questions and application prompts are retained. No answers are included.
+**Total questions: 50**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -57,3 +56,5 @@ The question files contain the full prompts transcribed from the source photogra
 - [Question 48](Question%2048.md)
 - [Question 49](Question%2049.md)
 - [Question 50](Question%2050.md)
+
+Each question is stored in its own numbered Markdown file.

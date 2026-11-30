@@ -1,11 +1,10 @@
-# Assignment One — Atoms and Molecules
+# Assignment One
 
-**Questions:** 15  
-**Source:** `Atoms_and_Molecules_Class_IX_Q1-15.pdf`
+Science chapter: **Assignment One**
 
-The individual files retain the complete tasks, data, formulae and sub-parts from the source paper. Wording has been lightly paraphrased; no solutions are included.
+**Total questions: 15**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -22,3 +21,5 @@ The individual files retain the complete tasks, data, formulae and sub-parts fro
 - [Question 13](Question%2013.md)
 - [Question 14](Question%2014.md)
 - [Question 15](Question%2015.md)
+
+Each question is stored in its own numbered Markdown file.

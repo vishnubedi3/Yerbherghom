@@ -1,5 +1,12 @@
 # Half-Yearly Examination Set One
 
-2 individual question prompts transcribed and lightly paraphrased from the source while preserving the task, values, options and sub-parts. No answers are included.
+Science chapter: **Is Matter Around Us Pure?**
 
-**Source:** New Doc 09-25-2026 16.02.pdf, Chemistry section.
+**Total questions: 2**
+
+## Question records
+
+- [Question 01](Question%2001.md)
+- [Question 02](Question%2002.md)
+
+Each question is stored in its own numbered Markdown file.

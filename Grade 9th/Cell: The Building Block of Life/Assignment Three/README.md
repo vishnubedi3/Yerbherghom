@@ -1,11 +1,10 @@
 # Assignment Three
 
-**Questions:** 50  
-**Source:** 50-question Cell assignment photo (IMG-20260924-WA0000.jpg)
+Science chapter: **Assignment Three**
 
-The question files contain the complete prompts transcribed from the source photograph. All 50 numbered questions are retained, including diagrams, comparisons and the case-based sub-parts. No answers are included.
+**Total questions: 50**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -57,3 +56,5 @@ The question files contain the complete prompts transcribed from the source phot
 - [Question 48](Question%2048.md)
 - [Question 49](Question%2049.md)
 - [Question 50](Question%2050.md)
+
+Each question is stored in its own numbered Markdown file.

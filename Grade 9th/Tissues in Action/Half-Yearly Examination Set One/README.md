@@ -1,5 +1,16 @@
 # Half-Yearly Examination Set One
 
-6 individual question prompts transcribed and lightly paraphrased from the source while preserving the task, values, options and sub-parts. No answers are included.
+Science chapter: **Half-Yearly Examination Set One**
 
-**Source:** New Doc 09-25-2026 16.02.pdf, Biology section. Figure-dependent and unclear items were omitted.
+**Total questions: 6**
+
+## Question records
+
+- [Question 01](Question%2001.md)
+- [Question 02](Question%2002.md)
+- [Question 03](Question%2003.md)
+- [Question 04](Question%2004.md)
+- [Question 05](Question%2005.md)
+- [Question 06](Question%2006.md)
+
+Each question is stored in its own numbered Markdown file.

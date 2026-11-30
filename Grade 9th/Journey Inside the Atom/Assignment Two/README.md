@@ -1,11 +1,10 @@
 # Assignment Two
 
-**Questions:** 20  
-**Source:** Class IX Science Worksheet — Unit 5 and Unit 8 (atomic structure section)
+Science chapter: **Assignment Two**
 
-The question files contain the full prompts transcribed from the source worksheet. Multiple-choice options, assertion–reason statements, case-based sub-parts and application prompts are retained. No answers are included.
+**Total questions: 20**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -27,3 +26,5 @@ The question files contain the full prompts transcribed from the source workshee
 - [Question 18](Question%2018.md)
 - [Question 19](Question%2019.md)
 - [Question 20](Question%2020.md)
+
+Each question is stored in its own numbered Markdown file.

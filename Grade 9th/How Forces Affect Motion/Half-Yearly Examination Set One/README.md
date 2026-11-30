@@ -1,5 +1,15 @@
 # Half-Yearly Examination Set One
 
-5 individual question prompts, lightly normalised from the archive while retaining the original task and data. No answers are included.
+Science chapter: **Half-Yearly Examination Set One**
 
-**Source:** New Doc 09-25-2026 16.02.pdf, Physics section; firearm-related, unreadable-graph and incomplete prompts were omitted.
+**Total questions: 5**
+
+## Question records
+
+- [Question 01](Question%2001.md)
+- [Question 02](Question%2002.md)
+- [Question 03](Question%2003.md)
+- [Question 04](Question%2004.md)
+- [Question 05](Question%2005.md)
+
+Each question is stored in its own numbered Markdown file.

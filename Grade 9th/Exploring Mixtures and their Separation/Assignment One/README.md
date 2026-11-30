@@ -1,11 +1,10 @@
 # Assignment One
 
-**Questions:** 19  
-**Source:** Class IX Science Worksheet — Unit 5 and Unit 8 (mixtures section)
+Science chapter: **Assignment One**
 
-The question files contain the full prompts transcribed from the source worksheet. Multiple-choice options, assertion–reason statements, case-based sub-parts and application prompts are retained. No answers are included.
+**Total questions: 19**
 
-## Questions
+## Question records
 
 - [Question 01](Question%2001.md)
 - [Question 02](Question%2002.md)
@@ -26,3 +25,5 @@ The question files contain the full prompts transcribed from the source workshee
 - [Question 17](Question%2017.md)
 - [Question 18](Question%2018.md)
 - [Question 19](Question%2019.md)
+
+Each question is stored in its own numbered Markdown file.

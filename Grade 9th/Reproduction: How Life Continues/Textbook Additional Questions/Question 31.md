@@ -1,0 +1,1 @@
+Which of the following whorls of floral appendages in a typical angiospermic flower are non-essential or helping whorls? (a) Calyx and corolla (b) Androecium and gynoecium (c) Calyx and androecium (d) Corolla and gynoecium

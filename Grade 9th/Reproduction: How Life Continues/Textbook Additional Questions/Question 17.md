@@ -1,0 +1,1 @@
+Use of copper-T is the most common birth-control method among which of the following groups of methods? (a) Surgical methods (b) Natural methods (c) Intrauterine contraceptive device (IUCD) (d) Chemical methods

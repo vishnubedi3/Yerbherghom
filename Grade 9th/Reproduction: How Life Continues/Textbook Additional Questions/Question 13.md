@@ -1,0 +1,1 @@
+Cessation of the cycle of events in the ovary and uterus around the age of 50 years in a human female, and stoppage of menstrual flow, is termed: (a) Menarche (b) Placentation (c) Menopause (d) Menstruation

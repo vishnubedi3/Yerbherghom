@@ -1,0 +1,1 @@
+The advantage(s) of the grafting method is/are: (a) It enables us to combine desirable characteristics of two plants. (b) It enables a young scion to grow quickly to produce flowers and fruits when grafted to the stock of a mature plant. (c) It can be used to produce varieties of seedless fruits. (d) All of these.

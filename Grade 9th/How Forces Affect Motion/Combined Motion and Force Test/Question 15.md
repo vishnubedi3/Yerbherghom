@@ -1,0 +1,1 @@
+Q15. A cricket ball of mass 150 g moving at 20 m/s is hit by a bat and moves in the opposite direction at 30 m/s. If the contact time is 0.01 seconds, calculate: (a) the change in momentum of the ball, and (b) the magnitude of the average force exerted by the bat.

@@ -1,0 +1,1 @@
+Double fertilization is: (a) fusion of two male gametes of a pollen tube with two different eggs (b) fusion of one male gamete with two polar nuclei (c) fusion of two male gametes with one egg (d) syngamy and triple fusion

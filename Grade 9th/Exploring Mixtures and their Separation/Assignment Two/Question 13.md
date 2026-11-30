@@ -1,0 +1,1 @@
+Sugar crystals obtained from sugarcane and beetroot are mixed together. Will it be a pure substance or a mixture? Give a reason.

@@ -1,0 +1,1 @@
+You are given two samples of water labelled A and B. Sample A boils at 100°C and sample B boils at 102°C. Which sample of water will not freeze at 0°C? Comment.

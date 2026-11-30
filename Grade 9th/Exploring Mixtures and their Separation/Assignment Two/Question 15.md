@@ -1,0 +1,1 @@
+25 mL of acetone is present in 150 mL of its aqueous solution. Calculate the concentration of the solution.

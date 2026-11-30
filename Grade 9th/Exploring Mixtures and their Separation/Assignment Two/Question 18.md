@@ -1,0 +1,1 @@
+During an experiment, students were asked to prepare a 10% mass solution of sugar in water. Ramesh dissolved 10 g of sugar in [the mass of water is unclear in the photograph], while Seema prepared it by dissolving 10 g of sugar in water to make 100 g of solution. Are the two solutions of the same concentration? Compare the masses of the two solutions.

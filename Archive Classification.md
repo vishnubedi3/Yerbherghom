@@ -1,71 +1,74 @@
-# Archive Classification and NCERT Chapter Mapping
+# Archive Classification and OCR Recovery
 
-## Current organization
+## Current repository inventory
 
-All nine chapter folders are grouped under the repository parent folder `Grade 9th`. Chapter titles and numbering follow the current NCERT Grade 9 Science textbook organization. Earlier archive labels are mapped to the corresponding current chapter. The question files themselves remain individual Markdown files.
+**1197 individual question Markdown files across nine NCERT Grade 9 Science chapters.**
 
-**Current inventory: 946 individual question files across nine chapter folders.**
+| NCERT chapter | Chapter title | Question files |
+|---:|---|---:|
+| 2 | Cell: The Building Block of Life | 196 |
+| 3 | Tissues in Action | 217 |
+| 4 | Describing Motion Around Us | 212 |
+| 5 | Exploring Mixtures and their Separation | 92 |
+| 6 | How Forces Affect Motion | 206 |
+| 8 | Journey Inside the Atom | 75 |
+| 9 | Atomic Foundations of Matter | 16 |
+| 11 | Reproduction: How Life Continues | 118 |
+| 12 | Patterns in Life: Diversity and Classification | 65 |
+| | **Total** | **1197** |
 
-| Current NCERT chapter | Earlier archive label(s) | Question files |
-|---|---|---:|
-| Chapter 2 — Cell: The Building Block of Life | The Fundamental Unit of Life | 87 |
-| Chapter 3 — Tissues in Action | Tissues in Action | 141 |
-| Chapter 4 — Describing Motion Around Us | Motion | 189 |
-| Chapter 5 — Exploring Mixtures and their Separation | Exploring Mixtures and their Separation; Is Matter Around Us Pure? | 65 |
-| Chapter 6 — How Forces Affect Motion | Force and Laws of Motion | 190 |
-| Chapter 8 — Journey Inside the Atom | Journey Inside the Atom | 75 |
-| Chapter 9 — Atomic Foundations of Matter | Atoms and Molecules | 16 |
-| Chapter 11 — Reproduction: How Life Continues | Reproduction: How Life Continues | 118 |
-| Chapter 12 — Patterns in Life: Diversity and Classification | Diversity in the Living World | 65 |
-| **Total** |  | **946** |
-
-The earlier *Is Matter Around Us Pure?* question sets are stored under Chapter 5 in the separate `Earlier Edition` folder. This keeps the two original assignment sets distinct while avoiding a duplicate chapter folder.
-
-## Question-file format
-
-- Every question is stored in its own `Question NN.md` file.
-- Each file is a standalone Markdown page with a question heading and the complete prompt.
-- Assignment indexes use ordinary Markdown links to open the rendered question pages in GitHub; they are not raw-file download links.
-- Multiple-choice options, assertion–reason statements, internal choices, numerical values and sub-parts are retained where legible.
-- No answers, answer keys or worked solutions are included.
-- Separate original tests, worksheets, assignments and self-assignments remain separate source sets.
-- Duplicate questions from the same source section are not imported twice.
-- Unclear source text and missing or unreadable figures are not reconstructed from general knowledge.
-- Some source material was excluded under applicable safety restrictions.
+Every question is stored in its own `Question NN.md` file. The hierarchy is `Grade 9th / Chapter / Assignment / Question NN.md`. Assignment folders contain only their individual question files; assignment-level README indexes and link lists are not used.
 
 ## Needed 2 archive
 
-Drive source: [Document from Needed 2](https://drive.google.com/file/d/1Ajtg3CTqtOpBag_VdyWonbUI8UwUn0r2/view?usp=drivesdk)
+Source archive: [Needed 2 — Google Drive](https://drive.google.com/file/d/1Ajtg3CTqtOpBag_VdyWonbUI8UwUn0r2/view?usp=drivesdk)
 
-The ZIP contains 29 entries: 14 PDFs, 14 images and one WhatsApp chat export. Principal source documents include:
+The ZIP contains 29 entries: 14 PDFs, 14 image attachments and one WhatsApp chat export. Nine PDFs contained extractable text. Five scanned PDFs contained 23 pages without an embedded text layer.
 
-- `Class 9 - Physics - Motion - Class Notes.pdf` — 28 pages
-- `Chapter - 8 Force and Laws of Motion.pdf` — 21 pages
-- `Class_9_Physics_Motion_Test_260822_180632.pdf` — Motion test
-- `IMG-20260609-WA0000.jpg` — distance-and-displacement worksheet
-- `IMG-20260923-WA0024.jpg` — mixed Motion and Force worksheet
-- `New Doc 09-25-2026 16.02.pdf` — half-yearly examination
+### OCR and extraction performed
 
-### Chapter 4 — Describing Motion Around Us
+- OCR.space processed all 14 original images, with word-level text overlays and orientation/scale handling.
+- OCR.space processed all 23 scanned PDF pages individually.
+- A second OCR engine was used to cross-check the PA-01 examination pages and the two photographed Chemistry worksheets.
+- Embedded PDF text was extracted directly where available.
+- Question wording, options, internal choices, numerical data and subparts were retained where legible.
+- Answer keys and worked solutions were not imported as questions.
 
-The class-notes source bank contains 141 imported questions: 50 multiple-choice questions, 41 short-answer questions and 50 numerical or graph-based problems.
+### Newly recovered question sets
 
-Additional distinct archive sets contain 48 questions.
+| Source | New question files |
+|---|---:|
+| Cell MCQs | 45 |
+| Cell Questions Set Two | 19 |
+| Cell Test One | 14 |
+| Cell Test Two | 15 |
+| Plant Tissue Assignment Questions Set One | 73 |
+| PA-01 2026–27, Set B | 22 |
+| Important Questions Assignment — Motion and Force | 30 |
+| Additional photographed Chemistry worksheet | 18 |
+| Missing half-yearly examination questions | 15 |
+| **Total new question files** | **251** |
 
-**Chapter 4 total: 189 question files.**
+The PA-01 paper is split by subject chapter: Biology under Cell, Chemistry under Mixtures, and Physics under Motion. The 30-question Motion and Force assignment is split into its two chapter folders. The half-yearly paper was reconciled against existing question files; existing prompts were retained rather than duplicated. Two existing transcriptions were corrected against the original scan.
 
-### Chapter 6 — How Forces Affect Motion
+### Source classification and exclusions
 
-The class-notes source bank contains 163 imported questions across multiple-choice, assertion–reason, theory and numerical sections. Repeated questions and duplicate entries were not imported twice. Answer keys and worked solutions were not imported.
+- Two PA-01 photographs were duplicate scans of pages already represented in the same three-page paper; only one copy of each page was used.
+- The textbook contents photograph, examination date sheet and comparison-table photograph were not question sets.
+- Handwritten solution/answer pages were OCR-checked but were not imported as question prompts.
+- A low-legibility handwritten calculation image did not provide a reliably recoverable standalone question and was not reconstructed.
+- Repeated source questions were retained only where they belonged to distinct original test or assignment sets; duplicate scans were not imported twice.
 
-Additional distinct archive sets contain 27 questions.
+### OCR limitations still marked in the question files
 
-**Chapter 6 total: 190 question files.**
+OCR did not reliably recover every symbol or diagram. Rather than inventing content, the affected Markdown files explicitly flag:
+- the unclear multiple-choice options in PA-01 Physics Question 1 and one PA-01 Chemistry option;
+- the unclear mass value in one photographed Chemistry prompt;
+- a partially visible subpart in the Chemistry worksheet;
+- figures/graphs referred to by the half-yearly examination's Biology and Physics questions.
+
+Those prompts are preserved, but the referenced visual itself is not embedded in the Markdown file. The original archive remains the authority for those figures and uncertain fragments.
 
 ## Earlier archive
 
-Drive source: [WhatsApp Chat with Needed](https://drive.google.com/file/d/1YnHiQJ9dj6mut0qKsFdQoO_aZ_AsirH_/view?usp=drivesdk)
-
-The first archive contained 186 entries: 87 PDFs, 98 image attachments and one WhatsApp text export. It supplied earlier assignments and practice sets already catalogued in this repository.
-
-The original WhatsApp archives remain in Google Drive. They were not copied into the repository.
+The earlier WhatsApp archive remains in Google Drive. Its question sets were catalogued before the Needed 2 recovery. The source archive itself was not copied into this repository.

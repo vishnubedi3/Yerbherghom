@@ -2,16 +2,15 @@
 
 NCERT Grade 9 Science — Chapter 5.
 
-## Current-edition question sets
+**Total: 92 individual question files.**
 
-- [Assignment One](./Assignment%20One/README.md) — 19 questions
-- [Half-Yearly Examination Set One](./Half-Yearly%20Examination%20Set%20One/README.md) — 5 questions
+## Assignment and question folders
 
-## Earlier-edition question sets
+- `Assignment One` — 19 individual question files
+- `Assignment Two` — 18 individual question files
+- `Earlier Edition/Assignment One` — 39 individual question files
+- `Earlier Edition/Half-Yearly Examination Set One` — 2 individual question files
+- `Half-Yearly Examination Set One` — 7 individual question files
+- `PA-01 2026-27 Set B` — 7 individual question files
 
-The following sets were filed separately under the earlier chapter title *Is Matter Around Us Pure?*. They are retained as distinct source sets and are now grouped under the current NCERT chapter.
-
-- [Assignment One](./Earlier%20Edition/Assignment%20One/README.md) — 39 questions
-- [Half-Yearly Examination Set One](./Earlier%20Edition/Half-Yearly%20Examination%20Set%20One/README.md) — 2 questions
-
-**Total: 65 questions.**
+Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

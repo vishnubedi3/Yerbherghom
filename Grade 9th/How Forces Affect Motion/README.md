@@ -2,22 +2,20 @@
 
 NCERT Grade 9 Science — Chapter 6.
 
-## Chapter 6 Question Bank
+**Total: 206 individual question files.**
 
-- [MCQs](./Chapter%206%20Question%20Bank/MCQs/README.md) — 49 questions
-- [Assertion–Reason](./Chapter%206%20Question%20Bank/Assertion%20Reason/README.md) — 9 questions
-- [Theory](./Chapter%206%20Question%20Bank/Theory/README.md) — 29 questions
-- [Numericals](./Chapter%206%20Question%20Bank/Numericals/README.md) — 47 problems
-- [Additional Numericals](./Chapter%206%20Question%20Bank/Additional%20Numericals/README.md) — 22 problems
-- [Selected Previous-Year Questions](./Chapter%206%20Question%20Bank/Previous%20Year%20Questions/README.md) — 7 distinct prompts
+## Assignment and question folders
 
-**Chapter 6 source-bank total: 163 questions.**
+- `Additional Practice Worksheet` — 5 individual question files
+- `Chapter 6 Question Bank/Additional Numericals` — 22 individual question files
+- `Chapter 6 Question Bank/Assertion Reason` — 9 individual question files
+- `Chapter 6 Question Bank/MCQs` — 49 individual question files
+- `Chapter 6 Question Bank/Numericals` — 47 individual question files
+- `Chapter 6 Question Bank/Previous Year Questions` — 7 individual question files
+- `Chapter 6 Question Bank/Theory` — 29 individual question files
+- `Half-Yearly Examination Set One` — 6 individual question files
+- `Important Questions Assignment` — 15 individual question files
+- `Practice Questions One` — 9 individual question files
+- `Practice Test One` — 8 individual question files
 
-## Additional archive sets
-
-- [Practice Questions One](./Practice%20Questions%20One/README.md) — 9 questions
-- [Practice Test One](./Practice%20Test%20One/README.md) — 8 questions selected from a mixed test
-- [Additional Practice Worksheet](./Additional%20Practice%20Worksheet/README.md) — 5 distinct questions
-- [Half-Yearly Examination Set One](./Half-Yearly%20Examination%20Set%20One/README.md) — 5 legible questions
-
-**Total How Forces Affect Motion question files: 190.**
+Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

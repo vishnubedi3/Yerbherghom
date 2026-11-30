@@ -1,11 +1,11 @@
 # Yērbherghom
 
-This repository stores complete question prompts as individual Markdown files. Each `Question NN.md` is a standalone Markdown page containing the full question text, with options, numerical data and sub-parts retained where present. No answers or answer keys are included.
+A Grade 9 Science question repository. It contains **1197 individual Markdown question files** across nine current NCERT chapter folders.
 
-**Current inventory: 946 individual question files.**
+## Structure
 
-## Grade 9th
+`Grade 9th/<Chapter>/<Assignment>/Question NN.md`
 
-All nine current NCERT Grade 9 Science chapter folders are grouped under [Grade 9th](./Grade%209th/README.md).
+Each question has its own Markdown file. Assignment folders contain no README indexes or link lists. The files preserve original question wording, multiple-choice options, internal choices, numerical values and subparts where legible. No answers or answer keys are included.
 
-[Archive classification, source inventory and review notes](./Archive%20Classification.md)
+The source archive inventory and OCR recovery notes are recorded in `Archive Classification.md`.

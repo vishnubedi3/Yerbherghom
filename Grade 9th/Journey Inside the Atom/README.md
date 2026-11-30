@@ -2,10 +2,12 @@
 
 NCERT Grade 9 Science — Chapter 8.
 
-## School assignments
+**Total: 75 individual question files.**
 
-- [Assignment One](./Assignment%20One/README.md) — 50 questions
-- [Assignment Two](./Assignment%20Two/README.md) — 20 questions
-- [Half-Yearly Examination Set One](./Half-Yearly%20Examination%20Set%20One/README.md) — 5 questions
+## Assignment and question folders
 
-**Total: 75 questions.**
+- `Assignment One` — 50 individual question files
+- `Assignment Two` — 20 individual question files
+- `Half-Yearly Examination Set One` — 5 individual question files
+
+Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

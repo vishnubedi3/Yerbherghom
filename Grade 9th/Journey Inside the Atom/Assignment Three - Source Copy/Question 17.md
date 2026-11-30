@@ -1,0 +1,1 @@
+Two elements are represented as \(^{35}_{17}X\) and \(^{24}_{12}Y\). (a) Which of these elements will lose electrons and which will gain electrons? (b) How many electrons does an atom lose or gain? (c) Write the electronic configurations of X and Y.

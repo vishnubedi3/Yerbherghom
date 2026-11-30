@@ -1,0 +1,1 @@
+Two atomic species A and B have the following compositions of their nuclei: A has 6 protons and 6 neutrons; B has 6 protons and 8 neutrons. State the relationship between A and B. What elements do they represent?

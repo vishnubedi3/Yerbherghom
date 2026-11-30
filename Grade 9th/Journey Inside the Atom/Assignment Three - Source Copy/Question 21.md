@@ -1,0 +1,1 @@
+A and B are two atomic species. Their nuclei have the following numbers of protons and neutrons: A has 4 protons and 4 neutrons; B has 4 protons and 6 neutrons. Which element or elements do they represent, and what is the relation between them?

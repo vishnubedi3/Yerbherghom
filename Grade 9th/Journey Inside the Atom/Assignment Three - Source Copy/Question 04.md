@@ -1,0 +1,1 @@
+Give two examples from everyday life where cathode-ray tubes are used.

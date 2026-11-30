@@ -1,0 +1,1 @@
+Give reasons for the following: (a) Isotopes of an element are chemically similar. (b) An atom is electrically neutral. (c) Noble gases show the least reactivity. (d) Ions are more stable than atoms. (e) Na⁺ has completely filled K and L shells.

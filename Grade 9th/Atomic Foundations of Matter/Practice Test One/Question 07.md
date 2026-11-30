@@ -1,0 +1,1 @@
+(a) An element shows variable valencies 4 and 6. Write the formulae of its two oxides. (b) An element forms an oxide A₂O₅. (i) What is the valency of element A? (ii) What will be the formula of the chloride of element A?

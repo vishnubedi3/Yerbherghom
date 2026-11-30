@@ -1,0 +1,1 @@
+Calculate the molecular mass of the following: (a) H₂, (b) O₂, (c) Cl₂, (d) CO₂, (e) CH₄, (f) C₂H₆, (g) Al₄C₃, (h) C₂H₄, (i) NH₃, (j) CH₃OH, (k) ZnO, (l) Na₂O, (m) K₂CO₃, (n) Mg(NO₃)₂, (o) CaCO₃, (p) MgCl₂, (q) C₂H₅OH, (r) Na₂SO₄, (s) Ca(OH)₂, (t) CaCl₂, (u) P₂O₅, (v) KOH, (w) NaHCO₃, (x) NaCl, (y) C₆H₁₂O₆ and (z) HNO₃.

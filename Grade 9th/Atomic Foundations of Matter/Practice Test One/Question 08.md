@@ -1,0 +1,1 @@
+The weight of copper oxide obtained by heating 4.32 g of metallic copper with nitric acid was 5.40 g. In another experiment, copper oxide on reduction yielded 1.84 g of copper. Show that these findings are in accordance with the law of constant proportions.

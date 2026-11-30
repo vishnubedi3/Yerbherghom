@@ -1,0 +1,1 @@
+Write the molecular formulae for the following compounds: (a) copper(II) bromide, (b) calcium phosphate, (c) mercury(I) chloride, (d) aluminium(III) nitrate, (e) iron(III) sulphide and (f) magnesium(II) sulphate.

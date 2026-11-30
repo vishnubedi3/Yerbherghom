@@ -1,0 +1,1 @@
+In a reaction, 5.3 g of sodium carbonate reacts with 6 g of ethanoic acid. The products are 2.2 g of carbon dioxide, 0.9 g of water and 8.2 g of sodium ethanoate. Show that these observations are in agreement with the law of conservation of mass.

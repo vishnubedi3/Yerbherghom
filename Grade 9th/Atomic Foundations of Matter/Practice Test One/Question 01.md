@@ -1,0 +1,1 @@
+Write the chemical formulae for the following: (a) Zn²⁺ and PO₄³⁻, (b) Al³⁺ and SO₄²⁻, (c) calcium phosphate, (d) magnesium hydroxide, (e) Na⁺ and HCO₃⁻, (f) K⁺ and S²⁻, (g) sodium sulphate and (h) potassium nitride.

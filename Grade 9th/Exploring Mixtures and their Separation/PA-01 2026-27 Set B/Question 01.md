@@ -6,4 +6,8 @@ Which among the following mixtures show the Tyndall effect?
 (c) Starch and water
 (d) Acetone and water
 
-The source image's option A is not reliably legible. The other visible combinations are: B) b and d; C) a and c; D) c and d.
+Select the correct combination:
+(A) a and b
+(B) b and d
+(C) a and c
+(D) c and d

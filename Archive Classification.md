@@ -63,7 +63,8 @@ The combined Motion and Force test was split between its two chapter folders whi
 - The handwritten pump-power page contains a worked solution. Only its question prompt was added; the solution was excluded.
 - The photographed reproduction textbook page ends partway through question 41. Only complete questions 1–40 were transcribed.
 - Several handwritten formula lists contain symbols that are difficult to distinguish at the available image resolution. OCR output was not treated as definitive where the handwriting was unclear; the original images remain the authority for those symbols.
-- Three low-legibility mixed-science examination photographs from July 2026 still require a final visual comparison against the existing half-yearly question files. They were not used to invent or fill missing text.
+- The three July 25, 2026 PA-01 2026-27 Set B examination photographs (IMG-20260725-WA0007.jpg, IMG-20260725-WA0009.jpg and IMG-20260725-WA0011.jpg) were reprocessed with OCR.Space Engine 2 and visually checked against the original images. The Biology, Chemistry and Physics sections were compared with their existing chapter folders; all 21 section questions were already present. The visual check recovered the previously omitted option A (a and b) in the Chemistry Tyndall-effect question. It also confirmed that the sugar solution question states 75 g of water; the first OCR pass had misread this as 15 g. No question files were added or removed during this final image audit.
 - Some diagrams and graphs are referenced by source questions but are not embedded in the Markdown files. The original archive remains necessary to inspect those visuals.
 
 The earlier WhatsApp archive remains in Google Drive. Its question sets were catalogued before this recovery pass; the source archive itself was not copied into this repository.
+

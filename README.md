@@ -1,21 +1,19 @@
 # Yērbherghom
 
-A Grade 9 Science question bank aligned with NCERT *Exploration* (2026–27). The repository currently contains **1,912 individual Markdown question files across all 13 textbook chapters**.
+A Grade 9 Science question bank containing the existing teacher, school, examination, assignment, and previous-year material recovered into the repository.
+
+## Current inventory
+
+- **10 chapter folders** under `Grade 9th/`.
+- **1,812 individual question Markdown files** in the current `main` tree.
+- No assistant-authored supplementary question sets are included.
 
 ## Structure
 
 `Grade 9th/<Chapter>/<Assignment or Question Set>/Question NN.md`
 
-Each question is stored in its own Markdown file. Teacher/school assignments, examination sets, previous-year chapter material, and supplementary original practice are kept in separate folders. Question files contain prompts only, not answers or answer keys.
-
-The `Supplementary Original Practice` folders contain newly authored practice prompts. They are not transcriptions of teacher assignments or recovered chat messages.
+Each question is stored in its own Markdown file. Teacher/school assignments, examination sets, self assignments, and previous-year chapter material remain separately grouped. Question files should preserve the complete source prompt, options, subparts, and relevant figure references; answers and worked solutions are not added as question prompts.
 
 Previous-year chapter material is grouped under `Previous Year Chapter` inside its corresponding current chapter folder.
 
-## Coverage and audit
-
-- All 13 chapters in the 2026–27 NCERT *Exploration* contents list have a chapter folder.
-- Current counts, folder conventions, duplicate-prompt handling, and source-verification limits are recorded in [`Repository Audit.md`](Repository%20Audit.md).
-- The source archive inventory and OCR/recovery record are in [`Archive Classification.md`](Archive%20Classification.md).
-
-Official reference: [NCERT Grade 9 Science textbook — Exploration](https://ncert.nic.in/textbook/pdf/iesc1ps.pdf).
+See [`Grade 9th/README.md`](Grade%209th/README.md), [`Repository Audit.md`](Repository%20Audit.md), and [`Archive Classification.md`](Archive%20Classification.md).

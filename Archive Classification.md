@@ -2,21 +2,21 @@
 
 ## Current repository inventory
 
-**1,790 individual question Markdown files across ten represented chapters of the 2026–27 NCERT Grade 9 Science collection.** The repository does not yet contain question sets for every chapter in the 13-chapter textbook.
+**1,812 individual question Markdown files across ten represented chapters of the 2026–27 NCERT Grade 9 Science collection.** The repository does not yet contain question sets for every chapter in the 13-chapter textbook.
 
 | NCERT chapter | Chapter title | Question files |
 |---:|---|---:|
-| 2 | Cell: The Building Block of Life | 335 |
+| 2 | Cell: The Building Block of Life | 336 |
 | 3 | Tissues in Action | 279 |
-| 4 | Describing Motion Around Us | 219 |
-| 5 | Exploring Mixtures and their Separation | 153 |
+| 4 | Describing Motion Around Us | 221 |
+| 5 | Exploring Mixtures and their Separation | 154 |
 | 6 | How Forces Affect Motion | 214 |
 | 7 | Work, Energy and Simple Machines | 1 |
-| 8 | Journey Inside the Atom | 177 |
+| 8 | Journey Inside the Atom | 178 |
 | 9 | Atomic Foundations of Matter | 112 |
-| 11 | Reproduction: How Life Continues | 210 |
-| 12 | Patterns in Life: Diversity and Classification | 90 |
-| | **Total** | **1,790** |
+| 11 | Reproduction: How Life Continues | 212 |
+| 12 | Patterns in Life: Diversity and Classification | 105 |
+| | **Total** | **1,812** |
 
 Every question is stored in its own `Question NN.md` file. The hierarchy is `Grade 9th / Chapter / Assignment / Question NN.md`. Assignment folders contain their individual question files only; assignment-level README indexes and link lists are not used.
 
@@ -54,20 +54,31 @@ Every question is stored in its own `Question NN.md` file. The hierarchy is `Gra
 | Journey Inside the Atom | Source copies of Assignments 2–5, additional practice questions 26–45 and textbook isotope questions |
 | Atomic Foundations of Matter | Assignments 2–3, three practice tests and 53 individual molecular-mass prompts |
 | Reproduction: How Life Continues | An additional asexual-reproduction assignment, two tests and 40 textbook MCQs |
-| Patterns in Life: Diversity and Classification | A 25-question additional assignment |
+| Patterns in Life: Diversity and Classification | A 25-question additional assignment and a newly added 15-question Assignment Three |
 
 The combined Motion and Force test was split between its two chapter folders while preserving the original question numbers.
 
-## Closure of previously flagged source checks
+## Full source-to-repository verification pass (2026-12-03)
 
-The previously flagged transcription checks have now been revisited against the original archive files:
+Both archives were reopened and inventoried again. All 101 PDFs (700 pages) and 112 JPG images were processed. Pages with embedded text were extracted; scanned pages and photographs were OCR-processed. Three photographs returned no text in the first local OCR pass; the two distinct source images were reprocessed with OCR.Space Engine 2 and alternate segmentation. The two WhatsApp exports were inspected as source inventories, not copied into the question repository.
 
-- **Power numerical:** The handwritten pump page contains a worked solution. Its question prompt is already stored in `Grade 9th/Work, Energy and Simple Machines/Power Practice/Question 01.md`. The worked solution was intentionally excluded, as required for this question-only repository.
-- **Apparent missing reproduction question 41:** The apparent “41” on `IMG-20261005-WA0033.jpg` was an OCR misread of a numbered figure legend. An enlarged crop confirms that the text is “1. Urine at the time of urination” and “2. Semen at the time of ejaculation”; it is not a truncated exercise question. Separately, `IMG-20261014-WA0000.jpg` contains the complete Question 41 and Questions 42–43 from “Assignment: Sexual Reproduction 2”. These match the existing `Assignment Three/Question 41.md`, `Question 42.md` and `Question 43.md` files.
-- **Formula lists:** `IMG-20261112-WA0018.jpg` was compared with `Atomic Foundations of Matter/Practice Test One/Question 05.md`, which contains the full formula-mass list. `IMG-20261121-WA0005.jpg` was compared with `Practice Test Two/Question 05.md`, which contains the complete compound-naming list. The photographed prompts are already represented; no additional question files are needed.
-- **July examination photographs:** The three July 25, 2026 PA-01 2026-27 Set B photographs (`IMG-20260725-WA0007.jpg`, `IMG-20260725-WA0009.jpg` and `IMG-20260725-WA0011.jpg`) were reprocessed with OCR.Space Engine 2 and visually checked against the originals. All 21 Biology, Chemistry and Physics section questions were already present. The check restored option A (“a and b”) in the Chemistry Tyndall-effect question and confirmed that the sugar-solution question states 75 g of water, not 15 g.
-- **Referenced diagrams and graphs:** The question wording is recorded in the Markdown files. The original diagrams and graphs remain in the linked source archives for visual reference; they are source illustrations, not missing question text.
+The following mismatches and omissions were corrected in the repository:
 
-No question files were added or removed during this closure pass. The repository inventory remains 1,790 question files across ten chapters. The archive files remain the source of truth for visual material.
+- **Cell:** Restored the missing plant-cell and animal-cell diagram subparts in `Extra Questions Set One/Question 09.md`; separated the two prompts previously combined in Question 16 and added Question 17. Corrected the incomplete Cell Test Two Questions 10–11 transcription.
+- **Tissues:** Cross-checked the 25-question tissue set and the 50-question photographed assignment against their existing folders. The low-confidence item 38 in the photographed set was recovered with a second OCR engine and matched to the existing question; no new file was needed for it.
+- **Motion:** Compared the class-notes MCQ, short-answer and numerical sections. Restored source wording/options in MCQs 28, 35 and 40; confirmed all 41 short-answer prompts; corrected the average-acceleration wording in the half-yearly numerical and added two missing numerical variants.
+- **Mixtures:** Corrected the sugar-solution volume in Assignment Three Question 18 from 200 mL to the source value of 250 mL. Added the missing separating-funnel MCQ to the half-yearly set.
+- **Journey Inside the Atom:** Restored the missing valency sub-item for atomic number 15 and added the missing question about atoms with the same number of nucleons. Corrected the half-yearly examination's mass number to 25.
+- **Atomic Foundations of Matter:** Corrected the ester formula in Practice Test One Question 05 to match the repeated OCR reading of the original photograph.
+- **Reproduction:** Expanded the asexual-reproduction assignment to preserve its omitted advantages, definitions, examples and question subparts; the set now contains 14 individual question files.
+- **Diversity and Classification:** Added the complete 15-question “Diversity in the Living World” assignment as its own `Assignment Three` folder.
+- **Half-yearly examination diagrams:** Extracted the original graph pages from the exam PDF into `Grade 9th/Assets/` and linked them from the corresponding Motion and Force questions, so the graph-dependent prompts are no longer text-only placeholders.
+- **Previously flagged checks:** The pump numerical is present in `Work, Energy and Simple Machines/Power Practice/Question 01.md`; the apparent reproduction Question 41 on `IMG-20261005-WA0033.jpg` is a figure legend, while the actual Questions 41–43 are already present; the July PA-01 Set B questions and corrected options/values remain represented.
+
+The updated main branch contains **1,812 individual question Markdown files across ten chapter folders**. The added graph assets are stored outside assignment folders, so each assignment folder continues to contain question files only.
+
+## Scope and source boundaries
+
+The archives also contain textbook/reference pages, explanatory notes, answer keys, diagrams and source material that is not an assignment or test question set. Those were not bulk-imported as new assignments. Some image-dependent prompts refer to diagrams that remain in the source archive; where a relevant half-yearly graph page was available, it has now been embedded as a repository asset. The repository still represents ten of the textbook's thirteen chapters, not a complete question bank for all thirteen chapters. A small number of source prompts were not copied because they fall outside safe content handling.
 
 The earlier WhatsApp archive remains in Google Drive. Its question sets were catalogued before this recovery pass; the source archive itself was not copied into this repository.

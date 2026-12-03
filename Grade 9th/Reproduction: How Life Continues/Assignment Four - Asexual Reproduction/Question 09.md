@@ -1,1 +1,1 @@
-Name two modes of asexual reproduction observed in Hydra.
+Name and explain the two modes of asexual reproduction observed in Hydra.

@@ -1,1 +1,1 @@
-How are new plants produced from the leaves of Bryophyllum?
+Comment on the statement: New plants can be developed from the leaves of Bryophyllum.

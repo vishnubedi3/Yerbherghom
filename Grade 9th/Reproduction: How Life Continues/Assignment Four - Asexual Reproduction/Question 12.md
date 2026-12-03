@@ -1,1 +1,1 @@
-How does binary fission differ from multiple fission?
+Define grafting. Give two examples.

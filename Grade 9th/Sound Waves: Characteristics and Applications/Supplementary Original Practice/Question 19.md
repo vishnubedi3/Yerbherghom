@@ -1,0 +1,1 @@
+What conditions help a listener distinguish a reflected sound as a separate echo rather than as part of the original sound?

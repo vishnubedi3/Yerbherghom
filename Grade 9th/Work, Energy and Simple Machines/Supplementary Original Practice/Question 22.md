@@ -1,0 +1,1 @@
+An ideal pulley system has four rope segments supporting the load. State its ideal mechanical advantage and explain what the number represents.

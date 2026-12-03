@@ -1,0 +1,1 @@
+Explain why land and water can warm at different rates when exposed to the same sunlight.

@@ -1,0 +1,1 @@
+Explain why a diagram of a cell or a model of the Earth cannot include every detail of the real object and still remain useful.

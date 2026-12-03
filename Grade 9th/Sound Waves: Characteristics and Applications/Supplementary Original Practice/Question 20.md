@@ -1,0 +1,1 @@
+Explain the principle of echolocation and describe how an animal can use reflected sound to locate an object.

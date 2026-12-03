@@ -1,0 +1,1 @@
+Two sound waves have the same frequency but different amplitudes. Compare the pitch and loudness of the sounds they represent.

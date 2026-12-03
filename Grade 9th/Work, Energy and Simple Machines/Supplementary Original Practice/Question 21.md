@@ -1,0 +1,1 @@
+Explain how a fixed pulley changes the direction of an applied force and describe whether it multiplies the force in an ideal arrangement.

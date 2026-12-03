@@ -1,0 +1,1 @@
+A machine performs 600 J of work in 5 s. Calculate its average power.

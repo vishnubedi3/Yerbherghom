@@ -1,0 +1,1 @@
+A student investigates whether the surface of a ramp affects the distance travelled by a toy car. Identify the independent variable, dependent variable and two variables that should be controlled.

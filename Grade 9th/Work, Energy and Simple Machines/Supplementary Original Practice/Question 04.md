@@ -1,0 +1,1 @@
+Describe a situation in which friction does negative work on a moving object. Explain the direction of the friction force relative to the displacement.

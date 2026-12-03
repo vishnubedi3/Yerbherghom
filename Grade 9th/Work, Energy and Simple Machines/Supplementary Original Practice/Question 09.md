@@ -1,0 +1,1 @@
+Calculate the gravitational potential energy gained by a 5 kg object raised through 2 m. Take g = 10 m/s².

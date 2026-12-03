@@ -1,0 +1,1 @@
+How can a table help organise observations before they are represented in a graph? State two features of a useful data table.

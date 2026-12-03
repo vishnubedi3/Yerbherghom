@@ -1,0 +1,1 @@
+Distinguish between an observation, an inference, a hypothesis and a prediction. Give one example of each from a study of a plant growing toward a window.

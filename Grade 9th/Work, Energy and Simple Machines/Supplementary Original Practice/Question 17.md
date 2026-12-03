@@ -1,0 +1,1 @@
+Define mechanical advantage and write its expression in terms of load and effort.

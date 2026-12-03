@@ -1,0 +1,1 @@
+What makes a hypothesis testable? Write one testable hypothesis about how the length of a paper strip affects how far it can glide when released from the same height.

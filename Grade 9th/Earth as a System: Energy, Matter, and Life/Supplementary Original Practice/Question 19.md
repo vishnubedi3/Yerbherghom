@@ -1,0 +1,1 @@
+Describe two ways in which human activities can change the balance of energy or matter within the Earth system.

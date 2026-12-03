@@ -1,0 +1,1 @@
+Compare the work required to lift the same object through heights of 1 m and 3 m at constant speed. Explain the relationship.

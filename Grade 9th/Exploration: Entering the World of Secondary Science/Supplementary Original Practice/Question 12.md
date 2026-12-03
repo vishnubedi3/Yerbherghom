@@ -1,0 +1,1 @@
+A scientific model gives predictions that disagree with new observations. Describe how scientists should respond and explain why changing a model is not a failure of science.

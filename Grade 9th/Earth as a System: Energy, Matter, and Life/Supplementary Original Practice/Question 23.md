@@ -1,0 +1,1 @@
+Explain how a change in one Earth sphere can produce effects in another sphere. Use a clearly described example.

@@ -1,0 +1,1 @@
+Define kinetic energy and state the factors on which it depends.

@@ -1,0 +1,1 @@
+Describe one way in which sound waves can be represented graphically and explain what information the graph provides.

@@ -1,0 +1,1 @@
+Explain why a large empty hall may produce excessive reverberation and describe two design features that can reduce it.

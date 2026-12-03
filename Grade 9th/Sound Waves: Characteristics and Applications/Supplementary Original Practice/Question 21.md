@@ -1,0 +1,1 @@
+Compare how a vibrating string and a vibrating air column can produce sound in musical instruments.

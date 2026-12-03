@@ -1,0 +1,1 @@
+A sound wave has a frequency of 500 Hz and a wavelength of 0.68 m. Calculate its speed.

@@ -1,0 +1,1 @@
+Explain how kinetic energy and gravitational potential energy change as a ball moves upward after being thrown vertically.

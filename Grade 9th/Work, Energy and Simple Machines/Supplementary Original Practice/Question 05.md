@@ -1,0 +1,1 @@
+A 12 kg object is lifted vertically through 2 m. Calculate the work done against gravity using g = 10 m/s².

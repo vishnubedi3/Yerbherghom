@@ -1,0 +1,1 @@
+Describe the role of the fulcrum, load and effort in a lever.

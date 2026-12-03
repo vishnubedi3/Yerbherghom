@@ -1,0 +1,1 @@
+Explain how a simple machine can make a task more convenient without reducing the total work required in an ideal machine.

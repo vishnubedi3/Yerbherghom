@@ -1,0 +1,1 @@
+A model of a moving vehicle treats the vehicle as a point. Explain when this assumption is useful and when it may no longer be appropriate.

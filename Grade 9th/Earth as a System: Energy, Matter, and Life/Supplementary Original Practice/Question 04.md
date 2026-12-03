@@ -1,0 +1,1 @@
+What is solar radiation? Explain why it is described as electromagnetic radiation.

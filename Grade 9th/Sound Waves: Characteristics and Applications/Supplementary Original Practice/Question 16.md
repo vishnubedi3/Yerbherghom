@@ -1,0 +1,1 @@
+A person hears an echo 0.40 s after producing a short sound. If the speed of sound is 340 m/s, calculate the distance to the reflecting surface.

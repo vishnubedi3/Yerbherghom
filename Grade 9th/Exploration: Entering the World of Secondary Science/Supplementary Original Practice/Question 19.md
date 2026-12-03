@@ -1,0 +1,1 @@
+Why should a graph include labelled axes and units? State what information is lost when either is omitted.

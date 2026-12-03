@@ -1,0 +1,1 @@
+Outline the main stages of the water cycle and explain how solar energy helps drive it.

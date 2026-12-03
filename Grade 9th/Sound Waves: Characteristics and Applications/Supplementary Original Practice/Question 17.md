@@ -1,0 +1,1 @@
+Distinguish between an echo and reverberation.

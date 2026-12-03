@@ -1,0 +1,1 @@
+Explain why a person holding a stationary bag does no mechanical work on the bag, even though the person feels tired.

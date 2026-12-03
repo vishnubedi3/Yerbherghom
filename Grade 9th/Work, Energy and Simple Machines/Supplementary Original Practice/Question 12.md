@@ -1,0 +1,1 @@
+State the principle of conservation of energy and explain how it applies to a swinging pendulum.

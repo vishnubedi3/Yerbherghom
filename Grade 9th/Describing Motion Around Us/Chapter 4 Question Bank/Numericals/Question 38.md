@@ -1,1 +1,1 @@
-A car covers 150 km in 3 h. Find its average speed. If it covers the same distance in 2 h, calculate the change in average speed between the two journeys.
+A car travels 150 kilometres in 3 hours. What is its average speed? If it travels the same distance in 2 hours, what is its average acceleration?

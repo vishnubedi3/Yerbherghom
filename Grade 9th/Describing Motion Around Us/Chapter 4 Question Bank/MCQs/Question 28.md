@@ -1,1 +1,1 @@
-The Earth's motion around the Sun is commonly approximated as: (a) linear (b) random (c) circular (d) oscillatory
+The motion of the Earth around the Sun is: (a) Linear (b) Random (c) Uniform circular (d) Oscillatory.

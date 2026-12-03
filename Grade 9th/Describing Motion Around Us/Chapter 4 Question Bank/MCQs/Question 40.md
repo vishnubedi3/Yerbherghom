@@ -1,1 +1,1 @@
-When does the magnitude of average velocity equal average speed? (a) on a circular path (b) on a return journey (c) when displacement magnitude equals distance travelled (d) only in non-uniform motion
+When is average velocity equal to average speed? (a) Circular path (b) Return journey (c) Straight path (d) Uneven motion.

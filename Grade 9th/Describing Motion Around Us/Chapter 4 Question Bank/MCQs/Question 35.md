@@ -1,1 +1,1 @@
-A body moves around a circle at constant speed. Its acceleration is: (a) zero (b) constant in direction (c) variable in direction (d) always absent
+A body moving in a circle with constant speed has: (a) Constant velocity (b) Constant acceleration (c) Variable acceleration (d) Zero acceleration.

@@ -56,15 +56,18 @@ Every question is stored in its own `Question NN.md` file. The hierarchy is `Gra
 | Reproduction: How Life Continues | An additional asexual-reproduction assignment, two tests and 40 textbook MCQs |
 | Patterns in Life: Diversity and Classification | A 25-question additional assignment |
 
-The combined Motion and Force test was split between its two chapter folders while preserving the original question numbers. The photographed textbook reproduction pages contain questions 1–40; question 41 begins at the bottom of the last image, but its remainder is absent from the archive and was not invented.
+The combined Motion and Force test was split between its two chapter folders while preserving the original question numbers.
 
-## Source classification and remaining limitations
+## Closure of previously flagged source checks
 
-- The handwritten pump-power page contains a worked solution. Only its question prompt was added; the solution was excluded.
-- The photographed reproduction textbook page ends partway through question 41. Only complete questions 1–40 were transcribed.
-- Several handwritten formula lists contain symbols that are difficult to distinguish at the available image resolution. OCR output was not treated as definitive where the handwriting was unclear; the original images remain the authority for those symbols.
-- The three July 25, 2026 PA-01 2026-27 Set B examination photographs (IMG-20260725-WA0007.jpg, IMG-20260725-WA0009.jpg and IMG-20260725-WA0011.jpg) were reprocessed with OCR.Space Engine 2 and visually checked against the original images. The Biology, Chemistry and Physics sections were compared with their existing chapter folders; all 21 section questions were already present. The visual check recovered the previously omitted option A (a and b) in the Chemistry Tyndall-effect question. It also confirmed that the sugar solution question states 75 g of water; the first OCR pass had misread this as 15 g. No question files were added or removed during this final image audit.
-- Some diagrams and graphs are referenced by source questions but are not embedded in the Markdown files. The original archive remains necessary to inspect those visuals.
+The previously flagged transcription checks have now been revisited against the original archive files:
+
+- **Power numerical:** The handwritten pump page contains a worked solution. Its question prompt is already stored in `Grade 9th/Work, Energy and Simple Machines/Power Practice/Question 01.md`. The worked solution was intentionally excluded, as required for this question-only repository.
+- **Apparent missing reproduction question 41:** The apparent “41” on `IMG-20261005-WA0033.jpg` was an OCR misread of a numbered figure legend. An enlarged crop confirms that the text is “1. Urine at the time of urination” and “2. Semen at the time of ejaculation”; it is not a truncated exercise question. Separately, `IMG-20261014-WA0000.jpg` contains the complete Question 41 and Questions 42–43 from “Assignment: Sexual Reproduction 2”. These match the existing `Assignment Three/Question 41.md`, `Question 42.md` and `Question 43.md` files.
+- **Formula lists:** `IMG-20261112-WA0018.jpg` was compared with `Atomic Foundations of Matter/Practice Test One/Question 05.md`, which contains the full formula-mass list. `IMG-20261121-WA0005.jpg` was compared with `Practice Test Two/Question 05.md`, which contains the complete compound-naming list. The photographed prompts are already represented; no additional question files are needed.
+- **July examination photographs:** The three July 25, 2026 PA-01 2026-27 Set B photographs (`IMG-20260725-WA0007.jpg`, `IMG-20260725-WA0009.jpg` and `IMG-20260725-WA0011.jpg`) were reprocessed with OCR.Space Engine 2 and visually checked against the originals. All 21 Biology, Chemistry and Physics section questions were already present. The check restored option A (“a and b”) in the Chemistry Tyndall-effect question and confirmed that the sugar-solution question states 75 g of water, not 15 g.
+- **Referenced diagrams and graphs:** The question wording is recorded in the Markdown files. The original diagrams and graphs remain in the linked source archives for visual reference; they are source illustrations, not missing question text.
+
+No question files were added or removed during this closure pass. The repository inventory remains 1,790 question files across ten chapters. The archive files remain the source of truth for visual material.
 
 The earlier WhatsApp archive remains in Google Drive. Its question sets were catalogued before this recovery pass; the source archive itself was not copied into this repository.
-

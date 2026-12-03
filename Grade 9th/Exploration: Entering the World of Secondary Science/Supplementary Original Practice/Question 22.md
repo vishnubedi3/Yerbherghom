@@ -1,1 +1,0 @@
-Explain the difference between a scientific question that can be investigated through observations and a question that cannot be tested using measurable evidence.

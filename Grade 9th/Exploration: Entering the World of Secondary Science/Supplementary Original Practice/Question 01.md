@@ -1,1 +1,0 @@
-Explain why a scientific model is a simplified representation of a real system. Give one example of a detail that may be deliberately ignored.

@@ -1,1 +1,0 @@
-A sound wave has a frequency of 250 Hz. Calculate its time period.

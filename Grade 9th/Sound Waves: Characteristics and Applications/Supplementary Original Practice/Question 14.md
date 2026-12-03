@@ -1,1 +1,0 @@
-Describe how a displacement-distance graph can be used to identify the wavelength and amplitude of a sound wave.

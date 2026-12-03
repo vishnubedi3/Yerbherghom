@@ -1,1 +1,0 @@
-Describe how particles in a longitudinal sound wave move relative to the direction in which the wave travels.

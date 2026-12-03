@@ -1,1 +1,0 @@
-What is reflectivity or albedo? Explain how the reflectivity of a surface affects the amount of solar energy it absorbs.

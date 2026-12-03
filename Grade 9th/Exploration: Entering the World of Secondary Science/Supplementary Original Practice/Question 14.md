@@ -1,1 +1,0 @@
-A student measures the same object several times and obtains slightly different readings. State two possible reasons for the variation and one way to improve the measurement process.

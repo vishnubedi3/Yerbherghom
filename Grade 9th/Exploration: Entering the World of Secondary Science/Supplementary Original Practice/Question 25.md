@@ -1,1 +1,0 @@
-Explain why scientific knowledge can be reliable while still being open to revision when better evidence or improved models become available.

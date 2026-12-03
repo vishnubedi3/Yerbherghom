@@ -1,1 +1,0 @@
-Name the major interacting spheres of the Earth and give one example of material or process associated with each.

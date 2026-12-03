@@ -1,1 +1,0 @@
-Describe the energy transformations that occur as a roller-coaster car moves from the top of a hill to the bottom, ignoring friction.

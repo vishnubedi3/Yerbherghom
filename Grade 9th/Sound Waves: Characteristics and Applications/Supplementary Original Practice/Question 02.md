@@ -1,1 +1,0 @@
-A stretched string is plucked and begins to vibrate. Describe how the vibration is transferred through the surrounding air to reach the ear.

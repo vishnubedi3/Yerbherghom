@@ -1,1 +1,0 @@
-Define wavelength, frequency, time period and amplitude for a sound wave.

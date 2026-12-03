@@ -1,1 +1,0 @@
-Define power and state its SI unit.

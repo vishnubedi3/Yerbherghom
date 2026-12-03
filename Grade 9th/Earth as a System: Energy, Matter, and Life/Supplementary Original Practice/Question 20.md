@@ -1,1 +1,0 @@
-Explain how the atmosphere influences the transfer of energy between the Earth’s surface and space.

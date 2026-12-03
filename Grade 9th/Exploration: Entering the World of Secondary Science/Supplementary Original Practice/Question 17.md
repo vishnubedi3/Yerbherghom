@@ -1,1 +1,0 @@
-A student claims that a plant grows faster in one location because it receives more light. Identify one observation that could support the claim and one alternative factor that should be considered.

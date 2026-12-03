@@ -1,1 +1,0 @@
-Distinguish between pitch and loudness. State which characteristic of a sound wave is most directly associated with each.

@@ -1,1 +1,0 @@
-Calculate the kinetic energy of a 4 kg object moving at 3 m/s.

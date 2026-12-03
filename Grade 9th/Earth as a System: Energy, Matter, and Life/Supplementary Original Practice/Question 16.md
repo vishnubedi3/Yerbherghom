@@ -1,1 +1,0 @@
-Describe how photosynthesis, respiration and other natural processes contribute to the movement of oxygen through the Earth system.

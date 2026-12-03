@@ -1,1 +1,0 @@
-A student records the length of a leaf as 6.2 cm. State the physical quantity, numerical value and unit in this measurement.

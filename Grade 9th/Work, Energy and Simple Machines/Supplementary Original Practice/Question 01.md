@@ -1,1 +1,0 @@
-Define work in the scientific sense and state the two conditions required for a force to do work on an object.

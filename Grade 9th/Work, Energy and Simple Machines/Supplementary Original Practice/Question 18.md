@@ -1,1 +1,0 @@
-A machine lifts a load of 600 N when an effort of 150 N is applied. Calculate its mechanical advantage.

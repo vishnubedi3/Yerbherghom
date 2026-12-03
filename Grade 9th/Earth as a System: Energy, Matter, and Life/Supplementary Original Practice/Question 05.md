@@ -1,1 +1,0 @@
-Explain why different regions of the Earth receive different amounts of solar energy.

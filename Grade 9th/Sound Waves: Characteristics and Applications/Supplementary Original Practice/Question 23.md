@@ -1,1 +1,0 @@
-A listener hears two notes with equal loudness but different pitches. Compare the frequencies of the two notes.

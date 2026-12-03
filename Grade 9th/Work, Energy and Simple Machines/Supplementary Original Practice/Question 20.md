@@ -1,1 +1,0 @@
-Compare the arrangement of the fulcrum, load and effort in the three classes of levers.

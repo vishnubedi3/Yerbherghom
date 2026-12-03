@@ -1,1 +1,0 @@
-Explain how the reflection of sound is used in a practical application such as measuring distance or locating an object.

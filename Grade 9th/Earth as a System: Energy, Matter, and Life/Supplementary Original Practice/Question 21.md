@@ -1,1 +1,0 @@
-Describe the role of the cryosphere in the Earth system and explain why changes in ice cover can influence other parts of the system.

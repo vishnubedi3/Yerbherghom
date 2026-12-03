@@ -1,1 +1,0 @@
-A student reports a measurement without its unit. Explain why the result is incomplete and give an example of how the same number could represent different quantities.

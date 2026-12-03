@@ -1,1 +1,0 @@
-Write the relationship between the frequency and time period of a periodic sound wave. State the SI unit of frequency.

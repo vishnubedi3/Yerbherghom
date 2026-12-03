@@ -1,1 +1,0 @@
-Why can sound travel through air, water and solids but cannot travel through a vacuum?

@@ -1,1 +1,0 @@
-A constant force of 25 N moves an object 4 m in the direction of the force. Calculate the work done by the force.

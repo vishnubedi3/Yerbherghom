@@ -1,1 +1,0 @@
-Explain how evaporation and condensation connect the atmosphere and hydrosphere.

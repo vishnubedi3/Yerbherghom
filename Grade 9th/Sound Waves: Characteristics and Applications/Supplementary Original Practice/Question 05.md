@@ -1,1 +1,0 @@
-Distinguish between a compression and a rarefaction in a longitudinal sound wave.

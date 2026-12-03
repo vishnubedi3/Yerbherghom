@@ -1,1 +1,0 @@
-Explain why a scientific investigation should state its method clearly enough for another student to repeat it.

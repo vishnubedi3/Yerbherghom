@@ -1,1 +1,0 @@
-Distinguish between qualitative observations and quantitative observations. Give two examples of each from a study of a moving object.

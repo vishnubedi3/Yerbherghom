@@ -1,1 +1,0 @@
-What is the difference between a controlled investigation and an uncontrolled comparison? Explain why changing several factors at once makes a result difficult to interpret.

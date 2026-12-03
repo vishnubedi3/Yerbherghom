@@ -1,1 +1,0 @@
-Why is mathematics useful for expressing relationships between measurable quantities? Give one example of a relationship that can be written as an equation.

@@ -1,1 +1,0 @@
-If the speed of sound in a medium remains constant and the frequency increases, explain what happens to the wavelength.

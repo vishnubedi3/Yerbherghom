@@ -1,1 +1,0 @@
-Explain how deforestation can affect both the carbon cycle and the water cycle.

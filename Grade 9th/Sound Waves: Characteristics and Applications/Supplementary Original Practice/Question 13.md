@@ -1,1 +1,0 @@
-Explain why a sound with a higher frequency is generally heard as having a higher pitch.

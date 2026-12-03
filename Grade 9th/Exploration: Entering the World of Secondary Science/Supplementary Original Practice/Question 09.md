@@ -1,1 +1,0 @@
-Why should repeated measurements be taken when an investigation involves measuring the time for a moving object to travel a fixed distance?

@@ -1,1 +1,0 @@
-Explain why the Earth is described as an interconnected system rather than as a collection of completely separate parts.

@@ -1,1 +1,0 @@
-Describe how the latitude and tilt of the Earth influence the distribution of solar energy over its surface.

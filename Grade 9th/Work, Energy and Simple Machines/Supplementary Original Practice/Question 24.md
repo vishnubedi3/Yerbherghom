@@ -1,1 +1,0 @@
-A machine receives 500 J of input work and delivers 350 J of useful output work. Calculate its efficiency as a percentage.

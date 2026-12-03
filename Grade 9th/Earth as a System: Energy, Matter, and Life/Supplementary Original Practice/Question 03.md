@@ -1,1 +1,0 @@
-Describe the Sun’s role as the main external source of energy driving many processes at the Earth’s surface.

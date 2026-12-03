@@ -1,1 +1,0 @@
-Explain why understanding interactions among the atmosphere, hydrosphere, geosphere, biosphere and cryosphere is important when studying environmental change.

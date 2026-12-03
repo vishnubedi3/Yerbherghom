@@ -1,1 +1,0 @@
-Explain why an inclined plane can reduce the effort needed to raise an object while increasing the distance over which the effort acts.

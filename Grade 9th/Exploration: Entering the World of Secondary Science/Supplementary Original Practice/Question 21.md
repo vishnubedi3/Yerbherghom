@@ -1,1 +1,0 @@
-Describe how evidence, rather than personal preference, should guide the acceptance or rejection of a scientific explanation.

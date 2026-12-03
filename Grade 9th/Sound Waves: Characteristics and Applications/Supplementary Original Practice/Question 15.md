@@ -1,1 +1,0 @@
-Explain why sound generally travels at different speeds in solids and liquids than it does in gases.

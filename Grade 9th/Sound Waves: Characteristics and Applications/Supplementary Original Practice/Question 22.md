@@ -1,1 +1,0 @@
-Explain how changing the tension of a stretched string can affect the sound it produces.

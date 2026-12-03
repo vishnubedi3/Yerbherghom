@@ -1,1 +1,0 @@
-Explain why the efficiency of a real machine is less than 100 per cent and identify two ways in which energy may be transferred to the surroundings.

@@ -1,1 +1,0 @@
-Explain how vibrations of an object can produce sound that is heard by a listener.

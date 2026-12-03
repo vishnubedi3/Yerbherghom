@@ -1,1 +1,0 @@
-A student wants to estimate the time taken to cycle from home to school. Identify three details that would be important to the model and two that could reasonably be ignored. Justify your choices.

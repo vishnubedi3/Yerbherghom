@@ -1,1 +1,0 @@
-Two students of equal mass climb the same staircase. One takes 8 s and the other takes 12 s. Compare the power developed by the students and justify your answer.

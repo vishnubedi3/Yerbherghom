@@ -1,1 +1,0 @@
-A class compares the temperature change of two different surface materials under the same sunlight. Identify the variable being changed, the quantity to be measured and two conditions that should be kept the same.

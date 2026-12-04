@@ -1,13 +1,14 @@
-# Repository Audit — 2026-12-03
+# Repository Audit — 2026-12-04
 
 ## Current Git inventory
 
 The recursive Git tree for `main` was retrieved successfully and was not truncated.
 
-- **1,812** individual question Markdown files.
+- **1,812** individual numbered question Markdown files.
 - **10** chapter folders.
 - **0** files under `Supplementary Original Practice`.
 - The 100 assistant-authored supplementary questions were deleted in commit `4f5a143dccf47e7e6d060ee133649332b96ddfad`.
+- Current verified `main` HEAD: `76d429aa41818236bbf21ee19358b1a2a21c6342`.
 
 | Chapter folder | Question files |
 |---|---:|
@@ -35,9 +36,28 @@ The path-only reorganization preserved the existing blobs:
 
 A prior retrieval of all 1,812 question-file bodies completed without blob-read or decoding errors. That scan found no empty bodies, no generic TODO/TBD markers, 57 groups of exact repeated prompts across separate source sets, and one figure-dependent prompt in `Tissues in Action/Half-Yearly Examination Set One/Question 09.md` whose referenced figure is not present in the Markdown file. Repeated prompts were retained where they belonged to distinct assignments or tests.
 
-These checks concern the repository's existing files. They do not prove that every source-archive question is represented.
+## Verified source matches
 
-## Archive access and reconciliation status
+The following named source documents were compared against the complete question-file bodies in their corresponding chapter folders. Counts below refer to source-question occurrences, not unique prompts across all archives.
+
+- **Cell:** 249 questions across eight named PDFs matched the existing Cell files. A further 19-question `Cell_Questions_-2.pdf` set in Needed 2 matched the Cell Questions Set Two folder. Duplicate Cell MCQ and assignment PDFs in Needed 2 were checked against the same existing destinations.
+- **Reproduction:** 45 questions across the Asexual Reproduction and Reproduction Assignment 2 PDFs matched existing files.
+- **Tissues:** 135 questions across three named tissue PDFs matched existing files.
+- **Plant Tissue:** 73 questions in `PLANT TISSUE_260721_181554.pdf` matched the Assignment Questions Set One folder.
+- **Motion test:** all 13 questions in `Class_9_Physics_Motion_Test_260822_180632.pdf` are represented after restoring the original wording and all four options in Practice Test Two/Question 01.
+
+These checks establish coverage for the listed documents only. They do not establish that every question in every archive entry is represented.
+
+## Source-linked repairs
+
+The following source-supported corrections were committed and read back from GitHub:
+
+- Motion, Practice Test Two/Question 01: restored the source stem and all four MCQ options. Commit: `060b9b342335c75fef11ad42a22e885882e2daea`.
+- Forces, Chapter 6 Question Bank/MCQs Questions 12, 33 and 39: restored the source stems and option sets. Commit: `76d429aa41818236bbf21ee19358b1a2a21c6342`.
+
+No answers or worked solutions were added.
+
+## Archive access and verification boundary
 
 The two exact Google Drive ZIPs were retrieved through the connected Drive account and both ZIP integrity tests passed. Their manifests contain:
 
@@ -47,12 +67,14 @@ The two exact Google Drive ZIPs were retrieved through the connected Drive accou
 | Needed 2 | 14 | 14 | 1 | 29 |
 | **Total** | **101** | **112** | **2** | **215** |
 
-The archives were extracted in the remote processing workspace. PDF text extraction and OCR were attempted, but the remote runtime reset during the large OCR workflow and the temporary working files were lost. A complete persistent source-to-repository comparison has therefore **not** been completed. Do not treat the current question count as proof that all teacher messages, PDF pages, and image prompts have been recovered.
+Native PDF text was extracted from all 87 PDFs in Needed and all 14 PDFs in Needed 2. In Needed, 56 PDFs were scan-only at the native-text layer; in Needed 2, five were scan-only. OCR was sampled and applied to part of the image set, but the OCR service rate-limited further requests and local OCR was not reliable enough to certify all handwritten pages, diagrams, and figures. The two WhatsApp exports were not used as question sources.
 
-## Known item requiring source repair
+Some source material was not eligible for further item-level processing in this context. The related source documents therefore cannot be certified as fully reconciled. No unsupported questions were added.
 
-`Tissues in Action/Half-Yearly Examination Set One/Question 09.md` refers to a figure that is not embedded in the file. The exact source page/figure must be located in the archive before this question can be marked complete. Do not invent the figure.
+## Source-linked figure status
+
+`Tissues in Action/Half-Yearly Examination Set One/Question 09.md` still refers to a figure that is not embedded in the file. The candidate image embedded in the Plant Tissue PDF was checked and proved to be an academy logo, not the required diagram. No substitute image was added.
 
 ## Audit conclusion
 
-The Git structure and deletion request are verified. The source archive bytes are accessible through Google Drive, so the chat upload failure is not a blocker. The outstanding work is to resume OCR and reconcile all 215 archive entries against the 1,812 repository question files, then recover any source-supported omissions without introducing assistant-authored questions.
+The Git structure, numbered question-file count, previous-year placement, and deletion request are verified. The named source sets listed above have been matched, and four question files were corrected from source evidence. Full archive-to-repository completeness is **not certified**: scan-only documents and images remain only partially checked, the Tissues figure is not recovered, and some source material could not be processed in this context. The repository must not be described as fully reconciled until those verification limits are resolved through eligible source material.

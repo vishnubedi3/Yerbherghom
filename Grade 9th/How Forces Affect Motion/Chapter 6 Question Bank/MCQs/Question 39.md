@@ -1,1 +1,6 @@
-An unbalanced force can cause a change in an object's: (a) state of motion (b) mass (c) chemical identity (d) density only
+Unbalanced force causes:
+
+(a) no change
+(b) motion
+(c) stillness
+(d) reduction in mass

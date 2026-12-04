@@ -1,1 +1,6 @@
-A heavy object has greater: (a) velocity (b) inertia (c) acceleration (d) speed
+A heavy object has more:
+
+(a) velocity
+(b) inertia
+(c) force
+(d) acceleration

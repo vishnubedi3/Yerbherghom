@@ -1,0 +1,1 @@
+Experimental set-up 2. This time the balloon holding the baking soda is tied to the mouth of the conical flask before weighing, and the baking soda is dropped in by lifting the balloon. What do you observe?

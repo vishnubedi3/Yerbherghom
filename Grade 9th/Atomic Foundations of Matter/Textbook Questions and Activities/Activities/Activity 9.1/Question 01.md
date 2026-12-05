@@ -1,0 +1,1 @@
+A clean, dry 100 mL beaker is placed on a digital weighing balance and the balance is set to zero. About 50 mL of water is poured in, a spatula full of common salt is added and the reading is noted. The mixture is then swirled until the salt dissolves. What do you observe?

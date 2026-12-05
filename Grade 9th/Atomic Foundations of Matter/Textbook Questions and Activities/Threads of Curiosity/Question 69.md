@@ -1,0 +1,1 @@
+Cinnabar, known in India as hingula, was used as a red pigment in many ancient civilisations. On heating it gives mercury and sulfur in the mass percentages 86.22% and 13.78%. How does this support the Law of Constant Proportions?

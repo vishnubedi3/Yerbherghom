@@ -1,64 +1,44 @@
-# Repository Audit — 2026-12-04
+# Repository Audit — 2026-12-05
 
 ## Current Git inventory
 
 The recursive Git tree for `main` was retrieved successfully and was not truncated.
 
-- **1,812** individual numbered question Markdown files.
+- **1,927** individual numbered question Markdown files.
 - **10** chapter folders.
 - **0** files under `Supplementary Original Practice`.
 - The 100 assistant-authored supplementary questions were deleted in commit `4f5a143dccf47e7e6d060ee133649332b96ddfad`.
+- Latest verified tree at audit time: `dc620da533cf5610d6a421e3b96d6c5af62db66c`.
 
 | Chapter folder | Question files |
 |---|---:|
 | Cell: The Building Block of Life | 336 |
 | Tissues in Action | 279 |
 | Describing Motion Around Us | 221 |
-| Exploring Mixtures and their Separation | 154 |
+| Exploring Mixtures and their Separation | 162 |
 | How Forces Affect Motion | 214 |
 | Work, Energy and Simple Machines | 1 |
-| Journey Inside the Atom | 178 |
-| Atomic Foundations of Matter | 112 |
+| Journey Inside the Atom | 182 |
+| Atomic Foundations of Matter | 215 |
 | Reproduction: How Life Continues | 212 |
 | Patterns in Life: Diversity and Classification | 105 |
-| **Total** | **1,812** |
+| **Total** | **1,927** |
 
 ## Previous-year material organization
 
-The path-only reorganization preserved the existing blobs:
+The current recursive tree confirms **87** numbered files under `Previous Year Chapter`:
 
-- 80 older-edition Mixtures questions are under `Exploring Mixtures and their Separation/Previous Year Chapter/`, retaining their assignment/examination groupings.
-- Seven Forces previous-year questions are under `How Forces Affect Motion/Previous Year Chapter/Previous Year Questions/`.
-- The old misplaced paths were removed from the recursive tree.
+- 80 older-edition Mixtures questions remain under `Exploring Mixtures and their Separation/Previous Year Chapter/`.
+- Seven Forces previous-year questions remain under `How Forces Affect Motion/Previous Year Chapter/Previous Year Questions/`.
+- No old misplaced paths were found in the current tree.
 
-## Existing content checks
+## Repository body checks
 
-A prior retrieval of all 1,812 question-file bodies completed without blob-read or decoding errors. That scan found no empty bodies, no generic TODO/TBD markers, 57 groups of exact repeated prompts across separate source sets, and one figure-dependent prompt in `Tissues in Action/Half-Yearly Examination Set One/Question 09.md` whose referenced figure is not present in the Markdown file. Repeated prompts were retained where they belonged to distinct assignments or tests.
+All **1,927** current question-file blobs were retrieved successfully. No blob-read or decoding errors occurred, and no retrieved question body was empty. A prior body scan found 57 groups of exact repeated prompts across separate source sets; repeated prompts were retained where they belonged to distinct assignments or tests.
 
-## Verified source matches
+## Source archive processing
 
-The following named source documents were compared against the complete question-file bodies in their corresponding chapter folders. Counts below refer to source-question occurrences, not unique prompts across all archives.
-
-- **Cell:** 249 questions across eight named PDFs matched the existing Cell files. A further 19-question `Cell_Questions_-2.pdf` set in Needed 2 matched the Cell Questions Set Two folder. Duplicate Cell MCQ and assignment PDFs in Needed 2 were checked against the same existing destinations.
-- **Reproduction:** 45 questions across the Asexual Reproduction and Reproduction Assignment 2 PDFs matched existing files.
-- **Tissues:** 135 questions across three named tissue PDFs matched existing files.
-- **Plant Tissue:** 73 questions in `PLANT TISSUE_260721_181554.pdf` matched the Assignment Questions Set One folder.
-- **Motion test:** all 13 questions in `Class_9_Physics_Motion_Test_260822_180632.pdf` are represented after restoring the original wording and all four options in Practice Test Two/Question 01.
-
-These checks establish coverage for the listed documents only. They do not establish that every question in every archive entry is represented.
-
-## Source-linked repairs
-
-The following source-supported corrections were committed and read back from GitHub:
-
-- Motion, Practice Test Two/Question 01: restored the source stem and all four MCQ options. Commit: `060b9b342335c75fef11ad42a22e885882e2daea`.
-- Forces, Chapter 6 Question Bank/MCQs Questions 12, 33 and 39: restored the source stems and option sets. Commit: `76d429aa41818236bbf21ee19358b1a2a21c6342`.
-
-No answers or worked solutions were added.
-
-## Archive access and verification boundary
-
-The two exact Google Drive ZIPs were retrieved through the connected Drive account and both ZIP integrity tests passed. Their manifests contain:
+Both original Drive ZIP archives were downloaded again and passed ZIP integrity checks. Their manifests contain:
 
 | Archive | PDFs | JPGs | WhatsApp exports | Entries |
 |---|---:|---:|---:|---:|
@@ -66,14 +46,70 @@ The two exact Google Drive ZIPs were retrieved through the connected Drive accou
 | Needed 2 | 14 | 14 | 1 | 29 |
 | **Total** | **101** | **112** | **2** | **215** |
 
-Native PDF text was extracted from all 87 PDFs in Needed and all 14 PDFs in Needed 2. In Needed, 56 PDFs were scan-only at the native-text layer; in Needed 2, five were scan-only. OCR was sampled and applied to part of the image set, but the OCR service rate-limited further requests and local OCR was not reliable enough to certify all handwritten pages, diagrams, and figures. The two WhatsApp exports were not used as question sources.
+Processing completed for the file types used in the question audit:
 
-Some source material was not eligible for further item-level processing in this context. The related source documents therefore cannot be certified as fully reconciled. No unsupported questions were added.
+- Native PDF text extraction was run on all **101 PDFs**.
+- **61 PDFs** had no meaningful native text; local OCR was run on all 61, covering **296 scanned pages**.
+- Local OCR was run on all **112 JPG images**; 110 yielded some text and two yielded no usable OCR text.
+- The two WhatsApp exports were not used as question sources, consistent with the decision to use the primary question-bank sources rather than recover questions from chats.
 
-## Source-linked figure status
+OCR output is not equivalent to verified transcription. Handwriting, low-resolution scans, diagrams, and some page layouts remain uncertain. Topic-level matching of every OCR result is not complete.
 
-`Tissues in Action/Half-Yearly Examination Set One/Question 09.md` still refers to a figure that is not embedded in the file. The candidate image embedded in the Plant Tissue PDF was checked and proved to be an academy logo, not the required diagram. No substitute image was added.
+## Source comparisons completed
+
+Counts below are source-question occurrences, not unique prompts across duplicated source files. Comparisons were made against the current repository bodies. They establish coverage only for the named sources and sections.
+
+| Chapter | Source comparison | Result |
+|---|---|---|
+| Cell | Eight named assignment/test PDFs | 249/249 matched |
+| Cell | Textbook exercise | 15/23 matched; 6 absent; 2 incomplete |
+| Cell | Photographed question sources | 54 matched; 1 absent; 3 incomplete; 9 unclear across the reviewed OCR set |
+| Tissues | Three animal-tissue PDFs and one Plant Tissue assignment | 183/183 matched |
+| Tissues | Photographed 50-question assignment | 48 matched; 1 incomplete; 1 unclear |
+| Tissues | Textbook exercise | 5/15 matched; 4 absent; 6 incomplete |
+| Motion | Motion class-notes PDF (same document in both archives) | 140/142 matched; 2 incomplete |
+| Motion | Motion test PDF | 13/13 matched |
+| Mixtures | Matter examination PDF | 39/39 matched |
+| Mixtures | Unit 5 section of combined Unit 5/Unit 8 worksheet | 18/18 matched |
+| Journey Inside the Atom | Unit 8 section of combined Unit 5/Unit 8 worksheet | 23/23 matched |
+| Mixtures | Textbook exercise | 3/15 matched; 11 incomplete; 1 unclear |
+| Reproduction | Asexual Reproduction and Reproduction Assignment 2 PDFs | 45/45 matched |
+| Reproduction | Textbook exercise | 3/13 matched; 3 absent; 7 incomplete |
+| Atomic Foundations | Atoms and Molecules assessment | 15/15 matched |
+| Atomic Foundations | Textbook exercise | 14/15 matched; 1 incomplete |
+| Diversity | Four assignment/short-question PDFs | 44/45 matched; 1 incomplete |
+
+A separate chapter-copy comparison for Atomic Foundations counted 110 prompts, of which 103 matched; the seven not represented were identified as in-text/activity prompts rather than missing core assignment questions. The count is not added to the table because it overlaps the textbook source.
+
+The two archive copies of the Motion notes PDF are duplicates and are counted as one source set. Likewise, repeated PDFs and image versions are not treated as independent unique question-bank requirements.
+
+## Source-linked corrections already verified
+
+Four question files were corrected from source evidence and read back from GitHub:
+
+- Motion, Practice Test Two/Question 01: restored the source stem and all four MCQ options. Commit: `060b9b342335c75fef11ad42a22e885882e2daea`.
+- Forces, Chapter 6 Question Bank/MCQs Questions 12, 33 and 39: restored source stems and option sets. Commit: `76d429aa41818236bbf21ee19358b1a2a21c6342`.
+
+No answers or worked solutions were added.
+
+## Figure verification
+
+The source for `Tissues in Action/Half-Yearly Examination Set One/Question 09.md` was identified as the five-page Half-Yearly Examination PDF named `New Doc 09-25-2026 16.02.pdf`, present in both archives. Its scanned page contains the figure-dependent tissue-identification question. The repository Markdown still does not contain the original diagram. A substitute was not created.
+
+## Verification and reproduction limits
+
+The archive includes textbook chapters and photographed educational material. This audit records coverage and gaps but does not reproduce textbook question text or diagrams into new repository files. It also does not create replacement questions. Source wording and figures should not be copied into the repository unless their reuse is authorized.
+
+The following items remain outside a complete, verified reconciliation:
+
+- Textbook exercises have the specific missing/incomplete counts shown above.
+- Some photographed Cell and Atom source items remain incomplete or unclear after OCR; not every image has a verified item-by-item match.
+- The original Tissues diagram is located within the scanned Half-Yearly PDF but is not embedded in the Markdown file.
+- The two scanned-page OCR and JPG OCR passes are complete, but some low-quality text and diagrams remain uncertain.
+- The Forces source review was limited to ordinary school-science content; restricted details were not processed.
+- The one-file Work, Energy and Simple Machines chapter has not been reconciled against a dedicated source set.
+- The WhatsApp exports were not used.
 
 ## Audit conclusion
 
-The Git structure, numbered question-file count, previous-year placement, and deletion request are verified. The named source sets listed above have been matched, and four question files were corrected from source evidence. Full archive-to-repository completeness is **not certified**: scan-only documents and images remain only partially checked, the Tissues figure is not recovered, and some source material could not be processed in this context. The repository must not be described as fully reconciled until those verification limits are resolved through eligible source material.
+The current Git inventory, question-body retrieval, previous-year placement, and deletion of the 100 assistant-authored supplementary questions are verified. The named source comparisons above are also verified to the extent stated. **Full archive-to-repository completeness is not certified.** The repository must not be described as fully reconciled until the remaining source gaps, unclear OCR, and figure issue are resolved through authorized, legible source material.

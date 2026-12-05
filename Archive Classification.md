@@ -12,34 +12,38 @@ Drive source links:
 - [Needed](https://drive.google.com/file/d/1YnHiQJ9dj6mut0qKsFdQoO_aZ_AsirH_/view?usp=drivesdk)
 - [Needed 2](https://drive.google.com/file/d/1Ajtg3CTqtOpBag_VdyWonbUI8UwUn0r2/view?usp=drivesdk)
 
-Both archives were downloaded through the connected Google Drive account and passed ZIP integrity checks. Their entries were extracted in the remote processing workspace. The archive files are accessible even though the chat attachment uploader failed.
+Both archives were downloaded again and passed ZIP integrity checks. Native text was extracted from all 101 PDFs. Local OCR was run on all 61 scan-only PDFs (296 pages) and all 112 JPG images; 110 JPGs yielded some OCR text and two did not. OCR output still requires caution where handwriting, diagrams, or page quality reduce legibility. The WhatsApp exports were not used as question sources.
 
-## Repository question bank
+## Current repository
 
-The current `main` branch contains **1,812 individual numbered question Markdown files across 10 chapter folders**. No assistant-authored supplementary questions remain. See [Repository Audit.md](Repository%20Audit.md) for current chapter counts and source-verification boundaries.
+The current `main` tree contains **1,927 numbered question Markdown files across 10 chapter folders**. No files remain under `Supplementary Original Practice`. The 100 assistant-authored supplementary questions remain deleted.
+
+Current chapter counts and source-verification results are recorded in [Repository Audit.md](Repository%20Audit.md).
 
 ## Recovery and classification rules
 
 - Keep teacher/school assignments, examination sets, self assignments, and previous-year material in separate folders.
 - Keep one question prompt per `Question NN.md` file.
-- Preserve source wording, options, numerical values, tables, subparts, and figure references where legible.
+- Preserve source wording, options, numerical values, tables, subparts, and figure references where legible and authorized for reuse.
 - Do not import answer keys or worked solutions as question prompts.
 - Keep repeated prompts in separate folders when they occur in distinct source assignments or tests.
-- Do not create substitute questions to fill chapter gaps. Add only material supported by the source archives or explicit user-provided content.
+- Do not create substitute questions to fill chapter gaps.
 - Do not replace missing source figures with unrelated or invented diagrams.
 
 ## Verified source coverage
 
-Named source documents from Cell, Reproduction, Tissues, Plant Tissue, and the Motion test were compared with the corresponding repository folders. The specific document counts and verified results are recorded in [Repository Audit.md](Repository%20Audit.md).
+Named source comparisons have been completed for selected Cell, Tissues, Motion, Mixtures, Journey Inside the Atom, Reproduction, Atomic Foundations, and Diversity documents. The per-source counts and remaining gaps are listed in [Repository Audit.md](Repository%20Audit.md). The figures are source-question occurrences, not unique prompts across duplicate archive copies.
 
-Four existing question files were corrected to match source wording/options:
+Four source-backed corrections were committed and read back from GitHub:
 - Motion, Practice Test Two/Question 01.
 - Forces, Chapter 6 Question Bank/MCQs Questions 12, 33 and 39.
 
+## Figure status
+
+The source for the figure-dependent Tissues Half-Yearly Examination question is the scanned PDF `New Doc 09-25-2026 16.02.pdf` in both archives. The original figure is present on the scanned page but is not embedded in the repository Markdown. No substitute diagram was created.
+
 ## Processing boundary
 
-Native text was extracted from all 101 PDFs. Some PDFs contain only scanned pages, and the archive contains 112 JPG images. OCR was applied to part of the image set, but rate limits and low-confidence local OCR prevented a complete review of all handwritten pages and diagrams. The WhatsApp exports were not used as question sources.
+This archive contains textbook chapters and photographed educational material. The audit records coverage and missing/incomplete counts without reproducing textbook question text or diagrams into new repository files. The Force source review was limited to ordinary school-science content; restricted details were not processed.
 
-Some source material could not be processed further in this context. The source archive is therefore only partially reconciled with the repository; do not infer full completeness from the 1,812-file inventory.
-
-The figure referenced by `Tissues in Action/Half-Yearly Examination Set One/Question 09.md` has not been recovered. A candidate image in the Plant Tissue PDF was checked and found to be an academy logo, not the required figure.
+Full archive-to-repository completeness is not certified. Some OCR results remain unclear, some source exercises are only partially represented, and the dedicated Work/Energy source comparison and Tissues figure insertion remain incomplete.

@@ -67,6 +67,55 @@ python -m unittest discover -s tools -v
 - Add table and diagram-region detection as separate region classes; OCR alone cannot reconstruct every diagram.
 - Keep every candidate and uncertainty marker so a reviewer can correct the source without losing provenance.
 
+## Branch 001 follow-up — blind-spot hardening (2026-12-05)
+
+### Blind spots identified in the prior formulation
+
+1. **Tesseract-first failure:** if Tesseract returned zero lines, the whole page
+   produced no text because every later stage only retried Tesseract-detected lines.
+2. **Missed lines:** RapidOCR was only run on Tesseract crops, so text Tesseract
+   never detected (including lower-page questions) could not be recovered.
+3. **Tilted photographs:** no deskew, so rotated pages fed raw to OCR.
+4. **Single PSM:** only PSM 6 was used; complex layouts (PSM 11) were ignored.
+5. **Exact-match consensus only:** near-identical readings from independent engines
+   did not reinforce each other.
+6. **Hard failure on missing Tesseract:** a missing binary aborted the whole input.
+
+### Changes applied on branch 001
+
+- Added `deskew_image()` (min-area-rect skew correction, bounded to ±15°) applied
+  before variant generation.
+- Added a **full-image RapidOCR pass** on the original, CLAHE and deskewed images;
+  its lines are merged with Tesseract seeds by bounding-box IoU, keeping the
+  higher-confidence reading and adding unmatched lines as new seeds.
+- Tesseract now runs with both PSM 6 and PSM 11, deduplicated by IoU.
+- Tesseract is optional: when the binary is absent the pipeline falls back to
+  RapidOCR-only instead of failing.
+- Consensus ranking in `_best_candidate` now adds a fuzzy-agreement bonus
+  (SequenceMatcher) on top of exact-match consensus.
+- `image_variants` gained a `deskewed` variant; existing variant keys preserved.
+
+### Validation
+
+- `tools/test_segmented_ocr.py`: 11 tests passing (thresholds, variants,
+  candidate selection, crop bounds, deskew size, tesseract availability,
+  bbox IoU, seed merging).
+- Synthetic end-to-end run on a clean 1200×300 image recovered all three lines
+  with exit code 0 even without Tesseract installed.
+- Degraded (small, rotated, blurred, noisy) sample still produced garbage on
+  several lines, confirming that some photographs are below the recoverable
+  threshold and need a better capture or manual transcription. This is an honest
+  limit, not a silent failure: lines remain marked for review.
+
+### What remains unproven
+
+- No manually transcribed gold set exists; character error rate is still not
+  measured.
+- Deskew uses min-area rect of the whole text block; severe perspective
+  distortion is not corrected.
+- Multi-scale upscaling beyond 2.5× was not added; very small text may stay
+  unrecoverable.
+
 ## Low-quality photograph benchmark — 2026-12-05
 
 ### Scope and method

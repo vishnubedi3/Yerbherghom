@@ -53,6 +53,21 @@ Median filtering plus autocontrast increased recognized word yield on four poor 
 6. If a language model is used to organize the OCR, require original question numbers, exact options/subparts, and explicit `[unclear]` markers. Do not allow it to fill missing words from subject knowledge. Its output remains a draft until checked against the photograph.
 7. Only verified transcriptions may enter the question bank. Keep unresolved words visible rather than guessing.
 
+## Branch 001 follow-up — blind-spot hardening
+
+The segmented pipeline (`tools/segmented_ocr.py`) was hardened on branch `001`
+to close the blind spots found in review:
+
+- Full-image RapidOCR pass recovers lines Tesseract missed entirely (including
+  zero-output Tesseract cases).
+- Deskewing before OCR for tilted photographs.
+- Tesseract runs with PSM 6 and PSM 11.
+- Tesseract is optional; RapidOCR-only fallback when the binary is missing.
+- Fuzzy consensus in candidate ranking.
+
+Structural tests: `python -m unittest discover -s tools -v` (11 passing).
+Synthetic end-to-end OCR exits 0 on a clean page even without Tesseract.
+
 ## Limitations and next validation
 
 This formulation recovered substantially more text from the worst tested examples, including zero-output Tesseract cases. It has **not** yet been validated against every photograph or every page in the archives. The OCR service still confuses characters, clips lines at crop boundaries, and can omit or misread options. The next stage is to run this pipeline over all 112 photographs, compare overlapping transcripts, and visually verify uncertain question text before adding anything to the repository.

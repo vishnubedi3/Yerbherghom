@@ -42,6 +42,8 @@ Four source-backed corrections were committed and read back from GitHub:
 
 The source for the figure-dependent Tissues Half-Yearly Examination question is the scanned PDF `New Doc 09-25-2026 16.02.pdf` in the Needed archive. The original question 14 figure panel was extracted from page 2 and embedded as `Tissues in Action/Half-Yearly Examination Set One/Question 09 Figure.png`; the Markdown question links to that image.
 
+The three graph figures from the Motion class-notes PDF are also embedded and linked in their matching Motion numerical questions: passenger lift (Question 32), speed-time graph (Question 47), and cyclist velocity-time graph (Question 50).
+
 ## Processing boundary
 
 This archive contains textbook chapters and photographed educational material. The audit records coverage and missing/incomplete counts without reproducing textbook question text or diagrams into new repository files. The Force source review was limited to ordinary school-science content; restricted details were not processed.

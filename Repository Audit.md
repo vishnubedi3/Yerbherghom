@@ -8,7 +8,7 @@ The recursive Git tree for `main` was retrieved successfully and was not truncat
 - **10** chapter folders.
 - **0** files under `Supplementary Original Practice`.
 - The 100 assistant-authored supplementary questions were deleted in commit `4f5a143dccf47e7e6d060ee133649332b96ddfad`.
-- Latest verified tree at audit time: `f0bef2eef1238ef5ae75dd086bbe15043da24ba4`.
+- Latest verified tree at audit time: `f1df78f5de221c42cfea0a0fb6c7c03106847468`.
 
 | Chapter folder | Question files |
 |---|---:|
@@ -69,7 +69,7 @@ Counts below are source-question occurrences, not unique prompts across duplicat
 | Tissues | July 13 tissue worksheet | 2 questions remain unclear because OCR does not recover their wording |
 | Tissues | Photographed 50-question assignment | 48 matched; 1 incomplete; 1 unclear |
 | Tissues | Textbook exercise | 5/15 matched; 4 absent; 6 incomplete |
-| Motion | Motion class-notes PDF (same document in both archives) | 140/142 matched; 2 incomplete |
+| Motion | Motion class-notes PDF (same document in both archives) | 142/142 matched after restoring nine exact source wordings and embedding the three original graph panels |
 | Motion | Motion test PDF | 13/13 matched |
 | Mixtures | Matter examination PDF | 39/39 matched |
 | Mixtures | Unit 5 section of combined Unit 5/Unit 8 worksheet | 18/18 matched |

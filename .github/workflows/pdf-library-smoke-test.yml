@@ -1,0 +1,39 @@
+name: PDF library smoke test
+
+on:
+  push:
+    branches:
+      - "001"
+    paths:
+      - "tools/test_pdf_libraries.py"
+      - ".github/workflows/pdf-library-smoke-test.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-pdf-libraries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out isolated test branch
+        uses: actions/checkout@v4
+        with:
+          ref: "001"
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install PyMuPDF and Docling
+        run: python -m pip install --upgrade pymupdf docling
+      - name: Run repository PDF smoke test
+        run: python tools/test_pdf_libraries.py --max-pdfs 3 --output pdf_test_report.json
+      - name: Upload test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdf-library-test-report
+          path: pdf_test_report.json
+          if-no-files-found: ignore

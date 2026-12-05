@@ -34,7 +34,7 @@ The current recursive tree confirms **87** numbered files under `Previous Year C
 
 ## Repository body checks
 
-All **1,932** current question-file blobs were retrieved successfully. No blob-read or decoding errors occurred, and no retrieved question body was empty. A prior body scan found 57 groups of exact repeated prompts across separate source sets; repeated prompts were retained where they belonged to distinct assignments or tests.
+The complete recursive tree confirms **1,932** numbered question files. During this continuation, all 279 pre-addition Tissues question blobs and all 221 Motion question blobs were retrieved and read without errors; the five newly added Tissues files were read back individually. This is not a fresh blob-by-blob read of all 1,932 files. A prior body scan reported 57 groups of exact repeated prompts across separate source sets; repeated prompts were retained where they belonged to distinct assignments or tests.
 
 ## Source archive processing
 

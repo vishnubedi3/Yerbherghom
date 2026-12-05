@@ -20,7 +20,7 @@ import tempfile
 import traceback
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import pymupdf as fitz  # PyMuPDF
 from docling.document_converter import DocumentConverter
 
 

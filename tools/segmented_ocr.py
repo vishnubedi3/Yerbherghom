@@ -174,7 +174,7 @@ def _best_candidate(candidates: list[dict[str, Any]]) -> dict[str, Any] | None:
             if other is not item and norm and
             norm == re.sub(r"\W+", "", other["text"]).casefold()
         )
-        item["rank"] = item["confidence"] + min(5, item["agreement"] * 2)
+        item["rank"] = item["confidence"] + min(12, item["agreement"] * 10)
     return max(usable, key=lambda x: x["rank"])
 
 

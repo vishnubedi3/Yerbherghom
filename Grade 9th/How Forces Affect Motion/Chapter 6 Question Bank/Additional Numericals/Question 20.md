@@ -1,1 +1,1 @@
-A 150 g ball travelling at 30 m/s is stopped by a player's hand in 0.05 s. Calculate the average force exerted on the ball.
+A 150 g ball, travelling at 30 m/s, strikes the palm of a player’s hand and is stopped in 0.05 second. Find the force exerted by the ball on the hand.

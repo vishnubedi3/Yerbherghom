@@ -1,0 +1,1 @@
+Example 9.1: In a group activity, students place 4.0 g of calcium carbonate with 2.92 g of hydrochloric acid in a closed container. After the reaction is over, they measure 1.76 g of carbon dioxide, 0.72 g of water and 4.44 g of calcium chloride. Verify whether the Law of Conservation of Mass is obeyed or not.

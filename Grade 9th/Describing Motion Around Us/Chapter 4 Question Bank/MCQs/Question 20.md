@@ -1,1 +1,2 @@
-When a car increases its speed in the chosen positive direction, its acceleration is: (a) zero (b) negative (c) positive (d) always zero
+When a car is speeding up, its acceleration is:
+a) Zero b) Negative c) Positive d) Constantly zero

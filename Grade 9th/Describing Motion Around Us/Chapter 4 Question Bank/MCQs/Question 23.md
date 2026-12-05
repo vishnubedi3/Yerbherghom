@@ -1,1 +1,3 @@
-Distance and displacement have equal magnitudes when the motion occurs: (a) along a curved path (b) with a turn (c) along a straight line without reversing direction (d) with a return to the starting point
+Displacement and distance are equal when:
+a) Path is curved b) There is a turn
+c) Motion is in straight line d) Object returns to start

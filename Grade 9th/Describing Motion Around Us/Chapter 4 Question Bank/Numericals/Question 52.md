@@ -1,1 +1,1 @@
-A moving object travels at 16 m/s and comes to rest after covering 0.4 m. Find the time taken during the retardation.
+A bullet travelling with velocity of 16m/s penetrates a tree trunk and comes to rest in 0.4 m. Find the time taken during the retardation.

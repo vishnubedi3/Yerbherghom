@@ -1,0 +1,12 @@
+# Core OCR stack
+numpy>=1.26
+Pillow>=10.0
+opencv-python-headless>=4.9
+pytesseract>=0.3.10
+scikit-image>=0.22
+rapidocr-onnxruntime>=1.3.24
+PyMuPDF>=1.24
+
+# Optional independent final-stage engines:
+# paddleocr>=2.7
+# easyocr>=1.7

@@ -40,10 +40,10 @@ Four source-backed corrections were committed and read back from GitHub:
 
 ## Figure status
 
-The source for the figure-dependent Tissues Half-Yearly Examination question is the scanned PDF `New Doc 09-25-2026 16.02.pdf` in both archives. The original figure is present on the scanned page but is not embedded in the repository Markdown. No substitute diagram was created.
+The source for the figure-dependent Tissues Half-Yearly Examination question is the scanned PDF `New Doc 09-25-2026 16.02.pdf` in the Needed archive. The original question 14 figure panel was extracted from page 2 and embedded as `Tissues in Action/Half-Yearly Examination Set One/Question 09 Figure.png`; the Markdown question links to that image.
 
 ## Processing boundary
 
 This archive contains textbook chapters and photographed educational material. The audit records coverage and missing/incomplete counts without reproducing textbook question text or diagrams into new repository files. The Force source review was limited to ordinary school-science content; restricted details were not processed.
 
-Full archive-to-repository completeness is not certified. Some OCR results remain unclear, some source exercises are only partially represented, and the dedicated Work/Energy source comparison and Tissues figure insertion remain incomplete.
+Full archive-to-repository completeness is not certified. Some OCR results remain unclear, some source exercises are only partially represented, and the dedicated Work/Energy source comparison and some OCR-dependent source comparisons remain incomplete.

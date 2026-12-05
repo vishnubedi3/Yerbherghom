@@ -8,7 +8,7 @@ The recursive Git tree for `main` was retrieved successfully and was not truncat
 - **10** chapter folders.
 - **0** files under `Supplementary Original Practice`.
 - The 100 assistant-authored supplementary questions were deleted in commit `4f5a143dccf47e7e6d060ee133649332b96ddfad`.
-- Latest verified tree at audit time: `bcac365903d4d0cde2c7d22914a4e0809104a046`.
+- Latest verified tree at audit time: `f0bef2eef1238ef5ae75dd086bbe15043da24ba4`.
 
 | Chapter folder | Question files |
 |---|---:|

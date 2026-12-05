@@ -1,0 +1,1 @@
+Give any three functions of parenchyma tissues.

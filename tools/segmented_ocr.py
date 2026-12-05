@@ -105,7 +105,7 @@ def tesseract_lines(image: Image.Image, psm: int = 6) -> list[dict[str, Any]]:
     data = pytesseract.image_to_data(
         image, config=f"--oem 1 --psm {psm}", output_type=pytesseract.Output.DICT
     )
-    return _group_tesseract_lines(data)
+    return [dict(line, engine="tesseract") for line in _group_tesseract_lines(data)]
 
 
 def _rapid_engine():
@@ -119,7 +119,7 @@ def _rapid_read(engine, image: Image.Image) -> list[dict[str, Any]]:
     for item in result or []:
         box, text, score = item[0], str(item[1]), float(item[2])
         xs = [p[0] for p in box]; ys = [p[1] for p in box]
-        out.append({"text": text, "confidence": score * 100,
+        out.append({"text": text, "engine": "rapidocr", "confidence": score * 100,
                     "bbox": [int(min(xs)), int(min(ys)), int(max(xs)), int(max(ys))]})
     return out
 

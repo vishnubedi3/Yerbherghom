@@ -1,0 +1,10 @@
+Q6 What is power of pump which it takes 10 secs to lift 100 kg of water to a tank at a height of 20 m
+
+t = 20 [struck through] 10 sec
+h = 20 m
+m = 100 kg
+g = 9.8
+
+P = W / t = mgh / t = 100 x 9.8 x 20 / 10
+
+= 19600 / 10 = 1960 W

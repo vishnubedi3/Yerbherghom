@@ -1,9 +1,19 @@
-import json, unicodedata, os
+import argparse, json, unicodedata, os, sys
 from pathlib import Path
 
-ROOT = Path("/workspace/chats/dc0d7f4b594c6d8f0f08289b")
-GT_DIR = ROOT / "eval" / "ground_truth"
+ROOT = Path(__file__).resolve().parents[1]
+REF_DIR = ROOT / "eval" / "reference_drafts"
 OCR_DIR = ROOT / "eval" / "ocr_output"
+MANIFEST = REF_DIR / "manifest.json"
+
+parser = argparse.ArgumentParser(description="Compare OCR output with reference drafts.")
+parser.add_argument("--allow-provisional", action="store_true", help="Compute diagnostic metrics against unverified reference drafts; results cannot certify acceptance.")
+args = parser.parse_args()
+if not MANIFEST.is_file():
+    raise SystemExit("Missing reference manifest. Run eval/make_gt.py first.")
+manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+if not manifest.get("human_verified", False) and not args.allow_provisional:
+    raise SystemExit("BLOCKED: reference drafts are not human-verified. Re-run with --allow-provisional for diagnostic metrics only; no pass can be certified.")
 
 def norm(s):
     s = unicodedata.normalize("NFC", s)
@@ -61,18 +71,9 @@ archive_of = {
 archive2_extras = ["IMG-20260725-WA0012.jpg", "IMG-20260725-WA0013.jpg"]
 
 results = []
-for name in sorted(GT_DIR.glob("*.txt")):
-    img = name.stem + ".jpg" if False else name.name.replace(".txt","") if name.name.endswith(".txt") else name.name
-    # name is like IMG-...jpg.txt? No, we saved as IMG-...jpg (with .jpg in filename). Check.
-    pass
-
-# ground truth files are named IMG-....jpg (no .txt). Let's list.
-gt_files = sorted(GT_DIR.iterdir())
-print("GT files:", [p.name for p in gt_files])
-
-for gt_path in gt_files:
-    img_name = gt_path.name  # e.g. IMG-...jpg
-    ref = norm(gt_path.read_text(encoding="utf-8"))
+for ref_path in sorted(REF_DIR.glob("*.jpg.txt")):
+    img_name = ref_path.name[:-4]  # remove only the trailing .txt; retain source .jpg name
+    ref = norm(ref_path.read_text(encoding="utf-8"))
     ocr_path = OCR_DIR / (img_name + ".json")
     d = json.load(open(ocr_path))
     inp = d["inputs"][0]
@@ -89,10 +90,10 @@ for gt_path in gt_files:
         "image": img_name, "archive": arch,
         "ref_chars": len(ref), "ocr_chars": len(hyp),
         "char_dist": cd, "cer": cer, "char_acc": acc,
-        "word_dist": wd, "ref_words": nw, "wer": wer_pct,
+        "word_dist": wd, "ref_words": nw, "wer": wer_pct, "word_acc": 100 - wer_pct,
         "line_count": inp["line_count"],
     })
-    print(f"{img_name} [{arch}] refC={len(ref)} ocrC={len(hyp)} dist={cd} CER={cer:.2f}% acc={acc:.2f}% WER={wer_pct:.2f}%")
+    print(f"{img_name} [{arch}] CER={cer:.2f}% char_acc={acc:.2f}% WER={wer_pct:.2f}% word_acc={100-wer_pct:.2f}%")
 
 # Save per-image results
 import json as J
@@ -120,7 +121,7 @@ for ex in archive2_extras:
     results.append({"image": ex+" (archive2 copy)", "archive": "Archive2",
         "ref_chars": r["ref_chars"], "ocr_chars": r["ocr_chars"],
         "char_dist": r["char_dist"], "cer": r["cer"], "char_acc": r["char_acc"],
-        "word_dist": r["word_dist"], "ref_words": r["ref_words"], "wer": r["wer"],
+        "word_dist": r["word_dist"], "ref_words": r["ref_words"], "wer": r["wer"], "word_acc": r["word_acc"],
         "line_count": r["line_count"]})
 
 # recompute aggregates from a clean list
@@ -152,10 +153,37 @@ print("=== AGGREGATE Combined ===")
 n,tr,td,cer,acc,wd,wr,wer = agg_records(recs_all)
 print(f"n={n} refChars={tr} dist={td} CER={cer:.2f}% acc={acc:.2f}% WER={wer:.2f}%")
 
+def metrics(recs):
+    ref_chars = sum(r["ref_chars"] for r in recs)
+    char_dist = sum(r["char_dist"] for r in recs)
+    ref_words = sum(r["ref_words"] for r in recs)
+    word_dist = sum(r["word_dist"] for r in recs)
+    cer = char_dist / max(1, ref_chars) * 100
+    wer = word_dist / max(1, ref_words) * 100
+    return {
+        "n": len(recs), "ref_chars": ref_chars, "char_distance": char_dist,
+        "cer": cer, "char_accuracy": 100 - cer,
+        "ref_words": ref_words, "word_distance": word_dist,
+        "wer": wer, "word_accuracy": 100 - wer,
+    }
+
 summary = {
-    "archive1": {"n": len(recs1), "ref_chars": sum(r["ref_chars"] for r in recs1), "dist": sum(r["char_dist"] for r in recs1), "cer": sum(r["char_dist"] for r in recs1)/max(1,sum(r["ref_chars"] for r in recs1))*100},
-    "archive2": {"n": len(recs2), "ref_chars": sum(r["ref_chars"] for r in recs2), "dist": sum(r["char_dist"] for r in recs2), "cer": sum(r["char_dist"] for r in recs2)/max(1,sum(r["ref_chars"] for r in recs2))*100},
+    "archive1": metrics(recs1),
+    "archive2": metrics(recs2),
+    "combined": metrics(recs_all),
+    "acceptance_threshold": {"minimum_character_accuracy": 96.0, "minimum_word_accuracy": 96.0, "maximum_cer_percent": 4.0, "maximum_wer_percent": 4.0},
+    "reference_status": manifest.get("reference_status", "unknown"),
+    "human_verified": bool(manifest.get("human_verified", False)),
 }
-summary["combined"] = {"n": len(recs_all), "ref_chars": sum(r["ref_chars"] for r in recs_all), "dist": sum(r["char_dist"] for r in recs_all), "cer": sum(r["char_dist"] for r in recs_all)/max(1,sum(r["ref_chars"] for r in recs_all))*100}
-(ROOT/"eval"/"summary.json").write_text(json.dumps(summary, indent=2))
-(ROOT/"eval"/"all_results.json").write_text(json.dumps(results, indent=2))
+per_image_pass = all(r["cer"] <= 4.0 and r["wer"] <= 4.0 for r in results)
+aggregate_pass = all(summary[key]["cer"] <= 4.0 and summary[key]["wer"] <= 4.0 for key in ("archive1", "archive2", "combined"))
+if not summary["human_verified"]:
+    summary["acceptance"] = "BLOCKED_UNVERIFIED_REFERENCES"
+elif per_image_pass and aggregate_pass:
+    summary["acceptance"] = "PASS"
+else:
+    summary["acceptance"] = "FAIL"
+summary["per_image_all_pass"] = per_image_pass
+summary["aggregate_all_pass"] = aggregate_pass
+(ROOT/"eval"/"summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+(ROOT/"eval"/"all_results.json").write_text(json.dumps(results, indent=2) + "\n")

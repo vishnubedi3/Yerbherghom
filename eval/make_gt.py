@@ -1,6 +1,9 @@
 from pathlib import Path
-base = Path("/workspace/chats/dc0d7f4b594c6d8f0f08289b/eval/ground_truth")
-base.mkdir(parents=True, exist_ok=True)
+import json
+
+ROOT = Path(__file__).resolve().parents[1]
+DRAFT_DIR = ROOT / "eval" / "reference_drafts"
+DRAFT_DIR.mkdir(parents=True, exist_ok=True)
 
 GT = {}
 
@@ -182,6 +185,24 @@ P = W / t = mgh / t = 100 x 9.8 x 20 / 10
 """
 
 for name, text in GT.items():
-    (base / name).write_text(text, encoding="utf-8")
+    (DRAFT_DIR / (name + ".txt")).write_text(text, encoding="utf-8")
 
-print("wrote", len(GT), "ground truth files")
+manifest = {
+    "schema_version": 1,
+    "reference_status": "provisional_unverified",
+    "human_verified": False,
+    "acceptance_eligible": False,
+    "legacy_reference_directory": "eval/ground_truth",
+    "source_image_directories": ["archives/needed1", "archives/needed2"],
+    "reference_text_directory": "eval/reference_drafts",
+    "notes": [
+        "These drafts were transcribed by a prior agent workflow and have not been independently verified against the original source pixels.",
+        "The legacy eval/ground_truth/*.jpg files are text references with misleading .jpg suffixes, not image files.",
+        "The original source images are expected in the ignored archive extraction directories, not in the tracked repository tree.",
+        "Do not use these drafts to certify the 96% character-accuracy and word-accuracy requirement.",
+        "Every source image must be reviewed and corrected by a human before this manifest can be changed to human_verified=true."
+    ],
+    "images": sorted(GT.keys())
+}
+(DRAFT_DIR / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+print("wrote", len(GT), "provisional reference drafts; legacy files and archive sources were not modified")

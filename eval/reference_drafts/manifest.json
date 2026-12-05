@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "reference_status": "provisional_unverified",
+  "human_verified": false,
+  "acceptance_eligible": false,
+  "legacy_reference_directory": "eval/ground_truth",
+  "source_image_directories": [
+    "archives/needed1",
+    "archives/needed2"
+  ],
+  "reference_text_directory": "eval/reference_drafts",
+  "notes": [
+    "These drafts were transcribed by a prior agent workflow and have not been independently verified against the original source pixels.",
+    "The legacy eval/ground_truth/*.jpg files are text references with misleading .jpg suffixes, not image files.",
+    "The original source images are expected in the ignored archive extraction directories, not in the tracked repository tree.",
+    "Do not use these drafts to certify the 96% character-accuracy and word-accuracy requirement.",
+    "Every source image must be reviewed and corrected by a human before this manifest can be changed to human_verified=true."
+  ],
+  "images": [
+    "IMG-20260724-WA0035.jpg",
+    "IMG-20260725-WA0012.jpg",
+    "IMG-20260725-WA0013.jpg",
+    "IMG-20260820-WA0000.jpg",
+    "IMG-20260824-WA0001.jpg",
+    "IMG-20260908-WA0005.jpg",
+    "IMG-20261025-WA0016.jpg",
+    "IMG-20261120-WA0041.jpg",
+    "IMG-20261128-WA0032.jpg",
+    "IMG-20261128-WA0033.jpg",
+    "IMG-20261128-WA0035.jpg",
+    "IMG-20261128-WA0036.jpg"
+  ]
+}

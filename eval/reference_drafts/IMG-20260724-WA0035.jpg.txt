@@ -1,0 +1,12 @@
+DIFFERENCE BETWEEN SOLUTION, SUSPENSION AND COLLOIDAL SOLUTION.
+
+BASIS OF DIFFERENCES | SOLUTION | SUSPENSION | COLLOIDAL SOLUTION
+
+Nature | Homogeneous | Heterogeneous, Large (> 100nm) | Heterogeneous, Lies in range (10^-7 - 10^-9 m) or (1 - 100nm)
+Size of particles | Smaller than 1 nm | [unreadable] | [unreadable]
+Visibility | Particles are not visible to naked eyes. | Particles visible to naked eyes. | Not visible to naked eyes but visible under ultra microscope.
+Scattering of light | Do not scatter a beam of light. | Scatter a beam of light | Scatter a beam of light called Tyndall effect.
+Stability | Particles do not settle down therefore It is stable. | Particles settle down when left undisturbed therefore It is unstable. | Particles do not settle down therefore It is stable.
+Filterability | Particles pass through filter paper. | Particles can be separated through filter paper. | Particles Cannot be separated through filtration.
+Transparency | Solution is always transparent. | Suspensions are either opaque or translucent. | Colloids are translucent in water.
+For example | Sugar in water | Lime water | Milk

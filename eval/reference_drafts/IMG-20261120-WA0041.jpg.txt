@@ -1,0 +1,12 @@
+KINGDOM : PLANTAE
+
+Classification of Kingdom Plantae is as follows :
+
+Plant body is not well differentiated -> 1. THALLOPHYTA
+Plant body is differentiated
+  Plants do not possess vascular tissue (i.e., Xylem and phloem) -> 2. BRYOPHYTA
+  Plants possess vascular tissues (i.e., Xylem and phloem)
+    Plants do not produce seeds -> 3. PTERIDOPHYTA
+    Plants produce seeds
+      Plants bear naked seeds -> 4. GYMNOSPERMS
+      Plants bear seeds inside fruits -> 5. ANGIOSPERMS

@@ -66,3 +66,37 @@ python -m unittest discover -s tools -v
 - Add deskew and perspective correction for photographed pages.
 - Add table and diagram-region detection as separate region classes; OCR alone cannot reconstruct every diagram.
 - Keep every candidate and uncertainty marker so a reviewer can correct the source without losing provenance.
+
+## Low-quality photograph benchmark — 2026-12-05
+
+### Scope and method
+
+A second benchmark was run against the six lowest-confidence photographs in the original Needed archive (baseline Tesseract confidence 24.01–34.30; 77–221 detected words) and the retained difficult motion worksheet photograph `worst_photo.jpg`. The independent OCR.Space connector was tested with English recognition, automatic orientation detection, standard and experimental engines, and automatic scaling on/off. Preprocessing candidates were raw grayscale, autocontrast, unsharp-mask sharpening, global thresholding, and 2× enlargement.
+
+### Results
+
+| Source photograph | Raw OCR.Space text chars | Sharpened chars | Thresholded chars | Observed result |
+|---|---:|---:|---:|---|
+| `IMG-20260708-WA0011.jpg` (Cell) | 257 | 287 | 314 | Sharpening exposed an additional prompt fragment; thresholding produced more fragments, not a cleaner transcript |
+| `IMG-20260708-WA0010.jpg` (Cell) | 1,059 | 995 | 701 | Raw image retained the most coherent question-sheet text |
+| `IMG-20260626-WA0021.jpg` (Matter) | 1,218 | 1,251 | 992 | Sharpening gave a small text increase; raw and sharpened both useful |
+| `IMG-20260630-WA0005.jpg` (Matter) | 1,163 | 1,106 | 605 | Raw image was clearer; thresholding lost substantial text |
+| `IMG-20260702-WA0015.jpg` (Mixtures) | 1,394 | 1,294 | not tested | Raw image gave the more complete-looking output |
+| `IMG-20260612-WA0003.jpg` (spiral/answer-grid page) | 160 | 239 | not tested | Neither candidate recovered a dependable question transcript; numeric/answer marks dominate |
+| `worst_photo.jpg` (Motion) | 1,116 | 1,130 | 1,107 | Raw and sharpened outputs were both coherent; sharpening added little |
+
+Character counts are diagnostic only. They are **not** accuracy scores. OCR.Space Engine 1 and Engine 2 produced identical text on the three-photo engine comparison; enabling or disabling automatic scaling also produced identical text. This provides no evidence to justify the extra engine call or forced upscaling for these examples.
+
+### Selected formulation
+
+1. Submit the **unaltered original photograph first** to OCR.Space Standard Engine 1 (`OCREngine=1`), English, `detectOrientation=true`, `scale=false`.
+2. If the output is incomplete or visibly garbled, submit a separate **mild unsharp-mask** candidate (Pillow UnsharpMask radius 2, percent 200, threshold 2). Keep both transcripts.
+3. Do not use hard global thresholding as the default. It increased apparent character volume in one image but fragmented or removed text in several others.
+4. Use Tesseract as a secondary candidate, testing page segmentation modes 6 and 11 and cropped regions when the full-page layout is complex. Do not let engine confidence or raw character count select the final transcript by itself.
+5. Compare candidates at question/line level. Preserve disagreements and uncertain spans for human review; never fill missing words from subject knowledge.
+
+### Limits and validation status
+
+This is a practical formulation selected by cross-photo readability, not a measured character-error-rate result: no manually verified ground-truth transcription exists yet for these six photographs. The spiral/answer-grid image remained unrecoverable as a question transcript. Some photographed pages are clipped, blurred, or obstructed; OCR cannot restore information that is absent from the pixels. A fresh, square-on photograph or manual transcription is required for those regions.
+
+The tests used the connected OCR.Space service in this workspace. The repository script does not contain credentials and was not changed to embed or expose an API key. Main was not modified; this record is committed on branch `001` only.

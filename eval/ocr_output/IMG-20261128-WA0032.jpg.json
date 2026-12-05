@@ -1,0 +1,237 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20261128-WA0032.jpg",
+      "page": 1,
+      "image_size": [
+        1280,
+        133
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 6,
+      "text": "18x in the sample ?\nand\n18x in the sample ?\n8\nand\n8",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            232,
+            64,
+            481,
+            103
+          ],
+          "stage1": {
+            "text": "18x in the sample ?",
+            "engine": "rapidocr",
+            "confidence": 94.56996760870281,
+            "bbox": [
+              232,
+              64,
+              481,
+              103
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "18x in the sample ?",
+            "engine": "rapidocr",
+            "confidence": 94.56996760870281,
+            "bbox": [
+              232,
+              64,
+              481,
+              103
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            181,
+            78,
+            233,
+            109
+          ],
+          "stage1": {
+            "text": "and",
+            "engine": "rapidocr",
+            "confidence": 99.60257411003113,
+            "bbox": [
+              181,
+              78,
+              233,
+              109
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "and",
+            "engine": "rapidocr",
+            "confidence": 99.60257411003113,
+            "bbox": [
+              181,
+              78,
+              233,
+              109
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            325,
+            90,
+            676,
+            145
+          ],
+          "stage1": {
+            "text": "18x in the sample ?",
+            "engine": "rapidocr",
+            "confidence": 95.4754534520601,
+            "bbox": [
+              325,
+              90,
+              676,
+              145
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "18x in the sample ?",
+            "engine": "rapidocr",
+            "confidence": 95.4754534520601,
+            "bbox": [
+              325,
+              90,
+              676,
+              145
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            239,
+            95,
+            250,
+            109
+          ],
+          "stage1": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 99.72320199012756,
+            "bbox": [
+              239,
+              95,
+              250,
+              109
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 99.72320199012756,
+            "bbox": [
+              239,
+              95,
+              250,
+              109
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            256,
+            109,
+            329,
+            153
+          ],
+          "stage1": {
+            "text": "and",
+            "engine": "rapidocr",
+            "confidence": 99.61783289909363,
+            "bbox": [
+              256,
+              109,
+              329,
+              153
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "and",
+            "engine": "rapidocr",
+            "confidence": 99.61783289909363,
+            "bbox": [
+              256,
+              109,
+              329,
+              153
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            338,
+            134,
+            350,
+            149
+          ],
+          "stage1": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 80.89369535446167,
+            "bbox": [
+              338,
+              134,
+              350,
+              149
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 80.89369535446167,
+            "bbox": [
+              338,
+              134,
+              350,
+              149
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 6,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 0
+      }
+    }
+  ],
+  "errors": []
+}

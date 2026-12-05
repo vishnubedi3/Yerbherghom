@@ -1,0 +1,1597 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20260725-WA0012.jpg",
+      "page": 1,
+      "image_size": [
+        960,
+        1280
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 46,
+      "text": "3.(A) Constant speed in a circle is accelerated motion.\n(R) Direction changes continuously.\n4.(A) Speedometer Measuresinstantaneous speed\n(R)Average speed is total distance/total time\nAstudentruns from theground floor to the fourth floor ofa school building to collect a book\nand then comes down to their classroom on the second floor.lf the height of each floor is 3m,\n(1)\n(R) Direction changes continuously.\n4.(A) Speedometer Measures instantaneous speed,\n(2)\n6.Acar starts from rest and its velocityreaches 24m sin6s.Find the average acceleration and\n(2)\nthe distance travelled in these 6 s.\n5.Astudent runs from the ground floor to the fourth floor of a school building to collect a book\nOR\nand then comes down to their classroom on the second floor. lf the height of each floor is 3 m,\nUnder what condition(s) is the\n(i)magnitude of average velocity of an object equal to its average speed?\n(i) magnitude of average velocity of an object zero while its average speed is not zero?\n(2)\n7.Rohan studies science from 6 PM to 7:30 PM at home.Consider the tip of the minute's hand of\n6.A car starts from rest and its velocity reaches 24 m sin 6 s. Find the average acceleration and\nthe wall clock.During the given time interval,\n(2)\n1112\nthe distance travelled in these 6 s.\n10\nOR\n6\nunder what condition(s) is the\n8\n(1)magnitude of average velocity of an object equal to its average speed?\nwhat isits:(idistance travelledidisplacement,（tii peedand ivelocityhelengthof the\n7.Rohan studles science from 6 PM to 7:30 PM at home.Consider the tip of the minute's hand of\n4）\nminute's hand is 7cm.\nthe wall clock.During the given time interval,\n12\n11\n10\n8\n5\n6\nWhat is its:(i） distance travelled displacement,（i） speed,and (iv）velocity The length of the\n(4)\nminute's hand is 7 cm.",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            80,
+            229,
+            524,
+            260
+          ],
+          "stage1": {
+            "text": "3.(A) Constant speed in a circle is accelerated motion.",
+            "engine": "rapidocr",
+            "confidence": 93.41255242174323,
+            "bbox": [
+              80,
+              229,
+              524,
+              260
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "3.(A) Constant speed in a circle is accelerated motion.",
+            "engine": "rapidocr",
+            "confidence": 93.41255242174323,
+            "bbox": [
+              80,
+              229,
+              524,
+              260
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            108,
+            257,
+            393,
+            283
+          ],
+          "stage1": {
+            "text": "(R) Direction changes continuously.",
+            "engine": "rapidocr",
+            "confidence": 95.5292316845485,
+            "bbox": [
+              108,
+              257,
+              393,
+              283
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(R) Direction changes continuously.",
+            "engine": "rapidocr",
+            "confidence": 95.5292316845485,
+            "bbox": [
+              108,
+              257,
+              393,
+              283
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            80,
+            280,
+            506,
+            307
+          ],
+          "stage1": {
+            "text": "4.(A) Speedometer Measuresinstantaneous speed",
+            "engine": "rapidocr",
+            "confidence": 94.94317822986179,
+            "bbox": [
+              80,
+              280,
+              506,
+              307
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4.(A) Speedometer Measuresinstantaneous speed",
+            "engine": "rapidocr",
+            "confidence": 94.94317822986179,
+            "bbox": [
+              80,
+              280,
+              506,
+              307
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            109,
+            306,
+            474,
+            330
+          ],
+          "stage1": {
+            "text": "(R)Average speed is total distance/total time",
+            "engine": "rapidocr",
+            "confidence": 94.37845567862193,
+            "bbox": [
+              109,
+              306,
+              474,
+              330
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(R)Average speed is total distance/total time",
+            "engine": "rapidocr",
+            "confidence": 94.37845567862193,
+            "bbox": [
+              109,
+              306,
+              474,
+              330
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            102,
+            322,
+            863,
+            357
+          ],
+          "stage1": {
+            "text": "Astudentruns from theground floor to the fourth floor ofa school building to collect a book",
+            "engine": "rapidocr",
+            "confidence": 94.09643025188656,
+            "bbox": [
+              102,
+              322,
+              863,
+              357
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Astudentruns from theground floor to the fourth floor ofa school building to collect a book",
+            "engine": "rapidocr",
+            "confidence": 94.09643025188656,
+            "bbox": [
+              102,
+              322,
+              863,
+              357
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            105,
+            346,
+            877,
+            381
+          ],
+          "stage1": {
+            "text": "and then comes down to their classroom on the second floor.lf the height of each floor is 3m,",
+            "engine": "rapidocr",
+            "confidence": 92.27578790598018,
+            "bbox": [
+              105,
+              346,
+              877,
+              381
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "and then comes down to their classroom on the second floor.lf the height of each floor is 3m,",
+            "engine": "rapidocr",
+            "confidence": 92.27578790598018,
+            "bbox": [
+              105,
+              346,
+              877,
+              381
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "bbox": [
+            1161,
+            356,
+            1195,
+            386
+          ],
+          "stage1": {
+            "text": "(1)",
+            "engine": "rapidocr",
+            "confidence": 64.08204833666483,
+            "bbox": [
+              1161,
+              356,
+              1195,
+              386
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(1)",
+            "engine": "rapidocr",
+            "confidence": 64.08204833666483,
+            "bbox": [
+              1161,
+              356,
+              1195,
+              386
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "bbox": [
+            151,
+            363,
+            553,
+            396
+          ],
+          "stage1": {
+            "text": "(R) Direction changes continuously.",
+            "engine": "rapidocr",
+            "confidence": 97.42388129234314,
+            "bbox": [
+              151,
+              363,
+              553,
+              396
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(R) Direction changes continuously.",
+            "engine": "rapidocr",
+            "confidence": 97.42388129234314,
+            "bbox": [
+              151,
+              363,
+              553,
+              396
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "bbox": [
+            110,
+            394,
+            713,
+            430
+          ],
+          "stage1": {
+            "text": "4.(A) Speedometer Measures instantaneous speed,",
+            "engine": "rapidocr",
+            "confidence": 95.4639028995595,
+            "bbox": [
+              110,
+              394,
+              713,
+              430
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4.(A) Speedometer Measures instantaneous speed,",
+            "engine": "rapidocr",
+            "confidence": 95.4639028995595,
+            "bbox": [
+              110,
+              394,
+              713,
+              430
+            ]
+          }
+        },
+        {
+          "line": 10,
+          "bbox": [
+            829,
+            397,
+            856,
+            417
+          ],
+          "stage1": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 84.05295014381409,
+            "bbox": [
+              829,
+              397,
+              856,
+              417
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 84.05295014381409,
+            "bbox": [
+              829,
+              397,
+              856,
+              417
+            ]
+          }
+        },
+        {
+          "line": 11,
+          "bbox": [
+            77,
+            418,
+            880,
+            454
+          ],
+          "stage1": {
+            "text": "6.Acar starts from rest and its velocityreaches 24m sin6s.Find the average acceleration and",
+            "engine": "rapidocr",
+            "confidence": 95.33169747708918,
+            "bbox": [
+              77,
+              418,
+              880,
+              454
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "6.Acar starts from rest and its velocityreaches 24m sin6s.Find the average acceleration and",
+            "engine": "rapidocr",
+            "confidence": 95.33169747708918,
+            "bbox": [
+              77,
+              418,
+              880,
+              454
+            ]
+          }
+        },
+        {
+          "line": 12,
+          "bbox": [
+            830,
+            445,
+            857,
+            466
+          ],
+          "stage1": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 89.60258762041727,
+            "bbox": [
+              830,
+              445,
+              857,
+              466
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 89.60258762041727,
+            "bbox": [
+              830,
+              445,
+              857,
+              466
+            ]
+          }
+        },
+        {
+          "line": 13,
+          "bbox": [
+            105,
+            451,
+            387,
+            475
+          ],
+          "stage1": {
+            "text": "the distance travelled in these 6 s.",
+            "engine": "rapidocr",
+            "confidence": 94.24205861157841,
+            "bbox": [
+              105,
+              451,
+              387,
+              475
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the distance travelled in these 6 s.",
+            "engine": "rapidocr",
+            "confidence": 94.24205861157841,
+            "bbox": [
+              105,
+              451,
+              387,
+              475
+            ]
+          }
+        },
+        {
+          "line": 14,
+          "bbox": [
+            110,
+            454,
+            1213,
+            499
+          ],
+          "stage1": {
+            "text": "5.Astudent runs from the ground floor to the fourth floor of a school building to collect a book",
+            "engine": "rapidocr",
+            "confidence": 95.00067985306183,
+            "bbox": [
+              110,
+              454,
+              1213,
+              499
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "5.Astudent runs from the ground floor to the fourth floor of a school building to collect a book",
+            "engine": "rapidocr",
+            "confidence": 95.00067985306183,
+            "bbox": [
+              110,
+              454,
+              1213,
+              499
+            ]
+          }
+        },
+        {
+          "line": 15,
+          "bbox": [
+            487,
+            475,
+            517,
+            495
+          ],
+          "stage1": {
+            "text": "OR",
+            "engine": "rapidocr",
+            "confidence": 99.34539794921875,
+            "bbox": [
+              487,
+              475,
+              517,
+              495
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "OR",
+            "engine": "rapidocr",
+            "confidence": 99.34539794921875,
+            "bbox": [
+              487,
+              475,
+              517,
+              495
+            ]
+          }
+        },
+        {
+          "line": 16,
+          "bbox": [
+            147,
+            488,
+            1236,
+            532
+          ],
+          "stage1": {
+            "text": "and then comes down to their classroom on the second floor. lf the height of each floor is 3 m,",
+            "engine": "rapidocr",
+            "confidence": 93.35646830107036,
+            "bbox": [
+              147,
+              488,
+              1236,
+              532
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "and then comes down to their classroom on the second floor. lf the height of each floor is 3 m,",
+            "engine": "rapidocr",
+            "confidence": 93.35646830107036,
+            "bbox": [
+              147,
+              488,
+              1236,
+              532
+            ]
+          }
+        },
+        {
+          "line": 17,
+          "bbox": [
+            86,
+            497,
+            359,
+            524
+          ],
+          "stage1": {
+            "text": "Under what condition(s) is the",
+            "engine": "rapidocr",
+            "confidence": 90.9965255856514,
+            "bbox": [
+              86,
+              497,
+              359,
+              524
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Under what condition(s) is the",
+            "engine": "rapidocr",
+            "confidence": 90.9965255856514,
+            "bbox": [
+              86,
+              497,
+              359,
+              524
+            ]
+          }
+        },
+        {
+          "line": 18,
+          "bbox": [
+            106,
+            517,
+            706,
+            551
+          ],
+          "stage1": {
+            "text": "(i)magnitude of average velocity of an object equal to its average speed?",
+            "engine": "rapidocr",
+            "confidence": 94.44161249350195,
+            "bbox": [
+              106,
+              517,
+              706,
+              551
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(i)magnitude of average velocity of an object equal to its average speed?",
+            "engine": "rapidocr",
+            "confidence": 94.44161249350195,
+            "bbox": [
+              106,
+              517,
+              706,
+              551
+            ]
+          }
+        },
+        {
+          "line": 19,
+          "bbox": [
+            106,
+            540,
+            818,
+            576
+          ],
+          "stage1": {
+            "text": "(i) magnitude of average velocity of an object zero while its average speed is not zero?",
+            "engine": "rapidocr",
+            "confidence": 93.03345151922919,
+            "bbox": [
+              106,
+              540,
+              818,
+              576
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(i) magnitude of average velocity of an object zero while its average speed is not zero?",
+            "engine": "rapidocr",
+            "confidence": 93.03345151922919,
+            "bbox": [
+              106,
+              540,
+              818,
+              576
+            ]
+          }
+        },
+        {
+          "line": 20,
+          "bbox": [
+            1165,
+            558,
+            1201,
+            587
+          ],
+          "stage1": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 79.71145709355673,
+            "bbox": [
+              1165,
+              558,
+              1201,
+              587
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 79.71145709355673,
+            "bbox": [
+              1165,
+              558,
+              1201,
+              587
+            ]
+          }
+        },
+        {
+          "line": 21,
+          "bbox": [
+            77,
+            563,
+            888,
+            600
+          ],
+          "stage1": {
+            "text": "7.Rohan studies science from 6 PM to 7:30 PM at home.Consider the tip of the minute's hand of",
+            "engine": "rapidocr",
+            "confidence": 92.5568062451578,
+            "bbox": [
+              77,
+              563,
+              888,
+              600
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "7.Rohan studies science from 6 PM to 7:30 PM at home.Consider the tip of the minute's hand of",
+            "engine": "rapidocr",
+            "confidence": 92.5568062451578,
+            "bbox": [
+              77,
+              563,
+              888,
+              600
+            ]
+          }
+        },
+        {
+          "line": 22,
+          "bbox": [
+            109,
+            588,
+            1236,
+            637
+          ],
+          "stage1": {
+            "text": "6.A car starts from rest and its velocity reaches 24 m sin 6 s. Find the average acceleration and",
+            "engine": "rapidocr",
+            "confidence": 94.72792458902929,
+            "bbox": [
+              109,
+              588,
+              1236,
+              637
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "6.A car starts from rest and its velocity reaches 24 m sin 6 s. Find the average acceleration and",
+            "engine": "rapidocr",
+            "confidence": 94.72792458902929,
+            "bbox": [
+              109,
+              588,
+              1236,
+              637
+            ]
+          }
+        },
+        {
+          "line": 23,
+          "bbox": [
+            105,
+            596,
+            478,
+            622
+          ],
+          "stage1": {
+            "text": "the wall clock.During the given time interval,",
+            "engine": "rapidocr",
+            "confidence": 95.45335367969845,
+            "bbox": [
+              105,
+              596,
+              478,
+              622
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the wall clock.During the given time interval,",
+            "engine": "rapidocr",
+            "confidence": 95.45335367969845,
+            "bbox": [
+              105,
+              596,
+              478,
+              622
+            ]
+          }
+        },
+        {
+          "line": 24,
+          "bbox": [
+            1165,
+            625,
+            1204,
+            657
+          ],
+          "stage1": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 92.7018404006958,
+            "bbox": [
+              1165,
+              625,
+              1204,
+              657
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(2)",
+            "engine": "rapidocr",
+            "confidence": 92.7018404006958,
+            "bbox": [
+              1165,
+              625,
+              1204,
+              657
+            ]
+          }
+        },
+        {
+          "line": 25,
+          "bbox": [
+            460,
+            634,
+            514,
+            669
+          ],
+          "stage1": {
+            "text": "1112",
+            "engine": "rapidocr",
+            "confidence": 98.17829430103302,
+            "bbox": [
+              460,
+              634,
+              514,
+              669
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "1112",
+            "engine": "rapidocr",
+            "confidence": 98.17829430103302,
+            "bbox": [
+              460,
+              634,
+              514,
+              669
+            ]
+          }
+        },
+        {
+          "line": 26,
+          "bbox": [
+            150,
+            635,
+            542,
+            667
+          ],
+          "stage1": {
+            "text": "the distance travelled in these 6 s.",
+            "engine": "rapidocr",
+            "confidence": 94.24223055442175,
+            "bbox": [
+              150,
+              635,
+              542,
+              667
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the distance travelled in these 6 s.",
+            "engine": "rapidocr",
+            "confidence": 94.24223055442175,
+            "bbox": [
+              150,
+              635,
+              542,
+              667
+            ]
+          }
+        },
+        {
+          "line": 27,
+          "bbox": [
+            447,
+            664,
+            473,
+            685
+          ],
+          "stage1": {
+            "text": "10",
+            "engine": "rapidocr",
+            "confidence": 99.64798390865326,
+            "bbox": [
+              447,
+              664,
+              473,
+              685
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "10",
+            "engine": "rapidocr",
+            "confidence": 99.64798390865326,
+            "bbox": [
+              447,
+              664,
+              473,
+              685
+            ]
+          }
+        },
+        {
+          "line": 28,
+          "bbox": [
+            683,
+            666,
+            727,
+            697
+          ],
+          "stage1": {
+            "text": "OR",
+            "engine": "rapidocr",
+            "confidence": 99.20270144939423,
+            "bbox": [
+              683,
+              666,
+              727,
+              697
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "OR",
+            "engine": "rapidocr",
+            "confidence": 99.20270144939423,
+            "bbox": [
+              683,
+              666,
+              727,
+              697
+            ]
+          }
+        },
+        {
+          "line": 29,
+          "bbox": [
+            442,
+            687,
+            460,
+            707
+          ],
+          "stage1": {
+            "text": "6",
+            "engine": "rapidocr",
+            "confidence": 98.73477220535278,
+            "bbox": [
+              442,
+              687,
+              460,
+              707
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "6",
+            "engine": "rapidocr",
+            "confidence": 98.73477220535278,
+            "bbox": [
+              442,
+              687,
+              460,
+              707
+            ]
+          }
+        },
+        {
+          "line": 30,
+          "bbox": [
+            121,
+            699,
+            503,
+            737
+          ],
+          "stage1": {
+            "text": "under what condition(s) is the",
+            "engine": "rapidocr",
+            "confidence": 93.6402016878128,
+            "bbox": [
+              121,
+              699,
+              503,
+              737
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "under what condition(s) is the",
+            "engine": "rapidocr",
+            "confidence": 93.6402016878128,
+            "bbox": [
+              121,
+              699,
+              503,
+              737
+            ]
+          }
+        },
+        {
+          "line": 31,
+          "bbox": [
+            451,
+            713,
+            465,
+            728
+          ],
+          "stage1": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 99.65540170669556,
+            "bbox": [
+              451,
+              713,
+              465,
+              728
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 99.65540170669556,
+            "bbox": [
+              451,
+              713,
+              465,
+              728
+            ]
+          }
+        },
+        {
+          "line": 32,
+          "bbox": [
+            150,
+            729,
+            992,
+            774
+          ],
+          "stage1": {
+            "text": "(1)magnitude of average velocity of an object equal to its average speed?",
+            "engine": "rapidocr",
+            "confidence": 95.51378361982842,
+            "bbox": [
+              150,
+              729,
+              992,
+              774
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(1)magnitude of average velocity of an object equal to its average speed?",
+            "engine": "rapidocr",
+            "confidence": 95.51378361982842,
+            "bbox": [
+              150,
+              729,
+              992,
+              774
+            ]
+          }
+        },
+        {
+          "line": 33,
+          "bbox": [
+            44,
+            764,
+            842,
+            809
+          ],
+          "stage1": {
+            "text": "what isits:(idistance travelledidisplacement,（tii peedand ivelocityhelengthof the",
+            "engine": "rapidocr",
+            "confidence": 83.38722590311075,
+            "bbox": [
+              44,
+              764,
+              842,
+              809
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "what isits:(idistance travelledidisplacement,（tii peedand ivelocityhelengthof the",
+            "engine": "rapidocr",
+            "confidence": 83.38722590311075,
+            "bbox": [
+              44,
+              764,
+              842,
+              809
+            ]
+          }
+        },
+        {
+          "line": 34,
+          "bbox": [
+            110,
+            794,
+            1249,
+            841
+          ],
+          "stage1": {
+            "text": "7.Rohan studles science from 6 PM to 7:30 PM at home.Consider the tip of the minute's hand of",
+            "engine": "rapidocr",
+            "confidence": 93.32780959785626,
+            "bbox": [
+              110,
+              794,
+              1249,
+              841
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "7.Rohan studles science from 6 PM to 7:30 PM at home.Consider the tip of the minute's hand of",
+            "engine": "rapidocr",
+            "confidence": 93.32780959785626,
+            "bbox": [
+              110,
+              794,
+              1249,
+              841
+            ]
+          }
+        },
+        {
+          "line": 35,
+          "bbox": [
+            843,
+            800,
+            864,
+            817
+          ],
+          "stage1": {
+            "text": "4）",
+            "engine": "rapidocr",
+            "confidence": 75.89865922927856,
+            "bbox": [
+              843,
+              800,
+              864,
+              817
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4）",
+            "engine": "rapidocr",
+            "confidence": 75.89865922927856,
+            "bbox": [
+              843,
+              800,
+              864,
+              817
+            ]
+          }
+        },
+        {
+          "line": 36,
+          "bbox": [
+            46,
+            804,
+            236,
+            828
+          ],
+          "stage1": {
+            "text": "minute's hand is 7cm.",
+            "engine": "rapidocr",
+            "confidence": 89.75775099935986,
+            "bbox": [
+              46,
+              804,
+              236,
+              828
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "minute's hand is 7cm.",
+            "engine": "rapidocr",
+            "confidence": 89.75775099935986,
+            "bbox": [
+              46,
+              804,
+              236,
+              828
+            ]
+          }
+        },
+        {
+          "line": 37,
+          "bbox": [
+            149,
+            839,
+            671,
+            873
+          ],
+          "stage1": {
+            "text": "the wall clock.During the given time interval,",
+            "engine": "rapidocr",
+            "confidence": 95.9259504209394,
+            "bbox": [
+              149,
+              839,
+              671,
+              873
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the wall clock.During the given time interval,",
+            "engine": "rapidocr",
+            "confidence": 95.9259504209394,
+            "bbox": [
+              149,
+              839,
+              671,
+              873
+            ]
+          }
+        },
+        {
+          "line": 38,
+          "bbox": [
+            670,
+            896,
+            721,
+            930
+          ],
+          "stage1": {
+            "text": "12",
+            "engine": "rapidocr",
+            "confidence": 98.5044777393341,
+            "bbox": [
+              670,
+              896,
+              721,
+              930
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "12",
+            "engine": "rapidocr",
+            "confidence": 98.5044777393341,
+            "bbox": [
+              670,
+              896,
+              721,
+              930
+            ]
+          }
+        },
+        {
+          "line": 39,
+          "bbox": [
+            650,
+            902,
+            685,
+            937
+          ],
+          "stage1": {
+            "text": "11",
+            "engine": "rapidocr",
+            "confidence": 85.98742485046387,
+            "bbox": [
+              650,
+              902,
+              685,
+              937
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "11",
+            "engine": "rapidocr",
+            "confidence": 85.98742485046387,
+            "bbox": [
+              650,
+              902,
+              685,
+              937
+            ]
+          }
+        },
+        {
+          "line": 40,
+          "bbox": [
+            631,
+            933,
+            663,
+            962
+          ],
+          "stage1": {
+            "text": "10",
+            "engine": "rapidocr",
+            "confidence": 99.72636997699738,
+            "bbox": [
+              631,
+              933,
+              663,
+              962
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "10",
+            "engine": "rapidocr",
+            "confidence": 99.72636997699738,
+            "bbox": [
+              631,
+              933,
+              663,
+              962
+            ]
+          }
+        },
+        {
+          "line": 41,
+          "bbox": [
+            633,
+            999,
+            654,
+            1028
+          ],
+          "stage1": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 99.74579215049744,
+            "bbox": [
+              633,
+              999,
+              654,
+              1028
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "8",
+            "engine": "rapidocr",
+            "confidence": 99.74579215049744,
+            "bbox": [
+              633,
+              999,
+              654,
+              1028
+            ]
+          }
+        },
+        {
+          "line": 42,
+          "bbox": [
+            728,
+            1024,
+            747,
+            1050
+          ],
+          "stage1": {
+            "text": "5",
+            "engine": "rapidocr",
+            "confidence": 99.88430738449097,
+            "bbox": [
+              728,
+              1024,
+              747,
+              1050
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "5",
+            "engine": "rapidocr",
+            "confidence": 99.88430738449097,
+            "bbox": [
+              728,
+              1024,
+              747,
+              1050
+            ]
+          }
+        },
+        {
+          "line": 43,
+          "bbox": [
+            695,
+            1033,
+            711,
+            1055
+          ],
+          "stage1": {
+            "text": "6",
+            "engine": "rapidocr",
+            "confidence": 93.01422834396362,
+            "bbox": [
+              695,
+              1033,
+              711,
+              1055
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "6",
+            "engine": "rapidocr",
+            "confidence": 93.01422834396362,
+            "bbox": [
+              695,
+              1033,
+              711,
+              1055
+            ]
+          }
+        },
+        {
+          "line": 44,
+          "bbox": [
+            63,
+            1080,
+            1181,
+            1132
+          ],
+          "stage1": {
+            "text": "What is its:(i） distance travelled displacement,（i） speed,and (iv）velocity The length of the",
+            "engine": "rapidocr",
+            "confidence": 85.01129934321278,
+            "bbox": [
+              63,
+              1080,
+              1181,
+              1132
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "What is its:(i） distance travelled displacement,（i） speed,and (iv）velocity The length of the",
+            "engine": "rapidocr",
+            "confidence": 85.01129934321278,
+            "bbox": [
+              63,
+              1080,
+              1181,
+              1132
+            ]
+          }
+        },
+        {
+          "line": 45,
+          "bbox": [
+            1183,
+            1124,
+            1215,
+            1148
+          ],
+          "stage1": {
+            "text": "(4)",
+            "engine": "rapidocr",
+            "confidence": 67.29353864987692,
+            "bbox": [
+              1183,
+              1124,
+              1215,
+              1148
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(4)",
+            "engine": "rapidocr",
+            "confidence": 67.29353864987692,
+            "bbox": [
+              1183,
+              1124,
+              1215,
+              1148
+            ]
+          }
+        },
+        {
+          "line": 46,
+          "bbox": [
+            66,
+            1131,
+            332,
+            1163
+          ],
+          "stage1": {
+            "text": "minute's hand is 7 cm.",
+            "engine": "rapidocr",
+            "confidence": 91.47186929529364,
+            "bbox": [
+              66,
+              1131,
+              332,
+              1163
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "minute's hand is 7 cm.",
+            "engine": "rapidocr",
+            "confidence": 91.47186929529364,
+            "bbox": [
+              66,
+              1131,
+              332,
+              1163
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 46,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 0
+      }
+    }
+  ],
+  "errors": []
+}

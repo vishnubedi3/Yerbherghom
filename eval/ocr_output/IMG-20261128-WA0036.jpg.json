@@ -1,0 +1,339 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20261128-WA0036.jpg",
+      "page": 1,
+      "image_size": [
+        1280,
+        156
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 9,
+      "text": "4/23\n4/23\nSTRUCTURE OFTHE ATOM\nPROBLEMS\nPROBLEMS\nBASED\nthe valency of sodium?\nBASED\nthe valeney of sodium?",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            822,
+            0,
+            860,
+            19
+          ],
+          "stage1": {
+            "text": "4/23",
+            "engine": "rapidocr",
+            "confidence": 99.54425245523453,
+            "bbox": [
+              822,
+              0,
+              860,
+              19
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4/23",
+            "engine": "rapidocr",
+            "confidence": 99.54425245523453,
+            "bbox": [
+              822,
+              0,
+              860,
+              19
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            1156,
+            0,
+            1209,
+            28
+          ],
+          "stage1": {
+            "text": "4/23",
+            "engine": "rapidocr",
+            "confidence": 99.35558140277863,
+            "bbox": [
+              1156,
+              0,
+              1209,
+              28
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4/23",
+            "engine": "rapidocr",
+            "confidence": 99.35558140277863,
+            "bbox": [
+              1156,
+              0,
+              1209,
+              28
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            28,
+            1,
+            332,
+            42
+          ],
+          "stage1": {
+            "text": "STRUCTURE OFTHE ATOM",
+            "engine": "rapidocr",
+            "confidence": 95.65850883722305,
+            "bbox": [
+              28,
+              1,
+              332,
+              42
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "STRUCTURE OFTHE ATOM",
+            "engine": "rapidocr",
+            "confidence": 95.65850883722305,
+            "bbox": [
+              28,
+              1,
+              332,
+              42
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            53,
+            72,
+            232,
+            110
+          ],
+          "stage1": {
+            "text": "PROBLEMS",
+            "engine": "rapidocr",
+            "confidence": 99.1861067712307,
+            "bbox": [
+              53,
+              72,
+              232,
+              110
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "PROBLEMS",
+            "engine": "rapidocr",
+            "confidence": 99.1861067712307,
+            "bbox": [
+              53,
+              72,
+              232,
+              110
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            74,
+            102,
+            328,
+            157
+          ],
+          "stage1": {
+            "text": "PROBLEMS",
+            "engine": "rapidocr",
+            "confidence": 99.12759214639664,
+            "bbox": [
+              74,
+              102,
+              328,
+              157
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "PROBLEMS",
+            "engine": "rapidocr",
+            "confidence": 99.12759214639664,
+            "bbox": [
+              74,
+              102,
+              328,
+              157
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            87,
+            114,
+            194,
+            146
+          ],
+          "stage1": {
+            "text": "BASED",
+            "engine": "rapidocr",
+            "confidence": 99.51793432235718,
+            "bbox": [
+              87,
+              114,
+              194,
+              146
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "BASED",
+            "engine": "rapidocr",
+            "confidence": 99.51793432235718,
+            "bbox": [
+              87,
+              114,
+              194,
+              146
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "bbox": [
+            260,
+            129,
+            461,
+            153
+          ],
+          "stage1": {
+            "text": "the valency of sodium?",
+            "engine": "rapidocr",
+            "confidence": 92.82221604477276,
+            "bbox": [
+              260,
+              129,
+              461,
+              153
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the valency of sodium?",
+            "engine": "rapidocr",
+            "confidence": 92.82221604477276,
+            "bbox": [
+              260,
+              129,
+              461,
+              153
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "bbox": [
+            120,
+            159,
+            275,
+            207
+          ],
+          "stage1": {
+            "text": "BASED",
+            "engine": "rapidocr",
+            "confidence": 99.39553141593933,
+            "bbox": [
+              120,
+              159,
+              275,
+              207
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "BASED",
+            "engine": "rapidocr",
+            "confidence": 99.39553141593933,
+            "bbox": [
+              120,
+              159,
+              275,
+              207
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "bbox": [
+            366,
+            181,
+            649,
+            215
+          ],
+          "stage1": {
+            "text": "the valeney of sodium?",
+            "engine": "rapidocr",
+            "confidence": 94.83704296025363,
+            "bbox": [
+              366,
+              181,
+              649,
+              215
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the valeney of sodium?",
+            "engine": "rapidocr",
+            "confidence": 94.83704296025363,
+            "bbox": [
+              366,
+              181,
+              649,
+              215
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 9,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 0
+      }
+    }
+  ],
+  "errors": []
+}

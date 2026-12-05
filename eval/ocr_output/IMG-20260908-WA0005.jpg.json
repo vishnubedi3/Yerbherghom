@@ -1,0 +1,2281 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20260908-WA0005.jpg",
+      "page": 1,
+      "image_size": [
+        899,
+        1599
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 54,
+      "text": "(D)Twocelswith half the chromosomes\nLea\n(A)The chloroplastsstop working\n(A)The chloroplasts stop working\n(D)Amyloplasts only\n(B)The cell wall breaks dow\n(D)Amyloplasts only\n(D)Mitochondria stop produring energy\n(CHChromoplasts\n(B) Leucoplasts\n(B)Leucoplasts\nMA\nQlcbo\n32b\n#\n8330\n360\n37（6）\n38（C）\n396\n37（6\n062\n38（C)\n69\nQ7C\nQy2(6)\nQ40\n96\nQ136)\n42\nQ4y(b)\nQ\n43@\nQ\nQ47(b\nQ4ycb)\n5)（\nQ482\n（6\n49\n50（b\n9410\nQ482\n50（b\n2$\nQ中b\nQ21\n26(0\nQ27C)\nla\n（b\n@26(b)\n(0\n#30(C",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            173,
+            21,
+            423,
+            90
+          ],
+          "stage1": {
+            "text": "(D)Twocelswith half the chromosomes",
+            "engine": "rapidocr",
+            "confidence": 89.78531156267438,
+            "bbox": [
+              173,
+              21,
+              423,
+              90
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(D)Twocelswith half the chromosomes",
+            "engine": "rapidocr",
+            "confidence": 89.78531156267438,
+            "bbox": [
+              173,
+              21,
+              423,
+              90
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            682,
+            26,
+            795,
+            119
+          ],
+          "stage1": {
+            "text": "Lea",
+            "engine": "rapidocr",
+            "confidence": 96.01566394170126,
+            "bbox": [
+              682,
+              26,
+              795,
+              119
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Lea",
+            "engine": "rapidocr",
+            "confidence": 96.01566394170126,
+            "bbox": [
+              682,
+              26,
+              795,
+              119
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            183,
+            79,
+            388,
+            137
+          ],
+          "stage1": {
+            "text": "(A)The chloroplastsstop working",
+            "engine": "rapidocr",
+            "confidence": 93.75422635386067,
+            "bbox": [
+              183,
+              79,
+              388,
+              137
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(A)The chloroplastsstop working",
+            "engine": "rapidocr",
+            "confidence": 93.75422635386067,
+            "bbox": [
+              183,
+              79,
+              388,
+              137
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            189,
+            90,
+            562,
+            188
+          ],
+          "stage1": {
+            "text": "(CThecfeostenginidl",
+            "engine": "rapidocr",
+            "confidence": 59.604443531287345,
+            "bbox": [
+              189,
+              90,
+              562,
+              188
+            ]
+          },
+          "stage2": {
+            "text": "(A)The chloroplasts stop working",
+            "engine": "rapidocr",
+            "confidence": 94.98123452067375,
+            "bbox": [
+              34,
+              17,
+              257,
+              75
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.32653061224489793,
+            "rank": 95.98123452067375
+          },
+          "stage3": [],
+          "status": "stage2_pass",
+          "final": {
+            "text": "(A)The chloroplasts stop working",
+            "engine": "rapidocr",
+            "confidence": 94.98123452067375,
+            "bbox": [
+              34,
+              17,
+              257,
+              75
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.32653061224489793,
+            "rank": 95.98123452067375
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            739,
+            113,
+            878,
+            159
+          ],
+          "stage1": {
+            "text": "(D)Amyloplasts only",
+            "engine": "rapidocr",
+            "confidence": 92.48069211056358,
+            "bbox": [
+              739,
+              113,
+              878,
+              159
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(D)Amyloplasts only",
+            "engine": "rapidocr",
+            "confidence": 92.48069211056358,
+            "bbox": [
+              739,
+              113,
+              878,
+              159
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            211,
+            118,
+            414,
+            179
+          ],
+          "stage1": {
+            "text": "(B)The cell wall breaks dow",
+            "engine": "rapidocr",
+            "confidence": 83.24068442538932,
+            "bbox": [
+              211,
+              118,
+              414,
+              179
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(B)The cell wall breaks dow",
+            "engine": "rapidocr",
+            "confidence": 83.24068442538932,
+            "bbox": [
+              211,
+              118,
+              414,
+              179
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "bbox": [
+            832,
+            128,
+            987,
+            179
+          ],
+          "stage1": {
+            "text": "(D)Amyloplasts only",
+            "engine": "rapidocr",
+            "confidence": 90.52246746264005,
+            "bbox": [
+              832,
+              128,
+              987,
+              179
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(D)Amyloplasts only",
+            "engine": "rapidocr",
+            "confidence": 90.52246746264005,
+            "bbox": [
+              832,
+              128,
+              987,
+              179
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "bbox": [
+            220,
+            159,
+            487,
+            230
+          ],
+          "stage1": {
+            "text": "(D)Mitochondria stop produring energy",
+            "engine": "rapidocr",
+            "confidence": 91.61391725411286,
+            "bbox": [
+              220,
+              159,
+              487,
+              230
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(D)Mitochondria stop produring energy",
+            "engine": "rapidocr",
+            "confidence": 91.61391725411286,
+            "bbox": [
+              220,
+              159,
+              487,
+              230
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "bbox": [
+            624,
+            171,
+            750,
+            213
+          ],
+          "stage1": {
+            "text": "(CHChromoplasts",
+            "engine": "rapidocr",
+            "confidence": 92.14946150779724,
+            "bbox": [
+              624,
+              171,
+              750,
+              213
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(CHChromoplasts",
+            "engine": "rapidocr",
+            "confidence": 92.14946150779724,
+            "bbox": [
+              624,
+              171,
+              750,
+              213
+            ]
+          }
+        },
+        {
+          "line": 10,
+          "bbox": [
+            377,
+            187,
+            470,
+            218
+          ],
+          "stage1": {
+            "text": "(B) Leucoplasts",
+            "engine": "rapidocr",
+            "confidence": 93.83424838383992,
+            "bbox": [
+              377,
+              187,
+              470,
+              218
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(B) Leucoplasts",
+            "engine": "rapidocr",
+            "confidence": 93.83424838383992,
+            "bbox": [
+              377,
+              187,
+              470,
+              218
+            ]
+          }
+        },
+        {
+          "line": 11,
+          "bbox": [
+            423,
+            208,
+            531,
+            248
+          ],
+          "stage1": {
+            "text": "(B)Leucoplasts",
+            "engine": "rapidocr",
+            "confidence": 95.02194608960833,
+            "bbox": [
+              423,
+              208,
+              531,
+              248
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(B)Leucoplasts",
+            "engine": "rapidocr",
+            "confidence": 95.02194608960833,
+            "bbox": [
+              423,
+              208,
+              531,
+              248
+            ]
+          }
+        },
+        {
+          "line": 12,
+          "bbox": [
+            408,
+            338,
+            461,
+            364
+          ],
+          "stage1": {
+            "text": "MA",
+            "engine": "rapidocr",
+            "confidence": 55.11398836970329,
+            "bbox": [
+              408,
+              338,
+              461,
+              364
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "MA",
+            "engine": "rapidocr",
+            "confidence": 55.11398836970329,
+            "bbox": [
+              408,
+              338,
+              461,
+              364
+            ]
+          }
+        },
+        {
+          "line": 13,
+          "bbox": [
+            331,
+            378,
+            440,
+            426
+          ],
+          "stage1": {
+            "text": "Qlcbo",
+            "engine": "rapidocr",
+            "confidence": 59.909889698028564,
+            "bbox": [
+              331,
+              378,
+              440,
+              426
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "Qlcbo",
+            "engine": "rapidocr",
+            "confidence": 59.909889698028564,
+            "bbox": [
+              331,
+              378,
+              440,
+              426
+            ]
+          }
+        },
+        {
+          "line": 14,
+          "bbox": [
+            332,
+            405,
+            442,
+            446
+          ],
+          "stage1": {
+            "text": "32b",
+            "engine": "rapidocr",
+            "confidence": 69.07144486904144,
+            "bbox": [
+              332,
+              405,
+              442,
+              446
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "32b",
+            "engine": "rapidocr",
+            "confidence": 69.07144486904144,
+            "bbox": [
+              332,
+              405,
+              442,
+              446
+            ]
+          }
+        },
+        {
+          "line": 15,
+          "bbox": [
+            172,
+            431,
+            253,
+            468
+          ],
+          "stage1": {
+            "text": "#",
+            "engine": "rapidocr",
+            "confidence": 61.45132780075073,
+            "bbox": [
+              172,
+              431,
+              253,
+              468
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "#",
+            "engine": "rapidocr",
+            "confidence": 61.45132780075073,
+            "bbox": [
+              172,
+              431,
+              253,
+              468
+            ]
+          }
+        },
+        {
+          "line": 16,
+          "bbox": [
+            339,
+            432,
+            451,
+            466
+          ],
+          "stage1": {
+            "text": "8330",
+            "engine": "rapidocr",
+            "confidence": 60.2451853454113,
+            "bbox": [
+              339,
+              432,
+              451,
+              466
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "8330",
+            "engine": "rapidocr",
+            "confidence": 60.2451853454113,
+            "bbox": [
+              339,
+              432,
+              451,
+              466
+            ]
+          }
+        },
+        {
+          "line": 17,
+          "bbox": [
+            326,
+            446,
+            414,
+            470
+          ],
+          "stage1": {
+            "text": "360",
+            "engine": "rapidocr",
+            "confidence": 82.7126681804657,
+            "bbox": [
+              326,
+              446,
+              414,
+              470
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "360",
+            "engine": "rapidocr",
+            "confidence": 82.7126681804657,
+            "bbox": [
+              326,
+              446,
+              414,
+              470
+            ]
+          }
+        },
+        {
+          "line": 18,
+          "bbox": [
+            327,
+            455,
+            433,
+            504
+          ],
+          "stage1": {
+            "text": "37（6）",
+            "engine": "rapidocr",
+            "confidence": 63.35228264331818,
+            "bbox": [
+              327,
+              455,
+              433,
+              504
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "37（6）",
+            "engine": "rapidocr",
+            "confidence": 63.35228264331818,
+            "bbox": [
+              327,
+              455,
+              433,
+              504
+            ]
+          }
+        },
+        {
+          "line": 19,
+          "bbox": [
+            329,
+            484,
+            436,
+            532
+          ],
+          "stage1": {
+            "text": "38（C）",
+            "engine": "rapidocr",
+            "confidence": 72.55943298339844,
+            "bbox": [
+              329,
+              484,
+              436,
+              532
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "38（C）",
+            "engine": "rapidocr",
+            "confidence": 72.55943298339844,
+            "bbox": [
+              329,
+              484,
+              436,
+              532
+            ]
+          }
+        },
+        {
+          "line": 20,
+          "bbox": [
+            328,
+            511,
+            436,
+            558
+          ],
+          "stage1": {
+            "text": "396",
+            "engine": "rapidocr",
+            "confidence": 60.68341533342997,
+            "bbox": [
+              328,
+              511,
+              436,
+              558
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "396",
+            "engine": "rapidocr",
+            "confidence": 60.68341533342997,
+            "bbox": [
+              328,
+              511,
+              436,
+              558
+            ]
+          }
+        },
+        {
+          "line": 21,
+          "bbox": [
+            369,
+            516,
+            490,
+            565
+          ],
+          "stage1": {
+            "text": "37（6",
+            "engine": "rapidocr",
+            "confidence": 64.63389471173286,
+            "bbox": [
+              369,
+              516,
+              490,
+              565
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "37（6",
+            "engine": "rapidocr",
+            "confidence": 64.63389471173286,
+            "bbox": [
+              369,
+              516,
+              490,
+              565
+            ]
+          }
+        },
+        {
+          "line": 22,
+          "bbox": [
+            156,
+            523,
+            248,
+            565
+          ],
+          "stage1": {
+            "text": "cb",
+            "engine": "rapidocr",
+            "confidence": 58.76186639070511,
+            "bbox": [
+              156,
+              523,
+              248,
+              565
+            ]
+          },
+          "stage2": {
+            "text": "062",
+            "engine": "rapidocr",
+            "confidence": 63.36609919865926,
+            "bbox": [
+              62,
+              16,
+              104,
+              47
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 63.36609919865926
+          },
+          "stage3": [
+            {
+              "text": "Q9",
+              "engine": "rapidocr",
+              "confidence": 50.31009763479233,
+              "bbox": [
+                19,
+                3,
+                52,
+                23
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 50.31009763479233
+            },
+            {
+              "text": "062",
+              "engine": "rapidocr",
+              "confidence": 63.36609919865926,
+              "bbox": [
+                62,
+                16,
+                104,
+                47
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 63.36609919865926
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "062",
+            "engine": "rapidocr",
+            "confidence": 63.36609919865926,
+            "bbox": [
+              62,
+              16,
+              104,
+              47
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 63.36609919865926
+          }
+        },
+        {
+          "line": 23,
+          "bbox": [
+            371,
+            546,
+            492,
+            598
+          ],
+          "stage1": {
+            "text": "38（C)",
+            "engine": "rapidocr",
+            "confidence": 73.94435524940491,
+            "bbox": [
+              371,
+              546,
+              492,
+              598
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "38（C)",
+            "engine": "rapidocr",
+            "confidence": 73.94435524940491,
+            "bbox": [
+              371,
+              546,
+              492,
+              598
+            ]
+          }
+        },
+        {
+          "line": 24,
+          "bbox": [
+            148,
+            549,
+            174,
+            569
+          ],
+          "stage1": {
+            "text": "69",
+            "engine": "rapidocr",
+            "confidence": 64.35359567403793,
+            "bbox": [
+              148,
+              549,
+              174,
+              569
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "69",
+            "engine": "rapidocr",
+            "confidence": 64.35359567403793,
+            "bbox": [
+              148,
+              549,
+              174,
+              569
+            ]
+          }
+        },
+        {
+          "line": 25,
+          "bbox": [
+            140,
+            567,
+            227,
+            602
+          ],
+          "stage1": {
+            "text": "10（6",
+            "engine": "rapidocr",
+            "confidence": 56.3646599650383,
+            "bbox": [
+              140,
+              567,
+              227,
+              602
+            ]
+          },
+          "stage2": {
+            "text": "Q7C",
+            "engine": "rapidocr",
+            "confidence": 53.582082192103066,
+            "bbox": [
+              29,
+              7,
+              91,
+              36
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 53.582082192103066
+          },
+          "stage3": [
+            {
+              "text": "Q7C",
+              "engine": "rapidocr",
+              "confidence": 53.582082192103066,
+              "bbox": [
+                29,
+                7,
+                91,
+                36
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 53.582082192103066
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "Q7C",
+            "engine": "rapidocr",
+            "confidence": 53.582082192103066,
+            "bbox": [
+              29,
+              7,
+              91,
+              36
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 53.582082192103066
+          }
+        },
+        {
+          "line": 26,
+          "bbox": [
+            350,
+            596,
+            453,
+            632
+          ],
+          "stage1": {
+            "text": "Qy2(6)",
+            "engine": "rapidocr",
+            "confidence": 66.64478729168573,
+            "bbox": [
+              350,
+              596,
+              453,
+              632
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Qy2(6)",
+            "engine": "rapidocr",
+            "confidence": 66.64478729168573,
+            "bbox": [
+              350,
+              596,
+              453,
+              632
+            ]
+          }
+        },
+        {
+          "line": 27,
+          "bbox": [
+            379,
+            610,
+            466,
+            655
+          ],
+          "stage1": {
+            "text": "Q40",
+            "engine": "rapidocr",
+            "confidence": 65.0664766629537,
+            "bbox": [
+              379,
+              610,
+              466,
+              655
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q40",
+            "engine": "rapidocr",
+            "confidence": 65.0664766629537,
+            "bbox": [
+              379,
+              610,
+              466,
+              655
+            ]
+          }
+        },
+        {
+          "line": 28,
+          "bbox": [
+            160,
+            614,
+            247,
+            646
+          ],
+          "stage1": {
+            "text": "96",
+            "engine": "rapidocr",
+            "confidence": 60.15039682388306,
+            "bbox": [
+              160,
+              614,
+              247,
+              646
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "96",
+            "engine": "rapidocr",
+            "confidence": 60.15039682388306,
+            "bbox": [
+              160,
+              614,
+              247,
+              646
+            ]
+          }
+        },
+        {
+          "line": 29,
+          "bbox": [
+            142,
+            644,
+            233,
+            678
+          ],
+          "stage1": {
+            "text": "Q136)",
+            "engine": "rapidocr",
+            "confidence": 73.14676284790039,
+            "bbox": [
+              142,
+              644,
+              233,
+              678
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q136)",
+            "engine": "rapidocr",
+            "confidence": 73.14676284790039,
+            "bbox": [
+              142,
+              644,
+              233,
+              678
+            ]
+          }
+        },
+        {
+          "line": 30,
+          "bbox": [
+            391,
+            675,
+            509,
+            712
+          ],
+          "stage1": {
+            "text": "Quz(b)",
+            "engine": "rapidocr",
+            "confidence": 54.15559137860934,
+            "bbox": [
+              391,
+              675,
+              509,
+              712
+            ]
+          },
+          "stage2": {
+            "text": "42",
+            "engine": "rapidocr",
+            "confidence": 51.59780830144882,
+            "bbox": [
+              36,
+              19,
+              85,
+              47
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 51.59780830144882
+          },
+          "stage3": [
+            {
+              "text": "42",
+              "engine": "rapidocr",
+              "confidence": 51.59780830144882,
+              "bbox": [
+                36,
+                19,
+                85,
+                47
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 51.59780830144882
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "42",
+            "engine": "rapidocr",
+            "confidence": 51.59780830144882,
+            "bbox": [
+              36,
+              19,
+              85,
+              47
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 51.59780830144882
+          }
+        },
+        {
+          "line": 31,
+          "bbox": [
+            142,
+            677,
+            235,
+            708
+          ],
+          "stage1": {
+            "text": "Q4y(b)",
+            "engine": "rapidocr",
+            "confidence": 64.43980584541956,
+            "bbox": [
+              142,
+              677,
+              235,
+              708
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q4y(b)",
+            "engine": "rapidocr",
+            "confidence": 64.43980584541956,
+            "bbox": [
+              142,
+              677,
+              235,
+              708
+            ]
+          }
+        },
+        {
+          "line": 32,
+          "bbox": [
+            162,
+            704,
+            254,
+            735
+          ],
+          "stage1": {
+            "text": "QRC",
+            "engine": "rapidocr",
+            "confidence": 58.70199799537659,
+            "bbox": [
+              162,
+              704,
+              254,
+              735
+            ]
+          },
+          "stage2": {
+            "text": "Q",
+            "engine": "rapidocr",
+            "confidence": 91.57111048698425,
+            "bbox": [
+              15,
+              18,
+              58,
+              41
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 91.57111048698425
+          },
+          "stage3": [],
+          "status": "stage2_pass",
+          "final": {
+            "text": "Q",
+            "engine": "rapidocr",
+            "confidence": 91.57111048698425,
+            "bbox": [
+              15,
+              18,
+              58,
+              41
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 91.57111048698425
+          }
+        },
+        {
+          "line": 33,
+          "bbox": [
+            402,
+            704,
+            526,
+            742
+          ],
+          "stage1": {
+            "text": "43@",
+            "engine": "rapidocr",
+            "confidence": 71.10568284988403,
+            "bbox": [
+              402,
+              704,
+              526,
+              742
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "43@",
+            "engine": "rapidocr",
+            "confidence": 71.10568284988403,
+            "bbox": [
+              402,
+              704,
+              526,
+              742
+            ]
+          }
+        },
+        {
+          "line": 34,
+          "bbox": [
+            165,
+            732,
+            260,
+            760
+          ],
+          "stage1": {
+            "text": "Q36",
+            "engine": "rapidocr",
+            "confidence": 51.262242595354714,
+            "bbox": [
+              165,
+              732,
+              260,
+              760
+            ]
+          },
+          "stage2": {
+            "text": "Q",
+            "engine": "rapidocr",
+            "confidence": 66.91266894340515,
+            "bbox": [
+              15,
+              16,
+              37,
+              40
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 66.91266894340515
+          },
+          "stage3": [
+            {
+              "text": "Q",
+              "engine": "rapidocr",
+              "confidence": 66.91266894340515,
+              "bbox": [
+                15,
+                16,
+                37,
+                40
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 66.91266894340515
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "Q",
+            "engine": "rapidocr",
+            "confidence": 66.91266894340515,
+            "bbox": [
+              15,
+              16,
+              37,
+              40
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 66.91266894340515
+          }
+        },
+        {
+          "line": 35,
+          "bbox": [
+            391,
+            740,
+            484,
+            771
+          ],
+          "stage1": {
+            "text": "Q47(b",
+            "engine": "rapidocr",
+            "confidence": 66.1167961359024,
+            "bbox": [
+              391,
+              740,
+              484,
+              771
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q47(b",
+            "engine": "rapidocr",
+            "confidence": 66.1167961359024,
+            "bbox": [
+              391,
+              740,
+              484,
+              771
+            ]
+          }
+        },
+        {
+          "line": 36,
+          "bbox": [
+            162,
+            761,
+            264,
+            796
+          ],
+          "stage1": {
+            "text": "Q4ycb)",
+            "engine": "rapidocr",
+            "confidence": 69.5244645078977,
+            "bbox": [
+              162,
+              761,
+              264,
+              796
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q4ycb)",
+            "engine": "rapidocr",
+            "confidence": 69.5244645078977,
+            "bbox": [
+              162,
+              761,
+              264,
+              796
+            ]
+          }
+        },
+        {
+          "line": 37,
+          "bbox": [
+            425,
+            761,
+            596,
+            809
+          ],
+          "stage1": {
+            "text": "5)（",
+            "engine": "rapidocr",
+            "confidence": 50.15763342380524,
+            "bbox": [
+              425,
+              761,
+              596,
+              809
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "5)（",
+            "engine": "rapidocr",
+            "confidence": 50.15763342380524,
+            "bbox": [
+              425,
+              761,
+              596,
+              809
+            ]
+          }
+        },
+        {
+          "line": 38,
+          "bbox": [
+            396,
+            769,
+            492,
+            797
+          ],
+          "stage1": {
+            "text": "Q482",
+            "engine": "rapidocr",
+            "confidence": 69.35456320643425,
+            "bbox": [
+              396,
+              769,
+              492,
+              797
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q482",
+            "engine": "rapidocr",
+            "confidence": 69.35456320643425,
+            "bbox": [
+              396,
+              769,
+              492,
+              797
+            ]
+          }
+        },
+        {
+          "line": 39,
+          "bbox": [
+            158,
+            785,
+            318,
+            831
+          ],
+          "stage1": {
+            "text": "（6",
+            "engine": "rapidocr",
+            "confidence": 52.32791155576706,
+            "bbox": [
+              158,
+              785,
+              318,
+              831
+            ]
+          },
+          "stage2": {
+            "text": "（6",
+            "engine": "rapidocr",
+            "confidence": 57.81673491001129,
+            "bbox": [
+              10,
+              11,
+              180,
+              64
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 57.81673491001129
+          },
+          "stage3": [
+            {
+              "text": "（6",
+              "engine": "rapidocr",
+              "confidence": 57.81673491001129,
+              "bbox": [
+                10,
+                11,
+                180,
+                64
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 57.81673491001129
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "（6",
+            "engine": "rapidocr",
+            "confidence": 57.81673491001129,
+            "bbox": [
+              10,
+              11,
+              180,
+              64
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 57.81673491001129
+          }
+        },
+        {
+          "line": 40,
+          "bbox": [
+            404,
+            791,
+            505,
+            830
+          ],
+          "stage1": {
+            "text": "49",
+            "engine": "rapidocr",
+            "confidence": 88.16309571266174,
+            "bbox": [
+              404,
+              791,
+              505,
+              830
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "49",
+            "engine": "rapidocr",
+            "confidence": 88.16309571266174,
+            "bbox": [
+              404,
+              791,
+              505,
+              830
+            ]
+          }
+        },
+        {
+          "line": 41,
+          "bbox": [
+            418,
+            820,
+            521,
+            859
+          ],
+          "stage1": {
+            "text": "50（b",
+            "engine": "rapidocr",
+            "confidence": 78.38969826698303,
+            "bbox": [
+              418,
+              820,
+              521,
+              859
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "50（b",
+            "engine": "rapidocr",
+            "confidence": 78.38969826698303,
+            "bbox": [
+              418,
+              820,
+              521,
+              859
+            ]
+          }
+        },
+        {
+          "line": 42,
+          "bbox": [
+            156,
+            856,
+            255,
+            890
+          ],
+          "stage1": {
+            "text": "9410",
+            "engine": "rapidocr",
+            "confidence": 75.17016977071762,
+            "bbox": [
+              156,
+              856,
+              255,
+              890
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "9410",
+            "engine": "rapidocr",
+            "confidence": 75.17016977071762,
+            "bbox": [
+              156,
+              856,
+              255,
+              890
+            ]
+          }
+        },
+        {
+          "line": 43,
+          "bbox": [
+            444,
+            863,
+            557,
+            899
+          ],
+          "stage1": {
+            "text": "Q482",
+            "engine": "rapidocr",
+            "confidence": 77.76006236672401,
+            "bbox": [
+              444,
+              863,
+              557,
+              899
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q482",
+            "engine": "rapidocr",
+            "confidence": 77.76006236672401,
+            "bbox": [
+              444,
+              863,
+              557,
+              899
+            ]
+          }
+        },
+        {
+          "line": 44,
+          "bbox": [
+            472,
+            924,
+            588,
+            967
+          ],
+          "stage1": {
+            "text": "50（b",
+            "engine": "rapidocr",
+            "confidence": 74.62744116783142,
+            "bbox": [
+              472,
+              924,
+              588,
+              967
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "50（b",
+            "engine": "rapidocr",
+            "confidence": 74.62744116783142,
+            "bbox": [
+              472,
+              924,
+              588,
+              967
+            ]
+          }
+        },
+        {
+          "line": 45,
+          "bbox": [
+            115,
+            934,
+            218,
+            969
+          ],
+          "stage1": {
+            "text": "2$",
+            "engine": "rapidocr",
+            "confidence": 60.93084514141083,
+            "bbox": [
+              115,
+              934,
+              218,
+              969
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "2$",
+            "engine": "rapidocr",
+            "confidence": 60.93084514141083,
+            "bbox": [
+              115,
+              934,
+              218,
+              969
+            ]
+          }
+        },
+        {
+          "line": 46,
+          "bbox": [
+            145,
+            953,
+            256,
+            997
+          ],
+          "stage1": {
+            "text": "Q中b",
+            "engine": "rapidocr",
+            "confidence": 64.48511282602945,
+            "bbox": [
+              145,
+              953,
+              256,
+              997
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q中b",
+            "engine": "rapidocr",
+            "confidence": 64.48511282602945,
+            "bbox": [
+              145,
+              953,
+              256,
+              997
+            ]
+          }
+        },
+        {
+          "line": 47,
+          "bbox": [
+            119,
+            993,
+            218,
+            1040
+          ],
+          "stage1": {
+            "text": "828（6",
+            "engine": "rapidocr",
+            "confidence": 50.480925738811486,
+            "bbox": [
+              119,
+              993,
+              218,
+              1040
+            ]
+          },
+          "stage2": {
+            "text": "Q21",
+            "engine": "rapidocr",
+            "confidence": 72.13897705078125,
+            "bbox": [
+              46,
+              6,
+              106,
+              47
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.5,
+            "rank": 75.13897705078125
+          },
+          "stage3": [
+            {
+              "text": "Q21",
+              "engine": "rapidocr",
+              "confidence": 72.13897705078125,
+              "bbox": [
+                46,
+                6,
+                106,
+                47
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.5,
+              "rank": 75.13897705078125
+            },
+            {
+              "text": "2",
+              "engine": "rapidocr",
+              "confidence": 67.50007271766663,
+              "bbox": [
+                60,
+                46,
+                102,
+                72
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.5,
+              "rank": 70.50007271766663
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "Q21",
+            "engine": "rapidocr",
+            "confidence": 72.13897705078125,
+            "bbox": [
+              46,
+              6,
+              106,
+              47
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.5,
+            "rank": 75.13897705078125
+          }
+        },
+        {
+          "line": 48,
+          "bbox": [
+            123,
+            1029,
+            215,
+            1071
+          ],
+          "stage1": {
+            "text": "26(b",
+            "engine": "rapidocr",
+            "confidence": 58.807336539030075,
+            "bbox": [
+              123,
+              1029,
+              215,
+              1071
+            ]
+          },
+          "stage2": {
+            "text": "26(0",
+            "engine": "rapidocr",
+            "confidence": 67.66811311244965,
+            "bbox": [
+              41,
+              39,
+              119,
+              69
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 67.66811311244965
+          },
+          "stage3": [
+            {
+              "text": "26(0",
+              "engine": "rapidocr",
+              "confidence": 67.66811311244965,
+              "bbox": [
+                41,
+                39,
+                119,
+                69
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 67.66811311244965
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "26(0",
+            "engine": "rapidocr",
+            "confidence": 67.66811311244965,
+            "bbox": [
+              41,
+              39,
+              119,
+              69
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 67.66811311244965
+          }
+        },
+        {
+          "line": 49,
+          "bbox": [
+            124,
+            1062,
+            218,
+            1102
+          ],
+          "stage1": {
+            "text": "Q27C)",
+            "engine": "rapidocr",
+            "confidence": 61.140034198760986,
+            "bbox": [
+              124,
+              1062,
+              218,
+              1102
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q27C)",
+            "engine": "rapidocr",
+            "confidence": 61.140034198760986,
+            "bbox": [
+              124,
+              1062,
+              218,
+              1102
+            ]
+          }
+        },
+        {
+          "line": 50,
+          "bbox": [
+            121,
+            1091,
+            224,
+            1142
+          ],
+          "stage1": {
+            "text": "228(0)",
+            "engine": "rapidocr",
+            "confidence": 55.97215940554937,
+            "bbox": [
+              121,
+              1091,
+              224,
+              1142
+            ]
+          },
+          "stage2": {
+            "text": "la",
+            "engine": "rapidocr",
+            "confidence": 76.39077603816986,
+            "bbox": [
+              101,
+              15,
+              125,
+              39
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 76.39077603816986
+          },
+          "stage3": [
+            {
+              "text": "la",
+              "engine": "rapidocr",
+              "confidence": 76.39077603816986,
+              "bbox": [
+                101,
+                15,
+                125,
+                39
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 76.39077603816986
+            },
+            {
+              "text": "cb",
+              "engine": "rapidocr",
+              "confidence": 56.55209720134735,
+              "bbox": [
+                95,
+                47,
+                130,
+                78
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 56.55209720134735
+            },
+            {
+              "text": "425",
+              "engine": "rapidocr",
+              "confidence": 59.446619947751365,
+              "bbox": [
+                38,
+                57,
+                84,
+                78
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 59.446619947751365
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "la",
+            "engine": "rapidocr",
+            "confidence": 76.39077603816986,
+            "bbox": [
+              101,
+              15,
+              125,
+              39
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 76.39077603816986
+          }
+        },
+        {
+          "line": 51,
+          "bbox": [
+            134,
+            1117,
+            246,
+            1170
+          ],
+          "stage1": {
+            "text": "（b",
+            "engine": "rapidocr",
+            "confidence": 64.00138288736343,
+            "bbox": [
+              134,
+              1117,
+              246,
+              1170
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "（b",
+            "engine": "rapidocr",
+            "confidence": 64.00138288736343,
+            "bbox": [
+              134,
+              1117,
+              246,
+              1170
+            ]
+          }
+        },
+        {
+          "line": 52,
+          "bbox": [
+            138,
+            1156,
+            243,
+            1208
+          ],
+          "stage1": {
+            "text": "@26(b)",
+            "engine": "rapidocr",
+            "confidence": 58.30651521682739,
+            "bbox": [
+              138,
+              1156,
+              243,
+              1208
+            ]
+          },
+          "stage2": {
+            "text": "@26(b)",
+            "engine": "rapidocr",
+            "confidence": 58.377647399902344,
+            "bbox": [
+              12,
+              12,
+              122,
+              70
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 58.377647399902344
+          },
+          "stage3": [
+            {
+              "text": "@26(b)",
+              "engine": "rapidocr",
+              "confidence": 58.377647399902344,
+              "bbox": [
+                12,
+                12,
+                122,
+                70
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 58.377647399902344
+            },
+            {
+              "text": "C",
+              "engine": "rapidocr",
+              "confidence": 50.03606081008911,
+              "bbox": [
+                72,
+                61,
+                113,
+                79
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 50.03606081008911
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "@26(b)",
+            "engine": "rapidocr",
+            "confidence": 58.377647399902344,
+            "bbox": [
+              12,
+              12,
+              122,
+              70
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 58.377647399902344
+          }
+        },
+        {
+          "line": 53,
+          "bbox": [
+            135,
+            1229,
+            252,
+            1284
+          ],
+          "stage1": {
+            "text": "(08",
+            "engine": "rapidocr",
+            "confidence": 57.68518149852753,
+            "bbox": [
+              135,
+              1229,
+              252,
+              1284
+            ]
+          },
+          "stage2": {
+            "text": "(0",
+            "engine": "rapidocr",
+            "confidence": 55.09275197982788,
+            "bbox": [
+              12,
+              12,
+              134,
+              72
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 55.09275197982788
+          },
+          "stage3": [
+            {
+              "text": "(0",
+              "engine": "rapidocr",
+              "confidence": 55.09275197982788,
+              "bbox": [
+                12,
+                12,
+                134,
+                72
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 55.09275197982788
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "(0",
+            "engine": "rapidocr",
+            "confidence": 55.09275197982788,
+            "bbox": [
+              12,
+              12,
+              134,
+              72
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 55.09275197982788
+          }
+        },
+        {
+          "line": 54,
+          "bbox": [
+            141,
+            1320,
+            251,
+            1358
+          ],
+          "stage1": {
+            "text": "#30(C",
+            "engine": "rapidocr",
+            "confidence": 54.3425852060318,
+            "bbox": [
+              141,
+              1320,
+              251,
+              1358
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "#30(C",
+            "engine": "rapidocr",
+            "confidence": 54.3425852060318,
+            "bbox": [
+              141,
+              1320,
+              251,
+              1358
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 38,
+        "stage2_pass": 2,
+        "stage3_recovered": 0,
+        "needs_review": 14
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,3668 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20260725-WA0013.jpg",
+      "page": 1,
+      "image_size": [
+        960,
+        1280
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 106,
+      "text": "[d)acetone and water\nBbandd\nclaand.c\nD)cand d\nubstancesxhows sublimation?\nB)Sand\nD)Sugar\n(aahangwater\n(d) acetone and water\nIthiquestion,a statememt of assertion s followed by a statement of reason.\n(1x2=2marks)\nAiaangt\nppueqi\ncIaand.c.\nDjcandd\nhA and Rare true and Rsthe correct explanation of A.\nBoth A and Rare true but R lsnot the correct explanationot A\ntrue but Ris false,\n)sand.\nC) Ammonium'chlorde.\nDiSugar\n[d) Ais false but Ristrue\n(12=2marks)\n3.Assertion(A}:Sedimentatien helps in separating heavy insoluble particles from a liquid.\nSelectthe correct choice as:\n.Aertin (A):Evaporation is used to obtain dissolved solids froma solution.\n(b) Both A and Rare true but R ksnot the cotrect explanaton ot A\nldAt tre but Riks tase,\nShort question-\n(2x2=4marks)\n(dlAin fase but Ristrue.\nGwhat chromuitography?Explain\n3.Assertoa (A) Sedimentaten helps in separting heavy insotuble particles troma lqud.\nCase based questions\nReason (R) Heavy particles setle down at the bottom when left undisturbed.\n(1x4=4marks)\n7.Read the passnge and answer allthe questions\nDungascence faitstudentdemonstrated how topurifymuddywater.Firstshe added asmallamountof\nhmfikarothewatenand stiredit.After some tme.thedirtparticlesclumped together and setted atthe\nottomThon she carefullypoured the clearwaterinta another container and finallypassed itthroughafilter\nDupir to obtain clean water.\nShort qurstion-\n(2x2=4marks)\nQuestions\n5.fsuddnotwateraculatethemassbymass percntageof theslution\nwhat the processcalledwhenalumhelps particlestsetle\nName the process used when clearwateris carefully pouredInto another container\nWhichmethod isused at the final stage to purify water?\naemAppnuopoppeunjey\nCase based questions\n(1x4=4marks)\nSection-C(Physics 12marks）\nIAparticemovingina circular path ofradiusr The displacement after half a circle would be?\n(±)\nDurnga xcience faia student demonstrated how to purify muddy water.First she added asmallamount of\n2π\n(0)2R\n(c）2R\n(d)nR\nWhena bodyfalls tromaheightunder the influence of gravity (neglecting air resistance).itexperiences（3)\nhim trkarj to the waten and stirred it.After some time.the dirt particles clumped together and setled at the\nal uniform motion\n[b)uniform speed\nbottom Thon she caretully poured the clear water into another container and finally passed it through a flter\nUnitormacceleration\n（d)Non-uniform acceleratian\nQuestions 3-4 Assertion and reason type questions.In which two statements aregiven-one labelled Assertion\npuptr to obtain clean water.\n(A}and the otherlabelled Reason (R). Select the correct answer to these questions from the codes (a),(b),（c）\nQuestions:\nand reasonboth are correct statements andreasens correctexplanation for assertion\n2Name the process used when clear water is carefully poured Intn another containen\nAssertion scorrect statement butreasoniswrong statement\nAssertian swrong statement butreasonis correct statement.\nA} Constant speed in a cirele is accelerated motion.\n(R)Directon changes cantinuously.\nAlSpeedometer Measuresinstantancous spced\n(1)\nAvergespeed s total distance/total time\nSection-C(Physics 12 marks)\nLA partide s moving in a crcular path of Tadiusr The displacementafter half a circle would be?\nS\n山)\npwnto theirclass\nif theheight of each floor is3m,ind:(i）the total\n(0）2RR\n(0)2R\ndstance travetied\n(d)RR\n2When a body falls trom a height under the lnfiuence of gravity (neglecting air resstance). experiences3)\n(a)uniferm moton\n(b)uniform speed\ntet Unitorm acceleation\n(d) Non-uniform acceleration\nQucstions 3-4 Assertion and reason type questions. In which two statements are given-one labelled Assertion\n(Al and the other labelled Reason (R). Select the correct answer to these questions from the codes (a), (b),(c)\nand (d） as rtven below.\nAsseron and reason both are correct statements and reasan s correct explanation for assertion.\nb.Asurtian and reason both are correct statements but reason isnot corect explanation for asserton\ncAsserton &comect statement but reascnis wrong statement\ndAssertion swron statement but reason iscorrect statement.\n3.(A) Constant speed ina crele isaccelerated motion.\n(R) Drecdo changeycantinuousy\n(A) Speedometer Measures mstantancous spced.\n(R)Averge speed b total ditance/totai time\nvermicaldstance travetdand",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            410,
+            146,
+            532,
+            164
+          ],
+          "stage1": {
+            "text": "[d)acetone and water",
+            "engine": "rapidocr",
+            "confidence": 89.29953217506409,
+            "bbox": [
+              410,
+              146,
+              532,
+              164
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "[d)acetone and water",
+            "engine": "rapidocr",
+            "confidence": 89.29953217506409,
+            "bbox": [
+              410,
+              146,
+              532,
+              164
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            247,
+            163,
+            304,
+            179
+          ],
+          "stage1": {
+            "text": "Bbandd",
+            "engine": "rapidocr",
+            "confidence": 55.480570594469704,
+            "bbox": [
+              247,
+              163,
+              304,
+              179
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "Bbandd",
+            "engine": "rapidocr",
+            "confidence": 55.480570594469704,
+            "bbox": [
+              247,
+              163,
+              304,
+              179
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            369,
+            165,
+            421,
+            179
+          ],
+          "stage1": {
+            "text": "claand.c",
+            "engine": "rapidocr",
+            "confidence": 79.79980856180191,
+            "bbox": [
+              369,
+              165,
+              421,
+              179
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "claand.c",
+            "engine": "rapidocr",
+            "confidence": 79.79980856180191,
+            "bbox": [
+              369,
+              165,
+              421,
+              179
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            538,
+            165,
+            598,
+            182
+          ],
+          "stage1": {
+            "text": "D)cand d",
+            "engine": "rapidocr",
+            "confidence": 80.56811653077602,
+            "bbox": [
+              538,
+              165,
+              598,
+              182
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "D)cand d",
+            "engine": "rapidocr",
+            "confidence": 80.56811653077602,
+            "bbox": [
+              538,
+              165,
+              598,
+              182
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            272,
+            182,
+            437,
+            195
+          ],
+          "stage1": {
+            "text": "ubstancesxhows sublimation?",
+            "engine": "rapidocr",
+            "confidence": 84.96532616791902,
+            "bbox": [
+              272,
+              182,
+              437,
+              195
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "ubstancesxhows sublimation?",
+            "engine": "rapidocr",
+            "confidence": 84.96532616791902,
+            "bbox": [
+              272,
+              182,
+              437,
+              195
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            287,
+            195,
+            332,
+            211
+          ],
+          "stage1": {
+            "text": "B)Sand",
+            "engine": "rapidocr",
+            "confidence": 74.57005083560944,
+            "bbox": [
+              287,
+              195,
+              332,
+              211
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "B)Sand",
+            "engine": "rapidocr",
+            "confidence": 74.57005083560944,
+            "bbox": [
+              287,
+              195,
+              332,
+              211
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "bbox": [
+            563,
+            196,
+            614,
+            215
+          ],
+          "stage1": {
+            "text": "D)Sugar",
+            "engine": "rapidocr",
+            "confidence": 95.46476602554321,
+            "bbox": [
+              563,
+              196,
+              614,
+              215
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "D)Sugar",
+            "engine": "rapidocr",
+            "confidence": 95.46476602554321,
+            "bbox": [
+              563,
+              196,
+              614,
+              215
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "bbox": [
+            178,
+            205,
+            333,
+            228
+          ],
+          "stage1": {
+            "text": "(aahangwater",
+            "engine": "rapidocr",
+            "confidence": 66.14355916778246,
+            "bbox": [
+              178,
+              205,
+              333,
+              228
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(aahangwater",
+            "engine": "rapidocr",
+            "confidence": 66.14355916778246,
+            "bbox": [
+              178,
+              205,
+              333,
+              228
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "bbox": [
+            575,
+            207,
+            749,
+            230
+          ],
+          "stage1": {
+            "text": "(d) acetone and water",
+            "engine": "rapidocr",
+            "confidence": 85.81798076629639,
+            "bbox": [
+              575,
+              207,
+              749,
+              230
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(d) acetone and water",
+            "engine": "rapidocr",
+            "confidence": 85.81798076629639,
+            "bbox": [
+              575,
+              207,
+              749,
+              230
+            ]
+          }
+        },
+        {
+          "line": 10,
+          "bbox": [
+            170,
+            210,
+            606,
+            233
+          ],
+          "stage1": {
+            "text": "Ithiquestion,a statememt of assertion s followed by a statement of reason.",
+            "engine": "rapidocr",
+            "confidence": 88.62521676598368,
+            "bbox": [
+              170,
+              210,
+              606,
+              233
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Ithiquestion,a statememt of assertion s followed by a statement of reason.",
+            "engine": "rapidocr",
+            "confidence": 88.62521676598368,
+            "bbox": [
+              170,
+              210,
+              606,
+              233
+            ]
+          }
+        },
+        {
+          "line": 11,
+          "bbox": [
+            671,
+            212,
+            754,
+            232
+          ],
+          "stage1": {
+            "text": "(1x2=2marks)",
+            "engine": "rapidocr",
+            "confidence": 87.21112906932831,
+            "bbox": [
+              671,
+              212,
+              754,
+              232
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(1x2=2marks)",
+            "engine": "rapidocr",
+            "confidence": 87.21112906932831,
+            "bbox": [
+              671,
+              212,
+              754,
+              232
+            ]
+          }
+        },
+        {
+          "line": 12,
+          "bbox": [
+            176,
+            229,
+            258,
+            250
+          ],
+          "stage1": {
+            "text": "Aiaangt",
+            "engine": "rapidocr",
+            "confidence": 77.37795284816197,
+            "bbox": [
+              176,
+              229,
+              258,
+              250
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Aiaangt",
+            "engine": "rapidocr",
+            "confidence": 77.37795284816197,
+            "bbox": [
+              176,
+              229,
+              258,
+              250
+            ]
+          }
+        },
+        {
+          "line": 13,
+          "bbox": [
+            349,
+            230,
+            433,
+            251
+          ],
+          "stage1": {
+            "text": "ppueqi",
+            "engine": "rapidocr",
+            "confidence": 76.6244744261106,
+            "bbox": [
+              349,
+              230,
+              433,
+              251
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "ppueqi",
+            "engine": "rapidocr",
+            "confidence": 76.6244744261106,
+            "bbox": [
+              349,
+              230,
+              433,
+              251
+            ]
+          }
+        },
+        {
+          "line": 14,
+          "bbox": [
+            518,
+            232,
+            600,
+            253
+          ],
+          "stage1": {
+            "text": "cIaand.c.",
+            "engine": "rapidocr",
+            "confidence": 81.31574392318726,
+            "bbox": [
+              518,
+              232,
+              600,
+              253
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "cIaand.c.",
+            "engine": "rapidocr",
+            "confidence": 81.31574392318726,
+            "bbox": [
+              518,
+              232,
+              600,
+              253
+            ]
+          }
+        },
+        {
+          "line": 15,
+          "bbox": [
+            756,
+            233,
+            841,
+            254
+          ],
+          "stage1": {
+            "text": "Djcandd",
+            "engine": "rapidocr",
+            "confidence": 79.63350883552006,
+            "bbox": [
+              756,
+              233,
+              841,
+              254
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Djcandd",
+            "engine": "rapidocr",
+            "confidence": 79.63350883552006,
+            "bbox": [
+              756,
+              233,
+              841,
+              254
+            ]
+          }
+        },
+        {
+          "line": 16,
+          "bbox": [
+            163,
+            242,
+            474,
+            266
+          ],
+          "stage1": {
+            "text": "hA and Rare true and Rsthe correct explanation of A.",
+            "engine": "rapidocr",
+            "confidence": 82.9522047478419,
+            "bbox": [
+              163,
+              242,
+              474,
+              266
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "hA and Rare true and Rsthe correct explanation of A.",
+            "engine": "rapidocr",
+            "confidence": 82.9522047478419,
+            "bbox": [
+              163,
+              242,
+              474,
+              266
+            ]
+          }
+        },
+        {
+          "line": 17,
+          "bbox": [
+            143,
+            257,
+            495,
+            283
+          ],
+          "stage1": {
+            "text": "Both A and Rare true but R lsnot the correct explanationot A",
+            "engine": "rapidocr",
+            "confidence": 84.13548876841863,
+            "bbox": [
+              143,
+              257,
+              495,
+              283
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Both A and Rare true but R lsnot the correct explanationot A",
+            "engine": "rapidocr",
+            "confidence": 84.13548876841863,
+            "bbox": [
+              143,
+              257,
+              495,
+              283
+            ]
+          }
+        },
+        {
+          "line": 18,
+          "bbox": [
+            156,
+            275,
+            266,
+            294
+          ],
+          "stage1": {
+            "text": "true but Ris false,",
+            "engine": "rapidocr",
+            "confidence": 72.78456687927246,
+            "bbox": [
+              156,
+              275,
+              266,
+              294
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "true but Ris false,",
+            "engine": "rapidocr",
+            "confidence": 72.78456687927246,
+            "bbox": [
+              156,
+              275,
+              266,
+              294
+            ]
+          }
+        },
+        {
+          "line": 19,
+          "bbox": [
+            404,
+            276,
+            469,
+            296
+          ],
+          "stage1": {
+            "text": ")sand.",
+            "engine": "rapidocr",
+            "confidence": 61.809087793032326,
+            "bbox": [
+              404,
+              276,
+              469,
+              296
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": ")sand.",
+            "engine": "rapidocr",
+            "confidence": 61.809087793032326,
+            "bbox": [
+              404,
+              276,
+              469,
+              296
+            ]
+          }
+        },
+        {
+          "line": 20,
+          "bbox": [
+            572,
+            277,
+            757,
+            302
+          ],
+          "stage1": {
+            "text": "C) Ammonium'chlorde.",
+            "engine": "rapidocr",
+            "confidence": 84.95765507221222,
+            "bbox": [
+              572,
+              277,
+              757,
+              302
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "C) Ammonium'chlorde.",
+            "engine": "rapidocr",
+            "confidence": 84.95765507221222,
+            "bbox": [
+              572,
+              277,
+              757,
+              302
+            ]
+          }
+        },
+        {
+          "line": 21,
+          "bbox": [
+            793,
+            278,
+            866,
+            302
+          ],
+          "stage1": {
+            "text": "DiSugar",
+            "engine": "rapidocr",
+            "confidence": 82.32172642435346,
+            "bbox": [
+              793,
+              278,
+              866,
+              302
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "DiSugar",
+            "engine": "rapidocr",
+            "confidence": 82.32172642435346,
+            "bbox": [
+              793,
+              278,
+              866,
+              302
+            ]
+          }
+        },
+        {
+          "line": 22,
+          "bbox": [
+            123,
+            289,
+            267,
+            312
+          ],
+          "stage1": {
+            "text": "[d) Ais false but Ristrue",
+            "engine": "rapidocr",
+            "confidence": 81.37893950939178,
+            "bbox": [
+              123,
+              289,
+              267,
+              312
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "[d) Ais false but Ristrue",
+            "engine": "rapidocr",
+            "confidence": 81.37893950939178,
+            "bbox": [
+              123,
+              289,
+              267,
+              312
+            ]
+          }
+        },
+        {
+          "line": 23,
+          "bbox": [
+            946,
+            301,
+            1060,
+            325
+          ],
+          "stage1": {
+            "text": "(12=2marks)",
+            "engine": "rapidocr",
+            "confidence": 89.14124423807318,
+            "bbox": [
+              946,
+              301,
+              1060,
+              325
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(12=2marks)",
+            "engine": "rapidocr",
+            "confidence": 89.14124423807318,
+            "bbox": [
+              946,
+              301,
+              1060,
+              325
+            ]
+          }
+        },
+        {
+          "line": 24,
+          "bbox": [
+            125,
+            307,
+            628,
+            333
+          ],
+          "stage1": {
+            "text": "3.Assertion(A}:Sedimentatien helps in separating heavy insoluble particles from a liquid.",
+            "engine": "rapidocr",
+            "confidence": 87.875134556481,
+            "bbox": [
+              125,
+              307,
+              628,
+              333
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "3.Assertion(A}:Sedimentatien helps in separating heavy insoluble particles from a liquid.",
+            "engine": "rapidocr",
+            "confidence": 87.875134556481,
+            "bbox": [
+              125,
+              307,
+              628,
+              333
+            ]
+          }
+        },
+        {
+          "line": 25,
+          "bbox": [
+            173,
+            316,
+            399,
+            345
+          ],
+          "stage1": {
+            "text": "Selectthe correct choice as:",
+            "engine": "rapidocr",
+            "confidence": 90.77082467930657,
+            "bbox": [
+              173,
+              316,
+              399,
+              345
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Selectthe correct choice as:",
+            "engine": "rapidocr",
+            "confidence": 90.77082467930657,
+            "bbox": [
+              173,
+              316,
+              399,
+              345
+            ]
+          }
+        },
+        {
+          "line": 26,
+          "bbox": [
+            119,
+            339,
+            565,
+            366
+          ],
+          "stage1": {
+            "text": ".Aertin (A):Evaporation is used to obtain dissolved solids froma solution.",
+            "engine": "rapidocr",
+            "confidence": 84.59093917060542,
+            "bbox": [
+              119,
+              339,
+              565,
+              366
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": ".Aertin (A):Evaporation is used to obtain dissolved solids froma solution.",
+            "engine": "rapidocr",
+            "confidence": 84.59093917060542,
+            "bbox": [
+              119,
+              339,
+              565,
+              366
+            ]
+          }
+        },
+        {
+          "line": 27,
+          "bbox": [
+            173,
+            362,
+            694,
+            396
+          ],
+          "stage1": {
+            "text": "(b) Both A and Rare true but R ksnot the cotrect explanaton ot A",
+            "engine": "rapidocr",
+            "confidence": 86.13037099130452,
+            "bbox": [
+              173,
+              362,
+              694,
+              396
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(b) Both A and Rare true but R ksnot the cotrect explanaton ot A",
+            "engine": "rapidocr",
+            "confidence": 86.13037099130452,
+            "bbox": [
+              173,
+              362,
+              694,
+              396
+            ]
+          }
+        },
+        {
+          "line": 28,
+          "bbox": [
+            172,
+            384,
+            376,
+            415
+          ],
+          "stage1": {
+            "text": "ldAt tre but Riks tase,",
+            "engine": "rapidocr",
+            "confidence": 64.59206355654675,
+            "bbox": [
+              172,
+              384,
+              376,
+              415
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "ldAt tre but Riks tase,",
+            "engine": "rapidocr",
+            "confidence": 64.59206355654675,
+            "bbox": [
+              172,
+              384,
+              376,
+              415
+            ]
+          }
+        },
+        {
+          "line": 29,
+          "bbox": [
+            119,
+            389,
+            216,
+            409
+          ],
+          "stage1": {
+            "text": "Short question-",
+            "engine": "rapidocr",
+            "confidence": 92.16256896654765,
+            "bbox": [
+              119,
+              389,
+              216,
+              409
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Short question-",
+            "engine": "rapidocr",
+            "confidence": 92.16256896654765,
+            "bbox": [
+              119,
+              389,
+              216,
+              409
+            ]
+          }
+        },
+        {
+          "line": 30,
+          "bbox": [
+            667,
+            395,
+            748,
+            414
+          ],
+          "stage1": {
+            "text": "(2x2=4marks)",
+            "engine": "rapidocr",
+            "confidence": 88.60069413979849,
+            "bbox": [
+              667,
+              395,
+              748,
+              414
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(2x2=4marks)",
+            "engine": "rapidocr",
+            "confidence": 88.60069413979849,
+            "bbox": [
+              667,
+              395,
+              748,
+              414
+            ]
+          }
+        },
+        {
+          "line": 31,
+          "bbox": [
+            171,
+            408,
+            376,
+            438
+          ],
+          "stage1": {
+            "text": "(dlAin fase but Ristrue.",
+            "engine": "rapidocr",
+            "confidence": 72.62284544607004,
+            "bbox": [
+              171,
+              408,
+              376,
+              438
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(dlAin fase but Ristrue.",
+            "engine": "rapidocr",
+            "confidence": 72.62284544607004,
+            "bbox": [
+              171,
+              408,
+              376,
+              438
+            ]
+          }
+        },
+        {
+          "line": 32,
+          "bbox": [
+            120,
+            420,
+            323,
+            445
+          ],
+          "stage1": {
+            "text": "Gwhat chromuitography?Explain",
+            "engine": "rapidocr",
+            "confidence": 84.73589790278467,
+            "bbox": [
+              120,
+              420,
+              323,
+              445
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Gwhat chromuitography?Explain",
+            "engine": "rapidocr",
+            "confidence": 84.73589790278467,
+            "bbox": [
+              120,
+              420,
+              323,
+              445
+            ]
+          }
+        },
+        {
+          "line": 33,
+          "bbox": [
+            166,
+            430,
+            884,
+            469
+          ],
+          "stage1": {
+            "text": "3.Assertoa (A) Sedimentaten helps in separting heavy insotuble particles troma lqud.",
+            "engine": "rapidocr",
+            "confidence": 83.8912967415083,
+            "bbox": [
+              166,
+              430,
+              884,
+              469
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "3.Assertoa (A) Sedimentaten helps in separting heavy insotuble particles troma lqud.",
+            "engine": "rapidocr",
+            "confidence": 83.8912967415083,
+            "bbox": [
+              166,
+              430,
+              884,
+              469
+            ]
+          }
+        },
+        {
+          "line": 34,
+          "bbox": [
+            117,
+            455,
+            245,
+            475
+          ],
+          "stage1": {
+            "text": "Case based questions",
+            "engine": "rapidocr",
+            "confidence": 94.45471197366714,
+            "bbox": [
+              117,
+              455,
+              245,
+              475
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Case based questions",
+            "engine": "rapidocr",
+            "confidence": 94.45471197366714,
+            "bbox": [
+              117,
+              455,
+              245,
+              475
+            ]
+          }
+        },
+        {
+          "line": 35,
+          "bbox": [
+            169,
+            455,
+            785,
+            489
+          ],
+          "stage1": {
+            "text": "Reason (R) Heavy particles setle down at the bottom when left undisturbed.",
+            "engine": "rapidocr",
+            "confidence": 90.77398072223406,
+            "bbox": [
+              169,
+              455,
+              785,
+              489
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Reason (R) Heavy particles setle down at the bottom when left undisturbed.",
+            "engine": "rapidocr",
+            "confidence": 90.77398072223406,
+            "bbox": [
+              169,
+              455,
+              785,
+              489
+            ]
+          }
+        },
+        {
+          "line": 36,
+          "bbox": [
+            665,
+            463,
+            748,
+            480
+          ],
+          "stage1": {
+            "text": "(1x4=4marks)",
+            "engine": "rapidocr",
+            "confidence": 96.7723255356153,
+            "bbox": [
+              665,
+              463,
+              748,
+              480
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(1x4=4marks)",
+            "engine": "rapidocr",
+            "confidence": 96.7723255356153,
+            "bbox": [
+              665,
+              463,
+              748,
+              480
+            ]
+          }
+        },
+        {
+          "line": 37,
+          "bbox": [
+            115,
+            470,
+            400,
+            494
+          ],
+          "stage1": {
+            "text": "7.Read the passnge and answer allthe questions",
+            "engine": "rapidocr",
+            "confidence": 91.262382009755,
+            "bbox": [
+              115,
+              470,
+              400,
+              494
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "7.Read the passnge and answer allthe questions",
+            "engine": "rapidocr",
+            "confidence": 91.262382009755,
+            "bbox": [
+              115,
+              470,
+              400,
+              494
+            ]
+          }
+        },
+        {
+          "line": 38,
+          "bbox": [
+            115,
+            488,
+            720,
+            514
+          ],
+          "stage1": {
+            "text": "Dungascence faitstudentdemonstrated how topurifymuddywater.Firstshe added asmallamountof",
+            "engine": "rapidocr",
+            "confidence": 86.61948679523034,
+            "bbox": [
+              115,
+              488,
+              720,
+              514
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Dungascence faitstudentdemonstrated how topurifymuddywater.Firstshe added asmallamountof",
+            "engine": "rapidocr",
+            "confidence": 86.61948679523034,
+            "bbox": [
+              115,
+              488,
+              720,
+              514
+            ]
+          }
+        },
+        {
+          "line": 39,
+          "bbox": [
+            119,
+            504,
+            732,
+            532
+          ],
+          "stage1": {
+            "text": "hmfikarothewatenand stiredit.After some tme.thedirtparticlesclumped together and setted atthe",
+            "engine": "rapidocr",
+            "confidence": 78.74453362598214,
+            "bbox": [
+              119,
+              504,
+              732,
+              532
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "hmfikarothewatenand stiredit.After some tme.thedirtparticlesclumped together and setted atthe",
+            "engine": "rapidocr",
+            "confidence": 78.74453362598214,
+            "bbox": [
+              119,
+              504,
+              732,
+              532
+            ]
+          }
+        },
+        {
+          "line": 40,
+          "bbox": [
+            115,
+            520,
+            724,
+            548
+          ],
+          "stage1": {
+            "text": "ottomThon she carefullypoured the clearwaterinta another container and finallypassed itthroughafilter",
+            "engine": "rapidocr",
+            "confidence": 86.86956893099416,
+            "bbox": [
+              115,
+              520,
+              724,
+              548
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "ottomThon she carefullypoured the clearwaterinta another container and finallypassed itthroughafilter",
+            "engine": "rapidocr",
+            "confidence": 86.86956893099416,
+            "bbox": [
+              115,
+              520,
+              724,
+              548
+            ]
+          }
+        },
+        {
+          "line": 41,
+          "bbox": [
+            121,
+            540,
+            274,
+            556
+          ],
+          "stage1": {
+            "text": "Dupir to obtain clean water.",
+            "engine": "rapidocr",
+            "confidence": 84.98874657920429,
+            "bbox": [
+              121,
+              540,
+              274,
+              556
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Dupir to obtain clean water.",
+            "engine": "rapidocr",
+            "confidence": 84.98874657920429,
+            "bbox": [
+              121,
+              540,
+              274,
+              556
+            ]
+          }
+        },
+        {
+          "line": 42,
+          "bbox": [
+            168,
+            548,
+            303,
+            574
+          ],
+          "stage1": {
+            "text": "Short qurstion-",
+            "engine": "rapidocr",
+            "confidence": 88.4486997127533,
+            "bbox": [
+              168,
+              548,
+              303,
+              574
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Short qurstion-",
+            "engine": "rapidocr",
+            "confidence": 88.4486997127533,
+            "bbox": [
+              168,
+              548,
+              303,
+              574
+            ]
+          }
+        },
+        {
+          "line": 43,
+          "bbox": [
+            937,
+            556,
+            1052,
+            583
+          ],
+          "stage1": {
+            "text": "(2x2=4marks)",
+            "engine": "rapidocr",
+            "confidence": 80.34398394326368,
+            "bbox": [
+              937,
+              556,
+              1052,
+              583
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(2x2=4marks)",
+            "engine": "rapidocr",
+            "confidence": 80.34398394326368,
+            "bbox": [
+              937,
+              556,
+              1052,
+              583
+            ]
+          }
+        },
+        {
+          "line": 44,
+          "bbox": [
+            119,
+            557,
+            175,
+            570
+          ],
+          "stage1": {
+            "text": "Questions",
+            "engine": "rapidocr",
+            "confidence": 87.29413747787476,
+            "bbox": [
+              119,
+              557,
+              175,
+              570
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Questions",
+            "engine": "rapidocr",
+            "confidence": 87.29413747787476,
+            "bbox": [
+              119,
+              557,
+              175,
+              570
+            ]
+          }
+        },
+        {
+          "line": 45,
+          "bbox": [
+            165,
+            568,
+            951,
+            610
+          ],
+          "stage1": {
+            "text": "5.fsuddnotwateraculatethemassbymass percntageof theslution",
+            "engine": "rapidocr",
+            "confidence": 70.51715306166945,
+            "bbox": [
+              165,
+              568,
+              951,
+              610
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "5.fsuddnotwateraculatethemassbymass percntageof theslution",
+            "engine": "rapidocr",
+            "confidence": 70.51715306166945,
+            "bbox": [
+              165,
+              568,
+              951,
+              610
+            ]
+          }
+        },
+        {
+          "line": 46,
+          "bbox": [
+            124,
+            569,
+            474,
+            595
+          ],
+          "stage1": {
+            "text": "what the processcalledwhenalumhelps particlestsetle",
+            "engine": "rapidocr",
+            "confidence": 82.24027887278912,
+            "bbox": [
+              124,
+              569,
+              474,
+              595
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "what the processcalledwhenalumhelps particlestsetle",
+            "engine": "rapidocr",
+            "confidence": 82.24027887278912,
+            "bbox": [
+              124,
+              569,
+              474,
+              595
+            ]
+          }
+        },
+        {
+          "line": 47,
+          "bbox": [
+            133,
+            586,
+            593,
+            613
+          ],
+          "stage1": {
+            "text": "Name the process used when clearwateris carefully pouredInto another container",
+            "engine": "rapidocr",
+            "confidence": 89.83861211782846,
+            "bbox": [
+              133,
+              586,
+              593,
+              613
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Name the process used when clearwateris carefully pouredInto another container",
+            "engine": "rapidocr",
+            "confidence": 89.83861211782846,
+            "bbox": [
+              133,
+              586,
+              593,
+              613
+            ]
+          }
+        },
+        {
+          "line": 48,
+          "bbox": [
+            137,
+            603,
+            442,
+            627
+          ],
+          "stage1": {
+            "text": "Whichmethod isused at the final stage to purify water?",
+            "engine": "rapidocr",
+            "confidence": 89.91114370248935,
+            "bbox": [
+              137,
+              603,
+              442,
+              627
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Whichmethod isused at the final stage to purify water?",
+            "engine": "rapidocr",
+            "confidence": 89.91114370248935,
+            "bbox": [
+              137,
+              603,
+              442,
+              627
+            ]
+          }
+        },
+        {
+          "line": 49,
+          "bbox": [
+            162,
+            621,
+            334,
+            640
+          ],
+          "stage1": {
+            "text": "aemAppnuopoppeunjey",
+            "engine": "rapidocr",
+            "confidence": 60.13957873771065,
+            "bbox": [
+              162,
+              621,
+              334,
+              640
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "aemAppnuopoppeunjey",
+            "engine": "rapidocr",
+            "confidence": 60.13957873771065,
+            "bbox": [
+              162,
+              621,
+              334,
+              640
+            ]
+          }
+        },
+        {
+          "line": 50,
+          "bbox": [
+            167,
+            640,
+            342,
+            667
+          ],
+          "stage1": {
+            "text": "Case based questions",
+            "engine": "rapidocr",
+            "confidence": 97.81634539365768,
+            "bbox": [
+              167,
+              640,
+              342,
+              667
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Case based questions",
+            "engine": "rapidocr",
+            "confidence": 97.81634539365768,
+            "bbox": [
+              167,
+              640,
+              342,
+              667
+            ]
+          }
+        },
+        {
+          "line": 51,
+          "bbox": [
+            935,
+            651,
+            1051,
+            675
+          ],
+          "stage1": {
+            "text": "(1x4=4marks)",
+            "engine": "rapidocr",
+            "confidence": 95.47555645306906,
+            "bbox": [
+              935,
+              651,
+              1051,
+              675
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(1x4=4marks)",
+            "engine": "rapidocr",
+            "confidence": 95.47555645306906,
+            "bbox": [
+              935,
+              651,
+              1051,
+              675
+            ]
+          }
+        },
+        {
+          "line": 52,
+          "bbox": [
+            357,
+            655,
+            527,
+            676
+          ],
+          "stage1": {
+            "text": "Section-C(Physics 12marks）",
+            "engine": "rapidocr",
+            "confidence": 91.70541832080255,
+            "bbox": [
+              357,
+              655,
+              527,
+              676
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Section-C(Physics 12marks）",
+            "engine": "rapidocr",
+            "confidence": 91.70541832080255,
+            "bbox": [
+              357,
+              655,
+              527,
+              676
+            ]
+          }
+        },
+        {
+          "line": 53,
+          "bbox": [
+            138,
+            669,
+            671,
+            695
+          ],
+          "stage1": {
+            "text": "IAparticemovingina circular path ofradiusr The displacement after half a circle would be?",
+            "engine": "rapidocr",
+            "confidence": 89.0467494726181,
+            "bbox": [
+              138,
+              669,
+              671,
+              695
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "IAparticemovingina circular path ofradiusr The displacement after half a circle would be?",
+            "engine": "rapidocr",
+            "confidence": 89.0467494726181,
+            "bbox": [
+              138,
+              669,
+              671,
+              695
+            ]
+          }
+        },
+        {
+          "line": 54,
+          "bbox": [
+            729,
+            681,
+            746,
+            694
+          ],
+          "stage1": {
+            "text": "(±)",
+            "engine": "rapidocr",
+            "confidence": 59.25875008106232,
+            "bbox": [
+              729,
+              681,
+              746,
+              694
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "(±)",
+            "engine": "rapidocr",
+            "confidence": 59.25875008106232,
+            "bbox": [
+              729,
+              681,
+              746,
+              694
+            ]
+          }
+        },
+        {
+          "line": 55,
+          "bbox": [
+            165,
+            687,
+            1011,
+            721
+          ],
+          "stage1": {
+            "text": "Durnga xcience faia student demonstrated how to purify muddy water.First she added asmallamount of",
+            "engine": "rapidocr",
+            "confidence": 89.36521009523042,
+            "bbox": [
+              165,
+              687,
+              1011,
+              721
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Durnga xcience faia student demonstrated how to purify muddy water.First she added asmallamount of",
+            "engine": "rapidocr",
+            "confidence": 89.36521009523042,
+            "bbox": [
+              165,
+              687,
+              1011,
+              721
+            ]
+          }
+        },
+        {
+          "line": 56,
+          "bbox": [
+            168,
+            689,
+            193,
+            703
+          ],
+          "stage1": {
+            "text": "2π",
+            "engine": "rapidocr",
+            "confidence": 74.7708797454834,
+            "bbox": [
+              168,
+              689,
+              193,
+              703
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "2π",
+            "engine": "rapidocr",
+            "confidence": 74.7708797454834,
+            "bbox": [
+              168,
+              689,
+              193,
+              703
+            ]
+          }
+        },
+        {
+          "line": 57,
+          "bbox": [
+            279,
+            689,
+            326,
+            706
+          ],
+          "stage1": {
+            "text": "(0)2R",
+            "engine": "rapidocr",
+            "confidence": 57.674192190170295,
+            "bbox": [
+              279,
+              689,
+              326,
+              706
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "(0)2R",
+            "engine": "rapidocr",
+            "confidence": 57.674192190170295,
+            "bbox": [
+              279,
+              689,
+              326,
+              706
+            ]
+          }
+        },
+        {
+          "line": 58,
+          "bbox": [
+            399,
+            691,
+            435,
+            706
+          ],
+          "stage1": {
+            "text": "(c）2R",
+            "engine": "rapidocr",
+            "confidence": 74.6057677268982,
+            "bbox": [
+              399,
+              691,
+              435,
+              706
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(c）2R",
+            "engine": "rapidocr",
+            "confidence": 74.6057677268982,
+            "bbox": [
+              399,
+              691,
+              435,
+              706
+            ]
+          }
+        },
+        {
+          "line": 59,
+          "bbox": [
+            522,
+            693,
+            558,
+            708
+          ],
+          "stage1": {
+            "text": "(d)nR",
+            "engine": "rapidocr",
+            "confidence": 84.89755988121033,
+            "bbox": [
+              522,
+              693,
+              558,
+              708
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(d)nR",
+            "engine": "rapidocr",
+            "confidence": 84.89755988121033,
+            "bbox": [
+              522,
+              693,
+              558,
+              708
+            ]
+          }
+        },
+        {
+          "line": 60,
+          "bbox": [
+            153,
+            701,
+            745,
+            731
+          ],
+          "stage1": {
+            "text": "Whena bodyfalls tromaheightunder the influence of gravity (neglecting air resistance).itexperiences（3)",
+            "engine": "rapidocr",
+            "confidence": 84.58417139801324,
+            "bbox": [
+              153,
+              701,
+              745,
+              731
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Whena bodyfalls tromaheightunder the influence of gravity (neglecting air resistance).itexperiences（3)",
+            "engine": "rapidocr",
+            "confidence": 84.58417139801324,
+            "bbox": [
+              153,
+              701,
+              745,
+              731
+            ]
+          }
+        },
+        {
+          "line": 61,
+          "bbox": [
+            165,
+            709,
+            1029,
+            746
+          ],
+          "stage1": {
+            "text": "him trkarj to the waten and stirred it.After some time.the dirt particles clumped together and setled at the",
+            "engine": "rapidocr",
+            "confidence": 86.44137441836021,
+            "bbox": [
+              165,
+              709,
+              1029,
+              746
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "him trkarj to the waten and stirred it.After some time.the dirt particles clumped together and setled at the",
+            "engine": "rapidocr",
+            "confidence": 86.44137441836021,
+            "bbox": [
+              165,
+              709,
+              1029,
+              746
+            ]
+          }
+        },
+        {
+          "line": 62,
+          "bbox": [
+            156,
+            720,
+            265,
+            738
+          ],
+          "stage1": {
+            "text": "al uniform motion",
+            "engine": "rapidocr",
+            "confidence": 76.23464903410743,
+            "bbox": [
+              156,
+              720,
+              265,
+              738
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "al uniform motion",
+            "engine": "rapidocr",
+            "confidence": 76.23464903410743,
+            "bbox": [
+              156,
+              720,
+              265,
+              738
+            ]
+          }
+        },
+        {
+          "line": 63,
+          "bbox": [
+            443,
+            722,
+            545,
+            742
+          ],
+          "stage1": {
+            "text": "[b)uniform speed",
+            "engine": "rapidocr",
+            "confidence": 91.51851683855057,
+            "bbox": [
+              443,
+              722,
+              545,
+              742
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "[b)uniform speed",
+            "engine": "rapidocr",
+            "confidence": 91.51851683855057,
+            "bbox": [
+              443,
+              722,
+              545,
+              742
+            ]
+          }
+        },
+        {
+          "line": 64,
+          "bbox": [
+            164,
+            733,
+            1016,
+            769
+          ],
+          "stage1": {
+            "text": "bottom Thon she caretully poured the clear water into another container and finally passed it through a flter",
+            "engine": "rapidocr",
+            "confidence": 91.76457748500579,
+            "bbox": [
+              164,
+              733,
+              1016,
+              769
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "bottom Thon she caretully poured the clear water into another container and finally passed it through a flter",
+            "engine": "rapidocr",
+            "confidence": 91.76457748500579,
+            "bbox": [
+              164,
+              733,
+              1016,
+              769
+            ]
+          }
+        },
+        {
+          "line": 65,
+          "bbox": [
+            160,
+            737,
+            291,
+            755
+          ],
+          "stage1": {
+            "text": "Unitormacceleration",
+            "engine": "rapidocr",
+            "confidence": 91.84412077853554,
+            "bbox": [
+              160,
+              737,
+              291,
+              755
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Unitormacceleration",
+            "engine": "rapidocr",
+            "confidence": 91.84412077853554,
+            "bbox": [
+              160,
+              737,
+              291,
+              755
+            ]
+          }
+        },
+        {
+          "line": 66,
+          "bbox": [
+            442,
+            740,
+            607,
+            760
+          ],
+          "stage1": {
+            "text": "（d)Non-uniform acceleratian",
+            "engine": "rapidocr",
+            "confidence": 93.02333902429652,
+            "bbox": [
+              442,
+              740,
+              607,
+              760
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "（d)Non-uniform acceleratian",
+            "engine": "rapidocr",
+            "confidence": 93.02333902429652,
+            "bbox": [
+              442,
+              740,
+              607,
+              760
+            ]
+          }
+        },
+        {
+          "line": 67,
+          "bbox": [
+            111,
+            750,
+            738,
+            781
+          ],
+          "stage1": {
+            "text": "Questions 3-4 Assertion and reason type questions.In which two statements aregiven-one labelled Assertion",
+            "engine": "rapidocr",
+            "confidence": 92.39604456084115,
+            "bbox": [
+              111,
+              750,
+              738,
+              781
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Questions 3-4 Assertion and reason type questions.In which two statements aregiven-one labelled Assertion",
+            "engine": "rapidocr",
+            "confidence": 92.39604456084115,
+            "bbox": [
+              111,
+              750,
+              738,
+              781
+            ]
+          }
+        },
+        {
+          "line": 68,
+          "bbox": [
+            165,
+            759,
+            386,
+            782
+          ],
+          "stage1": {
+            "text": "puptr to obtain clean water.",
+            "engine": "rapidocr",
+            "confidence": 89.14024627634457,
+            "bbox": [
+              165,
+              759,
+              386,
+              782
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "puptr to obtain clean water.",
+            "engine": "rapidocr",
+            "confidence": 89.14024627634457,
+            "bbox": [
+              165,
+              759,
+              386,
+              782
+            ]
+          }
+        },
+        {
+          "line": 69,
+          "bbox": [
+            111,
+            765,
+            735,
+            798
+          ],
+          "stage1": {
+            "text": "(A}and the otherlabelled Reason (R). Select the correct answer to these questions from the codes (a),(b),（c）",
+            "engine": "rapidocr",
+            "confidence": 87.32085037562582,
+            "bbox": [
+              111,
+              765,
+              735,
+              798
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(A}and the otherlabelled Reason (R). Select the correct answer to these questions from the codes (a),(b),（c）",
+            "engine": "rapidocr",
+            "confidence": 87.32085037562582,
+            "bbox": [
+              111,
+              765,
+              735,
+              798
+            ]
+          }
+        },
+        {
+          "line": 70,
+          "bbox": [
+            165,
+            782,
+            250,
+            803
+          ],
+          "stage1": {
+            "text": "Questions:",
+            "engine": "rapidocr",
+            "confidence": 94.97389256954193,
+            "bbox": [
+              165,
+              782,
+              250,
+              803
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Questions:",
+            "engine": "rapidocr",
+            "confidence": 94.97389256954193,
+            "bbox": [
+              165,
+              782,
+              250,
+              803
+            ]
+          }
+        },
+        {
+          "line": 71,
+          "bbox": [
+            205,
+            801,
+            691,
+            831
+          ],
+          "stage1": {
+            "text": "and reasonboth are correct statements andreasens correctexplanation for assertion",
+            "engine": "rapidocr",
+            "confidence": 92.85124481460194,
+            "bbox": [
+              205,
+              801,
+              691,
+              831
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "and reasonboth are correct statements andreasens correctexplanation for assertion",
+            "engine": "rapidocr",
+            "confidence": 92.85124481460194,
+            "bbox": [
+              205,
+              801,
+              691,
+              831
+            ]
+          }
+        },
+        {
+          "line": 72,
+          "bbox": [
+            162,
+            826,
+            833,
+            860
+          ],
+          "stage1": {
+            "text": "2Name the process used when clear water is carefully poured Intn another containen",
+            "engine": "rapidocr",
+            "confidence": 91.19796513057337,
+            "bbox": [
+              162,
+              826,
+              833,
+              860
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "2Name the process used when clear water is carefully poured Intn another containen",
+            "engine": "rapidocr",
+            "confidence": 91.19796513057337,
+            "bbox": [
+              162,
+              826,
+              833,
+              860
+            ]
+          }
+        },
+        {
+          "line": 73,
+          "bbox": [
+            152,
+            836,
+            492,
+            859
+          ],
+          "stage1": {
+            "text": "Assertion scorrect statement butreasoniswrong statement",
+            "engine": "rapidocr",
+            "confidence": 91.67676811868493,
+            "bbox": [
+              152,
+              836,
+              492,
+              859
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Assertion scorrect statement butreasoniswrong statement",
+            "engine": "rapidocr",
+            "confidence": 91.67676811868493,
+            "bbox": [
+              152,
+              836,
+              492,
+              859
+            ]
+          }
+        },
+        {
+          "line": 74,
+          "bbox": [
+            153,
+            853,
+            493,
+            876
+          ],
+          "stage1": {
+            "text": "Assertian swrong statement butreasonis correct statement.",
+            "engine": "rapidocr",
+            "confidence": 91.31352477952053,
+            "bbox": [
+              153,
+              853,
+              493,
+              876
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Assertian swrong statement butreasonis correct statement.",
+            "engine": "rapidocr",
+            "confidence": 91.31352477952053,
+            "bbox": [
+              153,
+              853,
+              493,
+              876
+            ]
+          }
+        },
+        {
+          "line": 75,
+          "bbox": [
+            152,
+            870,
+            439,
+            891
+          ],
+          "stage1": {
+            "text": "A} Constant speed in a cirele is accelerated motion.",
+            "engine": "rapidocr",
+            "confidence": 87.54928031793008,
+            "bbox": [
+              152,
+              870,
+              439,
+              891
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "A} Constant speed in a cirele is accelerated motion.",
+            "engine": "rapidocr",
+            "confidence": 87.54928031793008,
+            "bbox": [
+              152,
+              870,
+              439,
+              891
+            ]
+          }
+        },
+        {
+          "line": 76,
+          "bbox": [
+            151,
+            886,
+            346,
+            907
+          ],
+          "stage1": {
+            "text": "(R)Directon changes cantinuously.",
+            "engine": "rapidocr",
+            "confidence": 90.92890873099819,
+            "bbox": [
+              151,
+              886,
+              346,
+              907
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(R)Directon changes cantinuously.",
+            "engine": "rapidocr",
+            "confidence": 90.92890873099819,
+            "bbox": [
+              151,
+              886,
+              346,
+              907
+            ]
+          }
+        },
+        {
+          "line": 77,
+          "bbox": [
+            152,
+            902,
+            424,
+            926
+          ],
+          "stage1": {
+            "text": "AlSpeedometer Measuresinstantancous spced",
+            "engine": "rapidocr",
+            "confidence": 88.02551234640727,
+            "bbox": [
+              152,
+              902,
+              424,
+              926
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "AlSpeedometer Measuresinstantancous spced",
+            "engine": "rapidocr",
+            "confidence": 88.02551234640727,
+            "bbox": [
+              152,
+              902,
+              424,
+              926
+            ]
+          }
+        },
+        {
+          "line": 78,
+          "bbox": [
+            732,
+            905,
+            748,
+            918
+          ],
+          "stage1": {
+            "text": "(1)",
+            "engine": "rapidocr",
+            "confidence": 50.330013036727905,
+            "bbox": [
+              732,
+              905,
+              748,
+              918
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "needs_review",
+          "final": {
+            "text": "(1)",
+            "engine": "rapidocr",
+            "confidence": 50.330013036727905,
+            "bbox": [
+              732,
+              905,
+              748,
+              918
+            ]
+          }
+        },
+        {
+          "line": 79,
+          "bbox": [
+            167,
+            919,
+            402,
+            941
+          ],
+          "stage1": {
+            "text": "Avergespeed s total distance/total time",
+            "engine": "rapidocr",
+            "confidence": 84.84807770985825,
+            "bbox": [
+              167,
+              919,
+              402,
+              941
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Avergespeed s total distance/total time",
+            "engine": "rapidocr",
+            "confidence": 84.84807770985825,
+            "bbox": [
+              167,
+              919,
+              402,
+              941
+            ]
+          }
+        },
+        {
+          "line": 80,
+          "bbox": [
+            504,
+            922,
+            739,
+            949
+          ],
+          "stage1": {
+            "text": "Section-C(Physics 12 marks)",
+            "engine": "rapidocr",
+            "confidence": 96.80528751126042,
+            "bbox": [
+              504,
+              922,
+              739,
+              949
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Section-C(Physics 12 marks)",
+            "engine": "rapidocr",
+            "confidence": 96.80528751126042,
+            "bbox": [
+              504,
+              922,
+              739,
+              949
+            ]
+          }
+        },
+        {
+          "line": 81,
+          "bbox": [
+            189,
+            941,
+            942,
+            977
+          ],
+          "stage1": {
+            "text": "LA partide s moving in a crcular path of Tadiusr The displacementafter half a circle would be?",
+            "engine": "rapidocr",
+            "confidence": 90.2134099856336,
+            "bbox": [
+              189,
+              941,
+              942,
+              977
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "LA partide s moving in a crcular path of Tadiusr The displacementafter half a circle would be?",
+            "engine": "rapidocr",
+            "confidence": 90.2134099856336,
+            "bbox": [
+              189,
+              941,
+              942,
+              977
+            ]
+          }
+        },
+        {
+          "line": 82,
+          "bbox": [
+            732,
+            941,
+            749,
+            954
+          ],
+          "stage1": {
+            "text": "(1)",
+            "engine": "rapidocr",
+            "confidence": 54.5295774936676,
+            "bbox": [
+              732,
+              941,
+              749,
+              954
+            ]
+          },
+          "stage2": {
+            "text": "S",
+            "engine": "rapidocr",
+            "confidence": 70.0505256652832,
+            "bbox": [
+              2,
+              5,
+              18,
+              18
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 70.0505256652832
+          },
+          "stage3": [
+            {
+              "text": "S",
+              "engine": "rapidocr",
+              "confidence": 70.0505256652832,
+              "bbox": [
+                2,
+                5,
+                18,
+                18
+              ],
+              "agreement": 0,
+              "fuzzy_agreement": 0.0,
+              "rank": 70.0505256652832
+            }
+          ],
+          "status": "needs_review",
+          "final": {
+            "text": "S",
+            "engine": "rapidocr",
+            "confidence": 70.0505256652832,
+            "bbox": [
+              2,
+              5,
+              18,
+              18
+            ],
+            "agreement": 0,
+            "fuzzy_agreement": 0.0,
+            "rank": 70.0505256652832
+          }
+        },
+        {
+          "line": 83,
+          "bbox": [
+            1023,
+            955,
+            1051,
+            980
+          ],
+          "stage1": {
+            "text": "山)",
+            "engine": "rapidocr",
+            "confidence": 76.24722719192505,
+            "bbox": [
+              1023,
+              955,
+              1051,
+              980
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "山)",
+            "engine": "rapidocr",
+            "confidence": 76.24722719192505,
+            "bbox": [
+              1023,
+              955,
+              1051,
+              980
+            ]
+          }
+        },
+        {
+          "line": 84,
+          "bbox": [
+            193,
+            957,
+            293,
+            970
+          ],
+          "stage1": {
+            "text": "pwnto theirclass",
+            "engine": "rapidocr",
+            "confidence": 81.06731027364731,
+            "bbox": [
+              193,
+              957,
+              293,
+              970
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "pwnto theirclass",
+            "engine": "rapidocr",
+            "confidence": 81.06731027364731,
+            "bbox": [
+              193,
+              957,
+              293,
+              970
+            ]
+          }
+        },
+        {
+          "line": 85,
+          "bbox": [
+            433,
+            957,
+            722,
+            992
+          ],
+          "stage1": {
+            "text": "if theheight of each floor is3m,ind:(i）the total",
+            "engine": "rapidocr",
+            "confidence": 79.42335133751234,
+            "bbox": [
+              433,
+              957,
+              722,
+              992
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "if theheight of each floor is3m,ind:(i）the total",
+            "engine": "rapidocr",
+            "confidence": 79.42335133751234,
+            "bbox": [
+              433,
+              957,
+              722,
+              992
+            ]
+          }
+        },
+        {
+          "line": 86,
+          "bbox": [
+            395,
+            970,
+            456,
+            991
+          ],
+          "stage1": {
+            "text": "(0）2RR",
+            "engine": "rapidocr",
+            "confidence": 61.57714476188024,
+            "bbox": [
+              395,
+              970,
+              456,
+              991
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(0）2RR",
+            "engine": "rapidocr",
+            "confidence": 61.57714476188024,
+            "bbox": [
+              395,
+              970,
+              456,
+              991
+            ]
+          }
+        },
+        {
+          "line": 87,
+          "bbox": [
+            562,
+            972,
+            611,
+            993
+          ],
+          "stage1": {
+            "text": "(0)2R",
+            "engine": "rapidocr",
+            "confidence": 69.55497860908508,
+            "bbox": [
+              562,
+              972,
+              611,
+              993
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(0)2R",
+            "engine": "rapidocr",
+            "confidence": 69.55497860908508,
+            "bbox": [
+              562,
+              972,
+              611,
+              993
+            ]
+          }
+        },
+        {
+          "line": 88,
+          "bbox": [
+            192,
+            974,
+            291,
+            987
+          ],
+          "stage1": {
+            "text": "dstance travetied",
+            "engine": "rapidocr",
+            "confidence": 88.77492441850549,
+            "bbox": [
+              192,
+              974,
+              291,
+              987
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "dstance travetied",
+            "engine": "rapidocr",
+            "confidence": 88.77492441850549,
+            "bbox": [
+              192,
+              974,
+              291,
+              987
+            ]
+          }
+        },
+        {
+          "line": 89,
+          "bbox": [
+            733,
+            975,
+            785,
+            996
+          ],
+          "stage1": {
+            "text": "(d)RR",
+            "engine": "rapidocr",
+            "confidence": 79.47814464569092,
+            "bbox": [
+              733,
+              975,
+              785,
+              996
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(d)RR",
+            "engine": "rapidocr",
+            "confidence": 79.47814464569092,
+            "bbox": [
+              733,
+              975,
+              785,
+              996
+            ]
+          }
+        },
+        {
+          "line": 90,
+          "bbox": [
+            187,
+            986,
+            1049,
+            1027
+          ],
+          "stage1": {
+            "text": "2When a body falls trom a height under the lnfiuence of gravity (neglecting air resstance). experiences3)",
+            "engine": "rapidocr",
+            "confidence": 90.75869106111072,
+            "bbox": [
+              187,
+              986,
+              1049,
+              1027
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "2When a body falls trom a height under the lnfiuence of gravity (neglecting air resstance). experiences3)",
+            "engine": "rapidocr",
+            "confidence": 90.75869106111072,
+            "bbox": [
+              187,
+              986,
+              1049,
+              1027
+            ]
+          }
+        },
+        {
+          "line": 91,
+          "bbox": [
+            217,
+            1011,
+            373,
+            1039
+          ],
+          "stage1": {
+            "text": "(a)uniferm moton",
+            "engine": "rapidocr",
+            "confidence": 86.14765740931034,
+            "bbox": [
+              217,
+              1011,
+              373,
+              1039
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(a)uniferm moton",
+            "engine": "rapidocr",
+            "confidence": 86.14765740931034,
+            "bbox": [
+              217,
+              1011,
+              373,
+              1039
+            ]
+          }
+        },
+        {
+          "line": 92,
+          "bbox": [
+            624,
+            1019,
+            765,
+            1042
+          ],
+          "stage1": {
+            "text": "(b)uniform speed",
+            "engine": "rapidocr",
+            "confidence": 94.11306418478489,
+            "bbox": [
+              624,
+              1019,
+              765,
+              1042
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(b)uniform speed",
+            "engine": "rapidocr",
+            "confidence": 94.11306418478489,
+            "bbox": [
+              624,
+              1019,
+              765,
+              1042
+            ]
+          }
+        },
+        {
+          "line": 93,
+          "bbox": [
+            216,
+            1038,
+            408,
+            1061
+          ],
+          "stage1": {
+            "text": "tet Unitorm acceleation",
+            "engine": "rapidocr",
+            "confidence": 81.91639884658481,
+            "bbox": [
+              216,
+              1038,
+              408,
+              1061
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "tet Unitorm acceleation",
+            "engine": "rapidocr",
+            "confidence": 81.91639884658481,
+            "bbox": [
+              216,
+              1038,
+              408,
+              1061
+            ]
+          }
+        },
+        {
+          "line": 94,
+          "bbox": [
+            623,
+            1039,
+            852,
+            1068
+          ],
+          "stage1": {
+            "text": "(d) Non-uniform acceleration",
+            "engine": "rapidocr",
+            "confidence": 91.24922496931893,
+            "bbox": [
+              623,
+              1039,
+              852,
+              1068
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(d) Non-uniform acceleration",
+            "engine": "rapidocr",
+            "confidence": 91.24922496931893,
+            "bbox": [
+              623,
+              1039,
+              852,
+              1068
+            ]
+          }
+        },
+        {
+          "line": 95,
+          "bbox": [
+            157,
+            1055,
+            1037,
+            1097
+          ],
+          "stage1": {
+            "text": "Qucstions 3-4 Assertion and reason type questions. In which two statements are given-one labelled Assertion",
+            "engine": "rapidocr",
+            "confidence": 95.6202177243812,
+            "bbox": [
+              157,
+              1055,
+              1037,
+              1097
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Qucstions 3-4 Assertion and reason type questions. In which two statements are given-one labelled Assertion",
+            "engine": "rapidocr",
+            "confidence": 95.6202177243812,
+            "bbox": [
+              157,
+              1055,
+              1037,
+              1097
+            ]
+          }
+        },
+        {
+          "line": 96,
+          "bbox": [
+            154,
+            1077,
+            1034,
+            1123
+          ],
+          "stage1": {
+            "text": "(Al and the other labelled Reason (R). Select the correct answer to these questions from the codes (a), (b),(c)",
+            "engine": "rapidocr",
+            "confidence": 90.27732755686786,
+            "bbox": [
+              154,
+              1077,
+              1034,
+              1123
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(Al and the other labelled Reason (R). Select the correct answer to these questions from the codes (a), (b),(c)",
+            "engine": "rapidocr",
+            "confidence": 90.27732755686786,
+            "bbox": [
+              154,
+              1077,
+              1034,
+              1123
+            ]
+          }
+        },
+        {
+          "line": 97,
+          "bbox": [
+            155,
+            1105,
+            345,
+            1130
+          ],
+          "stage1": {
+            "text": "and (d） as rtven below.",
+            "engine": "rapidocr",
+            "confidence": 85.57617923487788,
+            "bbox": [
+              155,
+              1105,
+              345,
+              1130
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "and (d） as rtven below.",
+            "engine": "rapidocr",
+            "confidence": 85.57617923487788,
+            "bbox": [
+              155,
+              1105,
+              345,
+              1130
+            ]
+          }
+        },
+        {
+          "line": 98,
+          "bbox": [
+            182,
+            1125,
+            977,
+            1168
+          ],
+          "stage1": {
+            "text": "Asseron and reason both are correct statements and reasan s correct explanation for assertion.",
+            "engine": "rapidocr",
+            "confidence": 90.40858501449544,
+            "bbox": [
+              182,
+              1125,
+              977,
+              1168
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Asseron and reason both are correct statements and reasan s correct explanation for assertion.",
+            "engine": "rapidocr",
+            "confidence": 90.40858501449544,
+            "bbox": [
+              182,
+              1125,
+              977,
+              1168
+            ]
+          }
+        },
+        {
+          "line": 99,
+          "bbox": [
+            179,
+            1149,
+            1004,
+            1193
+          ],
+          "stage1": {
+            "text": "b.Asurtian and reason both are correct statements but reason isnot corect explanation for asserton",
+            "engine": "rapidocr",
+            "confidence": 88.34497481584549,
+            "bbox": [
+              179,
+              1149,
+              1004,
+              1193
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "b.Asurtian and reason both are correct statements but reason isnot corect explanation for asserton",
+            "engine": "rapidocr",
+            "confidence": 88.34497481584549,
+            "bbox": [
+              179,
+              1149,
+              1004,
+              1193
+            ]
+          }
+        },
+        {
+          "line": 100,
+          "bbox": [
+            181,
+            1175,
+            692,
+            1208
+          ],
+          "stage1": {
+            "text": "cAsserton &comect statement but reascnis wrong statement",
+            "engine": "rapidocr",
+            "confidence": 89.00068710957255,
+            "bbox": [
+              181,
+              1175,
+              692,
+              1208
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "cAsserton &comect statement but reascnis wrong statement",
+            "engine": "rapidocr",
+            "confidence": 89.00068710957255,
+            "bbox": [
+              181,
+              1175,
+              692,
+              1208
+            ]
+          }
+        },
+        {
+          "line": 101,
+          "bbox": [
+            180,
+            1199,
+            695,
+            1232
+          ],
+          "stage1": {
+            "text": "dAssertion swron statement but reason iscorrect statement.",
+            "engine": "rapidocr",
+            "confidence": 90.8227726817131,
+            "bbox": [
+              180,
+              1199,
+              695,
+              1232
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "dAssertion swron statement but reason iscorrect statement.",
+            "engine": "rapidocr",
+            "confidence": 90.8227726817131,
+            "bbox": [
+              180,
+              1199,
+              695,
+              1232
+            ]
+          }
+        },
+        {
+          "line": 102,
+          "bbox": [
+            179,
+            1221,
+            617,
+            1255
+          ],
+          "stage1": {
+            "text": "3.(A) Constant speed ina crele isaccelerated motion.",
+            "engine": "rapidocr",
+            "confidence": 83.22734712408139,
+            "bbox": [
+              179,
+              1221,
+              617,
+              1255
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "3.(A) Constant speed ina crele isaccelerated motion.",
+            "engine": "rapidocr",
+            "confidence": 83.22734712408139,
+            "bbox": [
+              179,
+              1221,
+              617,
+              1255
+            ]
+          }
+        },
+        {
+          "line": 103,
+          "bbox": [
+            210,
+            1247,
+            485,
+            1275
+          ],
+          "stage1": {
+            "text": "(R) Drecdo changeycantinuousy",
+            "engine": "rapidocr",
+            "confidence": 74.46199706916151,
+            "bbox": [
+              210,
+              1247,
+              485,
+              1275
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(R) Drecdo changeycantinuousy",
+            "engine": "rapidocr",
+            "confidence": 74.46199706916151,
+            "bbox": [
+              210,
+              1247,
+              485,
+              1275
+            ]
+          }
+        },
+        {
+          "line": 104,
+          "bbox": [
+            206,
+            1272,
+            595,
+            1299
+          ],
+          "stage1": {
+            "text": "(A) Speedometer Measures mstantancous spced.",
+            "engine": "rapidocr",
+            "confidence": 89.40256894989447,
+            "bbox": [
+              206,
+              1272,
+              595,
+              1299
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(A) Speedometer Measures mstantancous spced.",
+            "engine": "rapidocr",
+            "confidence": 89.40256894989447,
+            "bbox": [
+              206,
+              1272,
+              595,
+              1299
+            ]
+          }
+        },
+        {
+          "line": 105,
+          "bbox": [
+            209,
+            1295,
+            567,
+            1322
+          ],
+          "stage1": {
+            "text": "(R)Averge speed b total ditance/totai time",
+            "engine": "rapidocr",
+            "confidence": 84.84983032657986,
+            "bbox": [
+              209,
+              1295,
+              567,
+              1322
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(R)Averge speed b total ditance/totai time",
+            "engine": "rapidocr",
+            "confidence": 84.84983032657986,
+            "bbox": [
+              209,
+              1295,
+              567,
+              1322
+            ]
+          }
+        },
+        {
+          "line": 106,
+          "bbox": [
+            206,
+            1366,
+            449,
+            1390
+          ],
+          "stage1": {
+            "text": "vermicaldstance travetdand",
+            "engine": "rapidocr",
+            "confidence": 76.15229177933472,
+            "bbox": [
+              206,
+              1366,
+              449,
+              1390
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "vermicaldstance travetdand",
+            "engine": "rapidocr",
+            "confidence": 76.15229177933472,
+            "bbox": [
+              206,
+              1366,
+              449,
+              1390
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 101,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 5
+      }
+    }
+  ],
+  "errors": []
+}

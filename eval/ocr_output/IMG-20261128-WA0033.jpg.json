@@ -1,0 +1,441 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20261128-WA0033.jpg",
+      "page": 1,
+      "image_size": [
+        1280,
+        128
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 12,
+      "text": "4/36\n4/36\nSTR\nSTR\n79Br(49.7%) and\n79Br(49.7%)and\n35\nQ.15\nthe average atomic mass ofbromine atom.\n35\nQ.15\nthe average atomic mass of bromine atom.",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            98,
+            6,
+            150,
+            33
+          ],
+          "stage1": {
+            "text": "4/36",
+            "engine": "rapidocr",
+            "confidence": 99.67982620000839,
+            "bbox": [
+              98,
+              6,
+              150,
+              33
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4/36",
+            "engine": "rapidocr",
+            "confidence": 99.67982620000839,
+            "bbox": [
+              98,
+              6,
+              150,
+              33
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            136,
+            7,
+            213,
+            48
+          ],
+          "stage1": {
+            "text": "4/36",
+            "engine": "rapidocr",
+            "confidence": 99.66224431991577,
+            "bbox": [
+              136,
+              7,
+              213,
+              48
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4/36",
+            "engine": "rapidocr",
+            "confidence": 99.66224431991577,
+            "bbox": [
+              136,
+              7,
+              213,
+              48
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            1237,
+            24,
+            1279,
+            59
+          ],
+          "stage1": {
+            "text": "STR",
+            "engine": "rapidocr",
+            "confidence": 99.46717222531638,
+            "bbox": [
+              1237,
+              24,
+              1279,
+              59
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "STR",
+            "engine": "rapidocr",
+            "confidence": 99.46717222531638,
+            "bbox": [
+              1237,
+              24,
+              1279,
+              59
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            1741,
+            34,
+            1799,
+            83
+          ],
+          "stage1": {
+            "text": "STR",
+            "engine": "rapidocr",
+            "confidence": 99.27537242571512,
+            "bbox": [
+              1741,
+              34,
+              1799,
+              83
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "STR",
+            "engine": "rapidocr",
+            "confidence": 99.27537242571512,
+            "bbox": [
+              1741,
+              34,
+              1799,
+              83
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            837,
+            40,
+            1052,
+            102
+          ],
+          "stage1": {
+            "text": "79Br(49.7%) and",
+            "engine": "rapidocr",
+            "confidence": 91.5418295065562,
+            "bbox": [
+              837,
+              40,
+              1052,
+              102
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "79Br(49.7%) and",
+            "engine": "rapidocr",
+            "confidence": 91.5418295065562,
+            "bbox": [
+              837,
+              40,
+              1052,
+              102
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            1179,
+            58,
+            1481,
+            145
+          ],
+          "stage1": {
+            "text": "79Br(49.7%)and",
+            "engine": "rapidocr",
+            "confidence": 88.83585546697888,
+            "bbox": [
+              1179,
+              58,
+              1481,
+              145
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "79Br(49.7%)and",
+            "engine": "rapidocr",
+            "confidence": 88.83585546697888,
+            "bbox": [
+              1179,
+              58,
+              1481,
+              145
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "bbox": [
+            848,
+            70,
+            871,
+            87
+          ],
+          "stage1": {
+            "text": "35",
+            "engine": "rapidocr",
+            "confidence": 99.85886216163635,
+            "bbox": [
+              848,
+              70,
+              871,
+              87
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "35",
+            "engine": "rapidocr",
+            "confidence": 99.85886216163635,
+            "bbox": [
+              848,
+              70,
+              871,
+              87
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "bbox": [
+            1240,
+            75,
+            1279,
+            108
+          ],
+          "stage1": {
+            "text": "Q.15",
+            "engine": "rapidocr",
+            "confidence": 99.6258482336998,
+            "bbox": [
+              1240,
+              75,
+              1279,
+              108
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q.15",
+            "engine": "rapidocr",
+            "confidence": 99.6258482336998,
+            "bbox": [
+              1240,
+              75,
+              1279,
+              108
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "bbox": [
+            153,
+            88,
+            627,
+            126
+          ],
+          "stage1": {
+            "text": "the average atomic mass ofbromine atom.",
+            "engine": "rapidocr",
+            "confidence": 95.12343528943184,
+            "bbox": [
+              153,
+              88,
+              627,
+              126
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the average atomic mass ofbromine atom.",
+            "engine": "rapidocr",
+            "confidence": 95.12343528943184,
+            "bbox": [
+              153,
+              88,
+              627,
+              126
+            ]
+          }
+        },
+        {
+          "line": 10,
+          "bbox": [
+            1193,
+            97,
+            1225,
+            121
+          ],
+          "stage1": {
+            "text": "35",
+            "engine": "rapidocr",
+            "confidence": 99.51812028884888,
+            "bbox": [
+              1193,
+              97,
+              1225,
+              121
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "35",
+            "engine": "rapidocr",
+            "confidence": 99.51812028884888,
+            "bbox": [
+              1193,
+              97,
+              1225,
+              121
+            ]
+          }
+        },
+        {
+          "line": 11,
+          "bbox": [
+            1743,
+            106,
+            1799,
+            152
+          ],
+          "stage1": {
+            "text": "Q.15",
+            "engine": "rapidocr",
+            "confidence": 99.59257692098618,
+            "bbox": [
+              1743,
+              106,
+              1799,
+              152
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Q.15",
+            "engine": "rapidocr",
+            "confidence": 99.59257692098618,
+            "bbox": [
+              1743,
+              106,
+              1799,
+              152
+            ]
+          }
+        },
+        {
+          "line": 12,
+          "bbox": [
+            215,
+            123,
+            881,
+            179
+          ],
+          "stage1": {
+            "text": "the average atomic mass of bromine atom.",
+            "engine": "rapidocr",
+            "confidence": 95.29264360666275,
+            "bbox": [
+              215,
+              123,
+              881,
+              179
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "the average atomic mass of bromine atom.",
+            "engine": "rapidocr",
+            "confidence": 95.29264360666275,
+            "bbox": [
+              215,
+              123,
+              881,
+              179
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 12,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 0
+      }
+    }
+  ],
+  "errors": []
+}

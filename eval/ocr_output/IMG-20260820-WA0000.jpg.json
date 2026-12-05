@@ -1,0 +1,237 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20260820-WA0000.jpg",
+      "page": 1,
+      "image_size": [
+        192,
+        1376
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 6,
+      "text": "bromine\nbromime\ncarbon element.\n(of12and14),theyareapairofisotopes.\ncarbon element.\n(of 12 and 14),they are a pair of isotopes",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            14,
+            55,
+            32,
+            161
+          ],
+          "stage1": {
+            "text": "bromine",
+            "engine": "rapidocr",
+            "confidence": 98.51851037570408,
+            "bbox": [
+              14,
+              55,
+              32,
+              161
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "bromine",
+            "engine": "rapidocr",
+            "confidence": 98.51851037570408,
+            "bbox": [
+              14,
+              55,
+              32,
+              161
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            17,
+            72,
+            43,
+            211
+          ],
+          "stage1": {
+            "text": "bromime",
+            "engine": "rapidocr",
+            "confidence": 94.13350735391889,
+            "bbox": [
+              17,
+              72,
+              43,
+              211
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "bromime",
+            "engine": "rapidocr",
+            "confidence": 94.13350735391889,
+            "bbox": [
+              17,
+              72,
+              43,
+              211
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            128,
+            72,
+            154,
+            261
+          ],
+          "stage1": {
+            "text": "carbon element.",
+            "engine": "rapidocr",
+            "confidence": 97.99489378929138,
+            "bbox": [
+              128,
+              72,
+              154,
+              261
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "carbon element.",
+            "engine": "rapidocr",
+            "confidence": 97.99489378929138,
+            "bbox": [
+              128,
+              72,
+              154,
+              261
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            154,
+            79,
+            191,
+            549
+          ],
+          "stage1": {
+            "text": "(of12and14),theyareapairofisotopes.",
+            "engine": "rapidocr",
+            "confidence": 91.50980080877031,
+            "bbox": [
+              154,
+              79,
+              191,
+              549
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(of12and14),theyareapairofisotopes.",
+            "engine": "rapidocr",
+            "confidence": 91.50980080877031,
+            "bbox": [
+              154,
+              79,
+              191,
+              549
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            167,
+            93,
+            202,
+            342
+          ],
+          "stage1": {
+            "text": "carbon element.",
+            "engine": "rapidocr",
+            "confidence": 97.90701905886333,
+            "bbox": [
+              167,
+              93,
+              202,
+              342
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "carbon element.",
+            "engine": "rapidocr",
+            "confidence": 97.90701905886333,
+            "bbox": [
+              167,
+              93,
+              202,
+              342
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            201,
+            103,
+            250,
+            715
+          ],
+          "stage1": {
+            "text": "(of 12 and 14),they are a pair of isotopes",
+            "engine": "rapidocr",
+            "confidence": 94.44254423890796,
+            "bbox": [
+              201,
+              103,
+              250,
+              715
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "(of 12 and 14),they are a pair of isotopes",
+            "engine": "rapidocr",
+            "confidence": 94.44254423890796,
+            "bbox": [
+              201,
+              103,
+              250,
+              715
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 6,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 0
+      }
+    }
+  ],
+  "errors": []
+}

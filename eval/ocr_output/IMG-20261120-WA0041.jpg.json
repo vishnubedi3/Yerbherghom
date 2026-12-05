@@ -1,0 +1,1393 @@
+{
+  "pipeline": "three-stage-segmented-ocr",
+  "engine_order": [
+    "Tesseract",
+    "RapidOCR",
+    "PaddleOCR/EasyOCR + Tesseract variants"
+  ],
+  "inputs": [
+    {
+      "source": "archives/needed1/IMG-20261120-WA0041.jpg",
+      "page": 1,
+      "image_size": [
+        1152,
+        658
+      ],
+      "thresholds": {
+        "stage1": 60.0,
+        "stage2": 90.0
+      },
+      "line_count": 40,
+      "text": "gdomPlantaeis asfollows:\nngdomPlantaeis asfollows:\nKINGDOM:PLANTAE\nKINGDOM:PLANTAE\nPlant body is not\nPlant body is differentiated\nwell differentiated\nPlant body is not\nPlants do not possess\nPlant body is differentiated\nPlants possess\nwell differentiated\n1.THALLOPHYTA\nvascular tissue (i.e.,\nvascular tissues (i.e.,\nXylem and phloem)\nXylem and phloem)\nPlants do not possess\n2.BRYOPHYTA\nPlants possess\n1.THALLOPHYTA\nvascular tissue (l.e.,\nvascular tissues (ie.\nXylem and phloem)\nPlants do not produce seeds\nPlants produce seeds\nXylem and phloem)\n3.PTERIDOPHYTA\n2.BRYOPHYTA\nPlants bear seeds inside fruits\nPlants bear naked seeds\nPlants do not produce seeds\nPlants produce seeds\n5.ANGIOSPERMS\n4.GYMNOSPERMS\n3.PTERIDOPHYTA\nPlants bear seeds inside fruits\nPlants bear naked seeds\n5.ANGIOSPERMS\n4.GYMNOSPERMS",
+      "lines": [
+        {
+          "line": 1,
+          "bbox": [
+            604,
+            0,
+            862,
+            23
+          ],
+          "stage1": {
+            "text": "gdomPlantaeis asfollows:",
+            "engine": "rapidocr",
+            "confidence": 95.71347534656525,
+            "bbox": [
+              604,
+              0,
+              862,
+              23
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "gdomPlantaeis asfollows:",
+            "engine": "rapidocr",
+            "confidence": 95.71347534656525,
+            "bbox": [
+              604,
+              0,
+              862,
+              23
+            ]
+          }
+        },
+        {
+          "line": 2,
+          "bbox": [
+            918,
+            0,
+            1347,
+            35
+          ],
+          "stage1": {
+            "text": "ngdomPlantaeis asfollows:",
+            "engine": "rapidocr",
+            "confidence": 92.97176659107208,
+            "bbox": [
+              918,
+              0,
+              1347,
+              35
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "ngdomPlantaeis asfollows:",
+            "engine": "rapidocr",
+            "confidence": 92.97176659107208,
+            "bbox": [
+              918,
+              0,
+              1347,
+              35
+            ]
+          }
+        },
+        {
+          "line": 3,
+          "bbox": [
+            392,
+            24,
+            607,
+            58
+          ],
+          "stage1": {
+            "text": "KINGDOM:PLANTAE",
+            "engine": "rapidocr",
+            "confidence": 98.37482333183289,
+            "bbox": [
+              392,
+              24,
+              607,
+              58
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "KINGDOM:PLANTAE",
+            "engine": "rapidocr",
+            "confidence": 98.37482333183289,
+            "bbox": [
+              392,
+              24,
+              607,
+              58
+            ]
+          }
+        },
+        {
+          "line": 4,
+          "bbox": [
+            615,
+            39,
+            947,
+            90
+          ],
+          "stage1": {
+            "text": "KINGDOM:PLANTAE",
+            "engine": "rapidocr",
+            "confidence": 98.43319892883301,
+            "bbox": [
+              615,
+              39,
+              947,
+              90
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "KINGDOM:PLANTAE",
+            "engine": "rapidocr",
+            "confidence": 98.43319892883301,
+            "bbox": [
+              615,
+              39,
+              947,
+              90
+            ]
+          }
+        },
+        {
+          "line": 5,
+          "bbox": [
+            48,
+            105,
+            212,
+            132
+          ],
+          "stage1": {
+            "text": "Plant body is not",
+            "engine": "rapidocr",
+            "confidence": 94.60864803370308,
+            "bbox": [
+              48,
+              105,
+              212,
+              132
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plant body is not",
+            "engine": "rapidocr",
+            "confidence": 94.60864803370308,
+            "bbox": [
+              48,
+              105,
+              212,
+              132
+            ]
+          }
+        },
+        {
+          "line": 6,
+          "bbox": [
+            741,
+            115,
+            978,
+            147
+          ],
+          "stage1": {
+            "text": "Plant body is differentiated",
+            "engine": "rapidocr",
+            "confidence": 97.3140612244606,
+            "bbox": [
+              741,
+              115,
+              978,
+              147
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plant body is differentiated",
+            "engine": "rapidocr",
+            "confidence": 97.3140612244606,
+            "bbox": [
+              741,
+              115,
+              978,
+              147
+            ]
+          }
+        },
+        {
+          "line": 7,
+          "bbox": [
+            43,
+            128,
+            214,
+            155
+          ],
+          "stage1": {
+            "text": "well differentiated",
+            "engine": "rapidocr",
+            "confidence": 98.03210653756794,
+            "bbox": [
+              43,
+              128,
+              214,
+              155
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "well differentiated",
+            "engine": "rapidocr",
+            "confidence": 98.03210653756794,
+            "bbox": [
+              43,
+              128,
+              214,
+              155
+            ]
+          }
+        },
+        {
+          "line": 8,
+          "bbox": [
+            76,
+            168,
+            330,
+            204
+          ],
+          "stage1": {
+            "text": "Plant body is not",
+            "engine": "rapidocr",
+            "confidence": 95.62941474073074,
+            "bbox": [
+              76,
+              168,
+              330,
+              204
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plant body is not",
+            "engine": "rapidocr",
+            "confidence": 95.62941474073074,
+            "bbox": [
+              76,
+              168,
+              330,
+              204
+            ]
+          }
+        },
+        {
+          "line": 9,
+          "bbox": [
+            448,
+            182,
+            652,
+            217
+          ],
+          "stage1": {
+            "text": "Plants do not possess",
+            "engine": "rapidocr",
+            "confidence": 97.02813625335693,
+            "bbox": [
+              448,
+              182,
+              652,
+              217
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants do not possess",
+            "engine": "rapidocr",
+            "confidence": 97.02813625335693,
+            "bbox": [
+              448,
+              182,
+              652,
+              217
+            ]
+          }
+        },
+        {
+          "line": 10,
+          "bbox": [
+            1162,
+            184,
+            1527,
+            225
+          ],
+          "stage1": {
+            "text": "Plant body is differentiated",
+            "engine": "rapidocr",
+            "confidence": 95.54502495697567,
+            "bbox": [
+              1162,
+              184,
+              1527,
+              225
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plant body is differentiated",
+            "engine": "rapidocr",
+            "confidence": 95.54502495697567,
+            "bbox": [
+              1162,
+              184,
+              1527,
+              225
+            ]
+          }
+        },
+        {
+          "line": 11,
+          "bbox": [
+            850,
+            199,
+            988,
+            226
+          ],
+          "stage1": {
+            "text": "Plants possess",
+            "engine": "rapidocr",
+            "confidence": 97.12455187525067,
+            "bbox": [
+              850,
+              199,
+              988,
+              226
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants possess",
+            "engine": "rapidocr",
+            "confidence": 97.12455187525067,
+            "bbox": [
+              850,
+              199,
+              988,
+              226
+            ]
+          }
+        },
+        {
+          "line": 12,
+          "bbox": [
+            67,
+            200,
+            334,
+            242
+          ],
+          "stage1": {
+            "text": "well differentiated",
+            "engine": "rapidocr",
+            "confidence": 96.80340666519967,
+            "bbox": [
+              67,
+              200,
+              334,
+              242
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "well differentiated",
+            "engine": "rapidocr",
+            "confidence": 96.80340666519967,
+            "bbox": [
+              67,
+              200,
+              334,
+              242
+            ]
+          }
+        },
+        {
+          "line": 13,
+          "bbox": [
+            14,
+            205,
+            204,
+            234
+          ],
+          "stage1": {
+            "text": "1.THALLOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 97.88171969927274,
+            "bbox": [
+              14,
+              205,
+              204,
+              234
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "1.THALLOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 97.88171969927274,
+            "bbox": [
+              14,
+              205,
+              204,
+              234
+            ]
+          }
+        },
+        {
+          "line": 14,
+          "bbox": [
+            458,
+            206,
+            642,
+            238
+          ],
+          "stage1": {
+            "text": "vascular tissue (i.e.,",
+            "engine": "rapidocr",
+            "confidence": 93.9574726603248,
+            "bbox": [
+              458,
+              206,
+              642,
+              238
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "vascular tissue (i.e.,",
+            "engine": "rapidocr",
+            "confidence": 93.9574726603248,
+            "bbox": [
+              458,
+              206,
+              642,
+              238
+            ]
+          }
+        },
+        {
+          "line": 15,
+          "bbox": [
+            825,
+            222,
+            1013,
+            247
+          ],
+          "stage1": {
+            "text": "vascular tissues (i.e.,",
+            "engine": "rapidocr",
+            "confidence": 93.49825719128484,
+            "bbox": [
+              825,
+              222,
+              1013,
+              247
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "vascular tissues (i.e.,",
+            "engine": "rapidocr",
+            "confidence": 93.49825719128484,
+            "bbox": [
+              825,
+              222,
+              1013,
+              247
+            ]
+          }
+        },
+        {
+          "line": 16,
+          "bbox": [
+            460,
+            228,
+            641,
+            261
+          ],
+          "stage1": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 95.32478346544153,
+            "bbox": [
+              460,
+              228,
+              641,
+              261
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 95.32478346544153,
+            "bbox": [
+              460,
+              228,
+              641,
+              261
+            ]
+          }
+        },
+        {
+          "line": 17,
+          "bbox": [
+            833,
+            243,
+            1008,
+            269
+          ],
+          "stage1": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 93.95246400552637,
+            "bbox": [
+              833,
+              243,
+              1008,
+              269
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 93.95246400552637,
+            "bbox": [
+              833,
+              243,
+              1008,
+              269
+            ]
+          }
+        },
+        {
+          "line": 18,
+          "bbox": [
+            703,
+            287,
+            1018,
+            336
+          ],
+          "stage1": {
+            "text": "Plants do not possess",
+            "engine": "rapidocr",
+            "confidence": 97.44033217430115,
+            "bbox": [
+              703,
+              287,
+              1018,
+              336
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants do not possess",
+            "engine": "rapidocr",
+            "confidence": 97.44033217430115,
+            "bbox": [
+              703,
+              287,
+              1018,
+              336
+            ]
+          }
+        },
+        {
+          "line": 19,
+          "bbox": [
+            438,
+            297,
+            605,
+            329
+          ],
+          "stage1": {
+            "text": "2.BRYOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 98.58849915591153,
+            "bbox": [
+              438,
+              297,
+              605,
+              329
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "2.BRYOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 98.58849915591153,
+            "bbox": [
+              438,
+              297,
+              605,
+              329
+            ]
+          }
+        },
+        {
+          "line": 20,
+          "bbox": [
+            1330,
+            313,
+            1543,
+            352
+          ],
+          "stage1": {
+            "text": "Plants possess",
+            "engine": "rapidocr",
+            "confidence": 98.5454397542136,
+            "bbox": [
+              1330,
+              313,
+              1543,
+              352
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants possess",
+            "engine": "rapidocr",
+            "confidence": 98.5454397542136,
+            "bbox": [
+              1330,
+              313,
+              1543,
+              352
+            ]
+          }
+        },
+        {
+          "line": 21,
+          "bbox": [
+            15,
+            322,
+            316,
+            366
+          ],
+          "stage1": {
+            "text": "1.THALLOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 97.75923490524292,
+            "bbox": [
+              15,
+              322,
+              316,
+              366
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "1.THALLOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 97.75923490524292,
+            "bbox": [
+              15,
+              322,
+              316,
+              366
+            ]
+          }
+        },
+        {
+          "line": 22,
+          "bbox": [
+            716,
+            323,
+            1001,
+            370
+          ],
+          "stage1": {
+            "text": "vascular tissue (l.e.,",
+            "engine": "rapidocr",
+            "confidence": 96.5738832950592,
+            "bbox": [
+              716,
+              323,
+              1001,
+              370
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "vascular tissue (l.e.,",
+            "engine": "rapidocr",
+            "confidence": 96.5738832950592,
+            "bbox": [
+              716,
+              323,
+              1001,
+              370
+            ]
+          }
+        },
+        {
+          "line": 23,
+          "bbox": [
+            1292,
+            348,
+            1579,
+            384
+          ],
+          "stage1": {
+            "text": "vascular tissues (ie.",
+            "engine": "rapidocr",
+            "confidence": 95.051980586279,
+            "bbox": [
+              1292,
+              348,
+              1579,
+              384
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "vascular tissues (ie.",
+            "engine": "rapidocr",
+            "confidence": 95.051980586279,
+            "bbox": [
+              1292,
+              348,
+              1579,
+              384
+            ]
+          }
+        },
+        {
+          "line": 24,
+          "bbox": [
+            722,
+            358,
+            998,
+            405
+          ],
+          "stage1": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 97.44513280251446,
+            "bbox": [
+              722,
+              358,
+              998,
+              405
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 97.44513280251446,
+            "bbox": [
+              722,
+              358,
+              998,
+              405
+            ]
+          }
+        },
+        {
+          "line": 25,
+          "bbox": [
+            420,
+            365,
+            687,
+            395
+          ],
+          "stage1": {
+            "text": "Plants do not produce seeds",
+            "engine": "rapidocr",
+            "confidence": 98.61208067999947,
+            "bbox": [
+              420,
+              365,
+              687,
+              395
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants do not produce seeds",
+            "engine": "rapidocr",
+            "confidence": 98.61208067999947,
+            "bbox": [
+              420,
+              365,
+              687,
+              395
+            ]
+          }
+        },
+        {
+          "line": 26,
+          "bbox": [
+            831,
+            371,
+            1026,
+            394
+          ],
+          "stage1": {
+            "text": "Plants produce seeds",
+            "engine": "rapidocr",
+            "confidence": 96.83903336524963,
+            "bbox": [
+              831,
+              371,
+              1026,
+              394
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants produce seeds",
+            "engine": "rapidocr",
+            "confidence": 96.83903336524963,
+            "bbox": [
+              831,
+              371,
+              1026,
+              394
+            ]
+          }
+        },
+        {
+          "line": 27,
+          "bbox": [
+            1303,
+            380,
+            1574,
+            421
+          ],
+          "stage1": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 97.3618111189674,
+            "bbox": [
+              1303,
+              380,
+              1574,
+              421
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Xylem and phloem)",
+            "engine": "rapidocr",
+            "confidence": 97.3618111189674,
+            "bbox": [
+              1303,
+              380,
+              1574,
+              421
+            ]
+          }
+        },
+        {
+          "line": 28,
+          "bbox": [
+            430,
+            449,
+            630,
+            476
+          ],
+          "stage1": {
+            "text": "3.PTERIDOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 98.84781113692692,
+            "bbox": [
+              430,
+              449,
+              630,
+              476
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "3.PTERIDOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 98.84781113692692,
+            "bbox": [
+              430,
+              449,
+              630,
+              476
+            ]
+          }
+        },
+        {
+          "line": 29,
+          "bbox": [
+            686,
+            467,
+            947,
+            512
+          ],
+          "stage1": {
+            "text": "2.BRYOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 99.19407963752747,
+            "bbox": [
+              686,
+              467,
+              947,
+              512
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "2.BRYOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 99.19407963752747,
+            "bbox": [
+              686,
+              467,
+              947,
+              512
+            ]
+          }
+        },
+        {
+          "line": 30,
+          "bbox": [
+            795,
+            518,
+            1070,
+            546
+          ],
+          "stage1": {
+            "text": "Plants bear seeds inside fruits",
+            "engine": "rapidocr",
+            "confidence": 97.52931883258205,
+            "bbox": [
+              795,
+              518,
+              1070,
+              546
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants bear seeds inside fruits",
+            "engine": "rapidocr",
+            "confidence": 97.52931883258205,
+            "bbox": [
+              795,
+              518,
+              1070,
+              546
+            ]
+          }
+        },
+        {
+          "line": 31,
+          "bbox": [
+            490,
+            520,
+            722,
+            546
+          ],
+          "stage1": {
+            "text": "Plants bear naked seeds",
+            "engine": "rapidocr",
+            "confidence": 97.19511115032694,
+            "bbox": [
+              490,
+              520,
+              722,
+              546
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants bear naked seeds",
+            "engine": "rapidocr",
+            "confidence": 97.19511115032694,
+            "bbox": [
+              490,
+              520,
+              722,
+              546
+            ]
+          }
+        },
+        {
+          "line": 32,
+          "bbox": [
+            658,
+            570,
+            1072,
+            618
+          ],
+          "stage1": {
+            "text": "Plants do not produce seeds",
+            "engine": "rapidocr",
+            "confidence": 97.31516749770553,
+            "bbox": [
+              658,
+              570,
+              1072,
+              618
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants do not produce seeds",
+            "engine": "rapidocr",
+            "confidence": 97.31516749770553,
+            "bbox": [
+              658,
+              570,
+              1072,
+              618
+            ]
+          }
+        },
+        {
+          "line": 33,
+          "bbox": [
+            1300,
+            579,
+            1602,
+            615
+          ],
+          "stage1": {
+            "text": "Plants produce seeds",
+            "engine": "rapidocr",
+            "confidence": 96.60028487443924,
+            "bbox": [
+              1300,
+              579,
+              1602,
+              615
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants produce seeds",
+            "engine": "rapidocr",
+            "confidence": 96.60028487443924,
+            "bbox": [
+              1300,
+              579,
+              1602,
+              615
+            ]
+          }
+        },
+        {
+          "line": 34,
+          "bbox": [
+            821,
+            598,
+            1011,
+            625
+          ],
+          "stage1": {
+            "text": "5.ANGIOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 98.24626675018897,
+            "bbox": [
+              821,
+              598,
+              1011,
+              625
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "5.ANGIOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 98.24626675018897,
+            "bbox": [
+              821,
+              598,
+              1011,
+              625
+            ]
+          }
+        },
+        {
+          "line": 35,
+          "bbox": [
+            478,
+            603,
+            683,
+            628
+          ],
+          "stage1": {
+            "text": "4.GYMNOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 99.11962243226859,
+            "bbox": [
+              478,
+              603,
+              683,
+              628
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4.GYMNOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 99.11962243226859,
+            "bbox": [
+              478,
+              603,
+              683,
+              628
+            ]
+          }
+        },
+        {
+          "line": 36,
+          "bbox": [
+            674,
+            702,
+            986,
+            743
+          ],
+          "stage1": {
+            "text": "3.PTERIDOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 99.01397824287415,
+            "bbox": [
+              674,
+              702,
+              986,
+              743
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "3.PTERIDOPHYTA",
+            "engine": "rapidocr",
+            "confidence": 99.01397824287415,
+            "bbox": [
+              674,
+              702,
+              986,
+              743
+            ]
+          }
+        },
+        {
+          "line": 37,
+          "bbox": [
+            1244,
+            811,
+            1672,
+            850
+          ],
+          "stage1": {
+            "text": "Plants bear seeds inside fruits",
+            "engine": "rapidocr",
+            "confidence": 98.22201286592791,
+            "bbox": [
+              1244,
+              811,
+              1672,
+              850
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants bear seeds inside fruits",
+            "engine": "rapidocr",
+            "confidence": 98.22201286592791,
+            "bbox": [
+              1244,
+              811,
+              1672,
+              850
+            ]
+          }
+        },
+        {
+          "line": 38,
+          "bbox": [
+            766,
+            814,
+            1126,
+            852
+          ],
+          "stage1": {
+            "text": "Plants bear naked seeds",
+            "engine": "rapidocr",
+            "confidence": 96.95112912551217,
+            "bbox": [
+              766,
+              814,
+              1126,
+              852
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "Plants bear naked seeds",
+            "engine": "rapidocr",
+            "confidence": 96.95112912551217,
+            "bbox": [
+              766,
+              814,
+              1126,
+              852
+            ]
+          }
+        },
+        {
+          "line": 39,
+          "bbox": [
+            1285,
+            934,
+            1577,
+            975
+          ],
+          "stage1": {
+            "text": "5.ANGIOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 97.07552607242877,
+            "bbox": [
+              1285,
+              934,
+              1577,
+              975
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "5.ANGIOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 97.07552607242877,
+            "bbox": [
+              1285,
+              934,
+              1577,
+              975
+            ]
+          }
+        },
+        {
+          "line": 40,
+          "bbox": [
+            746,
+            942,
+            1065,
+            980
+          ],
+          "stage1": {
+            "text": "4.GYMNOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 99.28318170400766,
+            "bbox": [
+              746,
+              942,
+              1065,
+              980
+            ]
+          },
+          "stage2": null,
+          "stage3": [],
+          "status": "stage1_pass",
+          "final": {
+            "text": "4.GYMNOSPERMS",
+            "engine": "rapidocr",
+            "confidence": 99.28318170400766,
+            "bbox": [
+              746,
+              942,
+              1065,
+              980
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "stage1_pass": 40,
+        "stage2_pass": 0,
+        "stage3_recovered": 0,
+        "needs_review": 0
+      }
+    }
+  ],
+  "errors": []
+}

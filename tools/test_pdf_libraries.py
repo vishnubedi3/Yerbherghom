@@ -21,7 +21,13 @@ import traceback
 from pathlib import Path
 
 import pymupdf as fitz  # PyMuPDF
-from docling.document_converter import DocumentConverter
+
+try:
+    from docling.document_converter import DocumentConverter
+    _DOCLING_AVAILABLE = True
+except Exception:  # pragma: no cover - optional dependency
+    DocumentConverter = None  # type: ignore[assignment]
+    _DOCLING_AVAILABLE = False
 
 
 EXCLUDED_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules"}

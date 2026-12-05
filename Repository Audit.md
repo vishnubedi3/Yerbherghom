@@ -4,16 +4,16 @@
 
 The recursive Git tree for `main` was retrieved successfully and was not truncated.
 
-- **1,927** individual numbered question Markdown files.
+- **1,932** individual numbered question Markdown files.
 - **10** chapter folders.
 - **0** files under `Supplementary Original Practice`.
 - The 100 assistant-authored supplementary questions were deleted in commit `4f5a143dccf47e7e6d060ee133649332b96ddfad`.
-- Latest verified tree at audit time: `dc620da533cf5610d6a421e3b96d6c5af62db66c`.
+- Latest verified tree at audit time: `bcac365903d4d0cde2c7d22914a4e0809104a046`.
 
 | Chapter folder | Question files |
 |---|---:|
 | Cell: The Building Block of Life | 336 |
-| Tissues in Action | 279 |
+| Tissues in Action | 284 |
 | Describing Motion Around Us | 221 |
 | Exploring Mixtures and their Separation | 162 |
 | How Forces Affect Motion | 214 |
@@ -22,7 +22,7 @@ The recursive Git tree for `main` was retrieved successfully and was not truncat
 | Atomic Foundations of Matter | 215 |
 | Reproduction: How Life Continues | 212 |
 | Patterns in Life: Diversity and Classification | 105 |
-| **Total** | **1,927** |
+| **Total** | **1,932** |
 
 ## Previous-year material organization
 
@@ -34,7 +34,7 @@ The current recursive tree confirms **87** numbered files under `Previous Year C
 
 ## Repository body checks
 
-All **1,927** current question-file blobs were retrieved successfully. No blob-read or decoding errors occurred, and no retrieved question body was empty. A prior body scan found 57 groups of exact repeated prompts across separate source sets; repeated prompts were retained where they belonged to distinct assignments or tests.
+All **1,932** current question-file blobs were retrieved successfully. No blob-read or decoding errors occurred, and no retrieved question body was empty. A prior body scan found 57 groups of exact repeated prompts across separate source sets; repeated prompts were retained where they belonged to distinct assignments or tests.
 
 ## Source archive processing
 
@@ -65,6 +65,8 @@ Counts below are source-question occurrences, not unique prompts across duplicat
 | Cell | Textbook exercise | 15/23 matched; 6 absent; 2 incomplete |
 | Cell | Photographed question sources | 54 matched; 1 absent; 3 incomplete; 9 unclear across the reviewed OCR set |
 | Tissues | Three animal-tissue PDFs and one Plant Tissue assignment | 183/183 matched |
+| Tissues | July 14 Plant Tissue worksheet | 6/6 matched after adding five source questions; the aerenchyma question was already present |
+| Tissues | July 13 tissue worksheet | 2 questions remain unclear because OCR does not recover their wording |
 | Tissues | Photographed 50-question assignment | 48 matched; 1 incomplete; 1 unclear |
 | Tissues | Textbook exercise | 5/15 matched; 4 absent; 6 incomplete |
 | Motion | Motion class-notes PDF (same document in both archives) | 140/142 matched; 2 incomplete |

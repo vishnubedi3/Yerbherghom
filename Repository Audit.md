@@ -96,7 +96,9 @@ No answers or worked solutions were added.
 
 ## Figure verification
 
-The source for `Tissues in Action/Half-Yearly Examination Set One/Question 09.md` was identified as the five-page Half-Yearly Examination PDF named `New Doc 09-25-2026 16.02.pdf`, present in both archives. Its scanned page contains the figure-dependent tissue-identification question. The repository Markdown still does not contain the original diagram. A substitute was not created.
+The source for `Tissues in Action/Half-Yearly Examination Set One/Question 09.md` is the five-page Half-Yearly Examination PDF named `New Doc 09-25-2026 16.02.pdf`. The original question 14 figure panel was extracted from page 2 and embedded as `Question 09 Figure.png` in the same folder; the Markdown question links to the source crop. No substitute diagram was created.
+
+The three graph-dependent questions in the Motion class-notes PDF are also complete: the original passenger-lift graph is linked from Numericals/Question 32, the speed-time graph from Question 47, and the cyclist velocity-time graph from Question 50. The previous cyclist image was identified as the lift graph and replaced with the correct cyclist source graph.
 
 ## Verification and reproduction limits
 
@@ -106,7 +108,6 @@ The following items remain outside a complete, verified reconciliation:
 
 - Textbook exercises have the specific missing/incomplete counts shown above.
 - Some photographed Cell and Atom source items remain incomplete or unclear after OCR; not every image has a verified item-by-item match.
-- The original Tissues diagram is located within the scanned Half-Yearly PDF but is not embedded in the Markdown file.
 - The two scanned-page OCR and JPG OCR passes are complete, but some low-quality text and diagrams remain uncertain.
 - The Forces source review was limited to ordinary school-science content; restricted details were not processed.
 - The one-file Work, Energy and Simple Machines chapter has not been reconciled against a dedicated source set.
@@ -114,4 +115,3 @@ The following items remain outside a complete, verified reconciliation:
 
 ## Audit conclusion
 
-The current Git inventory, question-body retrieval, previous-year placement, and deletion of the 100 assistant-authored supplementary questions are verified. The named source comparisons above are also verified to the extent stated. **Full archive-to-repository completeness is not certified.** The repository must not be described as fully reconciled until the remaining source gaps, unclear OCR, and figure issue are resolved through authorized, legible source material.

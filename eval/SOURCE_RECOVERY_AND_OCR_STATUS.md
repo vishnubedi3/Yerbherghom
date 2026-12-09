@@ -28,7 +28,7 @@ The combined extraction contained 215 entries: 101 PDFs, 112 JPEG photographs, a
 
 ## 3. Extraction and source-integrity experiment
 
-A source inventory was built with file size, extension, relative path, MD5, SHA-256, and image/PDF metadata. The experiment reported:
+A temporary source inventory was built with file size, extension, relative path, MD5, SHA-256, and image/PDF metadata. The inventory and extracted outputs were held in the worker workspace rather than committed to durable storage. The experiment reported:
 
 - 215 expected extracted source files.
 - Zero missing extracted files.
@@ -39,7 +39,7 @@ A source inventory was built with file size, extension, relative path, MD5, SHA-
 
 A local Tesseract 5.x baseline run processed 104 unique photographs and 291 unique scanned PDF pages. It produced approximately 130,627 characters from photographs and 139,515 characters from scanned PDF pages. Two photographs and two scanned PDF pages returned empty text; no scanned-page timeouts were recorded.
 
-These are extraction-volume and integrity observations, **not accuracy measurements**.
+These are extraction-volume and integrity observations, **not accuracy measurements**. The Tesseract text outputs, per-file inventory, and page-level OCR artifacts were also lost when the temporary worker sandbox reset. Their summary counts remain recorded here, but the raw results must be regenerated before audit, correction, or repository integration.
 
 ## 4. OCR candidate experiments
 

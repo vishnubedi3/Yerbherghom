@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-12",
+ "branch": "001",
+ "sources": {
+  "archive_a_entries": 186,
+  "archive_b_entries": 29,
+  "entries_total": 215,
+  "unique_pdf_contents": 95,
+  "pdf_pages": 659,
+  "unique_photographs": 104,
+  "duplicate_photograph_records": 8,
+  "text_exports": 2
+ },
+ "records": {
+  "page_records": 771,
+  "pages_with_text": 763,
+  "question_candidates": 2664,
+  "subquestion_candidates": 723,
+  "equation_candidates": 593,
+  "assignment_records": 101,
+  "visual_element_records": 1919,
+  "visual_images_stored": 1789,
+  "visual_rendered_page_crops": 130
+ },
+ "coverage_pct": {
+  "files_inventoried": 100.0,
+  "pdf_pages_recorded": 100.0,
+  "photographs_recorded": 100.0,
+  "pages_with_images_visualised": 100.0,
+  "question_candidates_with_page_provenance": 100.0,
+  "pdfs_with_assignment_record": 100.0,
+  "text_pages_with_question_candidate": 63.83
+ },
+ "unresolved": {
+  "total_pages": 276,
+  "text_unusable": 171,
+  "candidate_rules_did_not_match": 105,
+  "prose_pages_reviewed": 34,
+  "images_preserved": 276
+ },
+ "not_started": ["table detection", "diagram label and caption recovery"],
+ "accuracy": {
+  "cer_printed_page": 0.205,
+  "cer_handwritten_page": 0.634,
+  "target": 0.04,
+  "target_met": false
+ },
+ "durable_output": "/workspace/chats/a347e775cad2082717728bc7/archive_recovery",
+ "durable_output_size_bytes": 694000000,
+ "verification": "candidates are rule-based and unverified; nothing is human-verified"
+}

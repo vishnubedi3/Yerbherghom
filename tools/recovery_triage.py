@@ -407,9 +407,9 @@ def write_markdown(path, rows, summary, top):
             lines.append(f"| `{r['page_id']}` | {r['file']} | {where(r)} | "
                          f"{r['readiness_score']} | {r['min_dimension']} | "
                          f"{r['contrast']} | {r['sharpness']} |")
-    blank = [r for r in rows if r["effort"] == "verify_blank"]
+    blank = [r for r in rows if r["effort"] == "verify_near_blank"]
     if blank:
-        lines += ["", f"## Maybe blank, check first ({len(blank)})", ""]
+        lines += ["", f"## Almost no ink, check first ({len(blank)})", ""]
         for r in blank[:top]:
             lines.append(f"- `{r['page_id']}` — {r['file']} {where(r)}, "
                          f"{r['ink_fraction']} ink fraction")

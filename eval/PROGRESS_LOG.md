@@ -140,3 +140,58 @@ output lives, and what remains.
 - Do not call a page blank from the ink measure alone. Check the image first.
 - Do not treat a native text layer with a header as proof that the page is
   typed. The content under a printed header strip can be handwriting.
+
+## 2026-12-12 — session 4: verified addresses, page classification, research, tests
+
+### Done and persisted
+
+1. **Checkpoint verified.** Branch `001` at `35d748d`, `main` at `172c072`,
+   worktree clean. All six previously pushed files present with matching blob
+   hashes. See `eval/CHECKPOINT_REPORT_2026-12-12.md`.
+2. **249 candidate addresses re-derived with provenance.**
+   `tools/recovery_verify_addresses.py` rebuilds reading order with bounding
+   boxes and writes `eval/verified_question_addresses.jsonl` (249 records).
+   Every record keeps `verification_status = OCR_CANDIDATE`; none promoted
+   to `VERIFIED_TRANSCRIPTION`. Report:
+   `eval/VERIFIED_QUESTION_ADDRESSES_2026-12-12.md`.
+3. **Page-level classification for all 276 open pages.**
+   `archive_recovery/unresolved/page_classification.jsonl` (276 rows) and
+   `eval/page_classification.jsonl`. Counts: printed_worksheet 15,
+   handwritten_notebook 6, printed_prose 1, printed_prose_with_diagram 2,
+   screenshot 1, faint_page 35, printed_header_over_handwriting 32,
+   fragment_or_crop 5, photo_needs_preprocess 3, poor_source 3, near_blank 1,
+   handwritten_or_degraded 172.
+4. **Handwriting OCR research.** Report:
+   `eval/HANDWRITING_OCR_RESEARCH_2026-12-12.md`. Systems investigated:
+   TrOCR, PaddleOCR PP-OCRv5, Kraken, Calamari, EasyOCR, Tesseract,
+   formula-specific models. PaddlePaddle 3.3.1 + PaddleOCR 3.8.0 installed;
+   inference blocked by oneDNN/PIR runtime error. No benchmark numbers
+   reported. Accuracy remains NOT ESTABLISHED.
+5. **Diagram/table/math recovery report.**
+   `eval/DIAGRAM_RECOVERY_2026-12-12.md`: 1,919 visual elements (all
+   unclassified, unverified), 74 tables (unverified), 593 equation lines
+   (unverified). Labels, captions and verified cells not yet recovered.
+6. **No-fabrication validation tests.**
+   `tools/test_no_fabrication.py` passes: 249 addresses, 276 pages, all
+   candidates remain OCR_CANDIDATE, no false verified claims.
+7. **Independent audit.** `recovery_audit.py` re-run; coverage at 100% for
+   files, PDF pages, photographs, visual records, question provenance,
+   assignment records. 276 open findings (tracked gaps).
+
+### Open work
+
+- 250 pages still yield no numbering; most are handwritten.
+- 249 candidate addresses unverified.
+- 5 + 1 + 1 + 1 missing numbers unexplained.
+- Diagram labels, captions, verified tables and formulas not recovered.
+- Handwriting OCR not yet run successfully.
+- Ground truth: only 2 verified references exist; target 4% CER/WER not met.
+
+### Do not repeat
+
+- Do not install opencv-contrib-python (GUI build needs libGL.so.1); use
+  opencv-python-headless.
+- Do not run `paddleocr` expecting success on this CPU without resolving
+  the oneDNN/PIR error first.
+- Do not promote any OCR_CANDIDATE to VERIFIED_TRANSCRIPTION without
+  evidence.

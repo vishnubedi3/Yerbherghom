@@ -65,22 +65,33 @@ output lives, and what remains.
 4. **Triage.** `tools/recovery_triage.py` measures each preserved image (ink,
    contrast, sharpness, pixel size) and ranks the 276. Result: 53 typed, 223
    handwritten or degraded. See `eval/UNRESOLVED_TRIAGE_2026-12-12.md`.
-5. **Finding.** 30 typed pages hold a text layer with only a header such as
-   "MOTION PHYSICS CLASS 9"; their questions are in the page images. Re-OCR at
-   300 dpi is the action, not a manual read.
-6. **Acceptance:** NOT MET. CER 20.5 % printed and 63.4 % handwritten remain
+5. **Finding.** 30 pages hold a text layer with only a header such as
+   "MOTION PHYSICS CLASS 9". The content below the header is not in the text
+   layer.
+6. **300 dpi re-OCR of the 32 typed pages.** `tools/recovery_reocr_typed.py`,
+   RapidOCR 1.4.4 on CPU, 152.9 s for 32 pages. Result: text grew on 28 pages,
+   5 pages matched a question rule, 0 real questions. All 11 matches are graph
+   ticks, sums or numbered notes. 30 of the 32 pages are handwritten notes
+   under a printed header strip. Page split corrected to 23 typed / 253
+   handwritten. See `eval/RECOVERY_REOCR_2026-12-12.md`.
+7. **Environment.** RapidOCR installed again. `opencv-python` had to be
+   replaced with `opencv-python-headless`, because the GUI build needs
+   `libxcb.so.1`, which this sandbox does not have.
+8. **Acceptance:** NOT MET. CER 20.5 % printed and 63.4 % handwritten remain
    the measured numbers.
 
 ### Open work
 
-- Run the 32 typed pages through a 300 dpi render and printed-text OCR.
+- 211 pages still need a handwriting model or a person (181 + the 30 moved from
+  typed).
 - Read the 12 typed pages that only need a check against their stored text.
-- Test the contrast recommendation on the 39 faint pages. RapidOCR is missing
-  after the last restore, so nothing was tested.
-- 181 handwritten pages still need a handwriting model or a person.
+- Test the contrast recommendation on the 39 faint pages. RapidOCR is installed
+  again; this test was not run.
 - Diagram labels and captions are still not recovered.
 
 ### Do not repeat
 
 - Do not present the readiness score as a recovery rate. It orders the work.
 - Do not call a page blank from the ink measure alone. Check the image first.
+- Do not treat a native text layer with a header as proof that the page is
+  typed. The content under a printed header strip can be handwriting.

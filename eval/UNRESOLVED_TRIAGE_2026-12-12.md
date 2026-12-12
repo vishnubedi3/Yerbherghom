@@ -88,6 +88,10 @@ Median readiness score: typed 76.4, handwritten 43.4 (0-100, higher is easier).
 | `N1-img-d468b8d7e5fc` | IMG-20261116-WA0045.jpg | photo | 41.0 | 540 | 89.4 | 1423.7 |
 | `N1-img-a192f56ac421` | IMG-20261110-WA0022.jpg | photo | 38.6 | 348 | 57.8 | 1594.0 |
 
+## Almost no ink, check first (1)
+
+- `N1-pdf-0eb9edd21b0b-p018` — New Doc 08-13-2026 19.16.pdf p. 18, 0.0035 ink fraction
+
 ## Files that hold the open pages
 
 The same page set seen by file, so one PDF can be worked through in one sitting.
@@ -122,9 +126,7 @@ The same page set seen by file, so one PDF can be worked through in one sitting.
 
 The 276 page images, `triage.jsonl` and `triage.csv` are in the recovery output
 at `archive_recovery/unresolved/`, which is 694 MB in total and stays outside
-this repository. The one page with almost no ink
-(`N1-pdf-0eb9edd21b0b-p018`, ink fraction 0.0035) is listed in the group table
-and in `triage.csv`.
+this repository.
 
 Rebuild:
 
@@ -132,3 +134,11 @@ Rebuild:
 python tools/recovery_unresolved.py --work WORK --out RECOVERY
 python tools/recovery_triage.py --out RECOVERY --md RECOVERY/unresolved/UNRESOLVED_TRIAGE.md
 ```
+
+## Correction added after the 300 dpi test
+
+The 32 pages in `render_300dpi_and_reocr` were re-rendered at 300 dpi and read
+again. Result: 0 questions. 30 of them are handwritten notes under a printed
+header strip, so the typed count in this page falls from 53 to 23 and the
+handwritten count rises from 223 to 253. See
+`eval/RECOVERY_REOCR_2026-12-12.md`.

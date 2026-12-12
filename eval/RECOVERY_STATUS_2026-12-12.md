@@ -90,7 +90,9 @@ work, not silent omissions.
 
 `tools/recovery_triage.py` measures each preserved page image and ranks the
 pages by a readiness score. See `eval/UNRESOLVED_TRIAGE_2026-12-12.md` for the
-full ranked list and one note per page.
+full ranked list and one note per page. The typed count below is corrected in
+section 5.2: a text layer with a printed header was taken as a sign of a typed
+page, and on 30 pages the content under that header is handwriting.
 
 | Measured item | How it is measured |
 |---|---|
@@ -125,11 +127,44 @@ Twenty files hold 133 of the 276 open pages. The largest are
 `Class 9 - Physics - Motion - Class Notes.pdf` (18 pages) and
 `New Doc 08-13-2026 19.16.pdf` (14 pages).
 
-One finding from the triage: 30 typed pages were called `text_unusable` only
-because their text layer is a header such as "MOTION PHYSICS CLASS 9". The
-questions on those pages sit in embedded images, so re-OCR at 300 dpi is the
-right step, not a manual read. 31 of the 53 typed pages use a native text layer
-at all; the rest are OCR text over scanned images.
+One finding from the triage: 30 pages were called typed only because their text
+layer is a header such as "MOTION PHYSICS CLASS 9". The content below that
+header is not in the text layer at all. Section 5.2 tested the 300 dpi re-OCR on
+those pages and it did not read them. 31 of the 53 typed pages use a native
+text layer at all; the rest are OCR text over scanned images.
+
+### 5.2 300 dpi re-OCR of the 32 typed pages
+
+`tools/recovery_reocr_typed.py` rendered the 32 pages of the
+`render_300dpi_and_reocr` group at 300 dpi and ran RapidOCR on the renders. Full
+report: `eval/RECOVERY_REOCR_2026-12-12.md`.
+
+| Measure | Value |
+|---|---:|
+| Pages processed | 32 |
+| Time | 152.9 s (4.8 s per page) |
+| Pages with more text than before | 28 |
+| Pages with a rule match | 5 |
+| Rule match addresses | 11 |
+| Matches that are real questions | 0 |
+
+The new text is longer but unreadable. All 11 matches are numbers: velocity-axis
+ticks (`15.0`, `12.5-`, `5.0`), values in worked sums (`26.7 km`, `6.67m`) and
+numbered notes (`1.n`). No question was recovered.
+
+I opened 5 of the 32 page images. 3 are handwritten notebook pages under a
+printed header strip, and 2 are printed front matter from the
+`Science Advance level_Grade 9.pdf` file, which holds no questions.
+
+**Correction to the page split:** 30 pages move from typed to handwritten.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Typed or printed pages | 53 | 23 |
+| Handwritten or degraded scans | 223 | 253 |
+
+The corrected action for those 30 pages is a handwriting model or a person.
+Another printed-text OCR pass will not help.
 
 ## 5a. Tables
 
@@ -144,9 +179,11 @@ from the layout, so a merged cell can split.
 
 - The contrast and sharpness numbers come from the stored 150 dpi render or the
   stored photograph, not from the paper original.
-- The recommended fix for the 39 faint pages is untested: RapidOCR is not
-  installed in this sandbox after the last restore, so no enhanced copy was run
-  through an engine.
+- The recommended fix for the 39 faint pages is still untested. RapidOCR is
+  installed again, but the 300 dpi test was run on the typed group only, so no
+  enhanced copy of a faint page went through an engine.
+- Only 5 of the 32 re-OCR page images were opened, and no page was read side by
+  side with its new text by a person.
 - A high score on a handwritten page still needs a handwriting model or a
   person. No engine in this sandbox did that.
 
@@ -165,6 +202,8 @@ The repository holds the tooling that rebuilds it and this report:
 - `tools/recovery_questions.py` — question rules over stored text (no PDFs)
 - `tools/recovery_unresolved.py` — unresolved queue with page images
 - `tools/recovery_triage.py` — measured rank and per-page note for the queue
+- `tools/recovery_reocr_typed.py` — 300 dpi re-OCR of the typed group, with the
+  question rules applied to the new text
 - `tools/recovery_audit.py` — independent recount and omission report
 
 Rebuild:
@@ -174,6 +213,7 @@ python tools/recovery_inventory.py --work WORK --out RECOVERY
 python tools/recovery_questions.py --out RECOVERY
 python tools/recovery_unresolved.py --work WORK --out RECOVERY
 python tools/recovery_triage.py --out RECOVERY --md RECOVERY/unresolved/UNRESOLVED_TRIAGE.md
+python tools/recovery_reocr_typed.py --work WORK --out RECOVERY
 python tools/recovery_audit.py --work WORK --out RECOVERY
 ```
 

@@ -89,8 +89,53 @@ output lives, and what remains.
   again; this test was not run.
 - Diagram labels and captions are still not recovered.
 
+## 2026-12-12 — session 3: reading order and faint-page test
+
+### Done and persisted
+
+1. **Column-aware reading order.** `tools/recovery_readorder.py` rebuilds line
+   order from stored OCR boxes: cluster into columns, pair each bare number box
+   with the nearest text box at the same height, then apply the same question
+   rules. Pages with no OCR boxes use their native text layer line boxes
+   instead (47 pages). Result on the 276 open pages: 26 pages now yield 249
+   numbered addresses (0 before), 137 from OCR and 112 from native text.
+   See `eval/RECOVERY_READORDER_2026-12-12.md`.
+2. **Real recovery, not a count.** `cell mcq.pdf`, `cell mcqs .pdf` and
+   `is matter around us pure .pdf` are printed worksheets that now read in
+   order (for example 17 numbered questions with no gap on the last one). The
+   tissues worksheet `IMG-20260924-WA0038.jpg` is a printed 50-question paper
+   and now yields 43 numbered lines, numbers 3-50.
+3. **Faint-page preprocessing benchmark, negative result.**
+   `tools/recovery_faint_boost.py` rendered the 39 faint pages at 300 dpi and
+   ran six variants (raw, clahe, unsharp, otsu, sauvola, deskew+clahe): 234
+   runs, 0 errors, 1227 s. Mean characters per page: raw 332, clahe and
+   deskew+clahe 334, unsharp 329, sauvola 319, otsu 290. Only 14 pages gained
+   text over raw, and the biggest gains are on handwriting. Three pages gave a
+   numbered run of 5 or more (`cell mcqs .pdf` p2-p4), and those were already
+   recovered from the text layer. **Contrast enhancement is withdrawn as the
+   fix for the faint pages.** See section 5c of
+   `eval/RECOVERY_STATUS_2026-12-12.md`.
+4. **The 12 `manual_question_check` pages are classified.**
+   `eval/MANUAL_PAGE_CHECKS_2026-12-12.md`: 2 printed worksheets, 4 printed
+   prose pages, 1 screenshot, 6 handwritten notebook pages. One page
+   (`N1-img-2643cc5737f6`) holds printed question 14 with parts (a)-(f); that
+   text is transcribed from the image and is a reference draft, not gold truth.
+   The triage had called `N1-pdf-cdbdacd99769-p001` typed; it is handwriting.
+
+### Open work
+
+- 250 of the 276 open pages still yield no numbering. Most are handwritten.
+- Every new address is unverified engine or text-layer text. A reader must
+  compare them with the page before they enter a chapter folder.
+- Five numbers are missing inside the tissues worksheet run (3-50) and one in
+  `IMG-20260924-WA0001.jpg`. Neither gap is explained yet.
+- The 249 read-order addresses are not yet merged into the candidate question
+  list, and none are placed in a chapter folder.
+
 ### Do not repeat
 
+- Do not run the question rules on flat OCR text and call a page empty. Rebuild
+  column order first; that alone recovered 249 addresses.
 - Do not present the readiness score as a recovery rate. It orders the work.
 - Do not call a page blank from the ink measure alone. Check the image first.
 - Do not treat a native text layer with a header as proof that the page is

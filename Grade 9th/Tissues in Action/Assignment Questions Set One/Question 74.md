@@ -1,0 +1,1 @@
+State any three characteristic features of parenchyma tissue.

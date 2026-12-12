@@ -1,0 +1,1 @@
+Experimental set-up 1. A conical flask holding about 20 mL of vinegar and a balloon holding about 2 g of baking soda are weighed together and the initial reading is noted. The baking soda is then tipped from the balloon into the flask, and both are placed back on the balance. What do you observe?

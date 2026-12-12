@@ -1,0 +1,1 @@
+Make a card game with cations and anions. Possible ideas may include — picking cards from the pile or from open cards and matching them with cards in your hand to form compounds, discarding any unwanted cards; or asking other players for cards and forming compounds using the cards they already have.

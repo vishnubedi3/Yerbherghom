@@ -1,1 +1,1 @@
-What is the ratio of the magnitude of average velocity to average speed when an object moves in a straight line without reversing direction?
+What is the numerical ratio of average velocity to average speed when an object moves in a straight line and does not return?

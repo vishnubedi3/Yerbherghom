@@ -1,0 +1,9 @@
+{
+ "test": "6-word shingle coverage against native PDF text plus RapidOCR text",
+ "corpus_words": 142993,
+ "questions_checked": 1827,
+ "questions_found_50pct": 791,
+ "added_on_main_checked": 113,
+ "added_on_main_found_50pct": 104,
+ "note": "Compact summary committed on branch 001. The per-question shingle rows were generated from the recovered corpus and are not stored here, because the full file was 225 KB and can be rebuilt from the same corpus at any time."
+}

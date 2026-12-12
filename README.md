@@ -17,3 +17,7 @@ Each question is stored in its own Markdown file. Teacher/school assignments, ex
 Previous-year chapter material is grouped under `Previous Year Chapter` inside its corresponding current chapter folder. The current tree contains 87 previous-year question files: 80 in Mixtures and seven in Forces.
 
 See [`Grade 9th/README.md`](Grade%209th/README.md), [`Repository Audit.md`](Repository%20Audit.md), and [`Archive Classification.md`](Archive%20Classification.md) for chapter counts and the source-verification boundary.
+
+## Branch `001` work (2026-12-11)
+
+Both source archives were re-downloaded and hash-verified, and a checkpointed OCR pass covered all 291 scanned PDF pages and 104 photographs. The 4 % CER/WER target was not met; measured results, limits and reproduction steps are in [`eval/OCR_ARCHIVE_REPORT_2026-12-11.md`](eval/OCR_ARCHIVE_REPORT_2026-12-11.md) and the resume log in [`eval/PROGRESS_LOG.md`](eval/PROGRESS_LOG.md).

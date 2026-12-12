@@ -2,23 +2,15 @@
 
 NCERT Grade 9 Science — Chapter 12.
 
-**Total: 105 individual question files** (counted from the current branch tree).
+**Total: 65 individual question files.**
 
-## Question folders
+## Assignment and question folders
 
-| Folder path (relative to this chapter) | Question files |
-|---|---:|
-| `Assignment One` | 15 |
-| `Assignment Three` | 15 |
-| `Assignment Two` | 25 |
-| `Self Assignment Five` | 10 |
-| `Self Assignment Four` | 10 |
-| `Self Assignment One` | 10 |
-| `Self Assignment Three` | 10 |
-| `Self Assignment Two` | 10 |
+- `Assignment One` — 15 individual question files
+- `Self Assignment Five` — 10 individual question files
+- `Self Assignment Four` — 10 individual question files
+- `Self Assignment One` — 10 individual question files
+- `Self Assignment Three` — 10 individual question files
+- `Self Assignment Two` — 10 individual question files
 
-## Previous-year organization
-
-No `Previous Year Chapter` folder is currently present in this chapter's branch tree. This is a structural observation, not a claim that no previous-year source material exists in the original archives.
-
-Question files are counted by filename pattern `Question N.md`. Counts include nested folders and do not establish source authenticity or completeness.
+Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

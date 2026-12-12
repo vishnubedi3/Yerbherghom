@@ -1,0 +1,31 @@
+{
+ "archives": {
+  "N1": {
+   "path": "needed1.zip",
+   "size": 286251899,
+   "sha256": "89496cc1f0dd93a2aa344fb4c5204e9dc640da5946c725093285cd4866d4d33e",
+   "matches_recorded_value": true
+  },
+  "N2": {
+   "path": "needed2.zip",
+   "size": 35917618,
+   "sha256": "096e901e93f41ed175ab7f4e049bff78dd6600ebc179e9aaa635e59e244a9e45",
+   "matches_recorded_value": true
+  }
+ },
+ "summary": {
+  "entries": 215,
+  "unique_contents": 201,
+  "duplicate_groups": 14,
+  "cross_archive_duplicates": 14,
+  "by_ext": {
+   ".pdf": 101,
+   ".jpg": 112,
+   ".txt": 2
+  }
+ },
+ "verification": {
+  "zip_integrity": "passed (zipfile.testzip)",
+  "reproduced_with": "tools/archive_manifest.py"
+ }
+}

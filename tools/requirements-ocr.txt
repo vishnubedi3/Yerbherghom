@@ -10,3 +10,6 @@ PyMuPDF>=1.24
 # Optional independent final-stage engines:
 # paddleocr>=2.7
 # easyocr>=1.7
+
+# Evaluation and archive tooling added on branch 001
+jiwer>=3.0

@@ -2,27 +2,20 @@
 
 NCERT Grade 9 Science — Chapter 4.
 
-**Total: 221 individual question files** (counted from the current branch tree).
+**Total: 212 individual question files.**
 
-## Question folders
+## Assignment and question folders
 
-| Folder path (relative to this chapter) | Question files |
-|---|---:|
-| `Additional Practice Worksheet` | 4 |
-| `Chapter 4 Question Bank/MCQs` | 50 |
-| `Chapter 4 Question Bank/Numericals` | 52 |
-| `Chapter 4 Question Bank/Short Answer` | 41 |
-| `Combined Motion and Force Test` | 7 |
-| `Distance and Displacement Worksheet` | 11 |
-| `Half-Yearly Examination Set One` | 4 |
-| `Important Questions Assignment` | 15 |
-| `PA-01 2026-27 Set B` | 7 |
-| `Practice Questions One` | 10 |
-| `Practice Test One` | 7 |
-| `Practice Test Two` | 13 |
+- `Additional Practice Worksheet` — 4 individual question files
+- `Chapter 4 Question Bank/MCQs` — 50 individual question files
+- `Chapter 4 Question Bank/Numericals` — 50 individual question files
+- `Chapter 4 Question Bank/Short Answer` — 41 individual question files
+- `Distance and Displacement Worksheet` — 11 individual question files
+- `Half-Yearly Examination Set One` — 4 individual question files
+- `Important Questions Assignment` — 15 individual question files
+- `PA-01 2026-27 Set B` — 7 individual question files
+- `Practice Questions One` — 10 individual question files
+- `Practice Test One` — 7 individual question files
+- `Practice Test Two` — 13 individual question files
 
-## Previous-year organization
-
-No `Previous Year Chapter` folder is currently present in this chapter's branch tree. This is a structural observation, not a claim that no previous-year source material exists in the original archives.
-
-Question files are counted by filename pattern `Question N.md`. Counts include nested folders and do not establish source authenticity or completeness.
+Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

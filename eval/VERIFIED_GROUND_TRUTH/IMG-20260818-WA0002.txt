@@ -1,0 +1,40 @@
+Multiple Choice Questions (MCQs)
+
+60. Rutherford's alpha particle scattering experiment led to the discovery of :
+(a) Nucleus (b) Electrons (c) Protons (d) Neutrons
+61. Which of the following is the correct electronic configuration of sodium ?
+(a) 2, 8, 1 (b) 8, 2, 1 (c) 2, 1, 8 (d) 2, 8, 2
+62. The particle not present in an ordinary hydrogen atom is :
+(a) proton (b) neutron (c) nucleus (d) electron
+63. The subatomic particle called electron was discovered by :
+(a) J.J. Thomson (b) Neils Bohr (c) James Chadwick (d) E. Goldstein
+64. Which of the following represents the correct electron distribution in magnesium ion ?
+(a) 2, 8 (b) 2, 8, 1 (c) 2, 8, 2 (d) 2, 8, 3
+65. The correct electronic configuration of a chloride ion is :
+(a) 2, 8 (b) 2, 8, 4 (c) 2, 8, 8 (d) 2, 8, 7
+66. Goldstein's experiments which involved passing high voltage electricity through gases at very low pressure resulted in the discovery of :
+(a) electron (b) proton (c) nucleus (d) neutron
+67. The number of electrons in the atom of an element X is 15 and the number of neutrons is 16. Which of the following is the correct representation of an atom of this element ?
+(a) 31 15 X (b) 31 16 X (c) 16 15 X (d) 15 16 X
+68. The ion of an element has 3 positive charges. The mass number of atom of this element is 27 and the number of neutrons is 14. What is the number of electrons in the ion ?
+(a) 13 (b) 10 (c) 14 (d) 16
+69. The first model of an atom was given by :
+(a) Neils Bohr (b) Ernest Rutherford (c) J.J. Thomson (d) Eugen Goldstein
+70. Which of the following statement is always correct ?
+(a) an atom has equal number of electrons and protons
+(b) an atom has equal number of electrons and neutrons
+(c) an atom has equal number of protons and neutrons
+(d) an atom has equal number of electrons, protons and neutrons
+Questions Based on High Order Thinking Skills (HOTS)
+71. From the symbol 31 15 P, state :
+(i) mass number of phosphorus,
+(ii) atomic number of phosphorus, and
+(iii) electron configuration of phosphorus.
+72. The atom of an element X has 7 electrons in its M shell.
+(a) Write the electronic configuration of element X.
+(b) What is the atomic number of element X ?
+(c) Is it a metal or a non-metal ?
+(d) What type of ion will be formed by an atom of element X ? Write the symbol of the ion formed.
+(e) What could element X be ?
+73. An atom of element E contains 3 protons, 3 electrons and 4 neutrons :
+(a) What is its atomic number ?

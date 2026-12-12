@@ -2,22 +2,12 @@
 
 NCERT Grade 9 Science — Chapter 11.
 
-**Total: 212 individual question files** (counted from the current branch tree).
+**Total: 118 individual question files.**
 
-## Question folders
+## Assignment and question folders
 
-| Folder path (relative to this chapter) | Question files |
-|---|---:|
-| `Asexual Reproduction Test One` | 20 |
-| `Asexual Reproduction Test Two` | 20 |
-| `Assignment Four - Asexual Reproduction` | 14 |
-| `Assignment One` | 25 |
-| `Assignment Three` | 43 |
-| `Assignment Two` | 50 |
-| `Textbook Additional Questions` | 40 |
+- `Assignment One` — 25 individual question files
+- `Assignment Three` — 43 individual question files
+- `Assignment Two` — 50 individual question files
 
-## Previous-year organization
-
-No `Previous Year Chapter` folder is currently present in this chapter's branch tree. This is a structural observation, not a claim that no previous-year source material exists in the original archives.
-
-Question files are counted by filename pattern `Question N.md`. Counts include nested folders and do not establish source authenticity or completeness.
+Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

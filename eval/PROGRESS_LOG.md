@@ -49,3 +49,38 @@ output lives, and what remains.
   text files, and at least one is mismatched with its image.
 - Do not treat engine confidence as accuracy.
 - Do not force upscaling or thresholding on by default.
+
+## 2026-12-12 — session 2: exhaustive recovery
+
+### Done and persisted
+
+1. **Inventory and audit.** 215 source entries, 659 PDF pages, 104 unique
+   photographs. All 771 page records have text or a recorded reason. See
+   `eval/RECOVERY_STATUS_2026-12-12.md`.
+2. **Content candidates.** 2,664 questions, 723 sub-questions, 593 equation
+   lines, 101 assignments, 1,919 visual records, 74 tables with cells and
+   Markdown. All unverified, all with provenance.
+3. **Unresolved queue.** 276 pages could not be segmented: 171 text not
+   interpretable, 105 rules did not match. Each has a preserved page image.
+4. **Triage.** `tools/recovery_triage.py` measures each preserved image (ink,
+   contrast, sharpness, pixel size) and ranks the 276. Result: 53 typed, 223
+   handwritten or degraded. See `eval/UNRESOLVED_TRIAGE_2026-12-12.md`.
+5. **Finding.** 30 typed pages hold a text layer with only a header such as
+   "MOTION PHYSICS CLASS 9"; their questions are in the page images. Re-OCR at
+   300 dpi is the action, not a manual read.
+6. **Acceptance:** NOT MET. CER 20.5 % printed and 63.4 % handwritten remain
+   the measured numbers.
+
+### Open work
+
+- Run the 32 typed pages through a 300 dpi render and printed-text OCR.
+- Read the 12 typed pages that only need a check against their stored text.
+- Test the contrast recommendation on the 39 faint pages. RapidOCR is missing
+  after the last restore, so nothing was tested.
+- 181 handwritten pages still need a handwriting model or a person.
+- Diagram labels and captions are still not recovered.
+
+### Do not repeat
+
+- Do not present the readiness score as a recovery rate. It orders the work.
+- Do not call a page blank from the ink measure alone. Check the image first.

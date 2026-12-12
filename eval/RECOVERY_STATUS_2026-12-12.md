@@ -86,6 +86,51 @@ printed pages that need a manual question check. Each has a rendered page image
 in `unresolved/images/`, its OCR text, and a `next_action` field. They are open
 work, not silent omissions.
 
+### 5.1 Triage of the 276 open pages
+
+`tools/recovery_triage.py` measures each preserved page image and ranks the
+pages by a readiness score. See `eval/UNRESOLVED_TRIAGE_2026-12-12.md` for the
+full ranked list and one note per page.
+
+| Measured item | How it is measured |
+|---|---|
+| Ink fraction | Share of dark pixels. Near zero means no content. |
+| Ink bands | Runs of rows that hold ink. A lower bound on text lines. |
+| Contrast | Standard deviation of the grey image, 0-255. |
+| Sharpness | Variance of the 3x3 Laplacian. Lower means more blur. |
+| Pixel size | Shorter side of the stored image. |
+| OCR line score | Mean recorded RapidOCR score, where one exists. |
+
+The readiness score uses only those numbers plus the stored text. It never
+uses an accuracy estimate. It orders the work; it does not show that a page
+will be read.
+
+| Page kind | Effort group | Pages | What it needs |
+|---|---|---:|---|
+| typed | `render_300dpi_and_reocr` | 32 | Render at 300 dpi, then printed-text OCR. 30 of these have a text layer that holds only a header or page number. |
+| typed | `manual_question_check` | 12 | A reader compares the image with the stored text. |
+| typed | `check_crop_or_fragment` | 4 | The stored photograph is a narrow strip. Find the full page first. |
+| typed | `photo_reocr_with_preprocess` | 3 | Re-OCR the photograph after upscaling and deskew. |
+| typed | `faint_page_needs_contrast_boost` | 2 | Light page. Enhance contrast and binarise, then try again. |
+| handwritten | `vision_or_human_transcription` | 181 | Adequate image, but needs a handwriting model or a person. |
+| handwritten | `faint_page_needs_contrast_boost` | 37 | Light page. Enhance contrast and binarise, then try again. |
+| handwritten | `poor_source_needs_better_copy` | 3 | The scan itself is too faint or too small. Needs a better original. |
+| handwritten | `check_crop_or_fragment` | 1 | The stored photograph is a narrow strip. Find the full page first. |
+| handwritten | `verify_near_blank` | 1 | Almost no ink. Check the image, then close the page if empty. |
+
+Median readiness score: 76.4 for typed pages, 43.4 for handwritten pages
+(0-100, higher is easier).
+
+Twenty files hold 133 of the 276 open pages. The largest are
+`Class 9 - Physics - Motion - Class Notes.pdf` (18 pages) and
+`New Doc 08-13-2026 19.16.pdf` (14 pages).
+
+One finding from the triage: 30 typed pages were called `text_unusable` only
+because their text layer is a header such as "MOTION PHYSICS CLASS 9". The
+questions on those pages sit in embedded images, so re-OCR at 300 dpi is the
+right step, not a manual read. 31 of the 53 typed pages use a native text layer
+at all; the rest are OCR text over scanned images.
+
 ## 5a. Tables
 
 All 368 native-text pages were scanned one page per process with a 25 s limit.
@@ -94,6 +139,16 @@ Markdown rendering. Table cells are unverified; the engine reads column order
 from the layout, so a merged cell can split.
 
 **Not yet started:** diagram labels and captions.
+
+## 5b. What the triage does not prove
+
+- The contrast and sharpness numbers come from the stored 150 dpi render or the
+  stored photograph, not from the paper original.
+- The recommended fix for the 39 faint pages is untested: RapidOCR is not
+  installed in this sandbox after the last restore, so no enhanced copy was run
+  through an engine.
+- A high score on a handwritten page still needs a handwriting model or a
+  person. No engine in this sandbox did that.
 
 ## 6. Where the data lives
 
@@ -109,6 +164,7 @@ The repository holds the tooling that rebuilds it and this report:
 - `tools/recovery_inventory.py` — manifests, page text, questions, visuals
 - `tools/recovery_questions.py` — question rules over stored text (no PDFs)
 - `tools/recovery_unresolved.py` — unresolved queue with page images
+- `tools/recovery_triage.py` — measured rank and per-page note for the queue
 - `tools/recovery_audit.py` — independent recount and omission report
 
 Rebuild:
@@ -117,6 +173,7 @@ Rebuild:
 python tools/recovery_inventory.py --work WORK --out RECOVERY
 python tools/recovery_questions.py --out RECOVERY
 python tools/recovery_unresolved.py --work WORK --out RECOVERY
+python tools/recovery_triage.py --out RECOVERY --md RECOVERY/unresolved/UNRESOLVED_TRIAGE.md
 python tools/recovery_audit.py --work WORK --out RECOVERY
 ```
 

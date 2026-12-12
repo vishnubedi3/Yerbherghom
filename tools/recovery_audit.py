@@ -204,6 +204,20 @@ def main():
         omissions.append({"kind": "subquestion_without_question",
                           "count": len(bad_sub), "sample": bad_sub[:20]})
 
+    # 8b. Tables: every table record points at a real page and keeps cells.
+    tables = load_jsonl(os.path.join(out, "tables", "table_inventory.jsonl"))
+    table_ok = [t for t in tables if t.get("status") == "ok"]
+    table_bad_page = [t["table_id"] for t in tables
+                      if t.get("page_id") not in page_ids]
+    table_empty = [t["table_id"] for t in table_ok if not t.get("cells")]
+    if table_bad_page:
+        omissions.append({"kind": "table_without_page_reference",
+                          "count": len(table_bad_page),
+                          "sample": table_bad_page[:20]})
+    if table_empty:
+        omissions.append({"kind": "table_without_cells",
+                          "count": len(table_empty), "sample": table_empty[:20]})
+
     # 9. Assignments: every unique PDF has one assignment record.
     pdf_sha = {p["sha256"] for p in pages if p.get("page")}
     a_sha = {a["assignment_id"].split("-", 2)[2] for a in assignments}
@@ -229,6 +243,8 @@ def main():
         "question_candidates": len(questions),
         "subquestion_candidates": len(subqs),
         "visual_elements": len(visuals),
+        "table_records": len(tables),
+        "tables_with_cells": len(table_ok) - len(table_empty),
         "assignment_records": len(assignments),
         "pages_with_images": len(pages_with_images),
         "omission_findings": len(omissions),
@@ -273,6 +289,8 @@ def main():
              "| Question candidates | %d |" % len(questions),
              "| Sub-question candidates | %d |" % len(subqs),
              "| Visual element records | %d |" % len(visuals),
+             "| Table records | %d |" % len(tables),
+             "| Tables with extracted cells | %d |" % (len(table_ok) - len(table_empty)),
              "| Assignment records | %d |" % len(assignments),
              "| Omission findings | %d |" % len(omissions), "",
              "## Coverage", "", "| Measure | Percent |", "|---|---:|"]

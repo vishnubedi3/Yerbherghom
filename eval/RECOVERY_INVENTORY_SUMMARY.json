@@ -20,7 +20,9 @@
   "assignment_records": 101,
   "visual_element_records": 1919,
   "visual_images_stored": 1789,
-  "visual_rendered_page_crops": 130
+  "visual_rendered_page_crops": 130,
+  "table_records": 74,
+  "tables_with_cells": 74
  },
  "coverage_pct": {
   "files_inventoried": 100.0,
@@ -36,9 +38,11 @@
   "text_unusable": 171,
   "candidate_rules_did_not_match": 105,
   "prose_pages_reviewed": 34,
-  "images_preserved": 276
+  "images_preserved": 276,
+  "handwritten_or_degraded_scan": 223,
+  "typed_or_printed_page": 53
  },
- "not_started": ["table detection", "diagram label and caption recovery"],
+ "not_started": ["diagram label and caption recovery"],
  "accuracy": {
   "cer_printed_page": 0.205,
   "cer_handwritten_page": 0.634,

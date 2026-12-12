@@ -50,6 +50,8 @@ Every page has a text file at `pages/text/<page_id>.txt` and a source pointer
 | Visual element records | 1,919 |
 | - embedded images extracted | 1,789 |
 | - rendered page crops (inline or nested images) | 130 |
+| Table records (native-text pages) | 74 |
+| Tables with extracted cells and Markdown | 74 |
 | Attachment names parsed from the chat exports | 2 exports |
 
 A candidate is an address, not a transcription. Each one keeps its page,
@@ -79,12 +81,19 @@ not trust the manifests.
 | Readable prose pages with no question numbering (front matter, theory) | 34 |
 | Total listed for manual or vision transcription | 276 |
 
-Each of the 276 has a rendered page image in `unresolved/images/`, its OCR
-text, and a `next_action` field. They are open work, not silent omissions.
+By page kind, the 276 are 223 handwritten or degraded scans and 53 typed or
+printed pages that need a manual question check. Each has a rendered page image
+in `unresolved/images/`, its OCR text, and a `next_action` field. They are open
+work, not silent omissions.
 
-**Not yet started:** table detection. The detector is off by default because
-`find_tables` is very slow on the dense `iesc103.pdf` pages. Table counts in
-this report are therefore 0 by choice, not 0 by result.
+## 5a. Tables
+
+All 368 native-text pages were scanned one page per process with a 25 s limit.
+No page timed out. 74 tables were found, and all 74 kept their cells and a
+Markdown rendering. Table cells are unverified; the engine reads column order
+from the layout, so a merged cell can split.
+
+**Not yet started:** diagram labels and captions.
 
 ## 6. Where the data lives
 

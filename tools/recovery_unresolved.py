@@ -76,10 +76,20 @@ def main():
                 shutil.copyfile(source, target)
                 rendered += 1
             image_path = os.path.relpath(target, out)
+        head = ""
+        if page.get("text_path"):
+            tp = os.path.join(out, page["text_path"])
+            if os.path.exists(tp):
+                head = open(tp, encoding="utf-8").read()[:400].lower()
+        if "date" in head[:60] or (entry.get("text_usability") or 1) < 0.55:
+            page_kind = "handwritten_or_degraded_scan"
+        else:
+            page_kind = "typed_or_printed_page"
         rows.append({
             "page_id": entry["page_id"], "archive": entry["archive"],
             "file": entry["file"], "page": entry["page"],
             "status": entry["status"], "reason": entry["no_candidate_reason"],
+            "page_kind": page_kind,
             "text_source": entry["text_source"],
             "text_chars": entry["text_chars"],
             "text_usability": entry.get("text_usability"),
@@ -99,10 +109,12 @@ def main():
         for row in rows:
             fh.write(json.dumps(row, ensure_ascii=False) + "\n")
     summary = {"unresolved_pages": len(rows), "images_written": rendered,
-               "by_status": {}, "by_archive": {}}
+               "by_status": {}, "by_archive": {}, "by_page_kind": {}}
     for row in rows:
         summary["by_status"][row["status"]] = summary["by_status"].get(row["status"], 0) + 1
         summary["by_archive"][row["archive"]] = summary["by_archive"].get(row["archive"], 0) + 1
+        kind = row["page_kind"]
+        summary["by_page_kind"][kind] = summary["by_page_kind"].get(kind, 0) + 1
     json.dump(summary, open(os.path.join(out, "unresolved", "unresolved_summary.json"),
                             "w"), indent=1)
     print(json.dumps(summary, indent=1))

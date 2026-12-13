@@ -22,7 +22,11 @@
 
 These are heuristic labels, not verified classifications.
 
-## 3. Suspicious candidates (require manual inspection)
+## 3. Suspicious candidates (resolved 2026-12-13)
+
+See `eval/SUSPICIOUS_CANDIDATES_RESOLUTION_2026-12-13.md`. All six were read
+against their page images. The gaps come from the pairing tool and from OCR
+digit errors, not from missing content. Status is unchanged: `OCR_CANDIDATE`.
 
 1. `N1-img-d179bd51bc05` — numbers 94, 95, 99 are likely OCR noise.
 2. `N1-img-3db5f48395a5` — number 0 artifact.
@@ -37,8 +41,9 @@ These are heuristic labels, not verified classifications.
 - `N1-img-fabc195210a0`: 1 missing (of 2..50).
 - `N1-img-d179bd51bc05`: gaps 96, 97, 98 (likely OCR noise, not confirmed missing).
 
-These are unexplained until the page images are inspected. Missing numbers are
-NOT renumbered or fabricated.
+These are now explained: both pages show all numbers 1-50 in order. The tool
+missed 4, 5, 16, 46, 47 and 29. Missing numbers are NOT renumbered or
+fabricated. See `eval/SUSPICIOUS_CANDIDATES_RESOLUTION_2026-12-13.md`.
 
 ## 5. Reading-order caveats
 

@@ -195,3 +195,36 @@ output lives, and what remains.
   the oneDNN/PIR error first.
 - Do not promote any OCR_CANDIDATE to VERIFIED_TRANSCRIPTION without
   evidence.
+
+## 2026-12-13 — session 5: suspicious candidates and missing numbers resolved
+
+### Done and persisted
+
+1. **Six suspicious pages inspected against their images.** Report:
+   `eval/SUSPICIOUS_CANDIDATES_RESOLUTION_2026-12-13.md`. Evidence rows:
+   `eval/manual_observations_2026-12-13.jsonl` (6 records).
+2. **Missing numbers are a tool gap, not missing content.** The two printed
+   worksheets `N1-img-83951dd0e1ab` (Tissues) and `N1-img-fabc195210a0`
+   (Journey of an Atom) both show all numbers 1-50 in order. The pairing tool
+   missed 4, 5, 16, 46, 47 on the first page and 29 on the second. Section
+   dividers and wrapped text lines break the pairing.
+3. **The four handwriting candidates are OCR digit errors.** `N1-img-d179bd51bc05`
+   holds 1-25, so 94/95/99/8 are misreads. `N1-img-3db5f48395a5` holds Q1-Q18,
+   so the `0` is a false detection. `N1-img-e7121d2dae5e` holds 1-12, and the
+   duplicate 2 is the subpart label 8.(ii). `N1-img-1dcbb0274019` holds 1-11,
+   and only 5, 6, 7, 1 were detected.
+4. **Status unchanged.** All 249 addresses stay `OCR_CANDIDATE`. No candidate
+   promoted. No number fabricated to fill a gap.
+
+### Open work
+
+- The pairing rule under-counts these six pages. A future run should add the
+  missed numbers (4, 5, 16, 29, 46, 47, and the handwriting items) with real
+  text, not placeholders.
+- 250 pages still yield no numbering; most are handwritten.
+- Handwriting OCR still not established.
+
+### Do not repeat
+
+- Do not report a missing number as missing content before opening the image.
+  On all six checked pages the numbering was complete.

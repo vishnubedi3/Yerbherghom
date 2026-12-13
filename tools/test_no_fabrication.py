@@ -250,6 +250,98 @@ else:
         if r.get("candidates") and r.get("page_status") not in ("PARTIALLY_RECOVERED", "OCR_CANDIDATE"):
             errors.append("page %s has candidates but status %r" % (r.get("page_id"), r.get("page_status")))
 
+# 14. Session 8: the status schema and its promotion rules must exist and the
+# validator must accept the manifests and reject deliberately bad records.
+SCHEMA = os.path.join(EVAL, "verification_status_schema_session8.json")
+if not os.path.exists(SCHEMA):
+    errors.append("session 8 verification schema missing")
+else:
+    sch = json.load(open(SCHEMA, encoding="utf-8"))
+    for st in ("OCR_CANDIDATE", "PARTIALLY_VERIFIED", "INDEPENDENTLY_REVIEWED",
+               "VERIFIED_TRANSCRIPTION", "UNREADABLE", "SOURCE_UNAVAILABLE"):
+        if st not in sch.get("statuses", {}):
+            errors.append("schema lacks status %s" % st)
+    if "second_reviewer" not in json.dumps(sch["statuses"]["VERIFIED_TRANSCRIPTION"]):
+        errors.append("schema does not require a second reviewer for VERIFIED_TRANSCRIPTION")
+
+import subprocess
+v = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "validate_verification_session8.py"),
+                    "--repo", ROOT], capture_output=True, text=True)
+if v.returncode != 0:
+    errors.append("session 8 validator failed: %s" % (v.stdout.strip().splitlines() or [""])[0])
+
+# 15. Candidate manifest: original value preserved, correction history explicit.
+CM = load_jsonl(os.path.join(EVAL, "candidate_manifest_session8.jsonl"))
+if len(CM) != 298:
+    errors.append("candidate manifest has %d rows" % len(CM))
+for r in CM:
+    if r.get("original_detected_value") is None and r.get("raw_ocr_text"):
+        errors.append("candidate %s has no original detected value" % r.get("candidate_id"))
+    if r.get("source_visible_value") is not None and not r.get("correction_history"):
+        if str(r["source_visible_value"]) != str(r.get("original_detected_value")):
+            errors.append("candidate %s changed value without a history entry" % r.get("candidate_id"))
+    for h in r.get("correction_history", []):
+        if not h.get("reason") or not h.get("source_evidence"):
+            errors.append("candidate %s correction lacks evidence" % r.get("candidate_id"))
+
+# 16. Page ledger: 771 rows, explicit state, reason for every omission.
+PL = load_jsonl(os.path.join(EVAL, "page_ledger_session8.jsonl"))
+if len(PL) != 771:
+    errors.append("page ledger has %d rows, expected 771" % len(PL))
+for r in PL:
+    if not r.get("page_state"):
+        errors.append("page %s has no state" % r.get("page_id"))
+    if r.get("page_state") == "PARTIALLY_RECOVERED" and r.get("verification_status") == "VERIFIED_TRANSCRIPTION":
+        errors.append("page %s overstates verification" % r.get("page_id"))
+    for o in r.get("known_omissions", []):
+        if not o.get("reason"):
+            errors.append("page %s omission without reason" % r.get("page_id"))
+
+# 17. Visual regions: classified against the source, uncertain kept unresolved.
+VR = load_jsonl(os.path.join(EVAL, "visual_regions_session8.jsonl"))
+if len(VR) != 87:
+    errors.append("visual classification has %d rows" % len(VR))
+for r in VR:
+    if r.get("region_kind") == "confirmed_diagram_or_figure" and not r.get("review_note"):
+        errors.append("region %s confirmed as a figure without a note" % r.get("region_id"))
+    if r.get("region_kind") == "uncertain" and r.get("transcribed_labels"):
+        errors.append("region %s is uncertain but carries labels" % r.get("region_id"))
+
+# 18. Reference transcriptions: every line must exist in the source text layer.
+RI = os.path.join(EVAL, "reference_index_session8.json")
+if not os.path.exists(RI):
+    errors.append("reference index missing")
+else:
+    ridx = json.load(open(RI, encoding="utf-8"))
+    if len(ridx.get("pages", [])) < 6:
+        errors.append("fewer than six reference pages")
+    for p in ridx["pages"]:
+        src = open(os.path.join(ROOT, p["text_layer_path"]), encoding="utf-8").read()
+        for line in open(os.path.join(ROOT, p["reference_path"]), encoding="utf-8"):
+            rec = json.loads(line)
+            if rec["text"] not in src:
+                errors.append("%s line %s not in the source text layer" % (p["page_id"], rec["line_no"]))
+
+# 19. Handwriting: every reference line has a crop and marked uncertainty.
+HWR = os.path.join(EVAL, "handwriting_references_session8.json")
+if not os.path.exists(HWR):
+    errors.append("handwriting reference file missing")
+else:
+    hw = json.load(open(HWR, encoding="utf-8"))
+    for line in hw["lines"]:
+        if "uncertain_chars" not in line:
+            errors.append("handwriting line %s has no uncertainty field" % line.get("candidate_id"))
+        full = os.path.join(ROOT, "..", "archive_recovery", "audits",
+                            "candidate_sheets_session7", "crops", line["crop"])
+        if not os.path.exists(full):
+            errors.append("handwriting crop missing for %s" % line.get("candidate_id"))
+
+# 20. No record anywhere claims VERIFIED_TRANSCRIPTION without a second human reviewer.
+for rel in ("candidate_manifest_session8.jsonl", "page_ledger_session8.jsonl"):
+    for r in load_jsonl(os.path.join(EVAL, rel)):
+        if r.get("verification_status") == "VERIFIED_TRANSCRIPTION":
+            errors.append("%s in %s claims VERIFIED_TRANSCRIPTION" % (r.get("candidate_id") or r.get("page_id"), rel))
+
 if errors:
     print("FAIL: %d violations" % len(errors))
     for e in errors[:50]:

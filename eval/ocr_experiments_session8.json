@@ -1,0 +1,557 @@
+{
+ "date": "2026-12-13",
+ "session": 8,
+ "reference": "PDF text layer (independent of OCR)",
+ "pages_selected": 40,
+ "engine": "rapidocr-onnxruntime",
+ "settings": "render pymupdf, no preprocessing",
+ "normalisation": "alnum: lowercase, NFKC, letters digits spaces",
+ "by_variant_dpi": {
+  "engine@150": {
+   "pages": 40,
+   "cer": 0.13,
+   "wer": 0.1753,
+   "number_recall": 0.4188,
+   "fp_rate": 0.0183,
+   "missing_line_rate": 0.0,
+   "merged_tokens_per_1000": 8.49,
+   "runtime_s_total": 119.06,
+   "cer_min": 0.008,
+   "cer_max": 0.8101
+  },
+  "readorder@150": {
+   "pages": 40,
+   "cer": 0.2404,
+   "wer": 0.2901,
+   "number_recall": 0.4188,
+   "fp_rate": 0.0183,
+   "missing_line_rate": 0.0832,
+   "merged_tokens_per_1000": 8.49,
+   "runtime_s_total": 119.06,
+   "cer_min": 0.0187,
+   "cer_max": 0.8101
+  },
+  "joinwrap@150": {
+   "pages": 40,
+   "cer": 0.2404,
+   "wer": 0.2901,
+   "number_recall": 0.4188,
+   "fp_rate": 0.0183,
+   "missing_line_rate": 0.0832,
+   "merged_tokens_per_1000": 8.49,
+   "runtime_s_total": 119.06,
+   "cer_min": 0.0187,
+   "cer_max": 0.8101
+  },
+  "despaced@150": {
+   "pages": 40,
+   "cer": 0.2414,
+   "wer": 0.299,
+   "number_recall": 0.4188,
+   "fp_rate": 0.0183,
+   "missing_line_rate": 0.0832,
+   "merged_tokens_per_1000": 7.32,
+   "runtime_s_total": 119.06,
+   "cer_min": 0.0187,
+   "cer_max": 0.8101
+  },
+  "engine@200": {
+   "pages": 40,
+   "cer": 0.1213,
+   "wer": 0.1532,
+   "number_recall": 0.4954,
+   "fp_rate": 0.01,
+   "missing_line_rate": 0.0,
+   "merged_tokens_per_1000": 6.98,
+   "runtime_s_total": 145.13,
+   "cer_min": 0.0021,
+   "cer_max": 0.814
+  },
+  "readorder@200": {
+   "pages": 40,
+   "cer": 0.2408,
+   "wer": 0.271,
+   "number_recall": 0.4954,
+   "fp_rate": 0.01,
+   "missing_line_rate": 0.0717,
+   "merged_tokens_per_1000": 6.98,
+   "runtime_s_total": 145.13,
+   "cer_min": 0.0073,
+   "cer_max": 0.814
+  },
+  "joinwrap@200": {
+   "pages": 40,
+   "cer": 0.2408,
+   "wer": 0.271,
+   "number_recall": 0.4954,
+   "fp_rate": 0.01,
+   "missing_line_rate": 0.0717,
+   "merged_tokens_per_1000": 6.98,
+   "runtime_s_total": 145.13,
+   "cer_min": 0.0073,
+   "cer_max": 0.814
+  },
+  "despaced@200": {
+   "pages": 40,
+   "cer": 0.2419,
+   "wer": 0.2805,
+   "number_recall": 0.4954,
+   "fp_rate": 0.01,
+   "missing_line_rate": 0.0717,
+   "merged_tokens_per_1000": 6.57,
+   "runtime_s_total": 145.13,
+   "cer_min": 0.0073,
+   "cer_max": 0.814
+  },
+  "engine@300": {
+   "pages": 40,
+   "cer": 0.1293,
+   "wer": 0.1399,
+   "number_recall": 0.4838,
+   "fp_rate": 0.0187,
+   "missing_line_rate": 0.0,
+   "merged_tokens_per_1000": 3.15,
+   "runtime_s_total": 152.73,
+   "cer_min": 0.0,
+   "cer_max": 0.814
+  },
+  "readorder@300": {
+   "pages": 40,
+   "cer": 0.2413,
+   "wer": 0.2603,
+   "number_recall": 0.4838,
+   "fp_rate": 0.0187,
+   "missing_line_rate": 0.0767,
+   "merged_tokens_per_1000": 3.15,
+   "runtime_s_total": 152.73,
+   "cer_min": 0.0073,
+   "cer_max": 0.814
+  },
+  "joinwrap@300": {
+   "pages": 40,
+   "cer": 0.2413,
+   "wer": 0.2603,
+   "number_recall": 0.4838,
+   "fp_rate": 0.0187,
+   "missing_line_rate": 0.0767,
+   "merged_tokens_per_1000": 3.15,
+   "runtime_s_total": 152.73,
+   "cer_min": 0.0073,
+   "cer_max": 0.814
+  },
+  "despaced@300": {
+   "pages": 40,
+   "cer": 0.2424,
+   "wer": 0.2698,
+   "number_recall": 0.4838,
+   "fp_rate": 0.0187,
+   "missing_line_rate": 0.0767,
+   "merged_tokens_per_1000": 3.04,
+   "runtime_s_total": 152.73,
+   "cer_min": 0.0073,
+   "cer_max": 0.814
+  }
+ },
+ "by_page_type": {
+  "diagram_with_caption": {
+   "engine": {
+    "pages": 6,
+    "cer": 0.036,
+    "wer": 0.0554,
+    "number_recall": 0.2222,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 4.48,
+    "runtime_s_total": 26.5,
+    "cer_min": 0.0,
+    "cer_max": 0.0661
+   },
+   "readorder": {
+    "pages": 6,
+    "cer": 0.1814,
+    "wer": 0.2,
+    "number_recall": 0.2222,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0505,
+    "merged_tokens_per_1000": 4.48,
+    "runtime_s_total": 26.5,
+    "cer_min": 0.0699,
+    "cer_max": 0.3979
+   },
+   "joinwrap": {
+    "pages": 6,
+    "cer": 0.1814,
+    "wer": 0.2,
+    "number_recall": 0.2222,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0505,
+    "merged_tokens_per_1000": 4.48,
+    "runtime_s_total": 26.5,
+    "cer_min": 0.0699,
+    "cer_max": 0.3979
+   },
+   "despaced": {
+    "pages": 6,
+    "cer": 0.1831,
+    "wer": 0.2166,
+    "number_recall": 0.2222,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0505,
+    "merged_tokens_per_1000": 4.43,
+    "runtime_s_total": 26.5,
+    "cer_min": 0.0713,
+    "cer_max": 0.4
+   }
+  },
+  "figure_page": {
+   "engine": {
+    "pages": 6,
+    "cer": 0.4743,
+    "wer": 0.3571,
+    "number_recall": 0.1667,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 20.0,
+    "runtime_s_total": 9.5,
+    "cer_min": 0.1217,
+    "cer_max": 0.814
+   },
+   "readorder": {
+    "pages": 6,
+    "cer": 0.4788,
+    "wer": 0.3604,
+    "number_recall": 0.1667,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0555,
+    "merged_tokens_per_1000": 20.0,
+    "runtime_s_total": 9.5,
+    "cer_min": 0.1217,
+    "cer_max": 0.814
+   },
+   "joinwrap": {
+    "pages": 6,
+    "cer": 0.4788,
+    "wer": 0.3604,
+    "number_recall": 0.1667,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0555,
+    "merged_tokens_per_1000": 20.0,
+    "runtime_s_total": 9.5,
+    "cer_min": 0.1217,
+    "cer_max": 0.814
+   },
+   "despaced": {
+    "pages": 6,
+    "cer": 0.4802,
+    "wer": 0.3717,
+    "number_recall": 0.1667,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0555,
+    "merged_tokens_per_1000": 19.82,
+    "runtime_s_total": 9.5,
+    "cer_min": 0.1217,
+    "cer_max": 0.814
+   }
+  },
+  "mathematical": {
+   "engine": {
+    "pages": 6,
+    "cer": 0.1135,
+    "wer": 0.1377,
+    "number_recall": 0.5,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 2.47,
+    "runtime_s_total": 22.27,
+    "cer_min": 0.0056,
+    "cer_max": 0.2598
+   },
+   "readorder": {
+    "pages": 6,
+    "cer": 0.2068,
+    "wer": 0.2654,
+    "number_recall": 0.5,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.1067,
+    "merged_tokens_per_1000": 2.47,
+    "runtime_s_total": 22.27,
+    "cer_min": 0.1203,
+    "cer_max": 0.2598
+   },
+   "joinwrap": {
+    "pages": 6,
+    "cer": 0.2068,
+    "wer": 0.2654,
+    "number_recall": 0.5,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.1067,
+    "merged_tokens_per_1000": 2.47,
+    "runtime_s_total": 22.27,
+    "cer_min": 0.1203,
+    "cer_max": 0.2598
+   },
+   "despaced": {
+    "pages": 6,
+    "cer": 0.2075,
+    "wer": 0.2725,
+    "number_recall": 0.5,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.1067,
+    "merged_tokens_per_1000": 1.97,
+    "runtime_s_total": 22.27,
+    "cer_min": 0.1219,
+    "cer_max": 0.2598
+   }
+  },
+  "numbered_worksheet": {
+   "engine": {
+    "pages": 6,
+    "cer": 0.0692,
+    "wer": 0.1512,
+    "number_recall": 0.8502,
+    "fp_rate": 0.0417,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 1.08,
+    "runtime_s_total": 22.17,
+    "cer_min": 0.0129,
+    "cer_max": 0.2435
+   },
+   "readorder": {
+    "pages": 6,
+    "cer": 0.3223,
+    "wer": 0.4131,
+    "number_recall": 0.8502,
+    "fp_rate": 0.0417,
+    "missing_line_rate": 0.1527,
+    "merged_tokens_per_1000": 1.08,
+    "runtime_s_total": 22.17,
+    "cer_min": 0.1076,
+    "cer_max": 0.489
+   },
+   "joinwrap": {
+    "pages": 6,
+    "cer": 0.3223,
+    "wer": 0.4131,
+    "number_recall": 0.8502,
+    "fp_rate": 0.0417,
+    "missing_line_rate": 0.1527,
+    "merged_tokens_per_1000": 1.08,
+    "runtime_s_total": 22.17,
+    "cer_min": 0.1076,
+    "cer_max": 0.489
+   },
+   "despaced": {
+    "pages": 6,
+    "cer": 0.3231,
+    "wer": 0.419,
+    "number_recall": 0.8502,
+    "fp_rate": 0.0417,
+    "missing_line_rate": 0.1527,
+    "merged_tokens_per_1000": 1.08,
+    "runtime_s_total": 22.17,
+    "cer_min": 0.108,
+    "cer_max": 0.489
+   }
+  },
+  "other_printed": {
+   "engine": {
+    "pages": 6,
+    "cer": 0.0418,
+    "wer": 0.0673,
+    "number_recall": 0.9444,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 2.49,
+    "runtime_s_total": 19.18,
+    "cer_min": 0.0035,
+    "cer_max": 0.0848
+   },
+   "readorder": {
+    "pages": 6,
+    "cer": 0.0822,
+    "wer": 0.109,
+    "number_recall": 0.9444,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0515,
+    "merged_tokens_per_1000": 2.49,
+    "runtime_s_total": 19.18,
+    "cer_min": 0.0073,
+    "cer_max": 0.1331
+   },
+   "joinwrap": {
+    "pages": 6,
+    "cer": 0.0822,
+    "wer": 0.109,
+    "number_recall": 0.9444,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0515,
+    "merged_tokens_per_1000": 2.49,
+    "runtime_s_total": 19.18,
+    "cer_min": 0.0073,
+    "cer_max": 0.1331
+   },
+   "despaced": {
+    "pages": 6,
+    "cer": 0.0828,
+    "wer": 0.1131,
+    "number_recall": 0.9444,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0515,
+    "merged_tokens_per_1000": 2.48,
+    "runtime_s_total": 19.18,
+    "cer_min": 0.0073,
+    "cer_max": 0.1331
+   }
+  },
+  "printed_prose": {
+   "engine": {
+    "pages": 6,
+    "cer": 0.0832,
+    "wer": 0.1063,
+    "number_recall": 0.0833,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 3.0,
+    "runtime_s_total": 27.94,
+    "cer_min": 0.0083,
+    "cer_max": 0.1709
+   },
+   "readorder": {
+    "pages": 6,
+    "cer": 0.1938,
+    "wer": 0.2288,
+    "number_recall": 0.0833,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0626,
+    "merged_tokens_per_1000": 3.0,
+    "runtime_s_total": 27.94,
+    "cer_min": 0.0083,
+    "cer_max": 0.4832
+   },
+   "joinwrap": {
+    "pages": 6,
+    "cer": 0.1938,
+    "wer": 0.2288,
+    "number_recall": 0.0833,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0626,
+    "merged_tokens_per_1000": 3.0,
+    "runtime_s_total": 27.94,
+    "cer_min": 0.0083,
+    "cer_max": 0.4832
+   },
+   "despaced": {
+    "pages": 6,
+    "cer": 0.195,
+    "wer": 0.2396,
+    "number_recall": 0.0833,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0626,
+    "merged_tokens_per_1000": 2.97,
+    "runtime_s_total": 27.94,
+    "cer_min": 0.0111,
+    "cer_max": 0.4832
+   }
+  },
+  "table": {
+   "engine": {
+    "pages": 1,
+    "cer": 0.1148,
+    "wer": 0.1116,
+    "number_recall": 0.0,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 0.0,
+    "runtime_s_total": 6.53,
+    "cer_min": 0.1148,
+    "cer_max": 0.1148
+   },
+   "readorder": {
+    "pages": 1,
+    "cer": 0.1205,
+    "wer": 0.1474,
+    "number_recall": 0.0,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.1071,
+    "merged_tokens_per_1000": 0.0,
+    "runtime_s_total": 6.53,
+    "cer_min": 0.1205,
+    "cer_max": 0.1205
+   },
+   "joinwrap": {
+    "pages": 1,
+    "cer": 0.1205,
+    "wer": 0.1474,
+    "number_recall": 0.0,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.1071,
+    "merged_tokens_per_1000": 0.0,
+    "runtime_s_total": 6.53,
+    "cer_min": 0.1205,
+    "cer_max": 0.1205
+   },
+   "despaced": {
+    "pages": 1,
+    "cer": 0.1212,
+    "wer": 0.1554,
+    "number_recall": 0.0,
+    "fp_rate": 0.0,
+    "missing_line_rate": 0.1071,
+    "merged_tokens_per_1000": 0.0,
+    "runtime_s_total": 6.53,
+    "cer_min": 0.1212,
+    "cer_max": 0.1212
+   }
+  },
+  "two_column_worksheet": {
+   "engine": {
+    "pages": 3,
+    "cer": 0.0498,
+    "wer": 0.0779,
+    "number_recall": 0.9167,
+    "fp_rate": 0.1667,
+    "missing_line_rate": 0.0,
+    "merged_tokens_per_1000": 0.74,
+    "runtime_s_total": 18.64,
+    "cer_min": 0.017,
+    "cer_max": 0.0767
+   },
+   "readorder": {
+    "pages": 3,
+    "cer": 0.2463,
+    "wer": 0.2679,
+    "number_recall": 0.9167,
+    "fp_rate": 0.1667,
+    "missing_line_rate": 0.0283,
+    "merged_tokens_per_1000": 0.74,
+    "runtime_s_total": 18.64,
+    "cer_min": 0.1254,
+    "cer_max": 0.3135
+   },
+   "joinwrap": {
+    "pages": 3,
+    "cer": 0.2463,
+    "wer": 0.2679,
+    "number_recall": 0.9167,
+    "fp_rate": 0.1667,
+    "missing_line_rate": 0.0283,
+    "merged_tokens_per_1000": 0.74,
+    "runtime_s_total": 18.64,
+    "cer_min": 0.1254,
+    "cer_max": 0.3135
+   },
+   "despaced": {
+    "pages": 3,
+    "cer": 0.2477,
+    "wer": 0.28,
+    "number_recall": 0.9167,
+    "fp_rate": 0.1667,
+    "missing_line_rate": 0.0283,
+    "merged_tokens_per_1000": 0.73,
+    "runtime_s_total": 18.64,
+    "cer_min": 0.1274,
+    "cer_max": 0.3139
+   }
+  }
+ }
+}

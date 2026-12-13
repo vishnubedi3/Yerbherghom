@@ -344,3 +344,43 @@ Branch `001`, from `3c14532`.
   wrong line.
 - Do not edit the six-page fixture to remove the Tissues 1/4 and Journey 1 gaps;
   they are real detector gaps and now have a recovery path beside them.
+
+## Session 8 — 2026-12-13
+
+### Done
+
+- Verified the session 7 checkpoint: `001` local and remote at `57f598f`,
+  `main` at `172c072`, worktree clean apart from `.chunks/` and `eval/.parts/`.
+- Found an independent derivation for printed pages: the PDF text layer.
+  368 pages have one; 340 have at least 200 characters.
+- Expanded references to 8 pages and 241 lines across 7 document types. Every
+  line is checked to exist in its source text layer.
+- Measured printed OCR on 40 pages at 150, 200 and 300 dpi with four variants.
+  Best CER 12.1 % at 200 dpi; best WER 14.0 % at 300 dpi.
+- Benchmarked TrOCR-small on 12 handwritten lines: CER 0.588, WER 0.75,
+  unsupported-token rate 0.61. Rejected.
+- Rebuilt the candidate manifest with correction history. 0 promoted; 111
+  records flagged as circular because their stored text is the text layer.
+- Classified all 87 visual regions against their source pages: 1 confirmed
+  diagram, 8 tables, 22 handwriting, 21 text, 20 photos, 13 layout, 2 uncertain.
+- Built a ledger for all 771 pages: 708 PROCESSED, 31 PARTIALLY_RECOVERED,
+  24 REVIEW_REQUIRED, 8 NOT_PROCESSED.
+- Added checks 14–20 to the no-fabrication suite and a standalone validator with
+  negative controls. Both suites pass.
+
+### Open work
+
+- No human second reviewer: `VERIFIED_TRANSCRIPTION` remains 0.
+- 34 candidates still `OCR_CANDIDATE`; 6 need a fresh line cut.
+- 495 pages have text but no extraction record.
+- Diagram labels, table cells and formula structure are not extracted.
+- 4 % CER/WER target not met.
+
+### Do not repeat
+
+- Do not compare a candidate with the text layer of a page whose stored text is
+  that same layer. It is circular and was caught and reverted this session.
+- Do not apply column-aware reading order to digital pages. It doubled CER on
+  the 200 dpi benchmark.
+- Do not mark 68 image pages missing before checking `ocr-work/src/needed1`.
+- Do not quote 12.1 % CER as the accuracy on the photographed worksheets.

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "session": 8,
+  "page_set": "handwritten lines from four photographed notebook pages",
+  "review_status": "SINGLE_REVIEWER_REFERENCE",
+  "reviewer": "agent, reading the preserved crop at 2x; not an independent second review",
+  "uncertainty_rule": "a character or number that cannot be read with confidence is marked in uncertain_chars and is not guessed",
+  "lines": [
+    {"candidate_id": "VQA-0059", "page_id": "N1-img-d179bd51bc05", "crop": "VQA-0059.png", "reference": "17. Name", "uncertain_chars": []},
+    {"candidate_id": "VQA-0060", "page_id": "N1-img-d179bd51bc05", "crop": "VQA-0060.png", "reference": "20. What happens", "uncertain_chars": []},
+    {"candidate_id": "VQA-0061", "page_id": "N1-img-d179bd51bc05", "crop": "VQA-0061.png", "reference": "22. How does", "uncertain_chars": []},
+    {"candidate_id": "VQA-0062", "page_id": "N1-img-d179bd51bc05", "crop": "VQA-0062.png", "reference": "23. What are", "uncertain_chars": []},
+    {"candidate_id": "VQA-0063", "page_id": "N1-img-d179bd51bc05", "crop": "VQA-0063.png", "reference": "24. Write", "uncertain_chars": []},
+    {"candidate_id": "VQA-0064", "page_id": "N1-img-d179bd51bc05", "crop": "VQA-0064.png", "reference": "25. Describe", "uncertain_chars": []},
+    {"candidate_id": "VQA-0067", "page_id": "N1-pdf-5cd984e69b67-p004", "crop": "VQA-0067.png", "reference": "15 Cell Theory", "uncertain_chars": []},
+    {"candidate_id": "VQA-0145", "page_id": "N1-pdf-cdbdacd99769-p011", "crop": "VQA-0145.png", "reference": "09. Name", "uncertain_chars": []},
+    {"candidate_id": "VQA-0149", "page_id": "N1-pdf-decc408fac7d-p002", "crop": "VQA-0149.png", "reference": "41 Apical meristem tissue", "uncertain_chars": ["number: could read 41 or 44"]},
+    {"candidate_id": "VQA-0253", "page_id": "N1-pdf-1a82a1fb5a81-p006", "crop": "VQA-0253.png", "reference": "20 stay resistance change in its state", "uncertain_chars": ["word after 20 is not legible", "wording of the second line is partly guessed from letter shapes only"]},
+    {"candidate_id": "VQA-0257", "page_id": "N1-img-1dcbb0274019", "crop": "VQA-0257.png", "reference": "11. who states cell is unit structure", "uncertain_chars": []},
+    {"candidate_id": "VQA-0293", "page_id": "N1-img-bd9c983d01b4", "crop": "VQA-0293.png", "reference": "28 Both b & c", "uncertain_chars": []}
+  ]
+}

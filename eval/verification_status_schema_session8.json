@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "session": 8,
+  "date": "2026-12-13",
+  "purpose": "Machine-checkable verification status vocabulary and promotion rules. A status may only move up when its requirements are met and recorded. Model agreement is never a promotion requirement.",
+  "statuses": {
+    "OCR_CANDIDATE": {
+      "meaning": "A string produced by an OCR engine on a source region. No reviewer has compared it with the source.",
+      "may_be_promoted_by": ["source_comparison"],
+      "requirements": ["raw_ocr_text preserved", "page_id", "source_region_bbox", "source pixels available"]
+    },
+    "PARTIALLY_VERIFIED": {
+      "meaning": "One reviewer compared the recorded number or line with a crop of the source page. The rest of the page was not checked.",
+      "may_be_promoted_by": ["independent_source_comparison"],
+      "requirements": ["reviewer", "review_date", "evidence_sheet or evidence_path", "verification_method"]
+    },
+    "INDEPENDENTLY_REVIEWED": {
+      "meaning": "Every character of the transcription was compared with a derivation that does not come from the same OCR run or the same reviewer typing, and each difference was resolved from the source.",
+      "may_be_promoted_by": ["human_second_review"],
+      "requires_fields": ["independent_source", "independent_source_path", "independent_derivation_type", "comparison_date", "disagreements", "reviewer", "review_method"],
+      "rules": [
+        "independent_source must be one of: pdf_text_layer_with_embedded_fonts, second_capture_of_same_document, human_reviewer",
+        "independent_derivation_type must not be ocr_agreement or model_agreement",
+        "every entry in disagreements must have resolution and source_evidence",
+        "uncertain characters must stay marked uncertain; they are never filled from context"
+      ]
+    },
+    "VERIFIED_TRANSCRIPTION": {
+      "meaning": "INDEPENDENTLY_REVIEWED plus a second human reviewer who did not create the transcription.",
+      "may_be_promoted_by": [],
+      "requires_fields": ["independent_source", "independent_source_path", "second_reviewer", "second_review_date", "second_review_outcome", "disagreements"],
+      "rules": [
+        "second_reviewer must be a person or organisation, not an OCR engine and not the agent",
+        "second_review_outcome must be accept or accept_with_notes",
+        "a record without a second human reviewer stays INDEPENDENTLY_REVIEWED or below"
+      ]
+    },
+    "UNREADABLE": {
+      "meaning": "The source pixels exist but the text cannot be read with confidence.",
+      "requires_fields": ["reason", "page_id", "source_region_bbox"],
+      "rules": ["text must be null", "no completion from subject knowledge is permitted"]
+    },
+    "SOURCE_UNAVAILABLE": {
+      "meaning": "No source pixels or file exist for this page or region.",
+      "requires_fields": ["reason", "page_id"],
+      "rules": ["text must be null"]
+    }
+  },
+  "forbidden_promotions": [
+    {"from": "OCR_CANDIDATE", "to": "PARTIALLY_VERIFIED", "unless": "source_comparison evidence is recorded"},
+    {"from": "*", "to": "INDEPENDENTLY_REVIEWED", "unless": "an independent derivation is named and compared character by character"},
+    {"from": "*", "to": "VERIFIED_TRANSCRIPTION", "unless": "a second human reviewer is named with a date and outcome"}
+  ],
+  "model_agreement": {
+    "allowed_as": "failure signal only",
+    "not_allowed_as": "evidence for any promotion, because two OCR engines share training data and failure modes"
+  },
+  "correction_history": {
+    "required": true,
+    "rule": "a correction appends to correction_history and never removes original_ocr_text"
+  },
+  "omissions": {
+    "required": true,
+    "rule": "every omission record needs a reason and a source status"
+  }
+}

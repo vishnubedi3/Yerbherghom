@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-13",
+ "session": 8,
+ "regions": 87,
+ "counts": {
+  "handwriting": 22,
+  "decorative_or_layout": 13,
+  "confirmed_diagram_or_figure": 1,
+  "ordinary_text_region": 21,
+  "photograph_or_screenshot": 20,
+  "table": 8,
+  "uncertain": 2
+ },
+ "confirmed_diagrams": 1,
+ "confirmed_tables": 8,
+ "rule": "detector output is not recovered content; only source-confirmed figures count",
+ "labels": "no label was transcribed in this pass; labels stay unresolved"
+}

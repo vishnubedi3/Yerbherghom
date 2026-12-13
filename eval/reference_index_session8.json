@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-13",
+ "session": 8,
+ "review_status_vocabulary": [
+  "SOURCE_DERIVED",
+  "SINGLE_REVIEWER_REFERENCE",
+  "HUMAN_VERIFIED"
+ ],
+ "pages": [
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p008",
+   "page_type": "diagram_with_caption",
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 8,
+   "reference_path": "eval/reference_session8/N1-pdf-1bcf5a296b5b-p008.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-1bcf5a296b5b-p008.txt",
+   "source_archive": "N1",
+   "lines": 39,
+   "kinds": {
+    "text": 31,
+    "heading": 1,
+    "question": 4,
+    "formula_or_working": 1,
+    "caption": 2
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p023",
+   "page_type": "figure_page",
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 23,
+   "reference_path": "eval/reference_session8/N1-pdf-8b9cb34460cc-p023.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-8b9cb34460cc-p023.txt",
+   "source_archive": "N1",
+   "lines": 9,
+   "kinds": {
+    "text": 8,
+    "heading": 1
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p004",
+   "page_type": "mathematical",
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 4,
+   "reference_path": "eval/reference_session8/N1-pdf-1bcf5a296b5b-p004.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-1bcf5a296b5b-p004.txt",
+   "source_archive": "N1",
+   "lines": 46,
+   "kinds": {
+    "text": 37,
+    "formula_or_working": 8,
+    "caption": 1
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-0ac0cde4c22a-p001",
+   "page_type": "numbered_worksheet",
+   "file": "Self_Assignment_Three_Diversity_in_the_Living_World.pdf",
+   "sha256": "0ac0cde4c22ae93b025bc4566ebf66b150efe4d71810a5593ae4618e647f08b9",
+   "page": 1,
+   "reference_path": "eval/reference_session8/N1-pdf-0ac0cde4c22a-p001.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-0ac0cde4c22a-p001.txt",
+   "source_archive": "N1",
+   "lines": 17,
+   "kinds": {
+    "section": 2,
+    "heading": 2,
+    "text": 3,
+    "question": 10
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-73708348c755-p024",
+   "page_type": "other_printed",
+   "file": "ScienceAd_SecP1_2026-27-pages-deleted.pdf",
+   "sha256": "73708348c75515e98e109eff292bb7ed19fe13d8c108839aebcd120db2a162a9",
+   "page": 24,
+   "reference_path": "eval/reference_session8/N1-pdf-73708348c755-p024.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-73708348c755-p024.txt",
+   "source_archive": "N1",
+   "lines": 34,
+   "kinds": {
+    "text": 30,
+    "question": 3,
+    "marks": 1
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p001",
+   "page_type": "printed_prose",
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 1,
+   "reference_path": "eval/reference_session8/N1-pdf-1bcf5a296b5b-p001.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-1bcf5a296b5b-p001.txt",
+   "source_archive": "N1",
+   "lines": 16,
+   "kinds": {
+    "section": 1,
+    "text": 15
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-d677b1e84ed8-p041",
+   "page_type": "table",
+   "file": "Science Advance level_Grade 9.pdf",
+   "sha256": "d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153",
+   "page": 41,
+   "reference_path": "eval/reference_session8/N1-pdf-d677b1e84ed8-p041.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-d677b1e84ed8-p041.txt",
+   "source_archive": "N1",
+   "lines": 30,
+   "kinds": {
+    "text": 27,
+    "heading": 2,
+    "marks": 1
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p007",
+   "page_type": "two_column_worksheet",
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 7,
+   "reference_path": "eval/reference_session8/N1-pdf-1bcf5a296b5b-p007.jsonl",
+   "text_layer_path": "../archive_recovery/reference_session8/textlayer/N1-pdf-1bcf5a296b5b-p007.txt",
+   "source_archive": "N1",
+   "lines": 50,
+   "kinds": {
+    "text": 47,
+    "question": 3
+   },
+   "reviewer": "none for the text; the text is extracted from the source file",
+   "review_method": "PDF text layer extraction with sort=True; line kinds by rule",
+   "independent_derivation": true,
+   "independent_source": "typeset text embedded in the archive PDF",
+   "human_review": "OUTSTANDING",
+   "reference_status": "SOURCE_DERIVED",
+   "date": "2026-12-13"
+  }
+ ]
+}

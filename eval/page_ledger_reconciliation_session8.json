@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-13",
+ "session": 8,
+ "expected_pages": 771,
+ "inventory_rows": 771,
+ "inventory_image_rows": 112,
+ "inventory_pdf_page_rows": 659,
+ "unique_pdf_files_in_inventory": 95,
+ "pdf_files_on_disk": 95,
+ "pdf_pages_sum_unique": 659,
+ "image_files_on_disk": 276,
+ "image_files_unique_sha": 337,
+ "image_rows_without_source_file": [],
+ "ledger_rows": 771,
+ "status_counts": {
+  "PROCESSED": 708,
+  "PARTIALLY_RECOVERED": 31,
+  "REVIEW_REQUIRED": 24,
+  "NOT_PROCESSED": 8
+ },
+ "verification_counts": {
+  "NOT_PROCESSED": 495,
+  "OCR_CANDIDATE": 245,
+  "PARTIALLY_VERIFIED": 31
+ },
+ "extraction_counts": {
+  "NOT_PROCESSED": 495,
+  "CLASSIFIED": 225,
+  "PARTIALLY_RECOVERED": 31,
+  "OCR_CANDIDATE": 20
+ },
+ "text_layer_counts": {
+  "none": 403,
+  "native_text_layer": 368
+ },
+ "pixels_counts": {
+  "available_by_render": 659,
+  "available": 112
+ },
+ "explanation": {
+  "771": "112 image rows + 659 PDF page rows, from the page inventory",
+  "659": "95 unique PDFs with 659 pages; the archive holds 101 PDF files because six files exist in both needed1 and needed2 with the same sha256",
+  "276": "276 image files exist in unresolved/images, but only 112 distinct image pages are in the inventory; the rest are duplicate copies or derived PNG renders and are not separate pages"
+ }
+}

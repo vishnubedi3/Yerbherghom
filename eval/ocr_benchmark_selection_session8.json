@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-13",
+ "session": 8,
+ "purpose": "pages used for the printed OCR experiments; reference is the PDF text layer",
+ "rule": "per page type, sorted by page_id, first 6 pages with >=200 chars of text layer",
+ "reference_is_independent": true,
+ "reference_caveat": "the text layer is the typeset text of the file; it is independent of OCR and of the reviewer, but it is not a human second review of a photograph",
+ "page_types": {
+  "diagram_with_caption": 61,
+  "figure_page": 8,
+  "mathematical": 30,
+  "numbered_worksheet": 129,
+  "other_printed": 13,
+  "printed_prose": 95,
+  "table": 1,
+  "two_column_worksheet": 3
+ },
+ "pages": [
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p008",
+   "page_type": "diagram_with_caption",
+   "text_chars": 2831,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 8
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p009",
+   "page_type": "diagram_with_caption",
+   "text_chars": 3416,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 9
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p010",
+   "page_type": "diagram_with_caption",
+   "text_chars": 3378,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 10
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p014",
+   "page_type": "diagram_with_caption",
+   "text_chars": 2730,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 14
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p015",
+   "page_type": "diagram_with_caption",
+   "text_chars": 3960,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 15
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p019",
+   "page_type": "diagram_with_caption",
+   "text_chars": 2788,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 19
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p023",
+   "page_type": "figure_page",
+   "text_chars": 565,
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 23
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p035",
+   "page_type": "figure_page",
+   "text_chars": 445,
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 35
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p037",
+   "page_type": "figure_page",
+   "text_chars": 268,
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 37
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p041",
+   "page_type": "figure_page",
+   "text_chars": 365,
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 41
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p052",
+   "page_type": "figure_page",
+   "text_chars": 372,
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 52
+  },
+  {
+   "page_id": "N1-pdf-b3acdbfca14a-p005",
+   "page_type": "figure_page",
+   "text_chars": 250,
+   "file": "cell mcqs .pdf",
+   "sha256": "b3acdbfca14a0f95e2baa0cab5fb93819482dbd2f327a30abc8a4dee91775a2a",
+   "page": 5
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p004",
+   "page_type": "mathematical",
+   "text_chars": 3398,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 4
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p005",
+   "page_type": "mathematical",
+   "text_chars": 3553,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 5
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p006",
+   "page_type": "mathematical",
+   "text_chars": 2786,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 6
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p021",
+   "page_type": "mathematical",
+   "text_chars": 2728,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 21
+  },
+  {
+   "page_id": "N1-pdf-73708348c755-p007",
+   "page_type": "mathematical",
+   "text_chars": 2537,
+   "file": "ScienceAd_SecP1_2026-27-pages-deleted.pdf",
+   "sha256": "73708348c75515e98e109eff292bb7ed19fe13d8c108839aebcd120db2a162a9",
+   "page": 7
+  },
+  {
+   "page_id": "N1-pdf-8b9cb34460cc-p009",
+   "page_type": "mathematical",
+   "text_chars": 2050,
+   "file": "ch9.pdf",
+   "sha256": "8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400",
+   "page": 9
+  },
+  {
+   "page_id": "N1-pdf-0ac0cde4c22a-p001",
+   "page_type": "numbered_worksheet",
+   "text_chars": 1714,
+   "file": "Self_Assignment_Three_Diversity_in_the_Living_World.pdf",
+   "sha256": "0ac0cde4c22ae93b025bc4566ebf66b150efe4d71810a5593ae4618e647f08b9",
+   "page": 1
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p019",
+   "page_type": "numbered_worksheet",
+   "text_chars": 2497,
+   "file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "sha256": "0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c",
+   "page": 19
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p020",
+   "page_type": "numbered_worksheet",
+   "text_chars": 2703,
+   "file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "sha256": "0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c",
+   "page": 20
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p021",
+   "page_type": "numbered_worksheet",
+   "text_chars": 2600,
+   "file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "sha256": "0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c",
+   "page": 21
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p022",
+   "page_type": "numbered_worksheet",
+   "text_chars": 1583,
+   "file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "sha256": "0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c",
+   "page": 22
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p023",
+   "page_type": "numbered_worksheet",
+   "text_chars": 2964,
+   "file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "sha256": "0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c",
+   "page": 23
+  },
+  {
+   "page_id": "N1-pdf-73708348c755-p024",
+   "page_type": "other_printed",
+   "text_chars": 1565,
+   "file": "ScienceAd_SecP1_2026-27-pages-deleted.pdf",
+   "sha256": "73708348c75515e98e109eff292bb7ed19fe13d8c108839aebcd120db2a162a9",
+   "page": 24
+  },
+  {
+   "page_id": "N1-pdf-7b7cf2f80ec7-p003",
+   "page_type": "other_printed",
+   "text_chars": 1040,
+   "file": "cell assignment.pdf",
+   "sha256": "7b7cf2f80ec77f61d09782e67e492b7c7bbb7438724e0d41ee0f6ca20ce290fa",
+   "page": 3
+  },
+  {
+   "page_id": "N1-pdf-bb7331a87c70-p004",
+   "page_type": "other_printed",
+   "text_chars": 810,
+   "file": "cell mcq.pdf",
+   "sha256": "bb7331a87c70447533fb95c5e24b245fa45b7e40851b9b3510019abf15b9bf19",
+   "page": 4
+  },
+  {
+   "page_id": "N1-pdf-d588c71178ea-p022",
+   "page_type": "other_printed",
+   "text_chars": 1922,
+   "file": "iesc109.pdf",
+   "sha256": "d588c71178ea87439e9bce3234dadde876c9b54b71587cf4b1b367860c289d57",
+   "page": 22
+  },
+  {
+   "page_id": "N1-pdf-d677b1e84ed8-p004",
+   "page_type": "other_printed",
+   "text_chars": 1713,
+   "file": "Science Advance level_Grade 9.pdf",
+   "sha256": "d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153",
+   "page": 4
+  },
+  {
+   "page_id": "N1-pdf-d677b1e84ed8-p005",
+   "page_type": "other_printed",
+   "text_chars": 1215,
+   "file": "Science Advance level_Grade 9.pdf",
+   "sha256": "d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153",
+   "page": 5
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p001",
+   "page_type": "printed_prose",
+   "text_chars": 1342,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 1
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p003",
+   "page_type": "printed_prose",
+   "text_chars": 3632,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 3
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p016",
+   "page_type": "printed_prose",
+   "text_chars": 3454,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 16
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p018",
+   "page_type": "printed_prose",
+   "text_chars": 2687,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 18
+  },
+  {
+   "page_id": "N1-pdf-73708348c755-p002",
+   "page_type": "printed_prose",
+   "text_chars": 2464,
+   "file": "ScienceAd_SecP1_2026-27-pages-deleted.pdf",
+   "sha256": "73708348c75515e98e109eff292bb7ed19fe13d8c108839aebcd120db2a162a9",
+   "page": 2
+  },
+  {
+   "page_id": "N1-pdf-73708348c755-p008",
+   "page_type": "printed_prose",
+   "text_chars": 2389,
+   "file": "ScienceAd_SecP1_2026-27-pages-deleted.pdf",
+   "sha256": "73708348c75515e98e109eff292bb7ed19fe13d8c108839aebcd120db2a162a9",
+   "page": 8
+  },
+  {
+   "page_id": "N1-pdf-d677b1e84ed8-p041",
+   "page_type": "table",
+   "text_chars": 1856,
+   "file": "Science Advance level_Grade 9.pdf",
+   "sha256": "d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153",
+   "page": 41
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p007",
+   "page_type": "two_column_worksheet",
+   "text_chars": 5322,
+   "file": "iesc105_copy.pdf",
+   "sha256": "1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb",
+   "page": 7
+  },
+  {
+   "page_id": "N1-pdf-d588c71178ea-p006",
+   "page_type": "two_column_worksheet",
+   "text_chars": 4036,
+   "file": "iesc109.pdf",
+   "sha256": "d588c71178ea87439e9bce3234dadde876c9b54b71587cf4b1b367860c289d57",
+   "page": 6
+  },
+  {
+   "page_id": "N1-pdf-e00c130dbb0b-p019",
+   "page_type": "two_column_worksheet",
+   "text_chars": 3675,
+   "file": "iesc111.pdf",
+   "sha256": "e00c130dbb0b415c435ffc1be89da297057c4a5a5b01d04c4773440d7ca1748d",
+   "page": 19
+  }
+ ]
+}

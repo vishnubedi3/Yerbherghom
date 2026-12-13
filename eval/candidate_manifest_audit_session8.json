@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-13",
+ "session": 8,
+ "records": 298,
+ "status_counts": {
+  "PARTIALLY_VERIFIED": 264,
+  "OCR_CANDIDATE": 34
+ },
+ "type_counts": {
+  "question": 258,
+  "heading": 1,
+  "question_number_misread": 14,
+  "number_from_another_line": 6,
+  "subquestion": 6,
+  "uncertain": 2,
+  "mathematical_working": 7,
+  "table_or_figure_value": 3,
+  "page_number": 1
+ },
+ "corrections": 20,
+ "independent_pages": 111,
+ "independent_matches": 111,
+ "independent_mismatches": 0,
+ "rule": "a candidate can only be promoted with independent character-by-character evidence; a text-layer page whose stored text came from that same layer is not independent"
+}

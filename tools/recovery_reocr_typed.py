@@ -30,7 +30,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from recovery_questions import (  # noqa: E402  same rules, one source
-    STRONG, WEAK_Q, WEAK_PAREN, ROMAN,
+    STRONG, WEAK_Q, WEAK_PAREN, ROMAN, rules_for, usability,
 )
 
 import pymupdf  # noqa: E402
@@ -44,39 +44,6 @@ def load_jsonl(path):
         return []
     with open(path, encoding="utf-8") as fh:
         return [json.loads(l) for l in fh if l.strip()]
-
-
-def rules_for(text):
-    """Return [(line, rule, printed_number)] using the recovery_questions order."""
-    found = []
-    for line in text.splitlines():
-        line = line.strip()
-        if not line:
-            continue
-        strong = STRONG.match(line)
-        if strong:
-            found.append((line, "number_dot", strong.group(1)))
-            continue
-        weak_q = WEAK_Q.match(line)
-        if weak_q:
-            found.append((line, "q_prefix", weak_q.group(1)))
-            continue
-        weak_p = WEAK_PAREN.match(line)
-        if weak_p:
-            found.append((line, "paren_number", weak_p.group(1)))
-            continue
-        roman = ROMAN.match(line)
-        if roman:
-            found.append((line, "roman", roman.group(1)))
-    return found
-
-
-def usability(text):
-    import re
-    tokens = re.findall(r"[A-Za-z]+", text)
-    if not tokens:
-        return 0.0
-    return round(sum(1 for w in tokens if len(w) >= 3 and w.islower()) / len(tokens), 3)
 
 
 def main():

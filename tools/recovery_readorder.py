@@ -14,9 +14,11 @@ questions are printed plainly on it. On the 276 open pages this tool turned
 
 This tool rebuilds the order with the stored boxes:
 
- 1. Merge boxes into column clusters by x-interval overlap.
- 2. Prefix each bare number box ("7.", "(c)", "3") onto the nearest text box
-    at the same height, so the number and its text become one line.
+ 1. Merge boxes into column clusters by x-interval overlap. A page-wide box
+    (header, section rule) does not merge two columns.
+ 2. Prefix each bare number box ("7.", "(c)", "3") onto the text box on the
+    same row; else onto the next text box below it in the same column (wrapped
+    question text).
  3. Sort each cluster by the top of the box, then run the same question rules
     as tools/recovery_questions.py on the result.
  4. If a page has no OCR boxes, rebuild from the PDF's own text line boxes
@@ -35,16 +37,11 @@ Output: OUT/readorder/text/<page_id>.txt
 import argparse
 import json
 import os
-import re
 import sys
 
-import pymupdf
-
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from recovery_questions import STRONG, WEAK_Q, WEAK_PAREN, ROMAN  # noqa: E402
-from recovery_reocr_typed import rules_for, usability  # noqa: E402
-
-BARE_NUMBER = re.compile(r"^\(?\s*(\d{1,2}|[ivxlcdm]{1,5}|[a-h])\s*[.)]?$", re.I)
+from reading_order import reading_order  # noqa: E402  shared implementation
+from recovery_questions import rules_for, usability  # noqa: E402
 
 
 def load_jsonl(path):
@@ -54,92 +51,10 @@ def load_jsonl(path):
         return [json.loads(l) for l in fh if l.strip()]
 
 
-def x_clusters(boxes, min_gap_ratio=0.015, page_width=None):
-    """Group boxes whose x-intervals overlap into column clusters."""
-    if not boxes:
-        return []
-    width = page_width or max(b["bbox"][2] for b in boxes)
-    min_gap = max(8.0, width * min_gap_ratio)
-    ordered = sorted(boxes, key=lambda b: b["bbox"][0])
-    clusters = [[ordered[0]]]
-    right = ordered[0]["bbox"][2]
-    for b in ordered[1:]:
-        if b["bbox"][0] <= right + min_gap:
-            clusters[-1].append(b)
-            right = max(right, b["bbox"][2])
-        else:
-            clusters.append([b])
-            right = b["bbox"][2]
-    return clusters
-
-
-def y_center(box):
-    return (box["bbox"][1] + box["bbox"][3]) / 2.0
-
-
-def merge_numbers(cluster):
-    """Prefix each bare number box onto the text box at the same height.
-
-    A question number is often its own OCR box. The nearest text box by height
-    is the line it belongs to. If no box shares its row, the number stands
-    alone. No text is altered; the number is only moved in front of its line.
-    """
-    numbers = [b for b in cluster if BARE_NUMBER.match(b["text"].strip())]
-    texts = [b for b in cluster if not BARE_NUMBER.match(b["text"].strip())]
-    used = set()
-    prefix = {}
-    for num in numbers:
-        ny = y_center(num)
-        nh = max(1.0, num["bbox"][3] - num["bbox"][1])
-        best, best_dy = None, None
-        for i, t in enumerate(texts):
-            if i in used:
-                continue
-            ty = y_center(t)
-            th = max(1.0, t["bbox"][3] - t["bbox"][1])
-            dy = abs(ty - ny)
-            if dy > max(nh, th) * 0.75:
-                continue
-            if t["bbox"][0] < num["bbox"][0] - 4:
-                continue
-            if best_dy is None or dy < best_dy:
-                best, best_dy = i, dy
-        if best is None:
-            continue
-        head = texts[best]["text"].strip().split()
-        if head and BARE_NUMBER.match(head[0]):
-            continue  # the text already carries a number; do not double it
-        used.add(best)
-        prefix[best] = num["text"].strip()
-
-    rows = []
-    for i, t in enumerate(texts):
-        text = t["text"].strip()
-        if i in prefix:
-            text = prefix[i] + " " + text
-        rows.append((t["bbox"][1], t["bbox"][0], text))
-    for num in numbers:
-        if not any(prefix.get(i) == num["text"].strip() for i in used):
-            rows.append((num["bbox"][1], num["bbox"][0], num["text"].strip()))
-    rows.sort(key=lambda r: (r[0], r[1]))
-    return [r[2] for r in rows]
-
-
-def reading_order(lines):
-    """Return column-aware, number-merged lines for one page."""
-    boxes = [l for l in lines if l.get("bbox") and l.get("text", "").strip()]
-    if not boxes:
-        return [], 0
-    width = max(b["bbox"][2] for b in boxes)
-    clusters = x_clusters(boxes, page_width=width)
-    ordered = []
-    for cluster in clusters:
-        ordered.extend(merge_numbers(cluster))
-    return ordered, len(clusters)
-
-
 def native_lines(row, src_root):
     """Return (line boxes, flat text) from a PDF's own text layer."""
+    import pymupdf  # lazy: only native-text pages need the PDF library
+
     root = os.path.join(src_root, "needed1" if row["archive"] == "N1" else "needed2")
     path = os.path.join(root, row["file"])
     if not os.path.exists(path) or not row.get("page"):
@@ -182,7 +97,6 @@ def main():
     if args.limit:
         targets = targets[:args.limit]
 
-    # key the OCR records by page_id
     ocr_by_id = {}
     for rec in load_jsonl(ocr_path):
         if rec.get("kind") == "pdf_page":
@@ -206,15 +120,13 @@ def main():
             lines = rec.get("lines") or []
             flat = rec.get("text", "")
         else:
-            # No OCR boxes: the page has a native text layer. Use its own
-            # line boxes, which is exact text with exact coordinates.
             lines, flat = native_lines(row, src_root)
             text_source = "native_text_layer"
             if not lines:
                 print("  no text lines for %s" % row["page_id"], flush=True)
                 continue
         ordered, ncols = reading_order(lines)
-        text = "\n".join(ordered)
+        text = "\n".join(t for t, _ in ordered)
         open(os.path.join(text_dir, row["page_id"] + ".txt"), "w",
              encoding="utf-8").write(text)
         found = rules_for(text)

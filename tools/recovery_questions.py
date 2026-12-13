@@ -26,7 +26,48 @@ WEAK_PAREN = re.compile(r"^\s*\((\d{1,2})\)\s*(\S.*)$")
 ROMAN = re.compile(r"^\s*([ivx]{1,4})[.)]\s+(\S.*)$")
 SUBQ = re.compile(r"^\s*\(([a-h])\)\s*(\S.*)$")
 OPTION = re.compile(r"\(([a-d])\)\s")
+# A number paired with its text by the reading-order step can lose the dot in
+# OCR ("2 Why are tissues ..."). This rule is used only after the other three
+# so it cannot take precedence over a punctuated number.
+MERGED_NUMBER = re.compile(r"^(\d{1,2})\s+([A-Z][^\n]{3,})$")
 MATH_HINT = re.compile(r"[=^_]|[₀-₉⁰-⁹]|\d\s*[/⁄]\s*\d|√|∑|∫|[α-ωΑ-Ω]|->|→")
+
+
+def rules_for(text):
+    """Return [(line, rule, printed_number)] using the rule order below."""
+    found = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        strong = STRONG.match(line)
+        if strong:
+            found.append((line, "number_dot", strong.group(1)))
+            continue
+        weak_q = WEAK_Q.match(line)
+        if weak_q:
+            found.append((line, "q_prefix", weak_q.group(1)))
+            continue
+        weak_p = WEAK_PAREN.match(line)
+        if weak_p:
+            found.append((line, "paren_number", weak_p.group(1)))
+            continue
+        roman = ROMAN.match(line)
+        if roman:
+            found.append((line, "roman", roman.group(1)))
+            continue
+        merged = MERGED_NUMBER.match(line)
+        if merged:
+            found.append((line, "paired_number_space", merged.group(1)))
+    return found
+
+
+def usability(text):
+    """Fraction of word tokens that look like ordinary lower-case words."""
+    tokens = re.findall(r"[A-Za-z]+", text)
+    if not tokens:
+        return 0.0
+    return round(sum(1 for w in tokens if len(w) >= 3 and w.islower()) / len(tokens), 3)
 
 
 def load_jsonl(path):

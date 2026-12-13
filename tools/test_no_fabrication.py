@@ -90,6 +90,74 @@ ocr_path = os.path.join(chat_root, "ocr-work", "out", "ocr_results.jsonl")
 if not os.path.exists(ocr_path):
     errors.append("raw OCR output missing: %s" % ocr_path)
 
+# 7. 2026-12-13 manifest: evidence field, classification, no promotion.
+NEW_ADDR = os.path.join(EVAL, "verified_question_addresses_2026-12-13.jsonl")
+ALLOWED_CLASS = {
+    "requires_further_processing", "ocr_digit_error", "false_positive",
+    "duplicate_occurrence", "subpart_label", "answer_option",
+    "heading_or_section_number", "page_number", "incorrect_pairing",
+    "unreadable", "uncertain",
+}
+new_addrs = load_jsonl(NEW_ADDR)
+if not new_addrs:
+    errors.append("2026-12-13 candidate manifest is missing or empty")
+seen_new = set()
+for r in new_addrs:
+    cid = r.get("candidate_id")
+    if cid in seen_new:
+        errors.append("2026-12-13 duplicate candidate_id %s" % cid)
+    seen_new.add(cid)
+    missing = REQUIRED_ADDR_FIELDS - set(r.keys())
+    if missing:
+        errors.append("2026-12-13 %s missing fields %s" % (cid, missing))
+    if r.get("verification_status") != "OCR_CANDIDATE":
+        errors.append("2026-12-13 %s is not OCR_CANDIDATE (%s)"
+                      % (cid, r.get("verification_status")))
+    if r.get("candidate_classification") not in ALLOWED_CLASS:
+        errors.append("2026-12-13 %s bad classification %r"
+                      % (cid, r.get("candidate_classification")))
+    if r.get("candidate_classification") != "requires_further_processing":
+        # A decision against the page must name its evidence.
+        if not r.get("classification_evidence"):
+            errors.append("2026-12-13 %s classified without evidence" % cid)
+        if not r.get("evidence_record"):
+            errors.append("2026-12-13 %s classified without evidence_record" % cid)
+
+# 8. The six-page fixture, its results and the page classification must agree.
+FIXTURE = os.path.join(EVAL, "fixtures", "readorder_regression_2026-12-13.json")
+if not os.path.exists(FIXTURE):
+    errors.append("six-page regression fixture missing")
+else:
+    fixture = json.load(open(FIXTURE, encoding="utf-8"))
+    fixture_ids = {p["page_id"] for p in fixture.get("pages", [])}
+    if len(fixture_ids) != 6:
+        errors.append("fixture has %d pages, expected 6" % len(fixture_ids))
+    for pid in fixture_ids:
+        if pid not in pids:
+            errors.append("fixture page %s not in page_classification" % pid)
+    results_path = os.path.join(EVAL, "readorder_regression_results_2026-12-13.json")
+    if not os.path.exists(results_path):
+        errors.append("regression results file missing")
+    else:
+        res = json.load(open(results_path, encoding="utf-8"))
+        seen_pages = {p["page_id"] for p in res.get("pages", [])}
+        if seen_pages != fixture_ids:
+            errors.append("regression results do not cover the fixture pages")
+        for p in res.get("pages", []):
+            if p.get("verdict", "").startswith("FAIL"):
+                errors.append("regression page %s failed" % p.get("page_id"))
+    for r in new_addrs:
+        if r["page_id"] in fixture_ids and r.get("verification_status") != "OCR_CANDIDATE":
+            errors.append("inspected page %s has a non-candidate status" % r["page_id"])
+
+# 9. Recorded detection gaps must not be blank: a gap without a reason is a
+#    hidden failure.
+if os.path.exists(FIXTURE):
+    for p in json.load(open(FIXTURE, encoding="utf-8")).get("pages", []):
+        for num, why in (p.get("known_detection_gaps") or {}).items():
+            if not why or len(why) < 20:
+                errors.append("fixture gap %s/%s has no reason" % (p["page_id"], num))
+
 if errors:
     print("FAIL: %d violations" % len(errors))
     for e in errors[:50]:
@@ -97,5 +165,6 @@ if errors:
     sys.exit(1)
 else:
     print("PASS: all no-fabrication checks passed")
-    print("  addresses: %d, pages: %d" % (len(addrs), len(pcs)))
+    print("  addresses (2026-12-12): %d, addresses (2026-12-13): %d, pages: %d"
+          % (len(addrs), len(new_addrs), len(pcs)))
     sys.exit(0)

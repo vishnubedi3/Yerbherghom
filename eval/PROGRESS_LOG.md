@@ -228,3 +228,60 @@ output lives, and what remains.
 
 - Do not report a missing number as missing content before opening the image.
   On all six checked pages the numbering was complete.
+
+## 2026-12-13 — session 6: regression suite, detector fix, benchmark, audit
+
+### Done and persisted
+
+1. **Checkpoint verified.** `001` local and remote both at `de31262`; `main` at
+   `172c072`; the four reported files present; six valid JSONL records. See
+   `eval/EXECUTION_CHECKPOINT_2026-12-13.md`.
+2. **Six-page regression suite.** Fixture
+   `eval/fixtures/readorder_regression_2026-12-13.json`; runner
+   `tools/test_readorder_regression.py`; results
+   `eval/readorder_regression_results_2026-12-13.json`. The runner drives the
+   real pipeline over stored OCR boxes and checks precision, order, recall and
+   pairing. 0 of 6 pages fail; every recall gap is named with its reason.
+3. **Reading-order fix, with measured effect.** New shared module
+   `tools/reading_order.py`. Printed worksheets: 43/50 and 48/50 became 48/50
+   and 49/50, in strict ascending order (both reversed at the section boundary
+   before). Across the 276 open pages: 249 addresses on 26 pages became 298
+   addresses on 51 pages, on the same stored OCR. `rules_for`/`usability`
+   moved to `recovery_questions.py`; both read-order tools import one
+   implementation.
+4. **298-candidate manifest with evidence fields.**
+   `eval/verified_question_addresses_2026-12-13.jsonl`. All stay
+   `OCR_CANDIDATE`. 4 OCR digit errors, 1 false positive, 2 duplicate
+   occurrences on the inspected pages; 291 `requires_further_processing`.
+5. **Handwriting benchmark, real run.** `tools/benchmark_six_pages.py` on the
+   six preserved images, raw and 2× upscaled. Micro recall 0.681 raw, 0.645
+   upscaled; 0 unsupported numbers. Printed 48/50 and 49/50 raw; the Journey
+   page reaches 50/50 upscaled. Handwriting stays at 0.08-0.50; CER/WER NOT
+   ESTABLISHED. See `eval/HANDWRITING_OCR_BENCHMARK_2026-12-13.md`.
+6. **No-fabrication tests extended and run.** Fixture/results agreement, new
+   classification vocabulary, per-record evidence for non-default
+   classifications, and "a recorded gap must have a reason" are now enforced.
+   `python3 tools/test_no_fabrication.py` passes.
+7. **Page classification refreshed** with the new read-order counts; old
+   values kept as `readorder_questions_2026_12_12`.
+8. **Audit.** `eval/SOURCE_TO_OUTPUT_AUDIT_2026-12-13.md`, with
+   `NOT ESTABLISHED` for every count that has no independent basis.
+
+### Open work
+
+- 291 candidates still need a page check. 0 verified transcriptions exist.
+- Handwriting needs a handwriting-specific model; a printed-text engine cannot
+  read it. Numbers 1, 4 (Tissues) and 1 (Journey) are absent from the OCR
+  output and stay unresolved.
+- Diagram labels, captions, table cells and formulas are unchanged since
+  `eval/DIAGRAM_RECOVERY_2026-12-12.md`. No new extraction was run.
+- 4 % CER/WER target not met; handwriting accuracy NOT ESTABLISHED.
+
+### Do not repeat
+
+- Do not judge a two-column worksheet column-by-column: it reads in horizontal
+  bands, left to right. Both printed pages reversed at 45 -> 6 before this fix.
+- Do not apply 2× upscaling to handwriting. It helped one printed page and
+  made three handwritten pages worse.
+- Do not compare number strings to decide which box was paired; compare box
+  identity. Two boxes can hold the same text.

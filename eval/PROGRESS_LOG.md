@@ -285,3 +285,62 @@ output lives, and what remains.
   made three handwritten pages worse.
 - Do not compare number strings to decide which box was paired; compare box
   identity. Two boxes can hold the same text.
+
+## Session 7 — 2026-12-13
+
+Branch `001`, from `3c14532`.
+
+### Done
+
+1. **Checkpoint re-checked.** Branch, local head, remote `001`, remote `main`,
+   worktree, both test suites, manifest arithmetic (291+4+2+1=298) and the 12 raw
+   OCR files. All match. See `eval/EXECUTION_CHECKPOINT_2026-12-13_SESSION_7.md`.
+2. **All 298 candidates checked against the source page.** Crops were cut at the
+   recorded bbox, laid on 15 numbered contact sheets and read. 137 PDF-page
+   candidates needed their page rendered from the original PDF first. Result:
+   264 `PARTIALLY_VERIFIED`, 34 still `OCR_CANDIDATE`, 0 verified. 14 digit
+   errors, 6 wrong associations, 3 table numbers, 7 numeric working lines, 1
+   heading, 1 page number, 6 subquestions. See
+   `eval/CANDIDATE_VERIFICATION_SESSION_7.md`.
+3. **Three missing numbers recovered.** Tissues 1 and 4 and Journey 1 appear in
+   column-cropped 2x line re-OCR as `1. What is a tissue?`,
+   `4. Name the three types of meristematic tissues` and `1. What is an atom?`.
+   Method and bboxes: `eval/MISSING_NUMBER_RECOVERY_SESSION_7.md`.
+4. **Two TrOCR models deployed on CPU and measured.** Small model: 0.76-1.61 s
+   per line, number recall 0.00-0.16, CER 0.916 on the printed reference page.
+   Base model: 9.3 s per line, recall 0.04. Both invent fluent text on some
+   lines. Handwriting CER/WER stays `NOT ESTABLISHED`. See
+   `eval/HANDWRITING_MODEL_RESEARCH_SESSION_7.md` and
+   `eval/HANDWRITING_MODEL_BENCHMARK_SESSION_7.md`.
+5. **First reference transcription.** All 50 questions of the Tissues page, read
+   from the page image: `eval/ground_truth/tissues_N1-img-83951dd0e1ab.jsonl`.
+   Measured on it: stored OCR CER 60.8 %, read-order text CER 12.4 % (WER 78.1 %),
+   TrOCR-small 91.6 %. 4 % target not met.
+6. **Visual extraction started.** 67 ink regions with crops and label text,
+   15 table regions, 5 caption candidates, 63 formula pattern matches. Honest
+   result: the region detector finds page areas, not figures. See
+   `eval/DIAGRAM_INVENTORY_SESSION_7.md` and the table/caption/formula reports.
+7. **Page accounting.** 276 pages: 31 `PARTIALLY_RECOVERED`, 20 `OCR_CANDIDATE`,
+   225 `CLASSIFIED`, 0 `VERIFIED`.
+8. **Tests extended** with checks 10-13 (session 7 manifest, reference
+   transcription, visual manifests and crop files, page accounting). Both suites
+   pass.
+
+### Open work
+
+- 34 candidates need a second look: 14 digit errors need the correct number
+  re-detected, 6 associations need a new line cut, 2 are uncertain.
+- Handwriting is not solved: no usable model on these photographs.
+- Diagram, table, caption and formula work is at the candidate stage only.
+- 495 inventory pages have no recovery record.
+- 4 % CER/WER target not met.
+
+### Do not repeat
+
+- Do not treat a large ink block as a diagram. On these photos it is usually a
+  page edge, a header or dense text.
+- Do not use TrOCR output as recovered text. It invents fluent sentences.
+- Do not judge a candidate by its recorded bbox alone: six bboxes point at the
+  wrong line.
+- Do not edit the six-page fixture to remove the Tissues 1/4 and Journey 1 gaps;
+  they are real detector gaps and now have a recovery path beside them.

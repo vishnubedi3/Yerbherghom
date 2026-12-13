@@ -158,6 +158,98 @@ if os.path.exists(FIXTURE):
             if not why or len(why) < 20:
                 errors.append("fixture gap %s/%s has no reason" % (p["page_id"], num))
 
+# 10. Session 7 candidate verification
+S7 = load_jsonl(os.path.join(EVAL, "verified_question_addresses_session7.jsonl"))
+if not S7:
+    errors.append("session 7 candidate manifest missing or empty")
+else:
+    if len(S7) != len(new_addrs):
+        errors.append("session 7 manifest has %d rows, base manifest has %d"
+                      % (len(S7), len(new_addrs)))
+    if {r["candidate_id"] for r in S7} != {r["candidate_id"] for r in new_addrs}:
+        errors.append("session 7 manifest does not cover the same candidate ids")
+    S7_CLASSES = {
+        "confirmed_complete_question", "confirmed_incomplete_question",
+        "question_with_missing_subparts", "subquestion", "answer_option",
+        "heading", "page_number", "figure_or_table_number",
+        "ordinary_numerical_content", "ocr_digit_error", "false_positive",
+        "duplicate_occurrence", "incorrect_reading_order_association",
+        "unreadable", "uncertain", "further_processing_required",
+    }
+    for r in S7:
+        cid = r.get("candidate_id")
+        if r.get("session7_classification") not in S7_CLASSES:
+            errors.append("session 7 %s bad classification %r" % (cid, r.get("session7_classification")))
+        if r.get("verification_status") == "VERIFIED_TRANSCRIPTION":
+            errors.append("session 7 %s is VERIFIED_TRANSCRIPTION with a single reviewer" % cid)
+        if r.get("verification_status") == "PARTIALLY_VERIFIED":
+            if not r.get("session7_evidence"):
+                errors.append("session 7 %s partially verified without evidence" % cid)
+            if not r.get("evidence_sheet"):
+                errors.append("session 7 %s partially verified without a sheet reference" % cid)
+        if r.get("session7_classification") in ("ocr_digit_error", "incorrect_reading_order_association"):
+            if not r.get("visible_number") and r.get("session7_classification") == "ocr_digit_error":
+                errors.append("session 7 %s digit error without the visible number" % cid)
+        if r.get("verification_status") not in {
+                "VERIFIED_TRANSCRIPTION", "OCR_CANDIDATE", "PARTIALLY_VERIFIED",
+                "UNCERTAIN_TRANSCRIPTION", "PARTIALLY_LEGIBLE", "UNREADABLE",
+                "RECONSTRUCTED_INTERPRETATION", "SUPPLEMENTARY_CONTENT",
+                "DUPLICATE_SOURCE", "NOT_APPLICABLE"}:
+            errors.append("session 7 %s bad status %r" % (cid, r.get("verification_status")))
+
+# 11. Reference transcription must be a plain reading of the page
+GT = load_jsonl(os.path.join(EVAL, "ground_truth", "tissues_N1-img-83951dd0e1ab.jsonl"))
+if not GT:
+    errors.append("reference transcription missing")
+else:
+    kinds = {"header", "section", "question", "footer"}
+    qnums = [r.get("number") for r in GT if r.get("kind") == "question"]
+    if qnums != list(range(1, 51)):
+        errors.append("reference transcription question numbers are not 1..50 in order")
+    for r in GT:
+        if r.get("kind") not in kinds:
+            errors.append("reference transcription bad kind %r" % r.get("kind"))
+        if not r.get("text"):
+            errors.append("reference transcription has an empty line")
+        if "[UNREADABLE]" in r.get("text", ""):
+            errors.append("reference transcription must not contain markup in a clear line")
+
+# 12. Visual manifests: every region has coordinates and a crop on disk
+for name, idkey in (("diagram_inventory_session7", "visual_id"),
+                    ("table_inventory_session7", "table_id"),
+                    ("caption_inventory_session7", "caption_id"),
+                    ("formula_inventory_session7", "formula_id")):
+    rows = load_jsonl(os.path.join(EVAL, name + ".jsonl"))
+    for r in rows:
+        if not r.get(idkey) or not r.get("page_id"):
+            errors.append("%s row without id or page" % name)
+        if not r.get("bbox"):
+            errors.append("%s %s without bbox" % (name, r.get(idkey)))
+        if "status" not in r:
+            errors.append("%s %s without status" % (name, r.get(idkey)))
+        if r.get("status") in ("VERIFIED_TRANSCRIPTION", "VERIFIED"):
+            errors.append("%s %s claims verification without a reviewer" % (name, r.get(idkey)))
+        cp = r.get("crop_path")
+        if cp:
+            full = os.path.join(ROOT, "..", "archive_recovery", cp)
+            if not os.path.exists(full):
+                errors.append("%s %s crop missing on disk" % (name, r.get(idkey)))
+
+# 13. Page accounting: no page may be VERIFIED
+PR = load_jsonl(os.path.join(EVAL, "page_recovery_session7.jsonl"))
+if not PR:
+    errors.append("page recovery manifest missing")
+else:
+    allowed = {"NOT_INSPECTED", "INSPECTED", "CLASSIFIED", "PROCESSING", "OCR_CANDIDATE",
+               "PARTIALLY_RECOVERED", "VERIFIED", "UNREADABLE", "UNRESOLVED", "DUPLICATE"}
+    for r in PR:
+        if r.get("page_status") not in allowed:
+            errors.append("page %s bad status %r" % (r.get("page_id"), r.get("page_status")))
+        if r.get("page_status") == "VERIFIED":
+            errors.append("page %s marked VERIFIED; visual content is unchecked" % r.get("page_id"))
+        if r.get("candidates") and r.get("page_status") not in ("PARTIALLY_RECOVERED", "OCR_CANDIDATE"):
+            errors.append("page %s has candidates but status %r" % (r.get("page_id"), r.get("page_status")))
+
 if errors:
     print("FAIL: %d violations" % len(errors))
     for e in errors[:50]:

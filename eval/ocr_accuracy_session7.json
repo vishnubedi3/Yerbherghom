@@ -1,0 +1,181 @@
+{
+ "number_rule": "number must start a line (optional bracket or dot, then a space and text)",
+ "reference": "eval/ground_truth/tissues_N1-img-83951dd0e1ab.jsonl",
+ "page_id": "N1-img-83951dd0e1ab",
+ "reference_questions": 50,
+ "reference_lines": 60,
+ "hypotheses": [
+  {
+   "name": "stored_ocr",
+   "path": "../archive_recovery/pages/text/N1-img-83951dd0e1ab.txt",
+   "raw": {
+    "cer": 0.6196,
+    "wer": 0.8956,
+    "ref_chars": 3402,
+    "hyp_chars": 3272
+   },
+   "alnum": {
+    "cer": 0.6076,
+    "wer": 0.8585,
+    "ref_chars": 3313,
+    "hyp_chars": 3168
+   },
+   "number_recall": 0.96,
+   "numbers_missing": [
+    1,
+    4
+   ],
+   "hyp_lines": 130
+  },
+  {
+   "name": "readorder",
+   "path": "../archive_recovery/readorder/text/N1-img-83951dd0e1ab.txt",
+   "raw": {
+    "cer": 0.1437,
+    "wer": 0.8375,
+    "ref_chars": 3402,
+    "hyp_chars": 3272
+   },
+   "alnum": {
+    "cer": 0.1244,
+    "wer": 0.781,
+    "ref_chars": 3313,
+    "hyp_chars": 3168
+   },
+   "number_recall": 0.96,
+   "numbers_missing": [
+    1,
+    4
+   ],
+   "hyp_lines": 82
+  },
+  {
+   "name": "line_reocr_2x",
+   "path": "/tmp/line_reocr_tissues.txt",
+   "raw": {
+    "cer": 0.7252,
+    "wer": 0.8743,
+    "ref_chars": 3402,
+    "hyp_chars": 1151
+   },
+   "alnum": {
+    "cer": 0.7211,
+    "wer": 0.8663,
+    "ref_chars": 3313,
+    "hyp_chars": 1099
+   },
+   "number_recall": 0.22,
+   "numbers_missing": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "hyp_lines": 19
+  },
+  {
+   "name": "trocr_small",
+   "path": "/tmp/trocr_small_tissues.txt",
+   "raw": {
+    "cer": 0.9133,
+    "wer": 0.971,
+    "ref_chars": 3402,
+    "hyp_chars": 335
+   },
+   "alnum": {
+    "cer": 0.9158,
+    "wer": 0.9709,
+    "ref_chars": 3313,
+    "hyp_chars": 299
+   },
+   "number_recall": 0.02,
+   "numbers_missing": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "hyp_lines": 18
+  }
+ ]
+}

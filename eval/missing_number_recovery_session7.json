@@ -1,0 +1,56 @@
+{
+  "session": 7,
+  "date": "2026-12-13",
+  "method": "column crop (left half of the page) -> horizontal ink projection into line bands -> 2x LANCZOS upscale -> RapidOCR on the single line crop",
+  "tool": "tools/line_reocr.py",
+  "command": "python tools/line_reocr.py --image <page>.jpg --out <out>.json --x0 0.03 --x1 0.52 --y0 0.19 --y1 0.50 --scale 2 --engine rapidocr",
+  "engine": {"name": "rapidocr-onnxruntime", "version": "installed wheel, see eval/ENVIRONMENT_AND_CREDENTIALS_2026-12-13.md"},
+  "cases": [
+    {
+      "case": "tissues_q1",
+      "page_id": "N1-img-83951dd0e1ab",
+      "document": "Tissues worksheet",
+      "expected_number": 1,
+      "full_page_ocr": "absent - no number box for question 1 in the stored OCR",
+      "recovered": true,
+      "recovered_text": "1. What is a tissue?",
+      "source_bbox": [30, 300, 532, 332],
+      "raw_output": "archive_recovery/reeval_2026-12-13/line_reocr/tissues_A_left.json",
+      "status": "OCR_CANDIDATE",
+      "note": "the number is present in the line crop; the full-page layout step merged the bold number into the neighbouring section band"
+    },
+    {
+      "case": "tissues_q4",
+      "page_id": "N1-img-83951dd0e1ab",
+      "document": "Tissues worksheet",
+      "expected_number": 4,
+      "full_page_ocr": "absent - no number box for question 4 in the stored OCR",
+      "recovered": true,
+      "recovered_text": "4. Name the three types of meristematic tissues",
+      "wrapped_text": "based on their position.",
+      "source_bbox": [30, 391, 532, 447],
+      "raw_output": "archive_recovery/reeval_2026-12-13/line_reocr/tissues_A_left.json",
+      "status": "OCR_CANDIDATE",
+      "note": "the number is present in the line crop; the wrap joins it correctly at the same column x-range"
+    },
+    {
+      "case": "journey_q1",
+      "page_id": "N1-img-fabc195210a0",
+      "document": "Journey of an Atom worksheet",
+      "expected_number": 1,
+      "full_page_ocr": "absent - no number box for question 1 in the stored OCR",
+      "recovered": true,
+      "recovered_text": "1. What is an atom?",
+      "source_bbox": [20, 329, 542, 360],
+      "raw_output": "archive_recovery/reeval_2026-12-13/line_reocr/journey_A_left.json",
+      "status": "OCR_CANDIDATE",
+      "note": "the number is present in the line crop"
+    }
+  ],
+  "negative_results": {
+    "plain_full_page_upscale_2x": "did not recover Tissues 1 or 4 (see eval/HANDWRITING_OCR_BENCHMARK_2026-12-13.md)",
+    "tocr_small_on_same_lines": "recovered no question number on the Tissues page (number recall 0.02)",
+    "right_column_banding": "the right column produced one merged band on this page; no per-line recovery there"
+  },
+  "limitation": "this tool recovers numbers it can see in a line crop; it is not yet wired into the main pipeline. The stored OCR is unchanged."
+}

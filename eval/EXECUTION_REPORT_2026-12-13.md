@@ -87,5 +87,7 @@ executed in session 6, what it measured, and what remains.
 - Raw new OCR output: `archive_recovery/reeval_2026-12-13/ocr/` (12 files, two
   variants per page). This directory is outside the repository worktree and is
   not committed.
-- No new credentials were created. No push used a key in a file inside the
+- One new SSH deploy key was created for the push, kept outside the
+  repository; two orphaned deploy keys were removed. See
+  `eval/ENVIRONMENT_AND_CREDENTIALS_2026-12-13.md`. No key or secret is in the
   repository.

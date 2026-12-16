@@ -1,1 +1,2 @@
 Session 14 synthetic capability probe. Not project evidence. Safe to delete.
+Updated by multi-file capability test.

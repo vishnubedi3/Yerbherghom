@@ -1,0 +1,133 @@
+Page: N2-img-fb91c3c2e968
+Archive: N2 | File: IMG-20260923-WA0024.jpg | PDF page: None
+SHA-256: fb91c3c2e968135aa4510f661168f237e6bd199cc2920892b5a272f1180d8b09
+Printed page label: None
+Printed heading: Rudraksha Academy — Gather To Learn — Class 9 – Physics — Important Questions Assignment — Topics: 1. Motion 2. Force and Laws of Motion
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed assignment sheet (Rudraksha Academy). Section A – Motion Q1-Q15; Section B – Force and Laws of Motion Q16-Q30.
+- Q1-Q30 recorded. Footer: Small Steps... Big Dreams... No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Section A – Motion]
+
+1. Define distance and displacement. Give two differences between them.
+
+[Section A – Motion]
+
+2. A car travels 120 km in 3 hours. Calculate its average speed.
+
+[Section A – Motion]
+
+3. Differentiate between speed and velocity with suitable examples.
+
+[Section A – Motion]
+
+4. What is uniform motion? Give one example.
+
+[Section A – Motion]
+
+5. A body travels 20 m in the first 5 s and 40 m in the next 10 s. Calculate its average speed.
+
+[Section A – Motion]
+
+6. Define acceleration. Write its SI unit.
+
+[Section A – Motion]
+
+7. A car increases its velocity from 10 m/s to 25 m/s in 5 s. Calculate its acceleration.
+
+[Section A – Motion]
+
+8. A train moving at 20 m/s comes to rest in 10 s. Calculate its retardation.
+
+[Section A – Motion]
+
+9. State the three equations of uniformly accelerated motion.
+
+[Section A – Motion]
+
+10. Derive the equation v = u + at using a velocity-time graph.
+
+[Section A – Motion]
+
+11. A body starts from rest and accelerates at 2 m/s² for 10 s. Find its final velocity and distance travelled.
+
+[Section A – Motion]
+
+12. A cyclist moving at 10 m/s applies brakes and stops in 5 s. Find the retardation and distance travelled.
+
+[Section A – Motion]
+
+13. What does the slope of a distance-time graph represent?
+
+[Section A – Motion]
+
+14. What does the slope of a velocity-time graph represent? What does its area under a velocity-time graph represent?
+
+[Section A – Motion]
+
+15. Draw and explain velocity-time graphs for: (a) Uniform motion (b) Uniform acceleration (c) Uniform retardation.
+
+[Section B – Force and Laws of Motion]
+
+16. What is force? Explain its effects on the state of motion of an object.
+
+[Section B – Force and Laws of Motion]
+
+17. State Newton's First Law of Motion. Why is it also called the law of inertia?
+
+[Section B – Force and Laws of Motion]
+
+18. Explain inertia of rest with two everyday examples.
+
+[Section B – Force and Laws of Motion]
+
+19. Explain inertia of motion with two everyday examples.
+
+[Section B – Force and Laws of Motion]
+
+20. Why do passengers in a moving bus tend to fall forward when the driver suddenly applies brakes?
+
+[Section B – Force and Laws of Motion]
+
+21. State Newton's Second Law of Motion and derive the relation F = ma.
+
+[Section B – Force and Laws of Motion]
+
+22. A force of 20 N acts on a body of mass 5 kg. Calculate its acceleration.
+
+[Section B – Force and Laws of Motion]
+
+23. A body of mass 10 kg accelerates at 3 m/s². Calculate the force acting on it.
+
+[Section B – Force and Laws of Motion]
+
+24. A force of 50 N produces an acceleration of 5 m/s² in a body. Find its mass.
+
+[Section B – Force and Laws of Motion]
+
+25. State Newton's Third Law of Motion and give three examples from daily life.
+
+[Section B – Force and Laws of Motion]
+
+26. How does a gun recoil when a bullet is fired? Explain using Newton's third law.
+
+[Section B – Force and Laws of Motion]
+
+27. Why does a person sitting in a boat move backwards when they jump forward from the boat?
+
+[Section B – Force and Laws of Motion]
+
+28. Define momentum. Write its mathematical expression and SI unit.
+
+[Section B – Force and Laws of Motion]
+
+29. A ball of mass 500 g is moving with a velocity of 20 m/s. Calculate its momentum.
+
+[Section B – Force and Laws of Motion]
+
+30. Numerical: A 2 kg object moving with a velocity of 10 m/s is acted upon by a force of 6 N in the direction of motion for 5 s. Calculate: (a) final velocity (b) change in momentum.

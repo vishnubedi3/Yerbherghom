@@ -1,0 +1,132 @@
+Page: N2-pdf-d5a6f7def893-p016
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 16
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 16
+Printed heading: FORCE AND LAWS OF MOTION — Assertion - Reason Questions (Q7-Q10) and Theory Questions For Practice (Q1-Q20)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes page 16. Assertion-Reason Q7-Q10 (printed answers noted) and Theory Questions Q1-Q20 recorded.
+
+--- PRINTED QUESTIONS ---
+
+[Assertion - Reason Questions (printed Q7-Q10)]
+
+1. Assertion (A): When a horse pulls a cart, the cart also pulls the horse with an equal and opposite force. Reason (R): Despite this, the cart moves because the forces act on different bodies.
+   [CHECK NOTE: Printed answer marked in the notes: A. Printed question number 7.]
+
+[Assertion - Reason Questions (printed Q7-Q10)]
+
+2. Assertion (A): A heavier object always falls faster than a lighter one. Reason (R): Force of gravity is more on heavier objects.
+   [CHECK NOTE: Printed answer marked in the notes: D. Printed question number 8.]
+
+[Assertion - Reason Questions (printed Q7-Q10)]
+
+3. Assertion (A): Momentum of a body is conserved when no external force acts on it. Reason (R): According to the law of conservation of momentum, total momentum before and after collision remains same in an isolated system.
+   [CHECK NOTE: Printed answer marked in the notes: A. Printed question number 9.]
+
+[Assertion - Reason Questions (printed Q7-Q10)]
+
+4. Define inertia. On what factors does it depend?
+   [CHECK NOTE: Printed question number 7.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+5. Why do passengers jerk forward when a moving bus stops suddenly?
+   [CHECK NOTE: Printed question number 8.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+6. Why do we tend to fall backwards when a bus starts suddenly?
+   [CHECK NOTE: Printed question number 9.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+7. Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.
+   [CHECK NOTE: Printed answer marked in the notes: C. Printed question number 10.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+8. Define force.
+   [CHECK NOTE: Printed question number 1.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+9. What is meant by a balanced force?
+   [CHECK NOTE: Printed question number 2.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+10. State Newton’s First Law of Motion.
+   [CHECK NOTE: Printed question number 3.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+11. Give an example to show inertia of rest.
+   [CHECK NOTE: Printed question number 4.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+12. Give an example to show inertia of motion.
+   [CHECK NOTE: Printed question number 5.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+13. Give an example to show inertia of direction.
+   [CHECK NOTE: Printed question number 6.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+14. What is momentum? Give its SI unit.
+   [CHECK NOTE: Printed question number 10.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+15. Define Newton’s second law of motion.
+   [CHECK NOTE: Printed question number 11.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+16. State Newton’s third law of motion with an example.
+   [CHECK NOTE: Printed question number 12.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+17. Why is it advised to wear seat belts in a car?
+   [CHECK NOTE: Printed question number 13.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+18. What is the relation between force and acceleration?
+   [CHECK NOTE: Printed question number 14.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+19. Is force a scalar or a vector quantity? Justify.
+   [CHECK NOTE: Printed question number 15.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+20. A cricket player lowers his hand while catching a ball. Why?
+   [CHECK NOTE: Printed question number 16.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+21. What is the mathematical expression for Newton’s second law?
+   [CHECK NOTE: Printed question number 17.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+22. Why is Newton’s first law also called the law of inertia?
+   [CHECK NOTE: Printed question number 18.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+23. Explain action and reaction forces with examples.
+   [CHECK NOTE: Printed question number 19.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+24. What happens when a moving object experiences an unbalanced force?
+   [CHECK NOTE: Printed question number 20.]

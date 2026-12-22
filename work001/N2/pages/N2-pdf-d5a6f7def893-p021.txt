@@ -1,0 +1,92 @@
+Page: N2-pdf-d5a6f7def893-p021
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 21
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 21
+Printed heading: FORCE AND LAWS OF MOTION — Previous Year Questions (PYQs)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes page 21. PYQs recorded under 1 Mark (Q1-Q5), 2 Marks (Q6-Q10), 3 Marks (Q11-Q15) and 4/5 Marks (Q16-Q20) headings.
+
+--- PRINTED QUESTIONS ---
+
+[1 Mark Questions (Very Short Answer Type)]
+
+1. Define momentum.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+2. State the SI unit of force.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+3. What is the mathematical expression for Newton's second law of motion?
+
+[1 Mark Questions (Very Short Answer Type)]
+
+4. Name the physical quantity that is conserved in a collision.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+5. Define 1 Newton. 2 Marks Questions (Short Answer Type)
+
+[1 Mark Questions (Very Short Answer Type)]
+
+6. Why does a boat move backwards when a person jumps out of it?
+
+[1 Mark Questions (Very Short Answer Type)]
+
+7. A body of mass 2 kg is moving with a velocity of 4 m/s. Calculate its momentum.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+8. Explain why a cricket player lowers his hands while catching a ball.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+9. State Newton’s third law of motion with an example.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+10. Derive the mathematical formula of force from Newton’s second law. 3 Marks Questions
+
+[1 Mark Questions (Very Short Answer Type)]
+
+11. A force of 10 N is applied to a body of mass 2.5 kg. Calculate the acceleration produced.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+12. A bullet of mass 20 g is fired from a gun of mass 2 kg. If the bullet moves with a velocity of 400 m/s, find the recoil velocity of the gun.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+13. Prove that F = ma using the second law of motion.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+14. State the law of conservation of momentum. Prove it for two bodies in a straight-line collision.
+
+[1 Mark Questions (Very Short Answer Type)]
+
+15. A man jumps from a boat to the shore. The boat moves in the opposite direction. Why?
+
+[4/5 Marks Questions (Long Answer Type)]
+
+16. Explain Newton’s three laws of motion with suitable examples.
+
+[4/5 Marks Questions (Long Answer Type)]
+
+17. Derive an expression for the law of conservation of momentum in case of a collision between two bodies.
+
+[4/5 Marks Questions (Long Answer Type)]
+
+18. A man of mass 60 kg jumps from a stationary boat of mass 240 kg with a velocity of 5 m/s. What is the velocity of the boat?
+
+[4/5 Marks Questions (Long Answer Type)]
+
+19. Explain why the gun recoils when a bullet is fired.
+
+[4/5 Marks Questions (Long Answer Type)]
+
+20. A car of mass 1,000 kg changes its speed from 36 km/h to 72 km/h in 5 seconds. Find the force applied.

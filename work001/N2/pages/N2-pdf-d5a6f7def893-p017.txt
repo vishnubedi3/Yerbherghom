@@ -1,0 +1,172 @@
+Page: N2-pdf-d5a6f7def893-p017
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 17
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 17
+Printed heading: FORCE AND LAWS OF MOTION — Theory Questions For Practice (Q21-Q30) and Topic wise Numericals for Practice (A Q1-Q15, B Q16-Q22)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes page 17. Theory Q21-Q30 and numericals A Q1-Q15, B Q16-Q22 recorded.
+
+--- PRINTED QUESTIONS ---
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+1. Why does a boat move backward when a person jumps out of it?
+   [CHECK NOTE: Printed question number 21.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+2. Why do gunmen feel a jerk on firing a bullet?
+   [CHECK NOTE: Printed question number 22.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+3. When a horse pulls a cart, action and reaction forces are equal and opposite. Why does the cart move?
+   [CHECK NOTE: Printed question number 23.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+4. What are the effects of force on an object?
+   [CHECK NOTE: Printed question number 24.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+5. Distinguish between mass and momentum.
+   [CHECK NOTE: Printed question number 25.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+6. Define 1 Newton of force.
+   [CHECK NOTE: Printed question number 26.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+7. Explain the concept of impulse.
+   [CHECK NOTE: Printed question number 27.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+8. How does an increase in time affect the impact force?
+   [CHECK NOTE: Printed question number 28.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+9. Why is it difficult to stop a running train?
+   [CHECK NOTE: Printed question number 29.]
+
+[Theory Questions For Practice (printed Q21-Q30)]
+
+10. Why do athletes run some distance before taking a long jump
+   [CHECK NOTE: Printed question number 30.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+11. A body of mass 10 kg is moving with an acceleration of 2 m/s². Find the force.
+   [CHECK NOTE: Printed question number 1.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+12. A force of 5 N is applied to a mass of 2 kg. What is its acceleration?
+   [CHECK NOTE: Printed question number 2.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+13. What force is required to accelerate a 4 kg mass at 3 m/s²?
+   [CHECK NOTE: Printed question number 3.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+14. A 1.5 kg object experiences a force of 6 N. Find its acceleration.
+   [CHECK NOTE: Printed question number 4.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+15. A force of 10 N acts on a mass for 2 seconds, changing its velocity from 2 m/s to 10 m/s. Find the mass.
+   [CHECK NOTE: Printed question number 5.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+16. A mass of 0.5 kg is accelerated at 4 m/s². Find the force.
+   [CHECK NOTE: Printed question number 6.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+17. A body moves under a force of 20 N and produces an acceleration of 10 m/s². Find its mass.
+   [CHECK NOTE: Printed question number 7.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+18. A 2 kg object is moving with a velocity of 4 m/s. A force of 6 N is applied. Find the acceleration.
+   [CHECK NOTE: Printed question number 8.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+19. A body of mass 3 kg is acted upon by a force of 15 N. Find its acceleration.
+   [CHECK NOTE: Printed question number 9.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+20. Calculate the net force acting on an object of 5 kg moving with an acceleration of 1.5 m/s².
+   [CHECK NOTE: Printed question number 10.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+21. A force of 8 N is applied on a body of mass 4 kg. Find the acceleration.
+   [CHECK NOTE: Printed question number 11.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+22. A force of 12 N produces an acceleration of 3 m/s². Find the mass of the object.
+   [CHECK NOTE: Printed question number 12.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+23. A force of 18 N is applied on a body for 3 seconds, changing its velocity by 6 m/s. Find its mass.
+   [CHECK NOTE: Printed question number 13.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+24. A boy pushes a cart of 10 kg with a force of 25 N. What is the acceleration?
+   [CHECK NOTE: Printed question number 14.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+25. A car of mass 1000 kg accelerates at 2 m/s². Calculate the force required. B. Momentum and Impulse
+   [CHECK NOTE: Printed question number 15.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+26. A body of mass 5 kg has a velocity of 10 m/s. Find its momentum.
+   [CHECK NOTE: Printed question number 16.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+27. A ball of mass 2 kg moves with a velocity of 6 m/s. Calculate its momentum.
+   [CHECK NOTE: Printed question number 17.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+28. A body of momentum 30 kg·m/s has a mass of 6 kg. Find its velocity.
+   [CHECK NOTE: Printed question number 18.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+29. A body of mass 3 kg has a momentum of 12 kg·m/s. Find its velocity.
+   [CHECK NOTE: Printed question number 19.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+30. Calculate the change in momentum when a body of mass 4 kg changes velocity from 3 m/s to 7 m/s.
+   [CHECK NOTE: Printed question number 20.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+31. A body of 6 kg changes its velocity from 5 m/s to 10 m/s in 2 seconds. Find the force.
+   [CHECK NOTE: Printed question number 21.]
+
+[Topic wise Numericals for Practice (printed Q1-Q22)]
+
+32. A body of 4 kg changes velocity from 8 m/s to 2 m/s in 3 seconds. Calculate the force.
+   [CHECK NOTE: Printed question number 22.]

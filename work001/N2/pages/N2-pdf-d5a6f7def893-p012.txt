@@ -1,0 +1,99 @@
+Page: N2-pdf-d5a6f7def893-p012
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 12
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 12
+Printed heading: FORCE AND LAWS OF MOTION — Practice Questions for Exams — Multiple Choice Questions (MCQs)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes (Rudraksha Academy, Shwet Vashist Sir). MCQs Q1-Q15 transcribed from PDF text layer with options.
+
+--- PRINTED QUESTIONS ---
+
+1. The SI unit of force is:
+   (a) kg
+   (b) m/s
+   (c) N
+   (d) J
+
+2. Force acting on a unit mass produces:
+   (a) weight
+   (b) acceleration
+   (c) velocity
+   (d) momentum
+
+3. Newton’s first law of motion is also known as the law of:
+   (a) momentum
+   (b) acceleration
+   (c) inertia
+   (d) force
+
+4. A body remains in its state of rest or motion unless acted upon by:
+   (a) velocity
+   (b) acceleration
+   (c) external force
+   (d) momentum
+
+5. Which of the following has more inertia?
+   (a) A bicycle
+   (b) A bus
+   (c) A train
+   (d) A scooter
+
+6. A ball is thrown upward. The force of gravity acts:
+   (a) upward
+   (b) downward
+   (c) sideways
+   (d) none
+
+7. Momentum is a product of:
+   (a) mass × speed
+   (b) force × velocity
+   (c) mass × velocity
+   (d) acceleration × time
+
+8. The momentum of an object is zero when:
+   (a) velocity is zero
+   (b) force is zero
+   (c) mass is zero
+   (d) acceleration is zero
+
+9. Which law explains the recoil of a gun?
+   (a) First law
+   (b) Second law
+   (c) Third law
+   (d) Law of gravity
+
+10. When a force is applied on a body, it may:
+   (a) change direction
+   (b) change shape
+   (c) change speed
+   (d) all of these
+
+11. Action and reaction forces act:
+   (a) on same body
+   (b) on different bodies
+   (c) on only heavier body
+   (d) in same direction
+
+12. Which is a vector quantity?
+   (a) Distance
+   (b) Speed
+   (c) Force
+   (d) Mass
+
+13. One Newton is the force which produces an acceleration of 1 m/s² in:
+   (a) 1 g body
+   (b) 10 g body
+   (c) 1 kg body
+   (d) 10 kg body
+
+14. A body of mass 5 kg moves with 2 m/s. Its momentum is:
+   (a) 10 kg m/s
+   (b) 7 kg m/s
+   (c) 2.5 kg m/s
+   (d) 5 kg m/s
+
+15. Force is equal to:
+   [CHECK NOTE: Printed option (d) refers to options (a) and (c).]

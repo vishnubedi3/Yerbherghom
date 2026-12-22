@@ -1,0 +1,114 @@
+Page: N2-pdf-d5a6f7def893-p014
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 14
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 14
+Printed heading: FORCE AND LAWS OF MOTION — Practice Questions for Exams — Multiple Choice Questions (MCQs)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes (Rudraksha Academy, Shwet Vashist Sir). MCQs Q33-Q49 transcribed from PDF text layer with options.
+
+--- PRINTED QUESTIONS ---
+
+33. A heavy object has more:
+   (a) velocity
+   (b) inertia
+   (c) force
+   (d) acceleration
+
+34. Rate of change of momentum is:
+   (a) acceleration
+   (b) velocity
+   (c) force
+   (d) mass
+
+35. Force that can change the shape of an object:
+   (a) contact force
+   (b) muscular force
+   (c) unbalanced force
+   (d) balanced force
+
+36. Newton’s third law relates to:
+   (a) inertia
+   (b) action-reaction
+   (c) force
+   (d) motion
+
+37. A car moves at constant speed. What is the net force?
+   (a) Positive
+   (b) Zero
+   (c) Negative
+   (d) Infinite
+
+38. The unit of impulse is same as:
+   (a) momentum
+   (b) force
+   (c) energy
+   (d) acceleration
+
+39. Unbalanced force causes:
+   (a) no change
+   (b) motion
+   (c) stillness
+   (d) reduction in mass
+
+40. A rocket moves up due to:
+   (a) pressure
+   (b) explosion
+   (c) action-reaction
+   (d) weight
+
+41. The recoil of gun shows conservation of:
+   (a) mass
+   (b) energy
+   (c) momentum
+   (d) velocity
+
+42. Force can cause:
+   (a) change in speed only
+   (b) change in direction only
+   (c) change in both speed and direction
+   (d) no effect
+
+43. A body of mass 2 kg has velocity 3 m/s. Its momentum is:
+   (a) 6 kg m/s
+   (b) 5 kg m/s
+   (c) 3 kg m/s
+   (d) 9 kg m/s
+
+44. A fielder pulls hands back while catching the ball to:
+   (a) increase force
+   (b) reduce impulse
+   (c) reduce force
+   (d) apply more force
+
+45. Inertia of a body is its tendency to:
+   (a) move faster
+   (b) remain at rest or in motion
+   (c) gain speed
+   (d) lose mass
+
+46. A goalkeeper saving a goal lowers hands to:
+   (a) increase acceleration
+   (b) reduce force
+   (c) decrease time
+   (d) change direction
+
+47. Unit of acceleration:
+   (a) m/s
+   (b) m/s²
+   (c) N
+   (d) m²/s
+
+48. Force applied per unit area is:
+   (a) pressure
+   (b) impulse
+   (c) inertia
+   (d) velocity
+
+49. The acceleration of a body is 2 m/s² when a force of 10 N acts on it. Its mass is:
+   (a) 20 kg
+   (b) 5 kg
+   (c) 10 kg
+   (d) 2 kg

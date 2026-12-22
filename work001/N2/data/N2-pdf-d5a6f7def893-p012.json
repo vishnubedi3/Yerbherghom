@@ -1,0 +1,167 @@
+{
+ "page_id": "N2-pdf-d5a6f7def893-p012",
+ "archive": "N2",
+ "source_file": "Chapter - 8  Force and Laws of Motion.pdf",
+ "page_number": 12,
+ "printed_page_label": "Page 12",
+ "printed_heading": "FORCE AND LAWS OF MOTION — Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed class notes (Rudraksha Academy, Shwet Vashist Sir). MCQs Q1-Q15 transcribed from PDF text layer with options."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "stem": "The SI unit of force is:",
+   "options": {
+    "a": "kg",
+    "b": "m/s",
+    "c": "N",
+    "d": "J"
+   }
+  },
+  {
+   "n": 2,
+   "stem": "Force acting on a unit mass produces:",
+   "options": {
+    "a": "weight",
+    "b": "acceleration",
+    "c": "velocity",
+    "d": "momentum"
+   }
+  },
+  {
+   "n": 3,
+   "stem": "Newton’s first law of motion is also known as the law of:",
+   "options": {
+    "a": "momentum",
+    "b": "acceleration",
+    "c": "inertia",
+    "d": "force"
+   }
+  },
+  {
+   "n": 4,
+   "stem": "A body remains in its state of rest or motion unless acted upon by:",
+   "options": {
+    "a": "velocity",
+    "b": "acceleration",
+    "c": "external force",
+    "d": "momentum"
+   }
+  },
+  {
+   "n": 5,
+   "stem": "Which of the following has more inertia?",
+   "options": {
+    "a": "A bicycle",
+    "b": "A bus",
+    "c": "A train",
+    "d": "A scooter"
+   }
+  },
+  {
+   "n": 6,
+   "stem": "A ball is thrown upward. The force of gravity acts:",
+   "options": {
+    "a": "upward",
+    "b": "downward",
+    "c": "sideways",
+    "d": "none"
+   }
+  },
+  {
+   "n": 7,
+   "stem": "Momentum is a product of:",
+   "options": {
+    "a": "mass × speed",
+    "b": "force × velocity",
+    "c": "mass × velocity",
+    "d": "acceleration × time"
+   }
+  },
+  {
+   "n": 8,
+   "stem": "The momentum of an object is zero when:",
+   "options": {
+    "a": "velocity is zero",
+    "b": "force is zero",
+    "c": "mass is zero",
+    "d": "acceleration is zero"
+   }
+  },
+  {
+   "n": 9,
+   "stem": "Which law explains the recoil of a gun?",
+   "options": {
+    "a": "First law",
+    "b": "Second law",
+    "c": "Third law",
+    "d": "Law of gravity"
+   }
+  },
+  {
+   "n": 10,
+   "stem": "When a force is applied on a body, it may:",
+   "options": {
+    "a": "change direction",
+    "b": "change shape",
+    "c": "change speed",
+    "d": "all of these"
+   }
+  },
+  {
+   "n": 11,
+   "stem": "Action and reaction forces act:",
+   "options": {
+    "a": "on same body",
+    "b": "on different bodies",
+    "c": "on only heavier body",
+    "d": "in same direction"
+   }
+  },
+  {
+   "n": 12,
+   "stem": "Which is a vector quantity?",
+   "options": {
+    "a": "Distance",
+    "b": "Speed",
+    "c": "Force",
+    "d": "Mass"
+   }
+  },
+  {
+   "n": 13,
+   "stem": "One Newton is the force which produces an acceleration of 1 m/s² in:",
+   "options": {
+    "a": "1 g body",
+    "b": "10 g body",
+    "c": "1 kg body",
+    "d": "10 kg body"
+   }
+  },
+  {
+   "n": 14,
+   "stem": "A body of mass 5 kg moves with 2 m/s. Its momentum is:",
+   "options": {
+    "a": "10 kg m/s",
+    "b": "7 kg m/s",
+    "c": "2.5 kg m/s",
+    "d": "5 kg m/s"
+   }
+  },
+  {
+   "n": 15,
+   "stem": "Force is equal to:",
+   "options": {
+    "A": "mass × acceleration",
+    "B": "mass / acceleration",
+    "C": "momentum / time",
+    "D": "(a) and (c)"
+   },
+   "check_note": "Printed option (d) refers to options (a) and (c)."
+  }
+ ]
+}

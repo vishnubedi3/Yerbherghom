@@ -1,0 +1,114 @@
+Page: N2-pdf-d5a6f7def893-p013
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 13
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 13
+Printed heading: FORCE AND LAWS OF MOTION — Practice Questions for Exams — Multiple Choice Questions (MCQs)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes (Rudraksha Academy, Shwet Vashist Sir). MCQs Q16-Q32 transcribed from PDF text layer with options.
+
+--- PRINTED QUESTIONS ---
+
+16. Inertia depends on:
+   (a) speed
+   (b) acceleration
+   (c) mass
+   (d) force
+
+17. When two forces are equal and opposite, they are:
+   (a) balanced
+   (b) unbalanced
+   (c) accelerated
+   (d) resisted
+
+18. Which of the following is an example of Newton’s third law?
+   (a) Sliding on ice
+   (b) Trolley stops suddenly
+   (c) Rocket propulsion
+   (d) None
+
+19. In the absence of unbalanced force, a moving body will:
+   (a) stop
+   (b) turn
+   (c) accelerate
+   (d) continue moving with uniform velocity
+
+20. A larger force causes:
+   (a) smaller acceleration
+   (b) greater acceleration
+   (c) no change
+   (d) none of these
+
+21. Change in momentum is equal to:
+   (a) impulse
+   (b) velocity
+   (c) weight
+   (d) force
+
+22. SI unit of momentum:
+   (a) kg m/s
+   (b) N
+   (c) m/s²
+   (d) kg m/s²
+
+23. A force of 5 N acts on 1 kg mass. Acceleration is:
+   (a) 2 m/s²
+   (b) 5 m/s²
+   (c) 10 m/s²
+   (d) 1 m/s²
+
+24. A 10 kg object is moving with 2 m/s. Its momentum is:
+   (a) 20 kg m/s
+   (b) 10 kg m/s
+   (c) 12 kg m/s
+   (d) 5 kg m/s
+
+25. A person jumping from a boat to land pushes the boat:
+   (a) forward
+   (b) backward
+   (c) upward
+   (d) downward
+
+26. When a moving object is stopped suddenly, the passengers move forward due to:
+   (a) acceleration
+   (b) inertia
+   (c) force
+   (d) momentum
+
+27. Momentum before and after collision remains:
+   (a) increased
+   (b) decreased
+   (c) conserved
+   (d) lost
+
+28. A high-speed object has:
+   (a) low inertia
+   (b) high force
+   (c) high momentum
+   (d) zero acceleration
+
+29. Newton’s second law gives:
+   (a) definition of force
+   (b) definition of momentum
+   (c) definition of mass
+   (d) definition of inertia
+
+30. Frictional force always acts:
+   (a) in same direction
+   (b) opposite to motion
+   (c) perpendicular
+   (d) vertically
+
+31. Impulse is equal to:
+   (a) momentum × time
+   (b) force × time
+   (c) mass × time
+   (d) velocity × time
+
+32. What type of quantity is force?
+   (a) Scalar
+   (b) Vector
+   (c) Tensor
+   (d) None

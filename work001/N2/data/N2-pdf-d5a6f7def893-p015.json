@@ -1,0 +1,101 @@
+{
+ "page_id": "N2-pdf-d5a6f7def893-p015",
+ "archive": "N2",
+ "source_file": "Chapter - 8  Force and Laws of Motion.pdf",
+ "page_number": 15,
+ "printed_page_label": "Page 15",
+ "printed_heading": "FORCE AND LAWS OF MOTION — Assertion - Reason Questions (Q1-Q6)",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed class notes. Instruction printed once: Each question consists of two statements – Assertion (A) and Reason (R). Select the correct option: (A) Both A and R are true and R is the correct explanation of A. (B) Both A and R are true but R is not the correct explanation of A. (C) A is true but R is false. (D) A is false but R is true.",
+  "Q1-Q6 recorded from text layer; printed answers noted in check_note."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "stem": "Assertion (A): A body remains at rest unless acted upon by an external force. Reason (R): Newton’s First Law of Motion is also known as the Law of Inertia.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: A.",
+   "section": "Assertion - Reason Questions"
+  },
+  {
+   "n": 2,
+   "stem": "Assertion (A): A lighter object requires more force to produce the same acceleration as a heavier object. Reason (R): Force is directly proportional to mass when acceleration is constant.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: D.",
+   "section": "Assertion - Reason Questions"
+  },
+  {
+   "n": 3,
+   "stem": "Assertion (A): Action and reaction forces act on the same body. Reason (R): Newton’s Third Law states that for every action, there is an equal and opposite reaction.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: D.",
+   "section": "Assertion - Reason Questions"
+  },
+  {
+   "n": 4,
+   "stem": "Assertion (A): It is easier to stop a slow-moving truck than a fast-moving bicycle. Reason (R): Momentum depends on both mass and velocity.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: D.",
+   "section": "Assertion - Reason Questions"
+  },
+  {
+   "n": 5,
+   "stem": "Assertion (A): A bullet fired from a gun has more inertia than the gun itself. Reason (R): Inertia depends on mass, and gun has more mass than the bullet.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: D.",
+   "section": "Assertion - Reason Questions"
+  },
+  {
+   "n": 6,
+   "stem": "Assertion (A): A passenger standing in a moving bus falls backward when the bus suddenly stops. Reason (R): The lower part of his body comes to rest with the bus while the upper part continues to move due to inertia.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: A.",
+   "section": "Assertion - Reason Questions"
+  },
+  {
+   "n": 10,
+   "stem": "Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.",
+   "options": {
+    "A": "Both A and R are true and R is the correct explanation of A.",
+    "B": "Both A and R are true but R is not the correct explanation of A.",
+    "C": "A is true but R is false.",
+    "D": "A is false but R is true."
+   },
+   "check_note": "Printed answer marked in the notes: C.",
+   "section": "Assertion - Reason Questions"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+Page: N2-pdf-d5a6f7def893-p015
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 15
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 15
+Printed heading: FORCE AND LAWS OF MOTION — Assertion - Reason Questions (Q1-Q6)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes. Instruction printed once: Each question consists of two statements – Assertion (A) and Reason (R). Select the correct option: (A) Both A and R are true and R is the correct explanation of A. (B) Both A and R are true but R is not the correct explanation of A. (C) A is true but R is false. (D) A is false but R is true.
+- Q1-Q6 recorded from text layer; printed answers noted in check_note.
+
+--- PRINTED QUESTIONS ---
+
+[Assertion - Reason Questions]
+
+1. Assertion (A): A body remains at rest unless acted upon by an external force. Reason (R): Newton’s First Law of Motion is also known as the Law of Inertia.
+   [CHECK NOTE: Printed answer marked in the notes: A.]
+
+[Assertion - Reason Questions]
+
+2. Assertion (A): A lighter object requires more force to produce the same acceleration as a heavier object. Reason (R): Force is directly proportional to mass when acceleration is constant.
+   [CHECK NOTE: Printed answer marked in the notes: D.]
+
+[Assertion - Reason Questions]
+
+3. Assertion (A): Action and reaction forces act on the same body. Reason (R): Newton’s Third Law states that for every action, there is an equal and opposite reaction.
+   [CHECK NOTE: Printed answer marked in the notes: D.]
+
+[Assertion - Reason Questions]
+
+4. Assertion (A): It is easier to stop a slow-moving truck than a fast-moving bicycle. Reason (R): Momentum depends on both mass and velocity.
+   [CHECK NOTE: Printed answer marked in the notes: D.]
+
+[Assertion - Reason Questions]
+
+5. Assertion (A): A bullet fired from a gun has more inertia than the gun itself. Reason (R): Inertia depends on mass, and gun has more mass than the bullet.
+   [CHECK NOTE: Printed answer marked in the notes: D.]
+
+[Assertion - Reason Questions]
+
+6. Assertion (A): A passenger standing in a moving bus falls backward when the bus suddenly stops. Reason (R): The lower part of his body comes to rest with the bus while the upper part continues to move due to inertia.
+   [CHECK NOTE: Printed answer marked in the notes: A.]
+
+[Assertion - Reason Questions]
+
+10. Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.
+   [CHECK NOTE: Printed answer marked in the notes: C.]

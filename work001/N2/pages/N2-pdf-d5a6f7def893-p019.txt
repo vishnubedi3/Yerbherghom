@@ -1,0 +1,50 @@
+Page: N2-pdf-d5a6f7def893-p019
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 19
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 19
+Printed heading: FORCE AND LAWS OF MOTION — Some More Numericals (Q1-Q19); printed Answers for previous MCQs and numericals on this page are not archive content
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes page 19. Answers list for earlier questions and 'Some More Numericals' Q1-Q19 printed on the page. Q1-Q19 recorded; printed answers are not archive content.
+
+--- PRINTED QUESTIONS ---
+
+1. A force of 10 N is applied on a body of mass 2 kg. Find the acceleration.
+
+2. A mass of 3 kg is moving with an acceleration of 5 m/s². Calculate the force acting on it.
+
+3. What is the mass of a body which produces an acceleration of 4 m/s² under a force of 20 N?
+
+4. Find the force required to accelerate a 1.5 kg object at 3 m/s².
+
+5. A 10 kg object is at rest. How much force is needed to give it an acceleration of 0.5 m/s²?
+
+6. Calculate the momentum of a 5 kg object moving at 3 m/s.
+
+7. A body of mass 0.2 kg moves with a velocity of 10 m/s. What is its momentum?
+
+8. A bat applies a force of 25 N on a ball for 0.1 s. Find the impulse.
+
+9. A bullet of mass 0.02 kg is moving with velocity 300 m/s. Find its momentum.
+
+10. An object of mass 4 kg moving at 5 m/s is brought to rest in 2 s. Find the retarding force.
+
+11. A man pushes box of mass 50 kg with a force of 80 N. What will be the acceleration of the box. What would be the acceleration of the box if the mass is halved?
+
+12. A force of 15 N produces an acceleration of 5 m/s² in a body. What is the mass of the body?
+
+13. Find the force needed to accelerate a 20 kg mass from 5 m/s to 15 m/s in 2 seconds.
+
+14. A cyclist and cycle together have a mass of 80 kg. What force is needed to accelerate them at 1.5 m/s²?
+
+15. A car of mass 1,200 kg increases its velocity from 10 m/s to 20 m/s in 4 s. Find the force applied.
+
+16. A 6 kg object is accelerated at 0.5 m/s². Find the force and the velocity acquired after 4 s.
+
+17. A force of 100 N is applied on a body of mass 50 kg for 4 seconds. Calculate the final velocity and momentum.
+
+18. An object of 2 kg initially moving at 5 m/s is acted upon by a force of 8 N for 3 seconds. Find its final velocity.
+
+19. A 0.1 kg ball moving at 10 m/s hits a wall and returns with the same speed. Find the change in momentum

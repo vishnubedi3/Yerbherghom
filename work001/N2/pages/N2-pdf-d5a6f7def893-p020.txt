@@ -1,0 +1,20 @@
+Page: N2-pdf-d5a6f7def893-p020
+Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 20
+SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
+Printed page label: Page 20
+Printed heading: FORCE AND LAWS OF MOTION — Some More Numericals (Q20-Q23); ANSWER KEY on this page is not archive content
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed class notes page 20. Some More Numericals Q20-Q23 recorded; printed ANSWER KEY below is not archive content.
+
+--- PRINTED QUESTIONS ---
+
+20. An object of 1 kg moving with a velocity of 10 m/s comes to rest in 5 seconds. Calculate the force applied.
+
+21. A 150 g ball, travelling at 30 m/s, strikes the palm of a player’s hand and is stopped in 0.05 second. Find the force exerted by the ball on the hand.
+
+22. A force is applied to change the velocity of a 10 kg object from 2 m/s to 8 m/s in 3 seconds. Find the acceleration and the force.
+
+23. A truck of 4,000 kg is moving with a velocity of 20 m/s. Calculate: (a) Its momentum (b) Force required to stop it in 10 seconds (c) Acceleration

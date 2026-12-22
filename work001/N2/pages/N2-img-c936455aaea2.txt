@@ -1,0 +1,57 @@
+Page: N2-img-c936455aaea2
+Archive: N2 | File: IMG-20260609-WA0000.jpg | PDF page: None
+SHA-256: c936455aaea27d7f4b98af89eaf5a9a535ff03aeca4a59a201cd371b7a522fd5
+Printed page label: None
+Printed heading: RUDRAKSHA ACADEMY — CLASS 9 SCIENCE ASSIGNMENT — DISTANCE & DISPLACEMENT — TOPIC: MOTION
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed assignment sheet (Rudraksha Academy). Instructions: Answer all questions, Draw diagrams wherever required, Show proper calculations in numerical questions.
+- Q1-Q10 and Bonus Question recorded. Diagrams printed for Q3-Q10 (distance/displacement arrows).
+
+--- PRINTED QUESTIONS ---
+
+[Questions (1-10)]
+
+1. Define distance and displacement. Give one example of each.
+
+[Questions (1-10)]
+
+2. State any two differences between distance and displacement.
+
+[Questions (1-10)]
+
+3. A student walks 80 m east and then 60 m west. Calculate: (a) Total distance travelled (b) Displacement
+
+[Questions (1-10)]
+
+4. A person walks 5 km north and then 12 km east. Find: (a) Distance travelled (b) Magnitude of displacement
+
+[Questions (1-10)]
+
+5. A runner completes one round of a 400 m circular track. What are the distance and displacement after one complete round?
+
+[Questions (1-10)]
+
+6. A car travels 20 km towards east and then 15 km towards north. Calculate the magnitude of displacement.
+
+[Questions (1-10)]
+
+7. Can the magnitude of displacement be greater than the distance travelled? Explain with a reason.
+
+[Questions (1-10)]
+
+8. A boy walks 30 m south, then 40 m east. Find: (a) Distance travelled (b) Magnitude of displacement
+
+[Questions (1-10)]
+
+9. A cyclist rides 10 km north, then 10 km south and returns to the starting point. Find: (a) Total distance travelled (b) Displacement
+
+[Questions (1-10)]
+
+10. A ship moves 24 km east and then 7 km north. Calculate: (a) Distance travelled (b) Magnitude of displacement
+
+[Bonus Question]
+
+11. BONUS QUESTION: Why is displacement called a vector quantity while distance is considered a scalar quantity?

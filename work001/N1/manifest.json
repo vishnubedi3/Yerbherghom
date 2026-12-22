@@ -205,6 +205,66 @@
    }
   },
   {
+   "page_id": "N1-pdf-133b1ba52438-p001",
+   "source_file": "SOF ISO.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 2",
+   "question_count": 10,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 10
+   }
+  },
+  {
+   "page_id": "N1-pdf-133b1ba52438-p002",
+   "source_file": "SOF ISO.pdf",
+   "source_page": 2,
+   "printed_page_label": "Page 3",
+   "question_count": 9,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 9
+   }
+  },
+  {
+   "page_id": "N1-pdf-133b1ba52438-p003",
+   "source_file": "SOF ISO.pdf",
+   "source_page": 3,
+   "printed_page_label": "Page 4",
+   "question_count": 8,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 8
+   }
+  },
+  {
+   "page_id": "N1-pdf-133b1ba52438-p004",
+   "source_file": "SOF ISO.pdf",
+   "source_page": 4,
+   "printed_page_label": "Page 5",
+   "question_count": 8,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 8
+   }
+  },
+  {
+   "page_id": "N1-pdf-133b1ba52438-p005",
+   "source_file": "SOF ISO.pdf",
+   "source_page": 5,
+   "printed_page_label": "Page 6",
+   "question_count": 10,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 10
+   }
+  },
+  {
+   "page_id": "N1-pdf-133b1ba52438-p006",
+   "source_file": "SOF ISO.pdf",
+   "source_page": 6,
+   "printed_page_label": "Page 7",
+   "question_count": 5,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 5
+   }
+  },
+  {
    "page_id": "N1-pdf-1bcf5a296b5b-p019",
    "source_file": "iesc105_copy.pdf",
    "source_page": 19,
@@ -2045,10 +2105,10 @@
   }
  ],
  "totals": {
-  "pages": 216,
-  "questions": 1189,
+  "pages": 222,
+  "questions": 1239,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 1186,
+   "AI_VERIFIED_COMPLETE": 1236,
    "RECOVERY_REQUIRED": 3
   }
  }

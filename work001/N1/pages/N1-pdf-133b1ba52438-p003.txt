@@ -1,0 +1,81 @@
+Page: N1-pdf-133b1ba52438-p003
+Archive: N1 | File: SOF ISO.pdf | PDF page: 3
+SHA-256: 133b1ba5243895f817021e2c37bf4bd59327609c96f9020c203bf92277b913bb
+Printed page label: Page 4
+Printed heading: SCIENCE (Q20-Q27)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- SOF ISO Class-9 Set-A Level-1 paper (OKEN scan), page 3 of 6 (book page 4). Section: SCIENCE.
+- Q20-Q27 recorded; figure-based questions noted. Marks not printed.
+
+--- PRINTED QUESTIONS ---
+
+[SCIENCE]
+
+20. Read the given statements and select the correct option. Statement I: Two forces acting in perpendicular directions cannot be balanced. Statement II: The function of mudguard is based on the inertia of direction.
+   (A) Both statements I and II are correct.
+   (B) Statement I is incorrect but statement II is correct.
+   (C) Both statements I and II are incorrect.
+   (D) Statement I is correct but statement II is incorrect.
+
+[SCIENCE]
+
+21. Two vertical plane mirrors, P and Q, are arranged parallel to each other and separated by a fixed distance of 10 cm. A point object O is positioned in the space between the mirrors, at a distance of 2 cm from the reflecting surface of mirror P as shown in the given figure. The distance of the second nearest image behind mirror P from the object (O) is
+   (A) 12 cm
+   (B) 20 cm
+   (C) 14 cm
+   (D) 16 cm
+   [CHECK NOTE: Parallel mirrors figure.]
+
+[SCIENCE]
+
+22. A light ray reflects from a plane mirror as shown in figure. Based on the given figure, read the given statements and select the option which identifies them as true (T) or false (F) ones. (i) Angle ∠ROQ is equal to twice the angle of reflection. (ii) The laws of reflection are valid for all reflecting surfaces. (iii) Here, the angle of reflection is equal to the angle of incidence. (iv) ∠POR is 58° and ∠ROQ is 64°.
+   (A) (i) T, (ii) F, (iii) T, (iv) T
+   (B) (i) F, (ii) T, (iii) T, (iv) F
+   (C) (i) T, (ii) T, (iii) T, (iv) F
+   (D) (i) F, (ii) T, (iii) T, (iv) T
+   [CHECK NOTE: Ray reflection figure.]
+
+[SCIENCE]
+
+23. Read the given passage and fill in the blanks by selecting the correct option. An atom M has 19 protons, (i) neutrons and a mass number of 39. After losing an electron, it becomes a (ii) charged ion but the number of (iii) remains unchanged. A cation X of an element (X) contains 10 electrons and 12 neutrons. The element (X) is (iv) with mass number (v).
+   (A) (i) 20, (ii) Positively, (iii) Neutrons, (iv) Sodium, (v) 27
+   (B) (i) 19, (ii) Positively, (iii) Protons, (iv) Magnesium, (v) 27
+   (C) (i) 15, (ii) Negatively, (iii) Sodium, (iv) Sodium, (v) 26
+   (D) (i) 20, (ii) Positively, (iii) Neutrons, (iv) Magnesium, (v) 24
+
+[SCIENCE]
+
+24. Read the given statements and select the correct option. Statement I: A colloid appears homogeneous to the naked eye but is actually heterogeneous. Statement II: The solute particles settle down when a colloid is left undisturbed.
+   (A) Both statements I and II are correct.
+   (B) Statement I is correct but statement II is incorrect.
+   (C) Both statements I and II are incorrect.
+   (D) Statement I is incorrect but statement II is correct.
+
+[SCIENCE]
+
+25. Two vertical plane mirrors, P and Q, are arranged parallel to each other and separated by a fixed distance of 10 cm. A point object O is positioned in the space between the mirrors, at a distance of 2 cm from the reflecting surface of mirror P as shown in the given figure. The distance of the second nearest image behind mirror P from the object (O) is
+   (A) 12 cm
+   (B) 20 cm
+   (C) 14 cm
+   (D) 16 cm
+   [CHECK NOTE: Second mirror question printed with the same mirror figure as Q21; wording as printed.]
+
+[SCIENCE]
+
+26. Which of the following statements are incorrect? I. Phosphate is a negatively charged ion with a valency of 3. II. The mass ratio of calcium and oxygen in calcium oxide is 3:4. III. If an element has two valence electrons in M shell, then its chloride will conduct electricity in aqueous state. IV. Formula unit mass of sodium oxide is 39 u. V. Formula of aluminium hydroxide is AlOH₃.
+   (A) I, II and III only
+   (B) II, III and IV only
+   (C) II, IV and V only
+   (D) IV and V only
+
+[SCIENCE]
+
+27. Refer to the given Venn diagram. Identify P, Q and R and select the correct option.
+   (A) P–Fog, Q–Face cream, R–Smoke
+   (B) P–Foam, Q–Jelly, R–Shaving cream
+   (C) P–Smoke, Q–Shaving cream, R–Jelly
+   (D) P–Shaving cream, Q–Fog, R–Foam
+   [CHECK NOTE: Venn diagram with Solid, Liquid, Gas regions; P, Q, R labels.]

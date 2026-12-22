@@ -1,0 +1,80 @@
+Page: N1-pdf-133b1ba52438-p001
+Archive: N1 | File: SOF ISO.pdf | PDF page: 1
+SHA-256: 133b1ba5243895f817021e2c37bf4bd59327609c96f9020c203bf92277b913bb
+Printed page label: Page 2
+Printed heading: LOGICAL REASONING (Q1-Q10)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- SOF ISO Class-9 Set-A Level-1 paper (OKEN scan), page 1 of 6 (book page 2). Section: LOGICAL REASONING.
+- Q1-Q10 recorded. Q2, Q3, Q6, Q10 have figure options (marked in check_note).
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[LOGICAL REASONING]
+
+1. How many such pairs of letters are there in the word OBSERVATIONS each of which have as many letters between them in the word as in the English alphabets?
+   (A) 2
+   (B) 3
+   (C) 4
+   (D) More than four
+
+2. Select a figure from the options in which the given figure is exactly embedded as one of its parts.
+   (A) [figure]
+   (B) [figure]
+   (C) [figure]
+   (D) [figure]
+   [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
+
+3. Select a figure from the options which satisfies the same conditions of placement of dots as in the given figure.
+   (A) [figure]
+   (B) [figure]
+   (C) [figure]
+   (D) [figure]
+   [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
+
+4. The given number is to be coded with the following conditions: Digits 4 7 2 3 1 5 8 9 6 Codes M O Q R N P U T S. (i) If the first and the last digits of the number are odd, then both odd digits are to be coded as x. (ii) If the first digit of a number is even, then it will be coded as Y. (iii) If only the first digit of a number is odd, then it will be coded as Z. (iv) If 5 or 8 is neither the first digit nor the last digit of the number, then each of them will be coded as w. (v) If the first and the last digits of the number are even, then both even digits are to be coded as v. Find the code for 51536079.
+   (A) XNWRSLOX
+   (B) XNPRSLOX
+   (C) WNWRSLOX
+   (D) XNPRSLOT
+
+5. If '+' is written as '×', '×' is written as '-', '-' is written as '+' and '÷' is written as '÷', then what is the value of 126-18+4×28÷12 ?
+   (A) 26
+   (B) 12
+   (C) 13
+   (D) 20
+
+6. Three different positions of a dice are given below. Which of the following is the net of the given dice?
+   (A) [figure]
+   (B) [figure]
+   (C) [figure]
+   (D) [figure]
+   [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
+
+7. Aruna starts from her house, walks 15 m towards East, then turns left and walks 10 m. She then turns left, walks 25 m. How far and in which direction is she now from her starting point?
+   (A) 30√5 m, North-East
+   (B) 30√5 m, South-East
+   (C) 38 m, East
+   (D) 40√3 m, North-West
+
+8. Find the number of triangles formed in the given figure.
+   (A) 26
+   (B) 28
+   (C) 24
+   (D) None of these
+
+9. A word and number arrangement machine when given an input line of words and numbers, rearranges them following a particular rule in each step. The following is an illustration of input and steps of rearrangement. Input: wind packet 19 7 back 12 task 34; Step I: 34 wind packet 19 7 back 12 task; Step II: 34 back wind packet 19 7 12 task; Step III: 34 back 19 wind packet 7 12 task; Step IV: 34 back 19 packet wind 7 12 task; Step V: 34 back 19 packet 12 wind 7 task; Step VI: 34 back 19 packet 12 task wind 7; Step VII: 34 back 19 packet 12 task 7 wind; and Step VII is the last step of above input. As per the rules followed in the above steps, if Step II of an input is "37 desk 34 garden 5 father victory 17", then which of the following steps will be the last step?
+   (A) Step III
+   (B) Step V
+   (C) Step IV
+   (D) Step VI
+
+10. Which of the following figures will complete the given figure matrix?
+   (A) [figure]
+   (B) [figure]
+   (C) [figure]
+   (D) [figure]
+   [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]

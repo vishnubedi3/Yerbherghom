@@ -1,0 +1,55 @@
+Page: N1-pdf-133b1ba52438-p006
+Archive: N1 | File: SOF ISO.pdf | PDF page: 6
+SHA-256: 133b1ba5243895f817021e2c37bf4bd59327609c96f9020c203bf92277b913bb
+Printed page label: Page 7
+Printed heading: ACHIEVERS SECTION (Q46-Q50)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- SOF ISO Class-9 Set-A Level-1 paper (OKEN scan), page 6 of 6 (book page 7). Section: ACHIEVERS SECTION.
+- Q46-Q50 recorded. Q47 and Q48 have printed figures. Marks not printed.
+
+--- PRINTED QUESTIONS ---
+
+[ACHIEVERS SECTION]
+
+46. A force F acts on a body of mass 1 kg moving with an initial velocity v₀ for 1 sec. Now, match the physical quantities of column-I with their corresponding value in column-II and select the correct option from the given codes. Column-I: P. Distance covered by the body in 1 sec is; Q. Final velocity of the body is; R. Momentum of the body increases by. Column-II: (i) v₀ + F/2; (ii) v₀ + F; (iii) F; (iv) (v₀ + F)/2.
+   (A) P-(i); Q-(iv); R-(iii)
+   (B) P-(iv); Q-(ii); R-(i)
+   (C) P-(ii); Q-(iii); R-(iv)
+   (D) P-(ii); Q-(ii); R-(iii)
+
+[SCIENCE]
+
+47. The track is perfectly smooth except at the horizontal part QR, where a very small rough patch (not enough to stop the block) is present as shown in the given figure. A small block is released from rest from point P. The block slides down, passes through Q, crosses the rough patch QR, reaches point R, and finally climbs to the highest point on the opposite side. Which of the following statements are correct? (I) The speed of the block at point S is always greater than its speed at point Q. (II) The block can never reach the same height as point P. (III) If the rough patch is removed, the block will reach exactly the same height from which it was released. (IV) The kinetic energy lost in crossing the rough patch depends only on the length of the rough patch and not on the initial height.
+   (A) (I) and (II) only
+   (B) (II) and (III) only
+   (C) (I), (III) and (IV) only
+   (D) (II), (III) and (IV) only
+   [CHECK NOTE: Curved track figure with P, Q, R, S.]
+
+[SCIENCE]
+
+48. The models X, Y and Z represent three molecules O₂, CH₄ and H₂O respectively. Which of the following statements regarding these molecules are correct? I. X represents a molecule of an element, while Y and Z represent molecules of compounds. II. The molecular mass of model X is twice to the molecular mass of Y. III. The valencies of carbon and oxygen in Y and Z are 4 and 2, respectively. IV. The mass ratio of hydrogen and oxygen in H₂O is 2:1 while the mass ratio of hydrogen and carbon in CH₄ is 4:1.
+   (A) I, II and IV only
+   (B) I and III only
+   (C) I, II and III only
+   (D) II and III only
+   [CHECK NOTE: Molecular model figures X, Y, Z.]
+
+[SCIENCE]
+
+49. Identify P–S in the given dichotomous key and select the correct statement regarding them. I. (a) It is an organism which possesses tissue level of organisation. – Go to II; (b) It is an organism which possesses organ level of organisation. – Go to III. II. (a) It possesses two body forms, the polyps and the medusae. – P; (b) It possesses ciliary plates called comb plates for locomotion. – Q. III. (a) It is triploblastic and acoelomate. – R; (b) It is triploblastic and pseudocoelomate. – S.
+   (A) P could be an organism whose skeleton is made up of spicules whereas Q could be an organism which possesses a central body cavity called spongocoel.
+   (B) P could be an organism which possesses stinging cells called cnidoblasts whereas R could be an organism which possesses flame cells for excretion.
+   (C) R could be an organism whose body is metamerically segmented whereas S could be an organism whose body is divided into head, thorax and abdomen.
+   (D) Q could be an organism which possesses jointed appendages whereas S could be an organism which shows bioluminescence.
+
+[SCIENCE]
+
+50. Read the given paragraph where few words have been italicised and select correct statement regarding them. The cells of connective tissues are living and are tightly packed. The cells are embedded in a homogeneous, jelly-like extracellular fluid called matrix. It is involved in conduction of impulses in the body. It is of three different types. Areolar tissue is the simplest and most widely distributed connective tissue of the body. Adipose tissue is the rigid and solid connective tissue which is also called supportive connective tissue of the body.
+   (A) Tightly should not be replaced as it is mentioned correctly whereas homogeneous should be replaced with heterogeneous.
+   (B) Extracellular should be replaced with intracellular whereas conduction of impulses should not be replaced as it is mentioned correctly.
+   (C) Three should be replaced with two whereas areolar should be replaced with nervous.
+   (D) Adipose should be replaced with skeletal whereas supportive should not be replaced as it is mentioned correctly.

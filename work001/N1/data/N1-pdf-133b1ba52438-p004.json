@@ -1,0 +1,108 @@
+{
+ "page_id": "N1-pdf-133b1ba52438-p004",
+ "archive": "N1",
+ "source_file": "SOF ISO.pdf",
+ "page_number": 4,
+ "printed_page_label": "Page 5",
+ "printed_heading": "SCIENCE (Q28-Q35)",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": "Multiple figures/diagrams printed in questions",
+ "page_notes": [
+  "SOF ISO Class-9 Set-A Level-1 paper (OKEN scan), page 4 of 6 (book page 5). Section: SCIENCE.",
+  "Q28-Q35 recorded; table/diagram questions noted. Marks not printed."
+ ],
+ "questions": [
+  {
+   "n": 28,
+   "section": "SCIENCE",
+   "stem": "Aarohi tabulated some elements on the basis of the number of letters used in writing their chemical symbols. Table: I One-letter Copper, Two-letter Aluminium; II One-letter Fluorine, Two-letter Argon; III One-letter Chlorine, Two-letter Oxygen; IV One-letter Potassium, Two-letter Gold; V One-letter Boron, Two-letter Iron; VI One-letter Iodine, Two-letter Bromine; VII One-letter Carbon, Two-letter Silver. Which of the given classifications are incorrect?",
+   "options": {
+    "A": "II, IV, V, VI and VII only",
+    "B": "I, III and VI only",
+    "C": "I and III only",
+    "D": "II and III only"
+   }
+  },
+  {
+   "n": 29,
+   "section": "SCIENCE",
+   "stem": "A beam of light is passed through two beakers, P and Q, as shown. It is observed that the path of light is invisible in beaker P but it is clearly visible in beaker Q. Beakers P and Q respectively contain",
+   "options": {
+    "A": "Shaving cream and salt solution",
+    "B": "Sugar solution and milk in water",
+    "C": "Chalk powder in water and vinegar solution",
+    "D": "Salt solution and sugar solution"
+   },
+   "check_note": "Torch/beaker light-path figure."
+  },
+  {
+   "n": 30,
+   "section": "SCIENCE",
+   "stem": "Consider the atomic structures of elements P and Q. Select the correct statement(s). I. Nucleon numbers of elements P and Q are 16 and 14 respectively. II. Atomic numbers of elements P and Q are 6 and 7 respectively. III. Elements P and Q are isotopes.",
+   "options": {
+    "A": "I only",
+    "B": "II and III only",
+    "C": "II only",
+    "D": "I and II only"
+   },
+   "check_note": "Two atomic shell diagrams labelled P and Q with proton/neutron counts (P: 6p, 12n; Q: 7p, 12n shown as 12p/12n? see figure)."
+  },
+  {
+   "n": 31,
+   "section": "SCIENCE",
+   "stem": "In CO₂ molecule, the ratio of the number of carbon atoms to oxygen atoms and the corresponding mass ratio of carbon to oxygen are, respectively",
+   "options": {
+    "A": "1 : 2 and 3 : 8",
+    "B": "2 : 1 and 8 : 3",
+    "C": "2 : 1 and 3 : 8",
+    "D": "1 : 2 and 8 : 3"
+   }
+  },
+  {
+   "n": 32,
+   "section": "SCIENCE",
+   "stem": "Three schematic electron distribution diagrams of P, Q and R are given below. Consider the following statements about P, Q and R and select the option that correctly identifies them as true (T) or false (F) ones. I. P is sodium. II. P tends to gain 7 electrons to become stable. III. Q has a completely filled outermost shell. IV. R has lesser number of electrons than its protons, so it is a cation. V. P and Q will form PQ₃ type of compound. VI. P and R have the same number of nucleons.",
+   "options": {
+    "A": "I T, II F, III T, IV T, V T, VI T",
+    "B": "I T, II T, III T, IV T, V T, VI F",
+    "C": "I F, II F, III T, IV T, V F, VI T",
+    "D": "I T, II F, III T, IV T, V F, VI F"
+   },
+   "check_note": "Electron distribution diagrams P, Q, R figures."
+  },
+  {
+   "n": 33,
+   "section": "SCIENCE",
+   "stem": "Read the given statements and select the option that correctly identifies them as true (T) or false (F) ones. (i) Lysosomes play an important role during metamorphosis in frog. (ii) When a cell contains unpaired chromosomes, it is called a diploid cell. (iii) The number of mitochondria in a cell depends upon the energy requirement of that cell. (iv) Chromoplasts store the reserve food in the form of starch, lipids or proteins.",
+   "options": {
+    "A": "(i) T, (ii) F, (iii) F, (iv) F",
+    "B": "(i) T, (ii) F, (iii) T, (iv) F",
+    "C": "(i) T, (ii) T, (iii) F, (iv) F",
+    "D": "(i) F, (ii) F, (iii) T, (iv) T"
+   }
+  },
+  {
+   "n": 34,
+   "section": "SCIENCE",
+   "stem": "Read the given characteristics regarding a cell organelle X and select the option that correctly identifies it. I. It provides extensive surface for the synthesis of proteins and lipids. II. It helps in the detoxification of harmful substances, especially in liver cells. Organelle X could be",
+   "options": {
+    "A": "Golgi apparatus",
+    "B": "Mitochondria",
+    "C": "Ribosome",
+    "D": "Endoplasmic reticulum."
+   }
+  },
+  {
+   "n": 35,
+   "section": "SCIENCE",
+   "stem": "Refer to the given table and select the option that correctly identifies any two among P, Q, R and S. Table: Cell organelle P — Function Helps to maintain the osmotic pressure in a cell; Lysosome — Q; R — Helps in the transmission of hereditary traits; Leucoplast — S.",
+   "options": {
+    "A": "P – Endoplasmic reticulum, Q – Helps in the detoxification of toxic substances in the liver",
+    "B": "R – Golgi apparatus, S – Stores the reserve food in the form of starch grains",
+    "C": "Q – Helps in intracellular digestion, R – Nucleus",
+    "D": "P – Ribosome, R – Mitochondria"
+   }
+  }
+ ]
+}

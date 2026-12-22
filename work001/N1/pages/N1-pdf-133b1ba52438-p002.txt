@@ -1,0 +1,79 @@
+Page: N1-pdf-133b1ba52438-p002
+Archive: N1 | File: SOF ISO.pdf | PDF page: 2
+SHA-256: 133b1ba5243895f817021e2c37bf4bd59327609c96f9020c203bf92277b913bb
+Printed page label: Page 3
+Printed heading: SCIENCE (Q11-Q19)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- SOF ISO Class-9 Set-A Level-1 paper (OKEN scan), page 2 of 6 (book page 3). Section: SCIENCE.
+- Q11-Q19 recorded. All questions have figures printed; descriptions are in page/figure notes.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[SCIENCE]
+
+11. The given figure shows two forces, F₁ and F₂, displacing an object by the same distance d along a horizontal track. If the total work done on the object in both cases is equal, what is the ratio of forces F₁ and F₂?
+   (A) √2 : 1
+   (B) 3 : 1
+   (C) 2 : 1
+   (D) 1 : 2
+   [CHECK NOTE: Two F-d diagrams printed.]
+
+12. A block of mass 10 kg is being pulled up on a ramp by a force F at a constant speed, as shown in the given figure. Assume the surface is frictionless, the force required to bring the block to the top of the ramp is (g = 10 N kg⁻¹)
+   (A) 80 N
+   (B) 20 N
+   (C) 100 N
+   (D) 40 N
+   [CHECK NOTE: Ramp figure with 3 m height shown.]
+
+13. Read the given statements and select the option that identifies correct ones. (i) A sound wave may have high amplitude but still be inaudible to humans and it may be audible even if its amplitude is small. (ii) A note is a sound of mixture of only two frequencies. (iii) The speed of sound depends on temperature. (iv) If a tuning fork produces 512 vibrations per second, then its time period is 512 s.
+   (A) (i) and (iv) only
+   (B) (ii) and (iii) only
+   (C) (i) and (iv) only
+   (D) (i) and (ii) only
+   [CHECK NOTE: Printed option C repeats the same wording as option A ('(i) and (iv) only'); kept as printed in the scan.]
+
+14. A tank has three outlets at different heights P, Q, and R, as shown in the given figure. Which outlet gives the maximum water pressure, and which gives the shortest jet distance?
+   (A) Maximum pressure P; Shortest jet distance Q
+   (B) Maximum pressure R; Shortest jet distance P
+   (C) Maximum pressure R; Shortest jet distance R
+   (D) Maximum pressure Q; Shortest jet distance R
+   [CHECK NOTE: Tank with outlets figure.]
+
+15. The velocity-time (v-t) graph of a moving object is shown in the given figure. The total displacement covered during the time intervals when the object experiences non-zero acceleration or retardation will be
+   (A) 50 m
+   (B) 30 m
+   (C) 60 m
+   (D) 40 m
+   [CHECK NOTE: v-t graph figure.]
+
+16. The distance(S)-time(t) graph of a moving object consists of two straight line segments with different slopes. Using the information from the graph, determine the ratio of speed in first two seconds to the speed in next four seconds.
+   (A) √2 : 1
+   (B) 3 : 1
+   (C) 2 : 1
+   (D) 1 : 2
+   [CHECK NOTE: S-t graph figure.]
+
+17. A worker pushes a 70 kg garden roller with a force of 200 N inclined at 30° below the horizontal, as shown in the given figure. He observes that the roller becomes harder to move compared to when the same force is applied horizontally. Which one of the following statements is correct?
+   (A) The weight of the roller increases due to the applied force.
+   (B) The downward component of the applied force increases the normal reaction between the roller and the ground.
+   (C) The horizontal component of the force decreases the normal reaction.
+   (D) The mass of the roller increases when the force is applied at an angle.
+   [CHECK NOTE: Roller figure.]
+
+18. A longitudinal sound wave is travelling through air as shown in the given figure. Here, P is located at the centre of a compression, while Q is located at the centre of the 5th rarefaction after P. Given that the sound wave has a frequency of 2250 Hz and a speed of 320 m s⁻¹. The distance between P and Q is
+   (A) 0.90 m
+   (B) 0.75 m
+   (C) 0.64 m
+   (D) 1.05 m
+   [CHECK NOTE: Compression-rarefaction diagram figure.]
+
+19. An inflated balloon is attached to a straw on a string as shown in the given figure. The neck of the balloon is then released. Based on given information, read the given statements and select the option that identifies the correct one(s). (i) The balloon moves in opposite direction i.e., left to right due to an equal and opposite reaction force from the escaping air. (ii) The action and reaction forces act on two different objects. (iii) The action and reaction forces cancel each other, so the net force on the balloon is zero.
+   (A) (i) only
+   (B) (i) and (ii) only
+   (C) (i) and (iii) only
+   (D) (i), (ii) and (iii)
+   [CHECK NOTE: Balloon-straw figure.]

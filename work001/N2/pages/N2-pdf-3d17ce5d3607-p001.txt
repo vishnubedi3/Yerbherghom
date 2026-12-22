@@ -11,6 +11,7 @@ Page type: printed_worksheet
 - Section mark printed at right: [30] for 'Answer the Questions in brief.'
 - Q10 has printed subparts a. Ribosome. b. Cell wall.
 - Text-layer extraction put question numbers after text. Numbers here follow the printed page image.
+- Byte-identical copy of an N1 source file (same SHA-256). Canonical records live in N1 at N1-pdf-3d17ce5d3607-p001; these N2 rows are kept for id history only.
 
 --- PRINTED QUESTIONS ---
 

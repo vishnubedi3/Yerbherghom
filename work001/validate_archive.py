@@ -83,6 +83,8 @@ def main():
                         errors.append("%s:%d verified record without check_method" % (rf, ln))
                     if not (rec.get("stem") or rec.get("subparts")):
                         errors.append("%s:%d verified record without stem" % (rf, ln))
+                if st == "DUPLICATE_OF_N1" and not rec.get("duplicate_of"):
+                    errors.append("%s:%d DUPLICATE_OF_N1 without duplicate_of" % (rf, ln))
                 if st == "RECOVERY_REQUIRED" and not rec.get("check_note"):
                     errors.append("%s:%d RECOVERY_REQUIRED without check_note" % (rf, ln))
                 if st in ("NON_QUESTION_NOTES", "retired_non_question") and rec.get("question_number"):

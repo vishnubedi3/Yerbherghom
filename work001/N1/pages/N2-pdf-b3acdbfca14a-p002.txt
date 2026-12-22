@@ -1,0 +1,88 @@
+Page: N2-pdf-b3acdbfca14a-p002
+Archive: N1 | File: cell mcqs .pdf | PDF page: 2
+SHA-256: b3acdbfca14a0f95e2baa0cab5fb93819482dbd2f327a30abc8a4dee91775a2a
+Printed page label: Page 2
+Printed heading: None
+Marks: Total Marks : 45; section [45]
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Continuation of 'Choose the correct option from the given options. [45]'. Q21 starts on this page and its options c and d are printed at the top of page 3.
+- Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records.
+
+--- PRINTED QUESTIONS ---
+
+[Choose the correct option from the given options. [45]]
+
+10. Colourless plastids are known as:
+   (a) Leucoplasts.
+   (b) Chromoplasts.
+   (c) Chloroplasts.
+   (d) None of the above.
+
+11. Contractile vacuoles take part in:
+   (a) Absorption of water from outside.
+   (b) Osmoregulation.
+   (c) Excretion.
+   (d) Both b and c.
+
+12. Cytoplasm is:
+   (a) Unit mass of protoplasm.
+   (b) Protoplasm excluding plasma membrane.
+   (c) Protoplasm excluding plasma membrane and nucleus.
+   (d) Protoplasm excluding plasma membrane and cell organelles.
+
+13. First living cells were observed by:
+   (a) A. V. Leeuwenhoek.
+   (b) Robert Hooke.
+   (c) R. Virchow.
+   (d) Robert Bworn.
+
+14. Genetic material of a eukaryotic cell is contained in:
+   (a) Nucleolus
+   (b) Nucleus
+   (c) Necleoplasm
+   (d) Nucleoid
+
+15. Golgi apparatus is involved in synthesis of:
+   (a) New membranes.
+   (b) New membranes and lysosomes.
+   (c) Cellulose.
+   (d) Glucose.
+
+16. Intercellular connections in plant cells are called:
+   (a) Middle lamella.
+   (b) Microfirils.
+   (c) Matrix.
+   (d) Plasmodesmata.
+
+17. Lysosomes are also called:
+   (a) Suicide bags.
+   (b) Digestive bags.
+   (c) Demolition squads.
+   (d) All the above.
+
+18. Main difference between animal cell and plant cell is:
+   (a) Nutrition.
+   (b) Growth.
+   (c) Movement.
+   (d) Respiration.
+
+19. Membrane which allows passage of only solvent through it is:
+   (a) Differentially permeable.
+   (b) Semipermeable.
+   (c) Impermeable.
+   (d) Both (a) and (b).
+
+20. Middle lamella is formed of:
+   (a) Calcium pectate
+   (b) Cellulose
+   (c) Hemicellulose
+   (d) Lignin
+
+21. Mitochondria are seats of:
+   (a) Aerobic respiration.
+   (b) Krebs cycle of aerobic respiration.
+   (c) Glycolysis of aerobic respiration.
+   (d) Anaerobic respiration.
+   [CHECK NOTE: Options (c) and (d) are printed at the top of page 3; read from page 3 image.]

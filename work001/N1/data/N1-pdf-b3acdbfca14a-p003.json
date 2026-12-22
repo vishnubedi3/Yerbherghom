@@ -1,0 +1,141 @@
+{
+ "page_id": "N2-pdf-b3acdbfca14a-p003",
+ "archive": "N1",
+ "source_file": "cell mcqs .pdf",
+ "page_number": 3,
+ "printed_page_label": "Page 3",
+ "printed_heading": null,
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 45; section [45]",
+ "figure_reference": null,
+ "page_notes": [
+  "Continuation of 'Choose the correct option from the given options. [45]'.",
+  "Top of page holds options c and d of Q21 from page 2; they are not a question on this page.",
+  "Q33 stem is on this page and its options are printed at the top of page 4.",
+  "Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records."
+ ],
+ "questions": [
+  {
+   "n": 22,
+   "section": "Choose the correct option from the given options. [45]",
+   "stem": "Mitochondria are the seat of:",
+   "options": {
+    "a": "Anaerobic respiration.",
+    "b": "Trapping of sunlight.",
+    "c": "Krebs cycle.",
+    "d": "Calvin cycle."
+   }
+  },
+  {
+   "n": 23,
+   "stem": "Nucleolus is a seat of:",
+   "options": {
+    "a": "Protein synthesis.",
+    "b": "Ribosome synthesis.",
+    "c": "Enzyme synthesis.",
+    "d": "mRNA synthesis."
+   }
+  },
+  {
+   "n": 24,
+   "stem": "Photosynthetic pigments are located in:",
+   "options": {
+    "a": "Stroma.",
+    "b": "Outer membrane of chloroplast.",
+    "c": "Grana.",
+    "d": "Inner membrane of chloroplast."
+   }
+  },
+  {
+   "n": 25,
+   "stem": "Plasma membrane is:",
+   "options": {
+    "a": "Permeable",
+    "b": "Selective permeable",
+    "c": "Semipermeable",
+    "d": "Impermeable"
+   }
+  },
+  {
+   "n": 26,
+   "stem": "Plasmolysis occurs due to:",
+   "options": {
+    "a": "Absorption.",
+    "b": "Endosmosis.",
+    "c": "Osmosis.",
+    "d": "Exosmosis."
+   }
+  },
+  {
+   "n": 27,
+   "stem": "Protein storing plastid is:",
+   "options": {
+    "a": "Aleuroplast",
+    "b": "Amyloplast",
+    "c": "Elaioplast",
+    "d": "Both b and c"
+   }
+  },
+  {
+   "n": 28,
+   "stem": "Ribosomes are made up of:",
+   "options": {
+    "a": "Lipoprotein.",
+    "b": "RNA.",
+    "c": "Protein.",
+    "d": "Both (a) and (c)."
+   }
+  },
+  {
+   "n": 29,
+   "stem": "Root hairs of plants absorb water from soil through:",
+   "options": {
+    "a": "Diffusion.",
+    "b": "Imbibition.",
+    "c": "Osmosis.",
+    "d": "All the above."
+   }
+  },
+  {
+   "n": 30,
+   "stem": "Rough ER contains:",
+   "options": {
+    "a": "Etoxofocation centres.",
+    "b": "Carbohydrate synthesizing machinery.",
+    "c": "Ribosomes.",
+    "d": "Lysosomes."
+   }
+  },
+  {
+   "n": 31,
+   "stem": "Seat of photosynthesis is:",
+   "options": {
+    "a": "Leuciplast",
+    "b": "Chloroplast",
+    "c": "Chromoplast",
+    "d": "Both a and c"
+   }
+  },
+  {
+   "n": 32,
+   "stem": "Solute concentration is higher is the external solution:",
+   "options": {
+    "a": "Hypotonic.",
+    "b": "Isotonic.",
+    "c": "Hypertonic.",
+    "d": "None of the above."
+   }
+  },
+  {
+   "n": 33,
+   "stem": "The history of the cell began in 1665 with the publication of Micrographia in London by:",
+   "options": {
+    "a": "Robert Hooke",
+    "b": "Robert Brown",
+    "c": "Straburger",
+    "d": "Dujardin"
+   },
+   "check_note": "Options (a)–(d) are printed at the top of page 4; read from page 4 image."
+  }
+ ]
+}

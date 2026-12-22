@@ -1,0 +1,85 @@
+{
+ "page_id": "N2-pdf-3d17ce5d3607-p001",
+ "archive": "N1",
+ "source_file": "cell test 2.pdf",
+ "page_number": 1,
+ "printed_page_label": "Page 1",
+ "printed_heading": "Rudraksha Academy — STD 9 Science [Exploration] — Date : 13-06-2026 — Total Marks : 30 — cell",
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 30",
+ "figure_reference": null,
+ "page_notes": [
+  "Header: Rudraksha Academy; STD 9 Science [Exploration]; Date : 13-06-2026; Total Marks : 30; cell.",
+  "Section mark printed at right: [30] for 'Answer the Questions in brief.'",
+  "Q10 has printed subparts a. Ribosome. b. Cell wall.",
+  "Text-layer extraction put question numbers after text. Numbers here follow the printed page image.",
+  "Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Answer the Questions in brief. [30]",
+   "stem": "Name the following: (a) Kitchen of a cell; (b) Power house of cell."
+  },
+  {
+   "n": 2,
+   "stem": "Name the largest plant cell."
+  },
+  {
+   "n": 3,
+   "stem": "Name the smallest and the largest cell."
+  },
+  {
+   "n": 4,
+   "stem": "Name two cell organelles, which contain their own genetic material."
+  },
+  {
+   "n": 5,
+   "stem": "What are three main functional regions of the cell?"
+  },
+  {
+   "n": 6,
+   "stem": "What cell organelle is responsible for release of energy as ATP?"
+  },
+  {
+   "n": 7,
+   "stem": "What does the term plasmolysed mean when used to describe a cell?"
+  },
+  {
+   "n": 8,
+   "stem": "What for ATP stand?"
+  },
+  {
+   "n": 9,
+   "stem": "What is meant by selectively permeable membrane?"
+  },
+  {
+   "n": 10,
+   "stem": "What is the main function of each of the following organelles?",
+   "subparts": [
+    "a. Ribosome.",
+    "b. Cell wall."
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "What will happen in a cell if its nucleus is removed? Give reasons in support of your answer."
+  },
+  {
+   "n": 12,
+   "stem": "What would happen if plasma membrane ruptures?"
+  },
+  {
+   "n": 13,
+   "stem": "Why does viruses form an exception to cell theory?"
+  },
+  {
+   "n": 14,
+   "stem": "Why is nucleus called director of the cell?"
+  },
+  {
+   "n": 15,
+   "stem": "Write names of cell organelles."
+  }
+ ]
+}

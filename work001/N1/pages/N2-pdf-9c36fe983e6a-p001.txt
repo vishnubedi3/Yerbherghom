@@ -1,0 +1,67 @@
+Page: N2-pdf-9c36fe983e6a-p001
+Archive: N1 | File: cell assignment .pdf | PDF page: 1
+SHA-256: 9c36fe983e6a1df4430d1f2cdfa97ee5ab46b4ade3b32b6214f0d9fb19642fd4
+Printed page label: Page 1
+Printed heading: Rudraksha Academy — STD 9 Science [Exploration] — Date : 01-06-2026 — Total Marks : 42 — cell
+Marks: Total Marks : 42
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Rudraksha Academy; STD 9 Science [Exploration]; Date : 01-06-2026; Total Marks : 42; cell.
+- Section mark printed at right: [42] for 'Answer the Questions in brief.'
+- Q11 has printed subparts a–d; Q12 has printed subparts a–b.
+- Printed wording kept as printed: Q15 has 'plasma, membrane'; Q17 ends with a full stop.
+- Text-layer extraction put question numbers after text. Numbers here follow the printed page image.
+- Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records.
+
+--- PRINTED QUESTIONS ---
+
+[Answer the Questions in brief. [42]]
+
+1. “Lysosomes are known as suicide bags.” Why?
+
+2. Name the biomolecules present in plasma membrane.
+
+3. Name the largest plant cell.
+
+4. Name two cell organelles, which contain their own genetic material.
+
+5. What are three main functional regions of the cell?
+
+6. What for ATP stand?
+
+7. What is meant by selectively permeable membrane?
+
+8. What is plasma membrane?
+
+9. What is the characteristic of nuclear envelope?
+
+10. What is the chemical composition of cell wall in plants and fungi respectively?
+
+11. What is the location of following in the cell:
+   a. Chromatin.
+   b. Chromosome.
+   c. Tonoplast.
+   d. Nucleolus.
+
+12. What is the main function of each of the following organelles?
+   a. Ribosome.
+   b. Cell wall.
+
+13. What structures are involved in the formation of chromatin?
+
+14. What will happen in a cell if its nucleus is removed? Give reasons in support of your answer.
+
+15. Where do lipids and proteins constituting the plasma, membrane get synthesised?
+
+16. Whether ATP molecules are consumed in the process of osmosis?
+
+17. Which molecules are present in chromatin.
+
+18. Which organelle is the “power plant” of eukaryotic cell. Write in brief its functions.
+
+19. Which types of ribosomes are found in prokaryotes and eukaryotes?
+
+20. Why does viruses form an exception to cell theory?
+
+21. Why is nucleus called director of the cell?

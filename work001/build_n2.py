@@ -64,7 +64,7 @@ def main():
             if key in seen:
                 raise SystemExit("duplicate question key %r on %s" % (key, pid))
             seen.add(key)
-            status = q.get("status", "AI_VERIFIED_COMPLETE")
+            status = "DUPLICATE_OF_N1" if page.get("duplicate_of") else q.get("status", "AI_VERIFIED_COMPLETE")
             rec = {
                 "record_id": "%s-Q%02d" % (pid, q["n"]),
                 "archive": "N2",
@@ -86,6 +86,7 @@ def main():
                 "check_method": "read directly from rendered page image of %s page %s" % (page["source_file"], page.get("page_number")),
                 "check_date": DATE,
                 "check_note": q.get("check_note"),
+                "duplicate_of": page.get("duplicate_of"),
             }
             recs.append(rec)
             statuses[status] = statuses.get(status, 0) + 1

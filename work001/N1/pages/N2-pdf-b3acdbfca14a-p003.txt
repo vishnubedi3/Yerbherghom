@@ -1,0 +1,90 @@
+Page: N2-pdf-b3acdbfca14a-p003
+Archive: N1 | File: cell mcqs .pdf | PDF page: 3
+SHA-256: b3acdbfca14a0f95e2baa0cab5fb93819482dbd2f327a30abc8a4dee91775a2a
+Printed page label: Page 3
+Printed heading: None
+Marks: Total Marks : 45; section [45]
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Continuation of 'Choose the correct option from the given options. [45]'.
+- Top of page holds options c and d of Q21 from page 2; they are not a question on this page.
+- Q33 stem is on this page and its options are printed at the top of page 4.
+- Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records.
+
+--- PRINTED QUESTIONS ---
+
+[Choose the correct option from the given options. [45]]
+
+22. Mitochondria are the seat of:
+   (a) Anaerobic respiration.
+   (b) Trapping of sunlight.
+   (c) Krebs cycle.
+   (d) Calvin cycle.
+
+23. Nucleolus is a seat of:
+   (a) Protein synthesis.
+   (b) Ribosome synthesis.
+   (c) Enzyme synthesis.
+   (d) mRNA synthesis.
+
+24. Photosynthetic pigments are located in:
+   (a) Stroma.
+   (b) Outer membrane of chloroplast.
+   (c) Grana.
+   (d) Inner membrane of chloroplast.
+
+25. Plasma membrane is:
+   (a) Permeable
+   (b) Selective permeable
+   (c) Semipermeable
+   (d) Impermeable
+
+26. Plasmolysis occurs due to:
+   (a) Absorption.
+   (b) Endosmosis.
+   (c) Osmosis.
+   (d) Exosmosis.
+
+27. Protein storing plastid is:
+   (a) Aleuroplast
+   (b) Amyloplast
+   (c) Elaioplast
+   (d) Both b and c
+
+28. Ribosomes are made up of:
+   (a) Lipoprotein.
+   (b) RNA.
+   (c) Protein.
+   (d) Both (a) and (c).
+
+29. Root hairs of plants absorb water from soil through:
+   (a) Diffusion.
+   (b) Imbibition.
+   (c) Osmosis.
+   (d) All the above.
+
+30. Rough ER contains:
+   (a) Etoxofocation centres.
+   (b) Carbohydrate synthesizing machinery.
+   (c) Ribosomes.
+   (d) Lysosomes.
+
+31. Seat of photosynthesis is:
+   (a) Leuciplast
+   (b) Chloroplast
+   (c) Chromoplast
+   (d) Both a and c
+
+32. Solute concentration is higher is the external solution:
+   (a) Hypotonic.
+   (b) Isotonic.
+   (c) Hypertonic.
+   (d) None of the above.
+
+33. The history of the cell began in 1665 with the publication of Micrographia in London by:
+   (a) Robert Hooke
+   (b) Robert Brown
+   (c) Straburger
+   (d) Dujardin
+   [CHECK NOTE: Options (a)–(d) are printed at the top of page 4; read from page 4 image.]

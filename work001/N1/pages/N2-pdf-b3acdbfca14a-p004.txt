@@ -1,0 +1,83 @@
+Page: N2-pdf-b3acdbfca14a-p004
+Archive: N1 | File: cell mcqs .pdf | PDF page: 4
+SHA-256: b3acdbfca14a0f95e2baa0cab5fb93819482dbd2f327a30abc8a4dee91775a2a
+Printed page label: Page 4
+Printed heading: None
+Marks: Total Marks : 45; section [45]
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Continuation of 'Choose the correct option from the given options. [45]'.
+- Top of page holds options a–d of Q33 from page 3; they are not a question on this page.
+- Q44 prints only options a, b and c. Option d is not printed on this page or page 5.
+- Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records.
+
+--- PRINTED QUESTIONS ---
+
+[Choose the correct option from the given options. [45]]
+
+34. The idea ‘omins cellula e cellula’ which means that all living cells arise from preecisting cells was given by:
+   (a) Robery Brown
+   (b) Purkinje
+   (c) Rudolf Virchow
+   (d) Schleiden
+
+35. The infoldings in mitochondria are known as:
+   (a) Cristae.
+   (b) Matrix.
+   (c) Cisternae.
+   (d) Grana
+
+36. The longest cell in the human body is:
+   (a) Nerve cell.
+   (b) Muscle cell.
+   (c) Liver cell.
+   (d) Kidney cell.
+
+37. The term ‘cell’ was given by:
+   (a) Leeuwenhoek
+   (b) Robert Hooke
+   (c) Flemming
+   (d) Robert Brown
+
+38. Unicellular organisms take in oxygen and pass out carbon dioxide through:
+   (a) Diffusion.
+   (b) Exosmosis.
+   (c) Endosmosis.
+   (d) Active transport.
+
+39. Well defined nucleus is absent in:
+   (a) Plant cell.
+   (b) Animal cell.
+   (c) Eukaryotic cell.
+   (d) Prokaryotic cell.
+
+40. Which is the following is known as “physical basis of life”?
+   (a) Gene.
+   (b) Protoplasm.
+   (c) Nucleolus.
+   (d) Mitochondria.
+
+41. Which of the following act as garbage disposal system of the cell?
+   (a) Golgi apparatus.
+   (b) Lysosome.
+   (c) Vacuole.
+   (d) Peroxisome.
+
+42. Which of the following has an irregular or variable shape?
+   (a) Euglena
+   (b) Paramecium
+   (c) Amoeba
+   (d) Acetabularia
+
+43. Which of the following is incorrect pair?
+   (a) Chloroplast-kitchen of the cell.
+   (b) Mitochondria-power house of the cell.
+   (c) Lysosome-secretory granules.
+   (d) nucleus-brain of the cell.
+
+44. Which of these is wrongly matched?
+   (a) Chloroplasts-chlorophyll.
+   (b) Elaioplasts-starch.
+   (c) Amylosplasts-carbohydrates.
+   [CHECK NOTE: Option (d) is not printed on page 4 or page 5 of this PDF. It must be recovered from another copy of the sheet.]

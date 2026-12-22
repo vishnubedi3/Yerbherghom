@@ -1,0 +1,28 @@
+{
+ "page_id": "N2-pdf-b3acdbfca14a-p005",
+ "archive": "N1",
+ "source_file": "cell mcqs .pdf",
+ "page_number": 5,
+ "printed_page_label": null,
+ "printed_heading": null,
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 45; section [45]",
+ "figure_reference": null,
+ "page_notes": [
+  "Page 5 holds only Q45 followed by '----- -----'. It is the last page of 'Choose the correct option from the given options. [45]'.",
+  "Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records."
+ ],
+ "questions": [
+  {
+   "n": 45,
+   "section": "Choose the correct option from the given options. [45]",
+   "stem": "Who proposed the cell theory?",
+   "options": {
+    "a": "Schleiden and Schwann.",
+    "b": "Watson and Crick.",
+    "c": "Darwin and Wallace.",
+    "d": "Mendel and Morgan."
+   }
+  }
+ ]
+}

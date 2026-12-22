@@ -10,6 +10,7 @@ Page type: printed_worksheet
 - Header: Rudraksha Academy; STD 9 Science [Exploration]; Date : 06-06-2026; Time : 1 hour; Total Marks : 25; cell.
 - Section marks printed at right: [6] for Q1–Q6; [10] for Q7–Q11; [9] for Q12–Q14.
 - Text-layer extraction put each question number after its text. Numbers here follow the printed page image.
+- Byte-identical copy of an N1 source file (same SHA-256). Canonical records live in N1 at N1-pdf-4d7d6d7f8446-p001; these N2 rows are kept for id history only.
 
 --- PRINTED QUESTIONS ---
 

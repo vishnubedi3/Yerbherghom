@@ -8,6 +8,7 @@ Page type: printed_worksheet
 
 --- PAGE NOTES ---
 - Page 5 holds only Q45 followed by '----- -----'. It is the last page of 'Choose the correct option from the given options. [45]'.
+- Byte-identical copy of an N1 source file (same SHA-256). Canonical records live in N1 at N1-pdf-b3acdbfca14a-p005; these N2 rows are kept for id history only.
 
 --- PRINTED QUESTIONS ---
 

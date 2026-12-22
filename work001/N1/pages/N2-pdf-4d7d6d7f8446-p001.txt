@@ -1,0 +1,60 @@
+Page: N2-pdf-4d7d6d7f8446-p001
+Archive: N1 | File: cell test 1.pdf | PDF page: 1
+SHA-256: 4d7d6d7f844674286ed6bce9e3bc92503c34f0bee73ab0b1d19d4d19b3b9930d
+Printed page label: Page 1
+Printed heading: Rudraksha Academy — STD 9 Science [Exploration] — Date : 06-06-2026 — Total Marks : 25 — Time : 1 hour — cell
+Marks: Total Marks : 25
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Rudraksha Academy; STD 9 Science [Exploration]; Date : 06-06-2026; Time : 1 hour; Total Marks : 25; cell.
+- Section marks printed at right: [6] for Q1–Q6; [10] for Q7–Q11; [9] for Q12–Q14.
+- Text-layer extraction put each question number after its text. Numbers here follow the printed page image.
+- Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records.
+
+--- PRINTED QUESTIONS ---
+
+[Answer the questions. [6]]
+
+1. Who was the first person to observe a cell and in which year?
+
+2. What is another name for the cell membrane?
+
+3. What is the primary chemical component of the plant cell wall?
+
+4. Which organelle is known as the ‘powerhouse of the cell’?
+
+5. Name the molecule that acts as the energy currency of the cell.
+
+6. Name the two major types of cell division.
+
+[Answer the Questions in brief. [10]]
+
+7. Which of the following pairs of cell organelles contains DNA?
+   (i) Chloroplasts, Ribosomes
+   (ii) Mitochondria, Nucleus
+   (iii) Golgi bodies, Ribosomes
+   (iv) Nucleus, Lysosomes
+
+8. Identify the pair that incorrectly matches the cell organelle with its function.
+   (i) Ribosome - Protein synthesis
+   (ii) SER - Lipid and cellulose synthesis
+   (iii) Lysosome - Digestion of foreign agents
+
+9. Why does a potato piece swell in plain water but shrink in a salt solution?
+
+10. What is the role of the Golgi apparatus in a cell?
+
+11. What is the nucleoid in prokaryotic cells? How is it different from the nucleus of eukaryotic cells?
+
+[Answer the Questions in detail. [9]]
+
+12. Two similar animal cells are placed in two different solutions: • Cell X is placed in pure water. • Cell Y is placed in a concentrated salt solution. Cells are observed after some time. Cell X swells, and Cell Y shrinks. Which statement provides the correct explanation for the above observations?
+   (i) Salt molecules moved into Cell Y, causing it to shrink.
+   (ii) Water moved into Cell X and more water moved out of Cell Y than the salt solution entered in it.
+   (iii) Water moved into Cell X and moved out of Cell Y through the cell membrane.
+   (iv) Solute movement caused osmosis in both cells.
+
+13. What outcome do you expect, if all the mitochondria are removed from a eukaryotic cell?
+
+14. Which phenomenon inhibits the formation of tumors in the human body? Can plants also develop tumors? Explain.

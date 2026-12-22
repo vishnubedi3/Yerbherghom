@@ -12,6 +12,7 @@ Page type: printed_worksheet
 - Q11 has printed subparts a–d; Q12 has printed subparts a–b.
 - Printed wording kept as printed: Q15 has 'plasma, membrane'; Q17 ends with a full stop.
 - Text-layer extraction put question numbers after text. Numbers here follow the printed page image.
+- Byte-identical copy of an N1 source file (same SHA-256). Canonical records live in N1 at N1-pdf-9c36fe983e6a-p001; these N2 rows are kept for id history only.
 
 --- PRINTED QUESTIONS ---
 

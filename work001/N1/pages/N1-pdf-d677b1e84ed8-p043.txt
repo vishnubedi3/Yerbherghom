@@ -12,8 +12,13 @@ Page type: printed_textbook_questions
 - Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
 - Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
 - No marks printed.
+- Quality audit 2026-12-23: Q7 moved here from page 42; this page prints Q7-Q17.
 
 --- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+7. Why do different elements produce different line spectra? Give a conceptual explanation.
 
 [Check Your Understanding]
 

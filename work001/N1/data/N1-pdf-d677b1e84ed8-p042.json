@@ -13,7 +13,8 @@
   "Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7.",
   "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
   "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
-  "No marks printed."
+  "No marks printed.",
+  "Quality audit 2026-12-23: Q7 was printed on page 43, not page 42. Record moved to page 43."
  ],
  "questions": [
   {
@@ -45,11 +46,6 @@
    "n": 6,
    "section": "Check Your Understanding",
    "stem": "How does the concept of fixed energy levels explain the stability of atoms?"
-  },
-  {
-   "n": 7,
-   "section": "Check Your Understanding",
-   "stem": "Why do different elements produce different line spectra? Give a conceptual explanation."
   }
  ]
 }

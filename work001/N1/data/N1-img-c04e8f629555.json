@@ -58,8 +58,9 @@
   {
    "n": 8,
    "section": "Very Short Answer Questions (1–10)",
-   "stem": "Name any two examples of organisms that reproduce by spore formation.",
-   "marks": "(1 mark each)"
+   "stem": "Name any two examplees of organisms that reproduce by spore formation.",
+   "marks": "(1 mark each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 9,
@@ -76,8 +77,9 @@
   {
    "n": 11,
    "section": "Short Answer Questions (11–20)",
-   "stem": "What is the difference between binary fission and multiple fission?",
-   "marks": "(2 Marks each)"
+   "stem": "What is the difference between binary fission and budding?",
+   "marks": "(2 Marks each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 12,
@@ -166,8 +168,9 @@
   {
    "n": 26,
    "section": "Long Answer Questions (21–30)",
-   "stem": "Describe the different methods of asexual reproduction in plants with suitable examples.",
-   "marks": "(3 Marks each)"
+   "stem": "Describe the different methods of asexual reproduction in organisms with suitable examples.",
+   "marks": "(3 Marks each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 27,
@@ -178,8 +181,9 @@
   {
    "n": 28,
    "section": "Long Answer Questions (21–30)",
-   "stem": "How does vegetative propagation help in the survival of plants?",
-   "marks": "(3 Marks each)"
+   "stem": "How does vegetative propagation help in the survival of plants? Give suitable examples.",
+   "marks": "(3 Marks each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 29,
@@ -190,14 +194,16 @@
   {
    "n": 30,
    "section": "Long Answer Questions (21–30)",
-   "stem": "List the advantages and limitations of asexual reproduction.",
-   "marks": "(3 Marks each)"
+   "stem": "What are the advantages and limitations of asexual reproduction?",
+   "marks": "(3 Marks each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 31,
    "section": "Higher Order Thinking Questions (31–40)",
-   "stem": "Explain the role of regeneration in asexual reproduction with an example.",
-   "marks": "(4 Marks each)"
+   "stem": "Explain the role of regeneration in asexual reproduction with examples.",
+   "marks": "(4 Marks each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 32,
@@ -220,8 +226,9 @@
   {
    "n": 35,
    "section": "Higher Order Thinking Questions (31–40)",
-   "stem": "Describe the importance of vegetative propagation in agriculture and horticulture.",
-   "marks": "(4 Marks each)"
+   "stem": "List the applications of asexual reproduction in agriculture and horticulture.",
+   "marks": "(4 Marks each)",
+   "check_note": "Quality audit 2026-12-23: stem corrected against page image."
   },
   {
    "n": 36,

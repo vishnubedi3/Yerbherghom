@@ -1,0 +1,179 @@
+Page: N1-pdf-b2133fd1ffd5-p001
+Archive: N1 | File: Class_9_Science_Worksheet_Unit_5_Unit_8_NCERT.pdf | PDF page: 1
+SHA-256: b2133fd1ffd53426656eee69143ced6c26ef95ee17cc0254c472e25c0a0ea26b
+Printed page label: Page 1
+Printed heading: CLASS IX – SCIENCE WORKSHEET — Unit 5: Exploring Mixtures and their Separation | Unit 8: Journey Inside the Atom — Based on the new NCERT Science book – Exploration
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: CLASS IX – SCIENCE WORKSHEET; Unit 5: Exploring Mixtures and their Separation | Unit 8: Journey Inside the Atom; Based on the new NCERT Science book – Exploration; Name/Class-Sec/Date blank lines.
+- Sections: Section A – Multiple Choice Questions; Section B – Assertion–Reason; Section C – Short Answer Questions; Section D – Application-Based Questions. No marks are printed.
+- Section B shared options are printed once after Q12: For Assertion–Reason: (a) Both A and R are true and R is the correct explanation of A. (b) Both are true but R is not the correct explanation. (c) A is true but R is false. (d) A is false but R is true.
+- Q1–Q28 on this page.
+
+--- PRINTED QUESTIONS ---
+
+[Section A – Multiple Choice Questions]
+
+1. Which of the following is a homogeneous mixture?
+   (a) Sand and water
+   (b) Salt solution
+   (c) Oil and water
+   (d) Soil
+
+[Section A – Multiple Choice Questions]
+
+2. The major component of a solution is called:
+   (a) solute
+   (b) solvent
+   (c) residue
+   (d) colloid
+
+[Section A – Multiple Choice Questions]
+
+3. Which method is most suitable for separating different coloured pigments in an ink sample?
+   (a) Filtration
+   (b) Chromatography
+   (c) Decantation
+   (d) Sublimation
+
+[Section A – Multiple Choice Questions]
+
+4. Which technique is used to separate two immiscible liquids such as oil and water?
+   (a) Separating funnel
+   (b) Crystallisation
+   (c) Sublimation
+   (d) Paper chromatography
+
+[Section A – Multiple Choice Questions]
+
+5. Which scientist proposed the plum-pudding model of the atom?
+   (a) Dalton
+   (b) Thomson
+   (c) Rutherford
+   (d) Bohr
+
+[Section A – Multiple Choice Questions]
+
+6. Rutherford’s experiment led to the conclusion that an atom has:
+   (a) only electrons
+   (b) a small, dense, positively charged nucleus
+   (c) no empty space
+   (d) electrons embedded in positive charge
+
+[Section A – Multiple Choice Questions]
+
+7. Which subatomic particle has a negative charge?
+   (a) Proton
+   (b) Neutron
+   (c) Electron
+   (d) Nucleus
+
+[Section A – Multiple Choice Questions]
+
+8. For a neutral atom, the number of electrons is equal to the number of:
+   (a) neutrons
+   (b) protons
+   (c) nucleons
+   (d) shells
+
+[Section B – Assertion–Reason]
+
+9. Assertion (A): A solution is a homogeneous mixture. Reason (R): Its components are uniformly distributed throughout the mixture.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both are true but R is not the correct explanation.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Answer options (a)–(d) are printed once after Q12 and apply to all Section B Assertion–Reason questions (Q9–Q12).]
+
+[Section B – Assertion–Reason]
+
+10. Assertion (A): Centrifugation can be used to separate components of blood. Reason (R): Components with different densities separate when the mixture is spun rapidly.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both are true but R is not the correct explanation.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Answer options (a)–(d) are printed once after Q12 and apply to all Section B Assertion–Reason questions (Q9–Q12).]
+
+[Section B – Assertion–Reason]
+
+11. Assertion (A): Rutherford’s model could not explain the stability of atoms. Reason (R): According to classical ideas, an accelerating charged particle should continuously lose energy.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both are true but R is not the correct explanation.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Answer options (a)–(d) are printed once after Q12 and apply to all Section B Assertion–Reason questions (Q9–Q12).]
+
+[Section B – Assertion–Reason]
+
+12. Assertion (A): Isotopes of an element have the same atomic number. Reason (R): Isotopes have the same number of protons but different numbers of neutrons.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both are true but R is not the correct explanation.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Answer options (a)–(d) are printed once after Q12 and apply to all Section B Assertion–Reason questions (Q9–Q12).]
+
+[Section C – Short Answer Questions]
+
+13. Differentiate between homogeneous and heterogeneous mixtures with one example of each.
+
+[Section C – Short Answer Questions]
+
+14. Define solute, solvent and solution.
+
+[Section C – Short Answer Questions]
+
+15. Why is crystallisation preferred over simple evaporation for obtaining some pure solid substances?
+
+[Section C – Short Answer Questions]
+
+16. Differentiate between a solution, suspension and colloid on the basis of particle size and visibility.
+
+[Section C – Short Answer Questions]
+
+17. What is the Tyndall effect? Give one example where it can be observed.
+
+[Section C – Short Answer Questions]
+
+18. Why can a mixture of iron filings and sand be separated using a magnet?
+
+[Section C – Short Answer Questions]
+
+19. State Dalton’s main idea about atoms and mention one limitation of the early atomic concept.
+
+[Section C – Short Answer Questions]
+
+20. What was the main observation of the cathode-ray experiment that led to the discovery of the electron?
+
+[Section C – Short Answer Questions]
+
+21. Describe Thomson’s model of the atom.
+
+[Section C – Short Answer Questions]
+
+22. State the main conclusions of Rutherford’s alpha-particle scattering experiment.
+
+[Section C – Short Answer Questions]
+
+23. Why did scientists modify atomic models as new experiments were performed?
+
+[Section C – Short Answer Questions]
+
+24. State the relative charges and approximate relative masses of an electron, proton and neutron.
+
+[Section D – Application-Based Questions]
+
+25. A mixture contains common salt and sand. Describe a suitable sequence of steps to obtain the salt separately in a pure form.
+
+[Section D – Application-Based Questions]
+
+26. A sample contains ammonium chloride and common salt. Which property can be used to separate them? Explain the method.
+
+[Section D – Application-Based Questions]
+
+27. How would you separate a mixture of two miscible liquids having sufficiently different boiling points? Explain the principle involved.
+
+[Section D – Application-Based Questions]
+
+28. Milk is a colloid. Explain why it can scatter light and identify the dispersed phase and dispersion medium.

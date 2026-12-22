@@ -1,0 +1,64 @@
+Page: N1-pdf-b2133fd1ffd5-p002
+Archive: N1 | File: Class_9_Science_Worksheet_Unit_5_Unit_8_NCERT.pdf | PDF page: 2
+SHA-256: b2133fd1ffd53426656eee69143ced6c26ef95ee17cc0254c472e25c0a0ea26b
+Printed page label: Page 2
+Printed heading: CLASS IX – SCIENCE WORKSHEET — continued
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Q29–Q32 continue Section D. Section E – Case-Based Questions has printed labels 1. and 2. (stored as question_number 1 and 2 with section field), then Section F – Higher-Order Thinking Questions Q33–Q37.
+- The Section E case passage and its subpart list are printed twice on the page. Recorded once.
+- Bottom paragraphs (not questions): Instructions: Answer all questions. Draw neat diagrams of atomic models wherever required. Give suitable reasons for all application-based answers. NCERT alignment: ... [paragraph ends with stray citation markers 'cite turn1view0 turn1view1'].
+
+--- PRINTED QUESTIONS ---
+
+[Section D – Application-Based Questions]
+
+29. An atom has atomic number 12 and mass number 24. Determine its number of protons, electrons and neutrons. Write its electronic arrangement.
+
+[Section D – Application-Based Questions]
+
+30. An atom contains 17 protons and 18 neutrons. Determine its atomic number and mass number. Is it electrically neutral if it contains 17 electrons?
+
+[Section D – Application-Based Questions]
+
+31. Compare Thomson’s and Rutherford’s models with respect to the distribution of positive charge and electrons.
+
+[Section D – Application-Based Questions]
+
+32. Explain why most of the space inside an atom is considered empty on the basis of Rutherford’s experiment.
+
+[Section E – Case-Based Questions]
+
+1. A student is given a mixture containing sand, common salt and water. The student first separates the insoluble solid and then obtains salt from the solution.
+   (a) Which method should be used first?
+   (b) What remains on the filter paper?
+   (c) Which method can be used to obtain salt from the filtrate?
+   (d) Why is the first method not suitable for separating dissolved salt?
+   [CHECK NOTE: The case passage and the subpart list are printed twice on the page (duplicate print). Recorded once as printed. Question label is '1.' under Section E.]
+
+[Section E – Case-Based Questions]
+
+2. (a) Arrange these models chronologically. (b) Which discovery showed that atoms are divisible? (c) Which experiment supported the nuclear model? (d) What important feature did Bohr add to the atomic model?
+   [CHECK NOTE: Question label is '2.' under Section E.]
+
+[Section F – Higher-Order Thinking Questions]
+
+33. Design a separation scheme for a mixture containing iron filings, sand, common salt and water. Mention the principle behind each step.
+
+[Section F – Higher-Order Thinking Questions]
+
+34. Two colourless liquids form a single uniform layer when mixed. Suggest an appropriate separation technique if their boiling points are sufficiently different and explain why it works.
+
+[Section F – Higher-Order Thinking Questions]
+
+35. Explain how the observations of Rutherford’s scattering experiment were used to infer the presence, size and charge of the nucleus.
+
+[Section F – Higher-Order Thinking Questions]
+
+36. An atom of magnesium has atomic number 12 and mass number 24. Another atom of magnesium has mass number 26. Compare their numbers of protons, electrons and neutrons and identify the relationship between the two atoms.
+
+[Section F – Higher-Order Thinking Questions]
+
+37. Why is a scientific model not necessarily final or complete? Explain your answer using the historical development of atomic models.

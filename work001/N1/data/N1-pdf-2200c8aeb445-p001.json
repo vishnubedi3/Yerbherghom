@@ -1,0 +1,85 @@
+{
+ "page_id": "N1-pdf-2200c8aeb445-p001",
+ "archive": "N1",
+ "source_file": "Science_Class_9_Reproduction_Assignment_2.pdf",
+ "page_number": 1,
+ "printed_page_label": "Page 1",
+ "printed_heading": "SCIENCE — CLASS IX — Chapter — Reproduction: How Life Continues — Time Allowed: 3 Hours — Maximum Marks: 70",
+ "page_type": "printed_worksheet",
+ "marks": "Maximum Marks: 70",
+ "figure_reference": null,
+ "page_notes": [
+  "Header: SCIENCE — CLASS IX; Chapter — Reproduction: How Life Continues; Time Allowed: 3 Hours; Maximum Marks: 70. Footer label: Assignment 2; Page 1.",
+  "General Instructions: 1. All questions are compulsory. 2. The question paper is divided into five sections — A, B, C, D and E. 3. Section A consists of objective-type questions. 4. Section B consists of very short answer-type questions. 5. Section C consists of short answer-type questions. 6. Section D consists of long answer-type questions. 7. Section E consists of case-based questions. 8. Internal choices are provided in selected questions. 9. Marks allotted to each question are indicated against it.",
+  "Section heading: SECTION A — Objective Type Questions (10 × 1 = 10 Marks). Q1–Q6 on this page."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "stem": "Which of the following organisms reproduces by budding?",
+   "section": "SECTION A — Objective Type Questions — 10 × 1 = 10 Marks",
+   "marks": "[1]",
+   "options": {
+    "a": "Amoeba",
+    "b": "Hydra",
+    "c": "Mould",
+    "d": "Potato"
+   }
+  },
+  {
+   "n": 2,
+   "stem": "Which process produces gametes with half the chromosome number of the parent cell?",
+   "marks": "[1]",
+   "options": {
+    "a": "Mitosis",
+    "b": "Meiosis",
+    "c": "Budding",
+    "d": "Regeneration"
+   }
+  },
+  {
+   "n": 3,
+   "stem": "In a flower, pollen grains are produced in the:",
+   "marks": "[1]",
+   "options": {
+    "a": "Stigma",
+    "b": "Ovary",
+    "c": "Anther",
+    "d": "Ovule"
+   }
+  },
+  {
+   "n": 4,
+   "stem": "Which of the following is an example of cross-pollination?",
+   "marks": "[1]",
+   "options": {
+    "a": "Transfer of pollen within the same flower",
+    "b": "Transfer of pollen between two flowers of the same plant",
+    "c": "Transfer of pollen from one plant to another plant of the same type",
+    "d": "Transfer of pollen from stigma to ovary"
+   }
+  },
+  {
+   "n": 5,
+   "stem": "Which of the following animals commonly shows external fertilisation?",
+   "marks": "[1]",
+   "options": {
+    "a": "Lizard",
+    "b": "Bird",
+    "c": "Frog",
+    "d": "Mammal"
+   }
+  },
+  {
+   "n": 6,
+   "stem": "In humans, the chromosome number in a sperm cell is:",
+   "marks": "[1]",
+   "options": {
+    "a": "46",
+    "b": "44",
+    "c": "23 pairs",
+    "d": "23"
+   }
+  }
+ ]
+}

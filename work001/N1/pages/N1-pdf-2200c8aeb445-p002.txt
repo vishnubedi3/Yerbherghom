@@ -1,0 +1,78 @@
+Page: N1-pdf-2200c8aeb445-p002
+Archive: N1 | File: Science_Class_9_Reproduction_Assignment_2.pdf | PDF page: 2
+SHA-256: 2200c8aeb445246b8315f9ae1cf49eb80cf9727beb850a1adba863680a942850
+Printed page label: Page 2
+Printed heading: SCIENCE — CLASS IX — Reproduction: How Life Continues — Assignment 2 — continued
+Marks: Maximum Marks: 70
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Q7–Q10 are the rest of Section A; SECTION B — Very Short Answer Questions (5 × 2 = 10 Marks) starts at Q11; SECTION C — Short Answer Questions (5 × 3 = 15 Marks) starts at Q16; Q16 has an internal choice (— OR —).
+- Footer label: Assignment 2; Page 2.
+
+--- PRINTED QUESTIONS ---
+
+[SECTION A — Objective Type Questions — 10 × 1 = 10 Marks]
+
+7. Assertion (A): Sexual reproduction produces variations among offspring. Reason (R): Gametes formed during meiosis receive different combinations of chromosomes.
+   [Marks: [1]]
+   (a) Both A and R are true, and R is the correct explanation of A.
+   (b) Both A and R are true, but R is not the correct explanation of A.
+   (c) A is true, but R is false.
+   (d) A is false, but R is true.
+
+8. Which structure carries sperm towards the urethra?
+   [Marks: [1]]
+   (a) Oviduct
+   (b) Vas deferens
+   (c) Cervix
+   (d) Uterus
+
+9. The release of a mature egg from an ovary is called:
+   [Marks: [1]]
+   (a) Fertilisation
+   (b) Menstruation
+   (c) Ovulation
+   (d) Implantation
+
+10. Which structure in a flower develops into the fruit after fertilisation?
+   [Marks: [1]]
+   (a) Ovule
+   (b) Ovary
+   (c) Anther
+   (d) Stigma
+
+[SECTION B — Very Short Answer Questions — 5 × 2 = 10 Marks]
+
+11. State two characteristics of asexual reproduction.
+   [Marks: [2]]
+
+12. Why are the offspring produced by asexual reproduction generally genetically identical to the parent?
+   [Marks: [2]]
+
+13. Why is meiosis necessary in sexual reproduction?
+   [Marks: [2]]
+
+14. Distinguish between self-pollination and cross-pollination.
+   [Marks: [2]]
+
+15. State two differences between sperm and egg cells in humans.
+   [Marks: [2]]
+
+[SECTION C — Short Answer Questions — 5 × 3 = 15 Marks]
+
+16. Explain any three methods of vegetative propagation described in the chapter. — OR — Explain how tissue culture is useful in banana farming.
+   [Marks: [3]]
+   [CHECK NOTE: The question has a printed internal choice '— OR —'; the alternative is recorded in the stem.]
+
+17. Explain how random separation of chromosome pairs during meiosis contributes to variation in sexually reproducing organisms.
+   [Marks: [3]]
+
+18. Describe the structure and functions of the stamen and pistil of a flower.
+   [Marks: [3]]
+
+19. Explain the process of fertilisation in flowering plants from the arrival of pollen on the stigma up to the formation of the zygote.
+   [Marks: [3]]
+
+20. Explain the difference between external and internal fertilisation. Give one suitable example of an animal for each.
+   [Marks: [3]]

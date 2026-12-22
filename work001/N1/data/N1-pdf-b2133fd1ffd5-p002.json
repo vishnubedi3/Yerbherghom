@@ -1,0 +1,83 @@
+{
+ "page_id": "N1-pdf-b2133fd1ffd5-p002",
+ "archive": "N1",
+ "source_file": "Class_9_Science_Worksheet_Unit_5_Unit_8_NCERT.pdf",
+ "page_number": 2,
+ "printed_page_label": "Page 2",
+ "printed_heading": "CLASS IX – SCIENCE WORKSHEET — continued",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Q29–Q32 continue Section D. Section E – Case-Based Questions has printed labels 1. and 2. (stored as question_number 1 and 2 with section field), then Section F – Higher-Order Thinking Questions Q33–Q37.",
+  "The Section E case passage and its subpart list are printed twice on the page. Recorded once.",
+  "Bottom paragraphs (not questions): Instructions: Answer all questions. Draw neat diagrams of atomic models wherever required. Give suitable reasons for all application-based answers. NCERT alignment: ... [paragraph ends with stray citation markers 'cite turn1view0 turn1view1']."
+ ],
+ "questions": [
+  {
+   "n": 29,
+   "section": "Section D – Application-Based Questions",
+   "stem": "An atom has atomic number 12 and mass number 24. Determine its number of protons, electrons and neutrons. Write its electronic arrangement."
+  },
+  {
+   "n": 30,
+   "section": "Section D – Application-Based Questions",
+   "stem": "An atom contains 17 protons and 18 neutrons. Determine its atomic number and mass number. Is it electrically neutral if it contains 17 electrons?"
+  },
+  {
+   "n": 31,
+   "section": "Section D – Application-Based Questions",
+   "stem": "Compare Thomson’s and Rutherford’s models with respect to the distribution of positive charge and electrons."
+  },
+  {
+   "n": 32,
+   "section": "Section D – Application-Based Questions",
+   "stem": "Explain why most of the space inside an atom is considered empty on the basis of Rutherford’s experiment."
+  },
+  {
+   "n": 1,
+   "section": "Section E – Case-Based Questions",
+   "stem": "A student is given a mixture containing sand, common salt and water. The student first separates the insoluble solid and then obtains salt from the solution.",
+   "subparts": [
+    "(a) Which method should be used first?",
+    "(b) What remains on the filter paper?",
+    "(c) Which method can be used to obtain salt from the filtrate?",
+    "(d) Why is the first method not suitable for separating dissolved salt?"
+   ],
+   "check_note": "The case passage and the subpart list are printed twice on the page (duplicate print). Recorded once as printed. Question label is '1.' under Section E.",
+   "printed_label": "1"
+  },
+  {
+   "n": 2,
+   "section": "Section E – Case-Based Questions",
+   "stem": "(a) Arrange these models chronologically. (b) Which discovery showed that atoms are divisible? (c) Which experiment supported the nuclear model? (d) What important feature did Bohr add to the atomic model?",
+   "check_note": "Question label is '2.' under Section E.",
+   "printed_label": "2"
+  },
+  {
+   "n": 33,
+   "section": "Section F – Higher-Order Thinking Questions",
+   "stem": "Design a separation scheme for a mixture containing iron filings, sand, common salt and water. Mention the principle behind each step."
+  },
+  {
+   "n": 34,
+   "section": "Section F – Higher-Order Thinking Questions",
+   "stem": "Two colourless liquids form a single uniform layer when mixed. Suggest an appropriate separation technique if their boiling points are sufficiently different and explain why it works."
+  },
+  {
+   "n": 35,
+   "section": "Section F – Higher-Order Thinking Questions",
+   "stem": "Explain how the observations of Rutherford’s scattering experiment were used to infer the presence, size and charge of the nucleus."
+  },
+  {
+   "n": 36,
+   "section": "Section F – Higher-Order Thinking Questions",
+   "stem": "An atom of magnesium has atomic number 12 and mass number 24. Another atom of magnesium has mass number 26. Compare their numbers of protons, electrons and neutrons and identify the relationship between the two atoms."
+  },
+  {
+   "n": 37,
+   "section": "Section F – Higher-Order Thinking Questions",
+   "stem": "Why is a scientific model not necessarily final or complete? Explain your answer using the historical development of atomic models."
+  }
+ ]
+}

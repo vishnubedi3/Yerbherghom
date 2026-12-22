@@ -60,8 +60,10 @@ def main():
                 raise SystemExit("duplicate question key %r on %s" % (key, pid))
             seen.add(key)
             status = q.get("status", "AI_VERIFIED_COMPLETE")
+            base_id = "%s-Q%02d" % (pid, q["n"])
+            used_ids = getattr(main, "_unused", None)
             rec = {
-                "record_id": "%s-Q%02d" % (pid, q["n"]),
+                "record_id": base_id,
                 "archive": "N1",
                 "source_file": page["source_file"],
                 "source_page": page.get("page_number"),
@@ -84,6 +86,8 @@ def main():
                 "check_date": DATE,
                 "check_note": q.get("check_note"),
             }
+            if rec["record_id"] in [r["record_id"] for r in recs]:
+                rec["record_id"] = base_id + "-S%d" % (len([r for r in recs if r["record_id"].startswith(base_id)]) + 1)
             recs.append(rec)
             statuses[status] = statuses.get(status, 0) + 1
             if q.get("section"):

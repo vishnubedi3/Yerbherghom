@@ -23,6 +23,36 @@
    }
   },
   {
+   "page_id": "N1-pdf-2200c8aeb445-p001",
+   "source_file": "Science_Class_9_Reproduction_Assignment_2.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 6,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 6
+   }
+  },
+  {
+   "page_id": "N1-pdf-2200c8aeb445-p002",
+   "source_file": "Science_Class_9_Reproduction_Assignment_2.pdf",
+   "source_page": 2,
+   "printed_page_label": "Page 2",
+   "question_count": 14,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 14
+   }
+  },
+  {
+   "page_id": "N1-pdf-2200c8aeb445-p003",
+   "source_file": "Science_Class_9_Reproduction_Assignment_2.pdf",
+   "source_page": 3,
+   "printed_page_label": "Page 3",
+   "question_count": 5,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 5
+   }
+  },
+  {
    "page_id": "N2-pdf-3d17ce5d3607-p001",
    "source_file": "cell test 2.pdf",
    "source_page": 1,
@@ -243,6 +273,26 @@
    }
   },
   {
+   "page_id": "N1-pdf-b2133fd1ffd5-p001",
+   "source_file": "Class_9_Science_Worksheet_Unit_5_Unit_8_NCERT.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 28,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 28
+   }
+  },
+  {
+   "page_id": "N1-pdf-b2133fd1ffd5-p002",
+   "source_file": "Class_9_Science_Worksheet_Unit_5_Unit_8_NCERT.pdf",
+   "source_page": 2,
+   "printed_page_label": "Page 2",
+   "question_count": 11,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 11
+   }
+  },
+  {
    "page_id": "N2-pdf-b3acdbfca14a-p001",
    "source_file": "cell mcqs .pdf",
    "source_page": 1,
@@ -345,10 +395,10 @@
   }
  ],
  "totals": {
-  "pages": 34,
-  "questions": 459,
+  "pages": 39,
+  "questions": 523,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 458,
+   "AI_VERIFIED_COMPLETE": 522,
    "RECOVERY_REQUIRED": 1
   }
  }

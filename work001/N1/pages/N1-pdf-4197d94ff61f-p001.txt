@@ -1,0 +1,43 @@
+Page: N1-pdf-4197d94ff61f-p001
+Archive: N1 | File: Biodiversity_and_Classification_Short_Questions.pdf | PDF page: 1
+SHA-256: 4197d94ff61f3166706a0df1dd17303e5551e4d3dadb21d4f13cf9420c3705d2
+Printed page label: Page 1 of 1
+Printed heading: CLASS IX SCIENCE — DIVERSITY IN THE LIVING WORLD — Short Answer Questions — Biodiversity and Classification — Questions: 10 — Maximum Marks: 25
+Marks: Maximum Marks : 25
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Questions: 10; Maximum Marks: 25. Footer: END OF QUESTION PAPER.
+- Q10 prints the book title in italics: The Origin of Species.
+
+--- PRINTED QUESTIONS ---
+
+1. Define biodiversity. Identify the person who coined the term and state the year in which it was coined.
+   [Marks: [3]]
+
+2. Define taxonomy and explain why a taxonomic system is necessary.
+   [Marks: [3]]
+
+3. Briefly describe binomial nomenclature.
+   [Marks: [2]]
+
+4. Who introduced binomial nomenclature? Name the book in which it was introduced, state the year of its publication, and mention the title by which its author is commonly known.
+   [Marks: [3]]
+
+5. What are the rules of binomial nomenclature?
+   [Marks: [3]]
+
+6. Explain the concept of biological classification in relation to biodiversity.
+   [Marks: [3]]
+
+7. State two advantages of biological classification.
+   [Marks: [2]]
+
+8. Describe the artificial system of classification.
+   [Marks: [3]]
+
+9. Which two individuals classified animals and all known plants in ancient times?
+   [Marks: [2]]
+
+10. Who proposed the idea of evolution in the book The Origin of Species, published in 1859?
+   [Marks: [1]]

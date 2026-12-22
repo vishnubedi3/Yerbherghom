@@ -1,0 +1,72 @@
+{
+ "page_id": "N1-pdf-af90353566a5-p002",
+ "archive": "N1",
+ "source_file": "Atoms_and_Molecules_Class_IX_Q1-15.pdf",
+ "page_number": 2,
+ "printed_page_label": "Page 2 of 2",
+ "printed_heading": "CLASS IX SCIENCE — ATOMS AND MOLECULES — PART II Application and Interpretation (19 marks)",
+ "page_type": "printed_worksheet",
+ "marks": "Maximum Marks : 35",
+ "figure_reference": null,
+ "page_notes": [
+  "Section heading: PART II — Application and Interpretation (19 marks). Footer: END OF QUESTION PAPER."
+ ],
+ "questions": [
+  {
+   "n": 8,
+   "section": "PART II Application and Interpretation (19 marks)",
+   "stem": "Calculate the molecular mass of each of the following:",
+   "subparts": [
+    "(a) H₂O",
+    "(b) NH₃",
+    "(c) CO₂",
+    "(d) H₂SO₄"
+   ],
+   "marks": "[4]"
+  },
+  {
+   "n": 9,
+   "stem": "Calculate the formula unit mass of each ionic compound:",
+   "subparts": [
+    "(a) NaCl",
+    "(b) MgO",
+    "(c) CaCO₃"
+   ],
+   "marks": "[3]"
+  },
+  {
+   "n": 10,
+   "stem": "For each formula below, state the number of atoms of every element present and the total number of atoms in one formula unit:",
+   "subparts": [
+    "(a) Al₂(SO₄)₃",
+    "(b) (NH₄)₂CO₃"
+   ],
+   "marks": "[2]"
+  },
+  {
+   "n": 11,
+   "stem": "For each substance, state whether molecular mass or formula unit mass is the appropriate term: CO₂, NaCl, H₂O and MgO. Give one reason for your classification.",
+   "marks": "[2]"
+  },
+  {
+   "n": 12,
+   "stem": "Magnesium and oxygen react completely to form magnesium oxide. If 7.2 g of magnesium reacts with 4.8 g of oxygen, calculate the mass of magnesium oxide formed.",
+   "marks": "[2]"
+  },
+  {
+   "n": 13,
+   "stem": "Magnesium and oxygen combine in the mass ratio 3 : 2 to form magnesium oxide. If 21 g of magnesium is mixed with 20 g of oxygen, calculate the mass of oxygen required and the mass left unreacted.",
+   "marks": "[2]"
+  },
+  {
+   "n": 14,
+   "stem": "Two samples of a compound contain the following masses: Sample A: 2.4 g carbon and 6.4 g oxygen; Sample B: 3.0 g carbon and 8.0 g oxygen. Show whether the data support the law of constant proportions.",
+   "marks": "[2]"
+  },
+  {
+   "n": 15,
+   "stem": "Calcium ions have a charge of 2+ and phosphate ions have a charge of 3−. Explain how the formula Ca₃(PO₄)₂ is obtained and show that the compound is electrically neutral.",
+   "marks": "[2]"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+Page: N1-pdf-af90353566a5-p001
+Archive: N1 | File: Atoms_and_Molecules_Class_IX_Q1-15.pdf | PDF page: 1
+SHA-256: af90353566a5694657cd0fba41b2e45fac2e77b23c531cac0eaf04fde36673aa
+Printed page label: Page 1 of 2
+Printed heading: CLASS IX SCIENCE — ATOMS AND MOLECULES — Concepts • Chemical Formulae • Atomic and Formula Masses • Laws of Chemical Combination — Time Allowed: 60 minutes — Questions: 15 — Maximum Marks: 35
+Marks: Maximum Marks : 35
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: CLASS IX SCIENCE; ATOMS AND MOLECULES; Concepts • Chemical Formulae • Atomic and Formula Masses • Laws of Chemical Combination; Time Allowed: 60 minutes; Questions: 15; Maximum Marks: 35.
+- Instructions box: 1. Attempt all questions. Read each question carefully before answering. 2. Show essential working in numerical questions. A final answer without working may not receive full credit. 3. Write chemical formulae with correct symbols, subscripts and brackets. Do not leave polyatomic ions unbracketed when more than one is required. 4. Use the atomic masses and ion charges supplied below. Atomic and formula masses are expressed in u; numerical data are in g unless stated otherwise.
+- Reference data table: atomic masses (u) H 1, C 12, N 14, O 16, Na 23, Mg 24, Al 27, P 31, S 32, Cl 35.5, K 39, Ca 40, Cu 63.5, Mn 55, Cr 52.
+- Common ion charges printed in the header: H+, Na+, K+, NH4+, Mg2+, Ca2+, Cu2+, Al3+, Cl−, OH−, NO3−, MnO4−, O2−, S2−, N3−, SO4 2−, CO3 2−, Cr2O7 2−, PO4 3−. Use the charge indicated by the Roman numeral in a compound name, where applicable.
+- Section heading: PART I — Core Concepts and Formulae (16 marks). Q1–Q7 on this page; Q8–Q15 on page 2.
+
+--- PRINTED QUESTIONS ---
+
+[PART I Core Concepts and Formulae (16 marks)]
+
+1. Which postulate of Dalton's atomic theory supports the law of conservation of mass?
+   [Marks: [1]]
+   (A) Atoms of the same element have identical properties.
+   (B) Atoms are neither created nor destroyed in a chemical reaction; they are rearranged.
+   (C) Atoms of different elements combine in variable proportions.
+   (D) All atoms exist independently.
+
+2. Which statement best explains the law of constant proportions?
+   [Marks: [1]]
+   (A) A pure compound may contain its elements in any mass ratio.
+   (B) A given compound contains the same kinds of atoms in fixed relative numbers.
+   (C) The mass of a compound changes with the method of preparation.
+   (D) Every compound contains only one kind of atom.
+
+3. Differentiate between an atom and a molecule. Give one suitable example of each.
+   [Marks: [2]]
+
+4. Why can an atom not normally be seen with the naked eye?
+   [Marks: [2]]
+
+5. Classify each species as an atom, a molecule of an element, a molecule of a compound, or a formula unit of an ionic compound: He, O₂, H₂O and NaCl.
+   [Marks: [2]]
+
+6. Write the chemical formulae of the following compounds:
+   [Marks: [4]]
+   (a) Hydrogen chloride
+   (b) Hydrogen sulphide
+   (c) Magnesium chloride
+   (d) Calcium nitrate
+
+7. Write the chemical formulae of the following compounds:
+   [Marks: [4]]
+   (a) Ammonium carbonate
+   (b) Copper(II) sulphate
+   (c) Potassium permanganate
+   (d) Potassium dichromate

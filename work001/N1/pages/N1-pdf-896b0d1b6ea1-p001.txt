@@ -1,0 +1,109 @@
+Page: N1-pdf-896b0d1b6ea1-p001
+Archive: N1 | File: 1786095090003_tissue -1.pdf | PDF page: 1
+SHA-256: 896b0d1b6ea1251f85c95bed78df891108af96acdfaec7d36d9557455f5b7351
+Printed page label: 1
+Printed heading: Rudraksha Academy — Tissue assignment — class - ix
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Rudraksha Academy; Tissue assignment; class - ix. Two columns: Q1–Q22 left, Q23–Q37 right. No marks or date printed.
+- Questions use the printed label 'Q N'; the number is stored as question_number and printed_label.
+- Q32 prints odd quote glyphs around the sentence; copied as printed.
+
+--- PRINTED QUESTIONS ---
+
+Q 1. Give atleast two locations where cartilaginous connective tissue is present in our body.
+
+Q 2. What are the other names of striated muscles?
+
+Q 3. What is middle lamella?
+
+Q 4. Name the meristematic tissue, which increases the thickness of plants.
+
+Q 5. Which tissue makes up the husk of coconut?
+
+Q 6. Write two functions of stomata?
+
+Q 7. How does a neuron look like?
+
+Q 8. Where is apical meristem found?
+
+Q 9. Name types of simple plant tissues.
+
+Q 10. Write a brief note on muscle tissue?
+
+Q 11. What is phloem parenchyma?
+
+Q 12. Draw a diagram of a neuron.
+
+Q 13. Name the following.
+   a) Tissue that forms the inner lining of our mouth.
+   b) Tissue that connects muscle to bone in human.
+   c) Tissue that transports food in plants.
+   d) Tissue that stores fat in our body.
+
+Q 14. What is the composition of blood?
+
+Q 15. How many types of tissues are found in animals?
+
+Q 16. What are the functions of areolar tissue?
+
+Q 17. How many types of elements together makeup the xylem tissue? Name them.
+
+Q 18. What are the constituents of phloem?
+
+Q 19. Name the fluid connective tissue in humans. What are its Various constituents?
+
+Q 20. Multi-cellular organisms show division of labor. Comment.
+
+Q 21. How does the cork act as a protective tissue?
+
+Q 22. State two points of differences between bone and cartilage.
+
+Q 23. Why cardiac muscles are unique?
+
+Q 24. Distinguish between xylem tissue and phloem tissue.
+
+Q 25. What is cork? Mention its uses.
+
+Q 26. What are the functions of bone, cartilage and ligament?
+
+Q 27. Give three features of cardiac muscles.
+
+Q 28. What is the utility of the tissues in multi-cellular organisms?
+
+Q 29. What is the role of epidermis in plants?
+
+Q 30. 
+   (i) Name the living component common to both complex permanent tissues found in plants. State its function?
+   (ii) State any two ways in which these tissues differ functionally from each other.
+
+Q 31. Identify the type of tissue in the following and state one function of
+   (i) Skin
+   (ii) Heart muscles
+   (iii) Lining of Kidney tubule
+
+Q 32. 
+   (i) ―Epidermal cells are protective in nature‖. Justify and support your answer with two examples.
+   (ii) Name the structure that receives impulse in neuron.
+
+Q 33. What are the functions of connective tissue?
+
+Q 34. What are the differences between striated, unstriated and cardiac muscles?
+
+Q 35. Differentiate between:
+   (a) Simple tissue and complex tissue
+   (b) Parenchyma, collenchyma and sclerenchyma
+
+Q 36. 
+   (i) Name the plant tissue found in the husk of a coconut.
+   (ii) Identify the chemical that is responsible for its stiffness.
+   (iii) Give three ways in which it differs from parenchymatous cells.
+
+Q 37. Give one term for the following:
+   (i) Structure that takes impulses away from a neuron.
+   (ii) Meristematic tissue that increases the girth in plants.
+   (iii) Space found between the cells of the connective tissue.
+   (iv) Small pores found on the epidermis of a plant leaf.
+   (v) Protective covering of various organs in animals.

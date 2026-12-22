@@ -1,0 +1,54 @@
+Page: N1-pdf-42667cb20ce7-p002
+Archive: N1 | File: Diversity_in_the_Living_World_Class_IX.pdf | PDF page: 2
+SHA-256: 42667cb20ce78a50f3a7ab310ccd5fb220eaadb79366acfd7b77970c0ca42554
+Printed page label: Page 2 of 3
+Printed heading: CLASS IX SCIENCE — ASSIGNMENT — Chapter: Diversity in the Living World — Academic Session: 2026–27 — Questions: 15 — Maximum Marks: 48
+Marks: Maximum Marks : 48
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Q8–Q11 on this page. Q11 includes a printed characteristics table.
+
+--- PRINTED QUESTIONS ---
+
+8. Identify the most appropriate kingdom for each organism using the descriptions below. Give one reason for each answer.
+   [Marks: [3]]
+   A. An organism consisting of a single prokaryotic cell.
+   B. A unicellular eukaryotic organism that moves using pseudopodia.
+   C. A multicellular organism that obtains nutrients by absorbing them from dead and decaying organic matter.
+   D. A multicellular organism possessing chlorophyll and preparing its own food.
+
+9. Consider the following classification information:
+   [Marks: [3]]
+   • Organism P belongs to genus Panthera and species leo.
+   • Organism Q belongs to genus Panthera and species tigris.
+   • Organism R belongs to genus Canis and species lupus.
+   Answer the following:
+   1. Which two organisms share the closest taxonomic relationship?
+   2. What is the lowest common taxonomic category explicitly established for P and Q?
+   3. Why are P and R placed in different genera?
+
+10. A student makes the following statement:
+   [Marks: [4]]
+   “The two-kingdom classification system was sufficient because every living organism could be placed either under plants or animals.”
+   Evaluate this statement.
+   In your answer:
+   1. Explain why bacteria cannot be appropriately described using the traditional characteristics of either plants or animals.
+   2. Explain why fungi do not fit comfortably into Plantae.
+   3. Explain how the five-kingdom system improves classification.
+
+[SECTION C — Part III — Questions 11 to 15 (21 marks)]
+
+11. Four organisms have the following characteristics:
+   [Marks: [4]]
+   Answer the following:
+   1. Identify the kingdom of each organism.
+   2. Which organism is fundamentally different from the other three in cellular organisation?
+   3. Which two organisms share the characteristic of being multicellular but differ in their mode of nutrition?
+   4. Why would classifying C and D together solely because both possess cell walls be scientifically inadequate?
+   [Table]
+   | Characteristic | A | B | C | D |
+   | Cell type | Prokaryotic | Eukaryotic | Eukaryotic | Eukaryotic |
+   | Organisation | Unicellular | Unicellular | Multicellular | Multicellular |
+   | Cell wall | Present | Absent | Present | Present |
+   | Nutrition | Autotrophic or heterotrophic | Heterotrophic | Absorptive heterotrophic | Autotrophic |

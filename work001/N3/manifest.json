@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-22",
+ "archive": "N3",
+ "pages": [
+  {
+   "page_id": "N3-img-3d036b9c7cbc",
+   "source_file": "IMG-20261202-WA0004.jpg",
+   "printed_page_label": "3/53",
+   "question_count": 17,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 17
+   }
+  },
+  {
+   "page_id": "N3-img-40ce8c712919",
+   "source_file": "IMG-20261210-WA0003.jpg",
+   "printed_page_label": "3/40 (solution reference only)",
+   "question_count": 3,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 3
+   }
+  },
+  {
+   "page_id": "N3-img-56b3d5124c21",
+   "source_file": "IMG-20261201-WA0004.jpg",
+   "printed_page_label": null,
+   "question_count": 50,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 50
+   }
+  },
+  {
+   "page_id": "N3-img-7ebe42949891",
+   "source_file": "IMG-20261202-WA0002.jpg",
+   "printed_page_label": "3/38",
+   "question_count": 21,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 21
+   }
+  },
+  {
+   "page_id": "N3-img-7f6108e76c50",
+   "source_file": "IMG-20261202-WA0001.jpg",
+   "printed_page_label": "3/37",
+   "question_count": 19,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 19
+   }
+  },
+  {
+   "page_id": "N3-img-aa9b4978c42c",
+   "source_file": "IMG-20261202-WA0005.jpg",
+   "printed_page_label": "3/54",
+   "question_count": 7,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 7
+   }
+  },
+  {
+   "page_id": "N3-img-b0be9d3046f7",
+   "source_file": "IMG-20261211-WA0003.jpg",
+   "printed_page_label": "144",
+   "question_count": 24,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 24
+   }
+  },
+  {
+   "page_id": "N3-img-e9a99443ae51",
+   "source_file": "IMG-20261202-WA0003.jpg",
+   "printed_page_label": null,
+   "question_count": 15,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 14,
+    "RECOVERY_REQUIRED": 1
+   }
+  }
+ ],
+ "totals": {
+  "pages": 8,
+  "questions": 156,
+  "statuses": {
+   "AI_VERIFIED_COMPLETE": 155,
+   "RECOVERY_REQUIRED": 1
+  },
+  "non_question_notes": "recorded in page notes of each page text; not questions"
+ }
+}

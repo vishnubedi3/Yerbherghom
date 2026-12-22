@@ -1,0 +1,43 @@
+{
+ "page_id": "N3-img-b0be9d3046f7",
+ "archive": "N3",
+ "source_file": "IMG-20261211-WA0003.jpg",
+ "sha256": "b0be9d3046f7fd55e67f3c87f6d580b2953c1b5699f08d01e763555d0d400b61",
+ "printed_page_label": "144",
+ "printed_heading": "MTG CBSE Question Bank Science Class-10",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": {"Q25": "Diagram of flower reproductive parts with labels A–F and 'Embryo sac'", "Q26(c)": "Diagram of seed with parts labelled A, B, C"},
+ "page_notes": [
+  "Header: 144 (left), MTG CBSE Question Bank Science Class-10 (right).",
+  "WhatsApp message with this file says 'Start doing from 21'. The page itself starts at Q15; Q15–Q20 are printed on this page above the SA-II heading.",
+  "Section headings: SA-II SHORT ANSWER TYPE QUESTIONS (before Q21); LA LONG ANSWER TYPE QUESTIONS (before Q36).",
+  "No marks are printed for Q15–Q38 on this page."
+ ],
+ "questions": [
+  {"n": 15, "stem": "Do you think sex-education is necessary in schools?", "options": null},
+  {"n": 16, "stem": "Pollination brings male gamete in close proximity to the female reproductive part. Justify the statement.", "options": null},
+  {"n": 17, "stem": "How Spirogyra reproduces?", "options": null},
+  {"n": 18, "stem": "Write two differences between binary fission and multiple fission.", "options": null},
+  {"n": 19, "stem": "Why do multicellular organisms use complex way of reproduction?", "options": null},
+  {"n": 20, "stem": "Describe the role of prostate gland, seminal vesicle and testes in the human male reproductive system.", "options": null},
+  {"n": 21, "section": "SA-II SHORT ANSWER TYPE QUESTIONS", "stem": "Why is variation so important?", "options": null},
+  {"n": 22, "stem": "Name and explain in brief the four different methods of contraception.", "options": null},
+  {"n": 23, "stem": "List two functions each of the following parts of human female reproductive system.", "subparts": ["(a) Ovaries", "(b) Fallopian tubes", "(c) Uterus"], "options": null},
+  {"n": 24, "stem": "What happens when the egg is not fertilised in human females?", "options": null},
+  {"n": 25, "stem": "Label the parts ‘A’, ‘B’, ‘C’, ‘D’, ‘E’ and ‘F’ in the following figure. Assign the role played by ‘B’ and ‘F’.", "figure_reference": "Diagram of reproductive parts with labels A, B, C, D, E, F and Embryo sac", "options": null},
+  {"n": 26, "stem": "Answer the following.", "subparts": ["(a) What happens to the zygote after fertilisation in flowering plants?", "(b) What is germination?", "(c) Identify the labelled parts A, B and C in the given figure."], "figure_reference": "Seed diagram with parts labelled A, B and C", "options": null},
+  {"n": 27, "stem": "What does HIV stands for? Is AIDS an infectious disease? List any four modes of spreading AIDS.", "options": null},
+  {"n": 28, "stem": "What is vegetative propagation? How does vegetative propagation take place in potato?", "options": null},
+  {"n": 29, "stem": "", "subparts": ["(a) Explain the surgical method of contraception used by males, and females to prevent fertilisation.", "(b) Write the role of oral pills taken by women as a contraceptive."], "options": null},
+  {"n": 30, "stem": "", "subparts": ["(a) List few disadvantages of vegetative propagation?", "(b) What is placenta? Explain its functions in humans."], "options": null},
+  {"n": 31, "stem": "Reproduction is linked to stability of population of a species. Justify the statement.", "options": null},
+  {"n": 32, "stem": "What are sexually transmitted diseases? List two examples each of diseases caused due to (i) bacterial infection and (ii) viral infection. Which device or devices may be used to prevent the spread of such diseases?", "options": null},
+  {"n": 33, "stem": "Suppose there is no meiosis and the gametes are formed by mitotic divisions. What kind of situation do you expect under such circumstances?", "options": null},
+  {"n": 34, "stem": "Write a short note on tissue culture.", "options": null},
+  {"n": 35, "stem": "Why does the body show sexual maturation at puberty?", "options": null},
+  {"n": 36, "section": "LA LONG ANSWER TYPE QUESTIONS", "stem": "Describe the structure of human male reproductive system. Write down the role of each part.", "options": null},
+  {"n": 37, "stem": "What is the significance of sexual mode of reproduction?", "options": null},
+  {"n": 38, "stem": "Answer the following.", "subparts": ["(a) Give reasons for avoiding frequent pregnancies by women.", "(b) Explain the following methods of contraception giving one example of each.", "(i) Barrier method", "(ii) Chemical method", "(iii) Surgical method"], "options": null}
+ ]
+}

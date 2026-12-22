@@ -1,0 +1,23 @@
+{
+ "page_id": "N3-img-aa9b4978c42c",
+ "archive": "N3",
+ "source_file": "IMG-20261202-WA0005.jpg",
+ "sha256": "aa9b4978c42c2876fc4de98cb12073b16af397469c2919fdf37919c012b883c0",
+ "printed_page_label": "3/54",
+ "printed_heading": null,
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Page label 3/54. Continues 'Additional Multiple Choice Questions' from page 3/53, starting at Q6."
+ ],
+ "questions": [
+  {"n": 6, "section": "Additional Multiple Choice Questions", "stem": "Asexual reproduction is characterised by:", "options": {"a": "Always uniparental", "b": "Only mitotic divisions", "c": "Genetically similar offsprings", "d": "All of these"}},
+  {"n": 7, "section": "Additional Multiple Choice Questions", "stem": "In human male, testosterone hormone is secreted by:", "options": {"a": "Scrotal sacs", "b": "Spermatozoa", "c": "Sertoli cells", "d": "Leydig cells"}},
+  {"n": 8, "section": "Additional Multiple Choice Questions", "stem": "In male, urethra carries:", "options": {"a": "Sperms only", "b": "Urine only", "c": "Both of these", "d": "None of these"}},
+  {"n": 9, "section": "Additional Multiple Choice Questions", "stem": "Which one of following acts as both copulation canal as well as birth canal?", "options": {"a": "Fallopian tubes", "b": "Vagina", "c": "Uterus", "d": "Vulva"}},
+  {"n": 10, "section": "Additional Multiple Choice Questions", "stem": "After ovulation, empty Graafian follicle transforms into:", "options": {"a": "Corpus callosum", "b": "Corpus albicans", "c": "Corpora quadrigemina", "d": "Corpus luteum"}},
+  {"n": 11, "section": "Additional Multiple Choice Questions", "stem": "Ovulation occurs on ________ of the menstrual cycle:", "options": {"a": "14th day", "b": "15th day", "c": "28th day", "d": "30th day"}},
+  {"n": 12, "section": "Additional Multiple Choice Questions", "stem": "Oral contraceptive pills contain:", "options": {"a": "FSH", "b": "Estrogens", "c": "Progestins", "d": "Relaxin"}}
+ ]
+}

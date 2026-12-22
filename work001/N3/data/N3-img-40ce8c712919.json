@@ -1,0 +1,22 @@
+{
+ "page_id": "N3-img-40ce8c712919",
+ "archive": "N3",
+ "source_file": "IMG-20261210-WA0003.jpg",
+ "sha256": "40ce8c712919477990c69fa687b91b43255940cf05d1ecc50679c23fcd042d43",
+ "printed_page_label": "3/40 (solution reference only)",
+ "printed_heading": "Practice Exercise 3A — See Solution file for Answers on page 3/40",
+ "page_type": "printed_worksheet_photo_sideways",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Photograph is sideways; rotated 90 degrees for reading. Only the Practice Exercise 3A box is in frame.",
+  "Top edge shows a fragment 'Table 1.5' from the facing page, not part of the exercise.",
+  "Q2 runs across the two printed columns: 'weighing' at the bottom of the left column continues with '10.0g, it is observed...' at the top of the right column.",
+  "Solution reference line: 'See Solution file for Answers on page 3/40'. No question marks are printed."
+ ],
+ "questions": [
+  {"n": 1, "stem": "Silver nitrate reacts with sodium chloride to form sodium nitrate and silver chloride. It is found that 6.8 g of silver nitrate reacts with 2.4 g of sodium chloride and forms 3.4 g of sodium nitrate. Applying law of conservation of mass, calculate the weight of silver chloride formed.", "options": null},
+  {"n": 2, "stem": "When 4.2g of sodium bicarbonate, NaHCO3 is added to a solution of acetic acid (CH3COOH) weighing 10.0g, it is observed that 2.2g of CO2 is released to the atmosphere. The residue left is found to weigh 12.0g. Show that the observations are in agreement with the law of conservation of mass.", "options": null},
+  {"n": 3, "stem": "4.8 g of copper powder on heating gave 6.0 g of copper oxide. In another experiment copper oxide contained 20% oxygen. Show that these results illustrate the law of constant composition.", "options": null}
+ ]
+}

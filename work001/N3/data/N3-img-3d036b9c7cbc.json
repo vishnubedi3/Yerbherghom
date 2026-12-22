@@ -1,0 +1,37 @@
+{
+ "page_id": "N3-img-3d036b9c7cbc",
+ "archive": "N3",
+ "source_file": "IMG-20261202-WA0004.jpg",
+ "sha256": "3d036b9c7cbcd586b3df5503da0585c1e7368ca80f9a2ef8e25dc8e13f4e9ce6",
+ "printed_page_label": "3/53",
+ "printed_heading": "HOW DO ORGANISMS REPRODUCE?",
+ "page_type": "printed_worksheet_with_handwriting",
+ "marks": null,
+ "figure_reference": {"Q19": "Seed diagram with parts labelled A, B, C (printed in page)"},
+ "page_notes": [
+  "Top-left has options (c) and (d) of the previous page's question (Q15 from page 3/52); they are not a question on this page.",
+  "Top-right has a handwritten table (gene squares P/p and numbers such as Girls 18, Total 40). It is handwritten working, not printed question content.",
+  "Page label 3/53. Q16 has a parenthetical source label: (CBSE Sample Paper-II : 01 Mark) after Q17's stem, printed before the statements.",
+  "Printed duplication in Q18 options: both (b) and (d) read (i), (ii) and (iv). Copied as printed.",
+  "Section heading 'Additional Multiple Choice Questions' introduces questions 1-5 at the bottom of the page."
+ ],
+ "questions": [
+  {"n": 16, "stem": "Which of the following statements are true for flowers?", "statements": ["(i) Flowers are always bisexual", "(ii) They are the sexual reproductive organs", "(iii) They are produced in all groups of plants", "(iv) After fertilisation they give rise to fruits"], "options": {"a": "(i) and (iv)", "b": "(ii) and (iii)", "c": "(i) and (iii)", "d": "(ii) and (iv)"}},
+  {"n": 17, "stem": "Which among the following statements are true for unisexual flowers?", "source_label": "(CBSE Sample Paper-II : 01 Mark)", "statements": ["(i) They possess both stamen and pistil", "(ii) They possess either stamen or pistil", "(iii) They exhibit cross pollination", "(iv) Unisexual flowers possessing only stamens cannot produce fruits"], "options": {"a": "(i) and (iv)", "b": "(ii), (iii) and (iv)", "c": "(iii) and (iv)", "d": "(i), (iii) and (iv)"}},
+  {"n": 18, "stem": "Which among the following statements are true for sexual reproduction in flowering plants?", "statements": ["(i) It requires two types of gametes", "(ii) Fertilisation is a compulsory event", "(iii) It always results in formation of zygote", "(iv) Offspring formed are clones"], "options": {"a": "(i) and (iv)", "b": "(i), (ii) and (iv)", "c": "(i), (ii) and (iii)", "d": "(i), (ii) and (iv)"}, "check_note": "Options (b) and (d) are printed identically; copied as printed."},
+  {"n": 19, "stem": "In Figure, the parts A, B and C are sequentially :", "options": {"a": "Cotyledon, plumule and radicle", "b": "Plumule, radicle and cotyledon", "c": "Plumule, cotyledon and radicle", "d": "Radicle, cotyledon and plumule"}, "figure_reference": "Seed diagram with parts labelled A, B, C"},
+  {"n": 20, "stem": "Offsprings formed as a result of sexual reproduction exhibit more variations because :", "options": {"a": "Sexual reproduction is a lengthy process", "b": "Genetic material comes from two parents of the same species", "c": "Genetic material comes from two parents of different species", "d": "Genetic material comes from many parents"}},
+  {"n": 21, "stem": "Reproduction is essential for living organisms in order to :", "options": {"a": "Keep the individual organism alive", "b": "Fulfill their energy requirement", "c": "Maintain growth", "d": "Continue the species generation after generation"}},
+  {"n": 22, "stem": "During adolescence, several changes occur in the human body. Mark one change associated with sexual maturation in boys :", "options": {"a": "Loss of milk teeth", "b": "Increase in height", "c": "Cracking of voice", "d": "Weight gain"}},
+  {"n": 23, "stem": "In human females, an event that reflects onset of reproductive phase is :", "options": {"a": "Growth of body", "b": "Changes in hair pattern", "c": "Change in voice", "d": "Menstruation"}},
+  {"n": 24, "stem": "In human males, the testes lie in the scrotum, because it helps in the :", "options": {"a": "Process of mating", "b": "Formation of sperm", "c": "Easy transfer of gametes", "d": "All the above"}},
+  {"n": 25, "stem": "Which among the following is not the function of testes at puberty?", "statements": ["(i) Formation of germ cells", "(ii) Secretion of testosterone", "(iii) Development of placenta", "(iv) Secretion of estrogen"], "options": {"a": "(i) and (ii)", "b": "(ii) and (iii)", "c": "(iii) and (iv)", "d": "(i) and (iv)"}},
+  {"n": 26, "stem": "The correct sequence of organs in the male reproductive system for transport of sperms is :", "options": {"a": "Testis → vas deferens → urethra", "b": "Testis → ureter → urethra", "c": "Testis → urethra → ureter", "d": "Testis → vas deferens → ureter"}},
+  {"n": 27, "stem": "Which among the following diseases is not sexually transmitted?", "options": {"a": "Syphillis", "b": "Hepatitis", "c": "HIV - AIDS", "d": "Gonorrhoea"}},
+  {"n": 1, "section": "Additional Multiple Choice Questions", "stem": "Basic event of reproduction is:", "options": {"a": "Cell division", "b": "DNA copying", "c": "RNA synthesis from DNA", "d": "Protein synthesis by RNA"}},
+  {"n": 2, "section": "Additional Multiple Choice Questions", "stem": "Internal buds of fresh-water sponges are:", "options": {"a": "Clones", "b": "Callus", "c": "Gemmules", "d": "Spores"}},
+  {"n": 3, "section": "Additional Multiple Choice Questions", "stem": "Jasmine and strawberry are vegetatively propagated by:", "options": {"a": "Ground layering", "b": "Air layering", "c": "Stem cutting", "d": "Micropropagation"}},
+  {"n": 4, "section": "Additional Multiple Choice Questions", "stem": "One of the following represents whorl of male organs of a flower:", "options": {"a": "Calyx", "b": "Corolla", "c": "Gynoecium", "d": "Androecium"}},
+  {"n": 5, "section": "Additional Multiple Choice Questions", "stem": "Polar nucleus of embryo sac is:", "options": {"a": "Haploid", "b": "Diploid", "c": "Triploid", "d": "Polyploid"}}
+ ]
+}

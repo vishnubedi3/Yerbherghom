@@ -71,3 +71,29 @@ Additional defects fixed during full-page re-check: 9 records (5 serious, 4 non-
 ## Next batch should cover
 
 Full-page wording re-check of the remaining photo worksheet pages written from low-resolution images (for example the Sexual Reproduction sheet `N1-img-e878846a823c` and Journey of an Atom sheet `N1-img-fabc195210a0`), using the same full-resolution crop method. Then re-run a fresh seeded sample for the next audit round.
+
+## Wording audit of photo pages (2026-12-23)
+
+Seed `20261223` sample rate was 2 serious defects in 200 records = 1.0%. All 35 photo pages with question records were then re-read word for word against the page images. Result: **43 defects fixed** (35 record-level wording/option/number/structure defects and 8 printed page-label defects); 15 of 35 pages had at least one defect. Record-defect rate on these pages is 35/648 = **5.4%**, higher than the 1.0% sample. All 35 pages are marked `wording_checked` in the ledger at commit `98453f5`.
+
+| Page | Records | Defects found | Defects fixed |
+|---|---:|---:|---:|
+| N1-img-e878846a823c (Sexual Reproduction) | 43 | 12 | 12 |
+| N1-img-fabc195210a0 (Journey of an Atom) | 50 | 7 | 7 |
+| N1-img-7ea718b94c30 | 21 | 4 | 4 |
+| N1-img-74fb7be7f9cb | 15 | 5 | 5 |
+| N1-img-a910200a2986 | 13 | 1 | 1 |
+| N1-img-c4c98e5c8265 | 19 | 1 | 1 |
+| N1-img-d24e07afc605 | 18 | 1 | 1 |
+| N1-img-d7d9d4de16ff | 9 | 1 | 1 |
+| N1-img-2fbb28c620ec | 2 | 1 | 1 |
+| N1-img-5ae2c55ccdf9 | 1 | 1 | 1 |
+| N2-img-c936455aaea2 | 11 | 1 | 1 |
+| N2-img-fb91c3c2e968 | 30 | 5 | 5 |
+| N3-img-7ebe42949891 | 21 | 1 | 1 |
+| N3-img-e9a99443ae51 | 15 | 1 | 1 |
+| N3-img-40ce8c712919 | 3 | 1 | 1 |
+| Other 20 photo pages (N1/N2/N3) | 377 | 0 | 0 |
+| **Total** | **648** | **43** | **43** |
+
+Previously fixed pages re-checked clean in this pass: N1-img-83951dd0e1ab (Tissues) and N1-img-c04e8f629555 (Asexual Reproduction). Record count changed from 2135 to 2137: +1 printed OR alternative on Sexual Reproduction (Q42/Q43 split), +1 missing printed Q31 on Is Matter Around Us Pure? page 2/47.

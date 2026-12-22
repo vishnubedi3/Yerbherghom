@@ -1,0 +1,91 @@
+Page: N1-pdf-bb7331a87c70-p001
+Archive: N1 | File: cell mcq.pdf | PDF page: 1
+SHA-256: bb7331a87c70447533fb95c5e24b245fa45b7e40851b9b3510019abf15b9bf19
+Printed page label: Page 1
+Printed heading: Rudraksha academy — STD 9 Science [Exploration] — cell — Date : 08-09-2026 — Total Marks : 50 — * Choose the correct option from the given options. [50]
+Marks: Total Marks : 50; section [50]
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Rudraksha academy; STD 9 Science [Exploration]; Date : 08-09-2026; Time : 25 Minute; Total Marks : 50; cell.
+- Section: * Choose the correct option from the given options. [50].
+- Answers are not recorded (questions only). Q13 options (A)–(C) are on page 1; option (D) is at the top of page 2. Text layer puts each question number after its text.
+
+--- PRINTED QUESTIONS ---
+
+1. [50] What is the primary function of lysosomes in a cell?
+   (A) Protein synthesis
+   (B) Energy production
+   (C) Digestion of waste materials
+   (D) Storage of water
+
+2. Which structure helps increase the surface area inside mitochondria for energy production?
+   (A) Stroma
+   (B) Cristae
+   (C) Nucleolus
+   (D) Cytoskeleton
+
+3. Which organelle is responsible for modifying and packaging proteins for transport?
+   (A) Ribosome
+   (B) Golgi apparatus
+   (C) Mitochondria
+   (D) Lysosome
+
+4. Hypotonic solution causes cell to
+   (A) Shrink
+   (B) Swell
+   (C) Die
+   (D) Divide
+
+5. Hypertonic solution causes cell to
+   (A) Swell
+   (B) Burst
+   (C) Shrink
+   (D) Divide
+
+6. Osmosis occurs through
+   (A) Fully permeable membrane
+   (B) Selectively permeable membrane
+   (C) Cell wall
+   (D) Cytoplasm
+
+7. ATP is produced in
+   (A) Nucleus
+   (B) Lysosome
+   (C) Mitochondria
+   (D) Ribosome
+
+8. Plastids are found in
+   (A) Animals
+   (B) Plants
+   (C) Bacteria
+   (D) Fungi only
+
+9. Bacterial cells are
+   (A) Eukaryotic
+   (B) Prokaryotic
+   (C) Multicellular
+   (D) Tissue-level
+
+10. Chromatin converts into
+   (A) DNA
+   (B) Chromosomes
+   (C) RNA
+   (D) Protein
+
+11. Cytoskeleton helps in
+   (A) Digestion
+   (B) Structure and movement
+   (C) Photosynthesis
+   (D) Respiration
+
+12. Cancer cells show
+   (A) Controlled division
+   (B) No division
+   (C) Uncontrolled division
+   (D) Slow division
+
+13. Contact inhibition means
+   (A) Cells die
+   (B) Cells stop dividing when touching
+   (C) Cells grow faster

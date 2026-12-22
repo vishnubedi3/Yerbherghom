@@ -1,0 +1,46 @@
+{
+ "page_id": "N1-pdf-bb7331a87c70-p004",
+ "archive": "N1",
+ "source_file": "cell mcq.pdf",
+ "page_number": 4,
+ "printed_page_label": "Page 4",
+ "printed_heading": "Rudraksha academy — STD 9 Science [Exploration] — cell — Date : 08-09-2026 — Total Marks : 50 — * Choose the correct option from the given options. [50]",
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 50; section [50]",
+ "figure_reference": null,
+ "page_notes": [
+  "Continuation of the MCQ sheet. Top lines '(C) Both RER and SER equally' and '(D) Neither type' belong to Q47 from page 3. Footer: ----- -----."
+ ],
+ "questions": [
+  {
+   "n": 48,
+   "stem": "(C) Both RER and SER equally (D) Neither type Which organelle acts like the cell's \"post office\" by modifying, sorting, and packaging proteins?",
+   "options": {
+    "A": "Ribosome",
+    "B": "Lysosome",
+    "C": "Endoplasmic reticulum",
+    "D": "Golgi apparatus"
+   }
+  },
+  {
+   "n": 49,
+   "stem": "Why are mitochondria called the “powerhouse of the cell”?",
+   "options": {
+    "A": "They control all cell activities",
+    "B": "They are the largest organelle in the cell",
+    "C": "They supply energy needed for most cellular activities",
+    "D": "They store food for the cell"
+   }
+  },
+  {
+   "n": 50,
+   "stem": "What is the typical size range of a prokaryotic cell?",
+   "options": {
+    "A": "10 to 100 μm",
+    "B": "1 to 10 μm",
+    "C": "100 to 1000 μm",
+    "D": "0.01 to 0.1 μm"
+   }
+  }
+ ]
+}

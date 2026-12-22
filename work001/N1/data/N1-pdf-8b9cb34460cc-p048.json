@@ -1,0 +1,35 @@
+{
+ "page_id": "N1-pdf-8b9cb34460cc-p048",
+ "archive": "N1",
+ "source_file": "ch9.pdf",
+ "page_number": 48,
+ "printed_page_label": null,
+ "printed_heading": "Chapter 9 Atomic Foundations of Matter — Exercise",
+ "page_type": "printed_question_bank",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.",
+  "Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.",
+  "Section for this page: Exercise.",
+  "Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.",
+  "Marks are not printed."
+ ],
+ "questions": [
+  {
+   "n": 13,
+   "section": "Exercise",
+   "stem": "Two elements, A and B, have the following configurations — A: 2, 8, 5 B: 2, 8, 7 (i) Which element is more reactive? (ii) Will A and B form ionic or covalent bonds when they combine? Explain using electron transfer or sharing. (iii) Predict the formula of the compound they would form."
+  },
+  {
+   "n": 14,
+   "section": "Exercise",
+   "stem": "Assertion (A): Copper sulfate conducts electricity in the molten state but not in the solid state. Reason (R): Copper and sulfate ions are fixed in the lattice in molten state, while in solid state they can move freely. Choose the correct option: (i) Both A and R are true, and R is the correct explanation of A. (ii) Both A and R are true, but R is not the correct explanation of A. (iii) A is true, but R is false. (iv) A is false, but R is true."
+  },
+  {
+   "n": 15,
+   "section": "Exercise",
+   "stem": "The species 27Al, 80Br– and 201Hg2+ have 13, 35 and 80 protons, respectively. How many electrons and neutrons do they have?"
+  }
+ ]
+}

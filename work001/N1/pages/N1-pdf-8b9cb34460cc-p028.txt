@@ -1,0 +1,24 @@
+Page: N1-pdf-8b9cb34460cc-p028
+Archive: N1 | File: ch9.pdf | PDF page: 28
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Pause and Ponder (Page 180)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Pause and Ponder (Page 180).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Pause and Ponder (Page 180)]
+
+67. What was Joseph Louis Proust’s contribution to chemistry? (Page 167)
+
+[Pause and Ponder (Page 180)]
+
+68. Who was John Dalton and what did he present in 1808? (Page 168)

@@ -1,0 +1,32 @@
+Page: N1-pdf-8b9cb34460cc-p011
+Archive: N1 | File: ch9.pdf | PDF page: 11
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Questions from the Chapter Text (Pages 165–179)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Questions from the Chapter Text (Pages 165–179).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+25. When are brackets used while writing a formula? (Page 177)
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+26. Camphor and naphthalene do not conduct electricity. Can you give a reason? (Page 178)
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+27. Predict whether ionic and covalent compounds would conduct electricity in the molten state. (Page 178)
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+28. Why do ionic compounds generally have high melting and boiling points, while covalent compounds have low ones? (Page 179)

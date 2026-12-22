@@ -1,0 +1,32 @@
+Page: N1-pdf-8b9cb34460cc-p017
+Archive: N1 | File: ch9.pdf | PDF page: 17
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Pause and Ponder (Page 166)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Pause and Ponder (Page 166).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Pause and Ponder (Page 166)]
+
+43. When 20 g of hydrogen reacts completely with 160 g of oxygen, how much water is formed according to the Law of Conservation of Mass?
+
+[Pause and Ponder (Page 167)]
+
+44. A compound consists of 40% sulfur and 60% oxygen by mass. In a sample of the same compound containing 20 g of sulfur, what mass of oxygen must be present to satisfy the Law of Constant Proportions?
+
+[Pause and Ponder (Page 167)]
+
+45. Carbon monoxide (CO) contains carbon and oxygen in the mass ratio 3 : 4. How much oxygen will combine with 9 g of carbon to form carbon monoxide?
+
+[Pause and Ponder (Page 167)]
+
+46. The Law of Definite Proportions holds true for compounds but not for mixtures. Give reason.

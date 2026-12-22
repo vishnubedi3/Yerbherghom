@@ -1,0 +1,24 @@
+Page: N1-pdf-8b9cb34460cc-p047
+Archive: N1 | File: ch9.pdf | PDF page: 47
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Exercise
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Exercise.
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Exercise]
+
+11. 5.3 g of sodium carbonate and 6.0 g of acetic acid react to produce 2.2 g of carbon dioxide, 0.9 g of water and 8.2 g of sodium acetate. Verify whether the Law of Conservation of Mass is valid.
+
+[Exercise]
+
+12. If a species has 11 protons, 12 neutrons and 10 electrons then (i) what is its atomic number and mass number? (ii) is it neutral, a cation or an anion? Explain. (iii) write its electronic configuration. (iv) name the species.

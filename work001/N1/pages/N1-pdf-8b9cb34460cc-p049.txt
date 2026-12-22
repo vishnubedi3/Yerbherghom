@@ -1,0 +1,20 @@
+Page: N1-pdf-8b9cb34460cc-p049
+Archive: N1 | File: ch9.pdf | PDF page: 49
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Exercise
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Exercise.
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Exercise]
+
+16. Design and perform an experiment to show and compare that water always contains hydrogen and oxygen in the same ratio, regardless of its source.

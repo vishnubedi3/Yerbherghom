@@ -1,0 +1,24 @@
+Page: N1-pdf-8b9cb34460cc-p038
+Archive: N1 | File: ch9.pdf | PDF page: 38
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Activities — Activity 9.2: Let us investigate a chemical change (Pages 163–165)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Activities — Activity 9.2: Let us investigate a chemical change (Pages 163–165).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Activities — Activity 9.2: Let us investigate a chemical change (Pages 163–165)]
+
+5. What does Activity 9.2 prove?
+
+[Activities — Activity 9.3: Let us verify the law — Group activity (Page 165)]
+
+1. Two conical flasks A and B are placed on a weighing balance and the balance is set to zero. About 10 mL of 1% m/v sodium sulfate solution is poured into Flask A and about 10 mL of 1% m/v barium chloride solution into Flask B, and the total mass is recorded. The solution in B is then mixed into A. What do you observe?

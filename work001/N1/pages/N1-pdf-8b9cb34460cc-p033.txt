@@ -1,0 +1,20 @@
+Page: N1-pdf-8b9cb34460cc-p033
+Archive: N1 | File: ch9.pdf | PDF page: 33
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Activities — Activity 9.1: Let us investigate a physical change (Page 163)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Activities — Activity 9.1: Let us investigate a physical change (Page 163).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Activities — Activity 9.1: Let us investigate a physical change (Page 163)]
+
+1. A clean, dry 100 mL beaker is placed on a digital weighing balance and the balance is set to zero. About 50 mL of water is poured in, a spatula full of common salt is added and the reading is noted. The mixture is then swirled until the salt dissolves. What do you observe?

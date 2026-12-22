@@ -1,0 +1,28 @@
+Page: N1-pdf-8b9cb34460cc-p001
+Archive: N1 | File: ch9.pdf | PDF page: 1
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Think It Over (Page 162)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Think It Over (Page 162).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Think It Over (Page 162)]
+
+1. Water can be obtained from various sources. Are all these samples of water chemically identical?
+
+[Think It Over (Page 162)]
+
+2. Oxygen is sometimes represented as O and sometimes as O2. What is the difference between these symbols?
+
+[Think It Over (Page 162)]
+
+3. Why does dissolved salt in water conduct electricity, but sugar does not?

@@ -1,0 +1,28 @@
+Page: N1-pdf-8b9cb34460cc-p015
+Archive: N1 | File: ch9.pdf | PDF page: 15
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Questions from the Chapter Text (Pages 165–179)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Questions from the Chapter Text (Pages 165–179).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+36. Example 9.2: 12 g of carbon combines with 32 g of oxygen to form 44 g of carbon dioxide. Carbon + Oxygen → Carbon dioxide If 2.4 g of carbon reacts completely with oxygen, how much carbon dioxide will be produced? (Page 166)
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+37. Example 9.3: Sodium chloride (NaCl) contains sodium and chlorine in the mass ratio 23 : 35.5. If 46 g of sodium reacts completely, how much chlorine is needed to form NaCl? (Page 167)
+
+[Questions from the Chapter Text (Pages 165–179)]
+
+38. Example 9.4: Find the molecular mass of water (H2O). Atomic mass — H = 1 u; O = 16 u. (Page 179)

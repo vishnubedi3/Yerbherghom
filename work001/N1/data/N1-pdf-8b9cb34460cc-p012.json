@@ -1,0 +1,40 @@
+{
+ "page_id": "N1-pdf-8b9cb34460cc-p012",
+ "archive": "N1",
+ "source_file": "ch9.pdf",
+ "page_number": 12,
+ "printed_page_label": null,
+ "printed_heading": "Chapter 9 Atomic Foundations of Matter — Questions from the Chapter Text (Pages 165–179)",
+ "page_type": "printed_question_bank",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.",
+  "Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.",
+  "Section for this page: Questions from the Chapter Text (Pages 165–179).",
+  "Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.",
+  "Marks are not printed."
+ ],
+ "questions": [
+  {
+   "n": 29,
+   "section": "Questions from the Chapter Text (Pages 165–179)",
+   "stem": "What is a formula unit? What is formula unit mass? (Page 179)"
+  },
+  {
+   "n": 30,
+   "section": "Questions from the Chapter Text (Pages 165–179)",
+   "stem": "Why is a small difference between two readings of a digital weighing balance not treated as a real change in mass? (Page 164)"
+  },
+  {
+   "n": 31,
+   "section": "Questions from the Chapter Text (Pages 165–179)",
+   "stem": "Why must the conical flask and the balloon both be kept on the weighing balance while the readings are taken? (Page 164)"
+  },
+  {
+   "n": 32,
+   "section": "Questions from the Chapter Text (Pages 165–179)",
+   "stem": "In Activity 9.3, why are both conical flasks kept on the balance? Why is this reaction called an open system? (Page 166)"
+  }
+ ]
+}

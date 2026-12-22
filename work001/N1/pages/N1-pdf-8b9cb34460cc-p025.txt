@@ -1,0 +1,28 @@
+Page: N1-pdf-8b9cb34460cc-p025
+Archive: N1 | File: ch9.pdf | PDF page: 25
+SHA-256: 8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400
+Printed page label: None
+Printed heading: Chapter 9 Atomic Foundations of Matter — Pause and Ponder (Page 177)
+Marks: None
+Page type: printed_question_bank
+
+--- PAGE NOTES ---
+- Printed question bank / in-text question compilation for Chapter 9 Atomic Foundations of Matter (SUPERCOP material). Footer on each page: 'Material Downloaded from SUPERCOP'.
+- Printed 'Answer:' worked answers follow each question. Answers are worked solutions and are NOT copied into the question archive; questions only are recorded.
+- Section for this page: Pause and Ponder (Page 177).
+- Questions stored on the page where the printed 'Question N.' starts. Question numbering restarts in the Exercise section and in each Activity; the section title disambiguates.
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+[Pause and Ponder (Page 177)]
+
+59. Write the formulae for the compounds formed from the following pairs of ions: (i) Fe3+ and OH– (ii) K+ and CO3 2–
+
+[Pause and Ponder (Page 179)]
+
+60. What type of chemical bond is present in a solid compound that does not conduct electricity in the solid state but conducts electricity when dissolved in water?
+
+[Pause and Ponder (Page 179)]
+
+61. Metal M, with two electrons in its valence shell (M shell), reacts with oxygen to form a compound that is slightly soluble in water. Predict its: (i) formula (ii) type of bond (iii) electrical conductivity of its aqueous solution.

@@ -1,0 +1,29 @@
+{
+ "page_id": "N2-pdf-b3acdbfca14a-p004",
+ "archive": "N2",
+ "source_file": "cell mcqs .pdf",
+ "page_number": 4,
+ "printed_page_label": "Page 4",
+ "printed_heading": null,
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 45; section [45]",
+ "figure_reference": null,
+ "page_notes": [
+  "Continuation of 'Choose the correct option from the given options. [45]'.",
+  "Top of page holds options a–d of Q33 from page 3; they are not a question on this page.",
+  "Q44 prints only options a, b and c. Option d is not printed on this page or page 5."
+ ],
+ "questions": [
+  {"n": 34, "section": "Choose the correct option from the given options. [45]", "stem": "The idea ‘omins cellula e cellula’ which means that all living cells arise from preecisting cells was given by:", "options": {"a": "Robery Brown", "b": "Purkinje", "c": "Rudolf Virchow", "d": "Schleiden"}},
+  {"n": 35, "stem": "The infoldings in mitochondria are known as:", "options": {"a": "Cristae.", "b": "Matrix.", "c": "Cisternae.", "d": "Grana"}},
+  {"n": 36, "stem": "The longest cell in the human body is:", "options": {"a": "Nerve cell.", "b": "Muscle cell.", "c": "Liver cell.", "d": "Kidney cell."}},
+  {"n": 37, "stem": "The term ‘cell’ was given by:", "options": {"a": "Leeuwenhoek", "b": "Robert Hooke", "c": "Flemming", "d": "Robert Brown"}},
+  {"n": 38, "stem": "Unicellular organisms take in oxygen and pass out carbon dioxide through:", "options": {"a": "Diffusion.", "b": "Exosmosis.", "c": "Endosmosis.", "d": "Active transport."}},
+  {"n": 39, "stem": "Well defined nucleus is absent in:", "options": {"a": "Plant cell.", "b": "Animal cell.", "c": "Eukaryotic cell.", "d": "Prokaryotic cell."}},
+  {"n": 40, "stem": "Which is the following is known as “physical basis of life”?", "options": {"a": "Gene.", "b": "Protoplasm.", "c": "Nucleolus.", "d": "Mitochondria."}},
+  {"n": 41, "stem": "Which of the following act as garbage disposal system of the cell?", "options": {"a": "Golgi apparatus.", "b": "Lysosome.", "c": "Vacuole.", "d": "Peroxisome."}},
+  {"n": 42, "stem": "Which of the following has an irregular or variable shape?", "options": {"a": "Euglena", "b": "Paramecium", "c": "Amoeba", "d": "Acetabularia"}},
+  {"n": 43, "stem": "Which of the following is incorrect pair?", "options": {"a": "Chloroplast-kitchen of the cell.", "b": "Mitochondria-power house of the cell.", "c": "Lysosome-secretory granules.", "d": "nucleus-brain of the cell."}},
+  {"n": 44, "stem": "Which of these is wrongly matched?", "options": {"a": "Chloroplasts-chlorophyll.", "b": "Elaioplasts-starch.", "c": "Amylosplasts-carbohydrates.", "d": null}, "status": "RECOVERY_REQUIRED", "check_note": "Option (d) is not printed on page 4 or page 5 of this PDF. It must be recovered from another copy of the sheet."}
+ ]
+}

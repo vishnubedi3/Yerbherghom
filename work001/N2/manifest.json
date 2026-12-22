@@ -33,6 +33,57 @@
    }
   },
   {
+   "page_id": "N2-pdf-b3acdbfca14a-p001",
+   "source_file": "cell mcqs .pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 9,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 9
+   }
+  },
+  {
+   "page_id": "N2-pdf-b3acdbfca14a-p002",
+   "source_file": "cell mcqs .pdf",
+   "source_page": 2,
+   "printed_page_label": "Page 2",
+   "question_count": 12,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 12
+   }
+  },
+  {
+   "page_id": "N2-pdf-b3acdbfca14a-p003",
+   "source_file": "cell mcqs .pdf",
+   "source_page": 3,
+   "printed_page_label": "Page 3",
+   "question_count": 12,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 12
+   }
+  },
+  {
+   "page_id": "N2-pdf-b3acdbfca14a-p004",
+   "source_file": "cell mcqs .pdf",
+   "source_page": 4,
+   "printed_page_label": "Page 4",
+   "question_count": 11,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 10,
+    "RECOVERY_REQUIRED": 1
+   }
+  },
+  {
+   "page_id": "N2-pdf-b3acdbfca14a-p005",
+   "source_file": "cell mcqs .pdf",
+   "source_page": 5,
+   "printed_page_label": null,
+   "question_count": 1,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 1
+   }
+  },
+  {
    "page_id": "N2-pdf-cc597916edb3-p001",
    "source_file": "Cell_Questions_-2.pdf",
    "source_page": 1,
@@ -44,10 +95,11 @@
   }
  ],
  "totals": {
-  "pages": 4,
-  "questions": 69,
+  "pages": 9,
+  "questions": 114,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 69
+   "AI_VERIFIED_COMPLETE": 113,
+   "RECOVERY_REQUIRED": 1
   }
  }
 }

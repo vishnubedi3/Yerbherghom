@@ -1,0 +1,20 @@
+Page: N1-pdf-f50bf0b4d8a7-p020
+Archive: N1 | File: iesc102 (1).pdf | PDF page: 20
+SHA-256: f50bf0b4d8a7fb0c7b9adffd335acd0d29d807336c0e011cce0ce898aac22a5c
+Printed page label: None
+Printed heading: End-of-chapter questions — Revise, Reflect, Refine (Q14-Q16)
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Textbook chapter Cell: The Building Block of Life (Grade 9 Exploration), PDF page 20. End-of-chapter question set; Q14-Q16 printed on this page.
+- Questions only recorded (subparts/options kept inline as printed in the text layer). Marks are not printed.
+- No answer key page in this chapter.
+
+--- PRINTED QUESTIONS ---
+
+14. The cell membrane of a cell is made up of proteins and lipids. Which cell organelles help in the synthesis of cell membrane? Write the path of these compounds from their site of synthesis to the cell membrane and show this through a labelled diagram.
+
+15. What would happen if gametes are formed by mitotic divisions?
+
+16. A farmer, Deepa, was very happy with the harvest of amla (Indian Gooseberry) and lemons on her farm. However, she could sell only one- fourth of the produce in the local market. Recognising that a significant amount of produce may be lost post-harvest, she employed a traditional yet scientifically sound method to extend the shelf life of amla and lemons. She turned perishable produce into profitable products, such as pickles and sharbat. She used the excess produce to prepare pickles, murabbas, and sharbat by adding appropriate amounts of salt, sugar, or jaggery to small pieces of fruit and their juices. These were then stored in small glass bottles for sale, helping her prevent the wastage of post-harvest produce. This shift from farming to agro-processing would strengthen food security and boost the local economy, creating a sustainable model that cuts waste while increasing her income. Based on the above passage answer the following questions: (i) Which scientific concept has the farmer applied in the preservation of the farm produce? (ii) How does the addition of high concentrations of salt and sugar create an environment that prevents the growth of spoilage-causing bacteria and fungi? (iii) Suggest a healthy recipe of this kind for food preservation. (iv) What are the scientific values addressed in this case? What is the future of the development of synthetic cells using non-living chemicals? If a synthetic cell is developed, what may be the related ethical issues?

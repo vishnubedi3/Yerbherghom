@@ -939,6 +939,36 @@
    }
   },
   {
+   "page_id": "N1-pdf-a0d1f9b22e6b-p017",
+   "source_file": "iesc103.pdf",
+   "source_page": 17,
+   "printed_page_label": null,
+   "question_count": 6,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 6
+   }
+  },
+  {
+   "page_id": "N1-pdf-a0d1f9b22e6b-p018",
+   "source_file": "iesc103.pdf",
+   "source_page": 18,
+   "printed_page_label": null,
+   "question_count": 2,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 2
+   }
+  },
+  {
+   "page_id": "N1-pdf-a0d1f9b22e6b-p019",
+   "source_file": "iesc103.pdf",
+   "source_page": 19,
+   "printed_page_label": null,
+   "question_count": 7,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 7
+   }
+  },
+  {
    "page_id": "N1-pdf-ad8d9935fcc5-p001",
    "source_file": "Science_Class_9_Asexual_Reproduction.pdf",
    "source_page": 1,
@@ -1130,6 +1160,56 @@
    }
   },
   {
+   "page_id": "N1-pdf-d588c71178ea-p020",
+   "source_file": "iesc109.pdf",
+   "source_page": 20,
+   "printed_page_label": null,
+   "question_count": 6,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 6
+   }
+  },
+  {
+   "page_id": "N1-pdf-d588c71178ea-p021",
+   "source_file": "iesc109.pdf",
+   "source_page": 21,
+   "printed_page_label": null,
+   "question_count": 6,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 6
+   }
+  },
+  {
+   "page_id": "N1-pdf-d588c71178ea-p022",
+   "source_file": "iesc109.pdf",
+   "source_page": 22,
+   "printed_page_label": null,
+   "question_count": 3,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 3
+   }
+  },
+  {
+   "page_id": "N1-pdf-e00c130dbb0b-p018",
+   "source_file": "iesc111.pdf",
+   "source_page": 18,
+   "printed_page_label": null,
+   "question_count": 9,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 9
+   }
+  },
+  {
+   "page_id": "N1-pdf-e00c130dbb0b-p019",
+   "source_file": "iesc111.pdf",
+   "source_page": 19,
+   "printed_page_label": null,
+   "question_count": 4,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 4
+   }
+  },
+  {
    "page_id": "N1-pdf-e4836138d271-p001",
    "source_file": "1785577608795_ANIMAL TISSUE.pdf",
    "source_page": 1,
@@ -1138,13 +1218,53 @@
    "statuses": {
     "AI_VERIFIED_COMPLETE": 48
    }
+  },
+  {
+   "page_id": "N1-pdf-f50bf0b4d8a7-p017",
+   "source_file": "iesc102 (1).pdf",
+   "source_page": 17,
+   "printed_page_label": null,
+   "question_count": 2,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 2
+   }
+  },
+  {
+   "page_id": "N1-pdf-f50bf0b4d8a7-p018",
+   "source_file": "iesc102 (1).pdf",
+   "source_page": 18,
+   "printed_page_label": null,
+   "question_count": 5,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 5
+   }
+  },
+  {
+   "page_id": "N1-pdf-f50bf0b4d8a7-p019",
+   "source_file": "iesc102 (1).pdf",
+   "source_page": 19,
+   "printed_page_label": null,
+   "question_count": 6,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 6
+   }
+  },
+  {
+   "page_id": "N1-pdf-f50bf0b4d8a7-p020",
+   "source_file": "iesc102 (1).pdf",
+   "source_page": 20,
+   "printed_page_label": null,
+   "question_count": 3,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 3
+   }
   }
  ],
  "totals": {
-  "pages": 114,
-  "questions": 880,
+  "pages": 126,
+  "questions": 939,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 877,
+   "AI_VERIFIED_COMPLETE": 936,
    "RECOVERY_REQUIRED": 3
   }
  }

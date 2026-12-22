@@ -1,0 +1,86 @@
+Page: N1-img-a910200a2986
+Archive: N1 | File: IMG-20260725-WA0005.jpg | PDF page: None
+SHA-256: a910200a29862a8c6c4836881ce7a96b01584c42c8138ea2053dc05fecaad251
+Printed page label: 1
+Printed heading: SKILL-ED GLOBIZENS SCHOOL — PA-01 (2026-27) — SCIENCE (086) — CLASS – IX (SET- B) — Max. Marks: 40 — Time Allowed: 2 hours
+Marks: Max. Marks: 40
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: SKILL-ED GLOBIZENS SCHOOL; PA-01 (2026-27); SCIENCE (086); CLASS – IX (SET- B); Max. Marks: 40; Time Allowed: 2 hours.
+- General Instructions: This question paper consists 3 sections. Section A is Biology, Section B is Chemistry and Section C is Physics. All questions are compulsory.
+- Section headings: Section -A (Biology) 16 marks; Section- B Chemistry (MM: 12 marks). Section C is not in the photograph.
+- Q3 and Q4 are assertion-reason questions. The printed option set (a)-(d) is given once after Q2 and applies to both.
+- Q7 is a case study with printed sub-questions Q1, Q2, Q3.
+- The Long Question block prints items a)-e), each with (1) mark, under the heading 'IV – Long Question / Give Reason (Any 20 of 25 words)'. They are stored as questions 8-12 with printed labels a)-e).
+- Section B Q1 prints options (a) and (b) only; the rest of the question is cut off at the bottom of the photograph. Marked RECOVERY_REQUIRED.
+- A second photograph, N1-img-fd2346c908b6 (IMG-20260725-WA0007.jpg), shows the same page. It is not a second set; the ledger notes it as a duplicate capture.
+
+--- PRINTED QUESTIONS ---
+
+[Section -A (Biology) 16 marks]
+
+1. If a cell is placed in a hypertonic solution, what will happen to the cell?
+   [Marks: (1)]
+   i) It will swell up
+   ii) It will shrink
+   iii) It will remain of same size
+   iv) It will burst immediately
+
+2. Which organelle plays a crucial role in detoxifying many poisons and drugs in the liver of vertebrates ?1
+   i) Golgi apparatus
+   ii) Smooth endoplasmic reticulum
+   iii) Mitochondria
+   iv) Vacuole
+   [CHECK NOTE: The stem ends with printed '?1'. No mark is clearly visible at the right of Q2 in the photograph.]
+
+3. Assertion: Chromosomes are made up of DNA + proteins. Reason: DNA contains the genetic information for inheritance of traits.
+   [Marks: (1)]
+   (a) Assertion is false but Reason is true.
+   (b) Assertion is true but Reason is false.
+   (c) Both Assertion & Reason are true but Reason is not the correct explanation of Assertion.
+   (d) Both Assertion and Reason are true and Reason is the correct explanation of Assertion.
+   [CHECK NOTE: Shared assertion-reason options printed once after Q2; repeated here.]
+
+4. Assertion: Plastids are found in all eukaryotic cells. Reason: Plastids help in storage and photosynthesis.
+   [Marks: (1)]
+   (a) Assertion is false but Reason is true.
+   (b) Assertion is true but Reason is false.
+   (c) Both Assertion & Reason are true but Reason is not the correct explanation of Assertion.
+   (d) Both Assertion and Reason are true and Reason is the correct explanation of Assertion.
+   [CHECK NOTE: Shared assertion-reason options printed once after Q2; repeated here.]
+
+5. Name the cell organelle that is absent in animal cell but present in plant cell. Give its functions also.
+   [Marks: (2)]
+
+6. Why high concentration of salt and sugar are used in food preservation? Explain it briefly.
+   [Marks: (2)]
+
+7. Case Study. A science teacher told students that muscle cells have more mitochondria than fat cells. She asked them to observe muscle cells under a microscope. Children observe oval shaped structure with two membranes. They observe few finger like projections also. After viewing muscle cells under microscope teacher discussed the structure and function of muscle cells. Answer the following questions:
+   Q1. Why do muscle cells have more mitochondria? (1)
+   Q2. What is the other name of mitochondria and why? (1)
+   Q3. Which process takes place inside mitochondria? (1)
+
+[IV – Long Question / Give Reason (Any 20 of 25 words)]
+
+a). Why is the cell membrane called selectively permeable?
+   [Marks: (1)]
+
+b). What would happen if the plasma membrane ruptures?
+   [Marks: (1)]
+
+c). What is the role of Golgi apparatus?
+   [Marks: (1)]
+
+d). Why are lysosomes called the suicidal bags of the cell?
+   [Marks: (1)]
+
+e). What will happen if a plant cell is kept in concentrated salt solution?
+   [Marks: (1)]
+
+[Section- B Chemistry (MM: 12 marks) — Multiple choice questions-]
+
+B1. Choose the correct options, and explain the reason for the correct and incorrect options. Which among the following mixtures show the Tyndall Effect? A mixture of:
+   (a) air and dust particles.
+   (b) copper sulfate and water
+   [CHECK NOTE: The photograph cuts off after option (b). The rest of the question and its marks line '(1×2=2marks)' heading are in the frame, but options (c) and (d) are not. Needs a full-page photo.]

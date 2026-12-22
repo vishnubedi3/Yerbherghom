@@ -3,6 +3,27 @@
  "archive": "N1",
  "pages": [
   {
+   "page_id": "N1-img-97d85b4315f7",
+   "source_file": "IMG-20260621-WA0025.jpg",
+   "source_page": null,
+   "printed_page_label": "2/11",
+   "question_count": 11,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 11
+   }
+  },
+  {
+   "page_id": "N1-img-a910200a2986",
+   "source_file": "IMG-20260725-WA0005.jpg",
+   "source_page": null,
+   "printed_page_label": "1",
+   "question_count": 13,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 12,
+    "RECOVERY_REQUIRED": 1
+   }
+  },
+  {
    "page_id": "N1-pdf-0ac0cde4c22a-p001",
    "source_file": "Self_Assignment_Three_Diversity_in_the_Living_World.pdf",
    "source_page": 1,
@@ -395,11 +416,11 @@
   }
  ],
  "totals": {
-  "pages": 39,
-  "questions": 523,
+  "pages": 41,
+  "questions": 547,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 522,
-   "RECOVERY_REQUIRED": 1
+   "AI_VERIFIED_COMPLETE": 545,
+   "RECOVERY_REQUIRED": 2
   }
  }
 }

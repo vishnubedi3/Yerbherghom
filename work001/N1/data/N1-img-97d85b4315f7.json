@@ -1,0 +1,31 @@
+{
+ "page_id": "N1-img-97d85b4315f7",
+ "archive": "N1",
+ "source_file": "IMG-20260621-WA0025.jpg",
+ "page_number": null,
+ "printed_page_label": "2/11",
+ "printed_heading": "PROBLEMS FOR PRACTICE",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed page 2/11, heading PROBLEMS FOR PRACTICE.",
+  "Printed answers in square brackets [Ans. ...] and the printed Hint/worked solution under Q10 are answers/worked solutions. They are NOT copied into the question archive. Questions only are recorded.",
+  "Decimal points are printed as a middle dot (for example 1·10 g/mL, 33·57%, 5·0%). Kept as printed.",
+  "Q10 has a printed hint with a worked calculation; excluded as worked solution.",
+  "Marks are not printed on this page."
+ ],
+ "questions": [
+  {"n": 1, "stem": "15 g of common salt are dissolved in water. The solution was found to weigh 115 g. Calculate the mass by mass percentage of common salt in the solution."},
+  {"n": 2, "stem": "A solution is prepared by dissolving 5 g of urea in 95 g of water. What is the mass by mass percentage of urea in the solution ?"},
+  {"n": 3, "stem": "Calculate the masses of cane sugar and water required to prepare 200 g of 15% mass by mass solution of cane sugar in water."},
+  {"n": 4, "stem": "It is desired to prepare 500 g of 10% mass by mass percentage of urea in water. How much urea should be dissolved in how much volume of water ? Density of water is 1 g mL^-1."},
+  {"n": 5, "stem": "15 mL of ethyl alcohol is mixed with 60 mL of gasoline. Calculate the volume by volume percentage of the solution."},
+  {"n": 6, "stem": "What volume of alcohol and what volume of water must be mixed together to prepare 250 mL of 60% volume by volume solution of alcohol in water ?"},
+  {"n": 7, "stem": "3 g of a solute are dissolved in 30 g of water to form a saturated solution at 298 K. Calculate the solubility of the solute at this temperature."},
+  {"n": 8, "stem": "", "subparts": ["(a) What mass of potassium chloride would be needed to form a saturated solution in 50 g of water at 313 K ? Given the solubility of the salt = 40 g/100 g of water at this temperature.", "(b) What will happen if the solution at this temperature is cooled ?"]},
+  {"n": 9, "stem": "Calculate the percentage composition in terms of mass of a solution obtained by mixing 300 g of 25% and 400 g of a 40% solution by mass."},
+  {"n": 10, "stem": "Calculate the mass of sulphuric acid present in 100 mL of 15% mass by mass solution of sulphuric acid. (density = 1·10 g/mL)"},
+  {"n": 11, "stem": "How many litres of a 5·0% (w/v) glucose solution would you take to obtain 75 g glucose."}
+ ]
+}

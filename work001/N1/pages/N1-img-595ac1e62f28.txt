@@ -1,0 +1,109 @@
+Page: N1-img-595ac1e62f28
+Archive: N1 | File: IMG-20261010-WA0002.jpg | PDF page: None
+SHA-256: 595ac1e62f28904d174ea4d705cfe7918051d2de9c1fd790414cc75a9d8dd922
+Printed page label: None
+Printed heading: RUDRAKSHA ACADEMY — CLASS 9 – PHYSICS TEST — Topics: Motion & Force and Laws of Motion — Maximum Marks: 30 — Time Allowed: 1 Hour
+Marks: Maximum Marks: 30
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed test paper. General Instructions: 1. All questions are compulsory. 2. Show complete calculations in numerical questions. 3. Use proper SI units wherever required.
+- Sections A (5×1=5), B (5×2=10), C (3×3=9), D (2×3=6). Marks per question stored in marks field.
+- Footer: Best of Luck! | Gather To Learn.
+
+--- PRINTED QUESTIONS ---
+
+[Section A – Multiple Choice Questions (5 × 1 = 5 Marks)]
+
+Q1.. The slope of a distance–time graph represents:
+   [Marks: (1)]
+   (a) Acceleration
+   (b) Speed
+   (c) Force
+   (d) Momentum
+
+[Section A – Multiple Choice Questions (5 × 1 = 5 Marks)]
+
+Q2.. The SI unit of momentum is:
+   [Marks: (1)]
+   (a) kg m/s
+   (b) kg m/s²
+   (c) N/m
+   (d) m/s²
+
+[Section A – Multiple Choice Questions (5 × 1 = 5 Marks)]
+
+Q3.. A body moving with uniform velocity has:
+   [Marks: (1)]
+   (a) Constant acceleration
+   (b) Zero acceleration
+   (c) Increasing acceleration
+   (d) Decreasing speed
+
+[Section A – Multiple Choice Questions (5 × 1 = 5 Marks)]
+
+Q4.. Newton’s third law of motion is related to:
+   [Marks: (1)]
+   (a) Inertia
+   (b) Force and acceleration
+   (c) Action and reaction
+   (d) Momentum only
+
+[Section A – Multiple Choice Questions (5 × 1 = 5 Marks)]
+
+Q5.. Which of the following has the greatest inertia?
+   [Marks: (1)]
+   (a) A 2 kg object
+   (b) A 5 kg object
+   (c) A 10 kg object
+   (d) A 1 kg object
+
+[Section B – Short Answer Questions (5 × 2 = 10 Marks)]
+
+Q6.. Differentiate between distance and displacement. Give one example.
+   [Marks: (2)]
+
+[Section B – Short Answer Questions (5 × 2 = 10 Marks)]
+
+Q7.. Define acceleration. Write its SI unit and formula.
+   [Marks: (2)]
+
+[Section B – Short Answer Questions (5 × 2 = 10 Marks)]
+
+Q8.. State Newton’s first law of motion. Why is it also called the law of inertia?
+   [Marks: (2)]
+
+[Section B – Short Answer Questions (5 × 2 = 10 Marks)]
+
+Q9.. A car increases its velocity from 10 m/s to 25 m/s in 5 seconds. Calculate its acceleration.
+   [Marks: (2)]
+
+[Section B – Short Answer Questions (5 × 2 = 10 Marks)]
+
+Q10.. Why does a passenger fall forward when a moving bus suddenly stops? Explain using Newton’s laws of motion.
+   [Marks: (2)]
+
+[Section C – Numericals and Conceptual Questions (3 × 3 = 9 Marks)]
+
+Q11.. A train starts from rest and accelerates uniformly at 2 m/s² for 10 seconds. Calculate: (a) Its final velocity (b) The distance travelled during this time.
+   [Marks: (3)]
+
+[Section C – Numericals and Conceptual Questions (3 × 3 = 9 Marks)]
+
+Q12.. A ball of mass 500 g is moving with a velocity of 8 m/s. Calculate its momentum. If it is brought to rest in 0.2 seconds, calculate the magnitude of the force applied.
+   [Marks: (3)]
+
+[Section C – Numericals and Conceptual Questions (3 × 3 = 9 Marks)]
+
+Q13.. A car travelling at 20 m/s is brought to rest in 5 seconds by applying brakes. Calculate: (a) Its acceleration (b) The distance travelled before stopping.
+   [Marks: (3)]
+
+[Section D – Long Answer Questions (2 × 3 = 6 Marks)]
+
+Q14.. State Newton’s second law of motion. Derive the relation F = ma for a body of constant mass.
+   [Marks: (3)]
+
+[Section D – Long Answer Questions (2 × 3 = 6 Marks)]
+
+Q15.. A cricket ball of mass 150 g moving at 20 m/s is hit by a bat and moves in the opposite direction at 30 m/s. If the contact time is 0.01 seconds, calculate: (a) The change in momentum of the ball (b) The magnitude of the average force exerted by the bat.
+   [Marks: (3)]

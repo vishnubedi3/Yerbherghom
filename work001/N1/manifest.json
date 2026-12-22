@@ -13,6 +13,16 @@
    }
   },
   {
+   "page_id": "N1-img-2643cc5737f6",
+   "source_file": "IMG-20260921-WA0013.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 1,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 1
+   }
+  },
+  {
    "page_id": "N1-img-2fbb28c620ec",
    "source_file": "IMG-20260818-WA0001.jpg",
    "source_page": null,
@@ -20,6 +30,46 @@
    "question_count": 2,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 2
+   }
+  },
+  {
+   "page_id": "N1-img-51eb12d9be02",
+   "source_file": "IMG-20260917-WA0031.jpg",
+   "source_page": null,
+   "printed_page_label": "2/48",
+   "question_count": 12,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 12
+   }
+  },
+  {
+   "page_id": "N1-img-57d3a6b4f40c",
+   "source_file": "IMG-20260924-WA0000.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 50,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 50
+   }
+  },
+  {
+   "page_id": "N1-img-595ac1e62f28",
+   "source_file": "IMG-20261010-WA0002.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 15,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 15
+   }
+  },
+  {
+   "page_id": "N1-img-5ae2c55ccdf9",
+   "source_file": "IMG-20261128-WA0033.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 1,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 1
    }
   },
   {
@@ -1261,10 +1311,10 @@
   }
  ],
  "totals": {
-  "pages": 126,
-  "questions": 939,
+  "pages": 131,
+  "questions": 1018,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 936,
+   "AI_VERIFIED_COMPLETE": 1015,
    "RECOVERY_REQUIRED": 3
   }
  }

@@ -1,0 +1,87 @@
+Page: N1-img-51eb12d9be02
+Archive: N1 | File: IMG-20260917-WA0031.jpg | PDF page: None
+SHA-256: 51eb12d9be029bd7b12951f5bcc39d94ec99e9f47c4c5802d3fee37647dfc3a5
+Printed page label: 2/48
+Printed heading: Pradeep's SCIENCE : CHEMISTRY — Multiple Choice Questions (Q43-Q54) and Assertion-Reason Type Questions instructions
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 2/48 (Pradeep's Science: Chemistry). MCQs Q43-Q54 recorded.
+- At bottom: 'II. Assertion-Reason Type Questions — For question numbers 55 to 68, two statements are given — one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer ... codes (a)-(d)'. The statements of Q55-Q68 are on the facing page/column and not visible in this photo; only the instructions and codes are visible, so no Q55-Q68 records.
+- Marks are not printed on the MCQ items.
+- Right side shows part of the answer-key column/next page; not copied.
+
+--- PRINTED QUESTIONS ---
+
+43. The mass of glucose and mass of water required to make 250 g of 25% solution of glucose are
+   (a) (a) 125 g of glucose and 250 g of water
+   (b) (b) 62.5 g of glucose and 187.5 g of water
+   (c) (c) 105 g of glucose and 150 g of water
+   (d) (d) 65.5 g of glucose and 157 g of H₂O
+
+44. 2.5 g of a solute are dissolved in 25 g of water to form a saturated solution at 298 K. The solubility of solute at this temperature is
+   (a) (a) 15 g
+   (b) (b) 12.5 g
+   (c) (c) 10 g
+   (d) (d) 20 g
+
+45. Which of the following statement/s is/are correct ? I. The quality of air is expressed in ppm. II. Supersaturated solutions contain more solute than the solubility of that solute at that particular temperature. III. Solubility of solid solutes does not depend on temperature. IV. Solubility of gases in solvents depends upon the pressure acting on the solution.
+   (a) (a) only (I) and (II) are correct
+   (b) (b) only (I) and (III) are correct
+   (c) (c) only (I), (II) and (IV) are correct
+   (d) (d) only (I), (II) and (III) are correct
+
+46. A 10% mass/mass solution of sugar is prepared by dissolving
+   (a) (a) 10 g of sugar in 90 g of H₂O
+   (b) (b) 10 g of sugar in 100 g of H₂O
+   (c) (c) 10 g of sugar in some water and making the total volume to 100 ml
+   (d) (d) 10 g of sugar in 100 ml of water
+
+47. Which of the following options represent 0·01% (by mass) solution of sodium chloride in water ?
+   (a) (a) 1·00 g of NaCl + 100 g of water
+   (b) (b) 0·11 g of NaCl + 100 g of water
+   (c) (c) 0·01 g of NaCl + 99·99 g of water
+   (d) (d) 0·10 g of NaCl + 99·90 g of water
+
+48. A solution contains 5 mL of alcohol in 70 mL of water. The volume by volume percentage of solution is
+   (a) (a) 6·33%
+   (b) (b) 6·55%
+   (c) (c) 6·66%
+   (d) (d) 6·75%
+
+49. What is the mass by volume percentage of 15% solution of sulphuric acid in water ? (density = 1·10 g mL⁻¹)
+   (a) (a) 15·1%
+   (b) (b) 15·2%
+   (c) (c) 15·25%
+   (d) (d) 15·30%
+
+50. Which of the following statement is incorrect ?
+   (a) (a) Whenever a saturated solution at a particular temperature is heated, it becomes unsaturated.
+   (b) (b) Whenever a saturated solution is allowed to cool, some of the dissolved substance gets separated.
+   (c) (c) Solubility of gases in liquids decreases when temperature is increased.
+   (d) (d) Solubility of gases in liquids decreases when pressure is increased.
+
+51. The solubility of KNO₃ at 373 K is 62 g/100 g H₂O. What amount of KNO₃ when present in 100 g H₂O at 373 K will represent a super saturated solution ?
+   (a) (a) 53 g
+   (b) (b) 31 g
+   (c) (c) 62 g
+   (d) (d) 70 g
+
+52. Which of the following statement is incorrect ?
+   (a) (a) When a saturated solution at a particular temperature is heated, it becomes unsaturated.
+   (b) (b) The solubility of Na₂CO₃·H₂O which dissolves with evolution of heat decreases with temperature.
+   (c) (c) The solubility of gases in liquids decreases with decreasing the pressure.
+   (d) (d) A sample of water which boils at 102°C will freeze at 0°C.
+
+53. The boiling point of four samples of water was determined at one atmosphere pressure. Which of the following samples contains pure water ?
+   (a) (a) Sea water
+   (b) (b) Rain water
+   (c) (c) Tap water
+   (d) (d) River water
+
+54. The identity of two pure organic solids can be ascertained by determining their
+   (a) (a) solubility
+   (b) (b) dipole moments
+   (c) (c) refractive indices
+   (d) (d) mixture melting point

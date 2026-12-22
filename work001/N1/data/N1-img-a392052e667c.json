@@ -1,0 +1,197 @@
+{
+ "page_id": "N1-img-a392052e667c",
+ "archive": "N1",
+ "source_file": "IMG-20261017-WA0001.jpg",
+ "page_number": null,
+ "printed_page_label": null,
+ "printed_heading": "Rudraksha Academy — Building Bright Futures — Test: Asexual Reproduction — Class – 9 (Science)",
+ "page_type": "printed_worksheet",
+ "marks": "Section A: (1 × 10 = 10 marks); Section B: (2 × 5 = 10 marks); Section C: (5 × 2 = 10 marks)",
+ "figure_reference": null,
+ "page_notes": [
+  "Printed test paper with name/class/roll/date blanks. Section A MCQs Q1-Q10; Section B short answers Q11-Q15 (2–3 sentences); Section C long answers Q16-Q20 (4–5 sentences).",
+  "Q1-Q20 recorded with marks and options. Footer: Learn + Practice + Excel."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following is an example of asexual reproduction in plants?",
+   "options": {
+    "A": "Seed formation",
+    "B": "Spore formation",
+    "C": "Pollination",
+    "D": "Fertilization"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 2,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "Budding is a method of asexual reproduction seen in:",
+   "options": {
+    "A": "Amoeba",
+    "B": "Hydra",
+    "C": "Yeast",
+    "D": "Fern"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 3,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "Which organism reproduces by fragmentation?",
+   "options": {
+    "A": "Earthworm",
+    "B": "Planaria",
+    "C": "Mango",
+    "D": "Frog"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 4,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "In which of the following, spore formation is a common method of asexual reproduction?",
+   "options": {
+    "A": "Algae",
+    "B": "Fungi",
+    "C": "Bryophytes",
+    "D": "All of these"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 5,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "Which part is responsible for producing new plants in Bryophyllum?",
+   "options": {
+    "A": "Leaves",
+    "B": "Roots",
+    "C": "Flowers",
+    "D": "Seeds"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 6,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "A new individual formed from a single parent is called:",
+   "options": {
+    "A": "Zygote",
+    "B": "Clone",
+    "C": "Gamete",
+    "D": "Embryo"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 7,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following is a natural method of vegetative propagation?",
+   "options": {
+    "A": "Grafting",
+    "B": "Layering",
+    "C": "Cutting",
+    "D": "All of these"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 8,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "In which organism does binary fission occur?",
+   "options": {
+    "A": "Paramecium",
+    "B": "Spirogyra",
+    "C": "Mushroom",
+    "D": "Hydra"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 9,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following is NOT a method of asexual reproduction in plants?",
+   "options": {
+    "A": "Runners",
+    "B": "Tubers",
+    "C": "Seeds",
+    "D": "Suckers"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 10,
+   "section": "Section A – Multiple Choice Questions (MCQs)",
+   "stem": "The process of producing new individuals from vegetative parts is called:",
+   "options": {
+    "A": "Regeneration",
+    "B": "Fragmentation",
+    "C": "Vegetative propagation",
+    "D": "Spore formation"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 11,
+   "section": "Section B – Short Answer Questions",
+   "stem": "What is asexual reproduction? Give one example.",
+   "marks": "(2)"
+  },
+  {
+   "n": 12,
+   "section": "Section B – Short Answer Questions",
+   "stem": "Name two organisms that reproduce by budding.",
+   "marks": "(2)"
+  },
+  {
+   "n": 13,
+   "section": "Section B – Short Answer Questions",
+   "stem": "How is fragmentation different from binary fission?",
+   "marks": "(2)"
+  },
+  {
+   "n": 14,
+   "section": "Section B – Short Answer Questions",
+   "stem": "What is vegetative propagation? Give one example of a plant that shows this method.",
+   "marks": "(2)"
+  },
+  {
+   "n": 15,
+   "section": "Section B – Short Answer Questions",
+   "stem": "Why is asexual reproduction beneficial for an organism?",
+   "marks": "(2)"
+  },
+  {
+   "n": 16,
+   "section": "Section C – Long Answer Questions",
+   "stem": "Explain the different methods of asexual reproduction in plants with suitable examples.",
+   "marks": "(5)"
+  },
+  {
+   "n": 17,
+   "section": "Section C – Long Answer Questions",
+   "stem": "Describe the process of spore formation in fungi. How is it useful for them?",
+   "marks": "(5)"
+  },
+  {
+   "n": 18,
+   "section": "Section C – Long Answer Questions",
+   "stem": "What is the significance of vegetative propagation in agriculture? Give two examples.",
+   "marks": "(5)"
+  },
+  {
+   "n": 19,
+   "section": "Section C – Long Answer Questions",
+   "stem": "Compare binary fission and multiple fission.",
+   "marks": "(5)"
+  },
+  {
+   "n": 20,
+   "section": "Section C – Long Answer Questions",
+   "stem": "Discuss the advantages and disadvantages of asexual reproduction in organisms.",
+   "marks": "(5)"
+  }
+ ]
+}

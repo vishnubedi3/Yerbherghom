@@ -1,0 +1,16 @@
+Page: N1-img-b65b0fc368e9
+Archive: N1 | File: IMG-20261128-WA0032.jpg | PDF page: None
+SHA-256: b65b0fc368e9245d4e6b731f7c1d72f4ba5229bb2c15ae5880b71e4f818abbb2
+Printed page label: None
+Printed heading: Printed question Q.11 — average atomic mass of element X
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Close-up photo of printed question Q.11 with options cut off below the frame.
+- Q.11 stem recorded; option lines are not visible in the photo.
+
+--- PRINTED QUESTIONS ---
+
+11. The average atomic mass of a sample of an element X is 16·2 u. What are the percentages of isotopes 16/8 X and 18/8 X in the sample?
+   [CHECK NOTE: Photo shows the question stem only; the options are cut off at the right/bottom edge.]

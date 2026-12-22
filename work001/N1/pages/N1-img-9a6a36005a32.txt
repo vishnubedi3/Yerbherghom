@@ -1,0 +1,93 @@
+Page: N1-img-9a6a36005a32
+Archive: N1 | File: IMG-20260921-WA0017.jpg | PDF page: None
+SHA-256: 9a6a36005a320045d4fe6bb9a2feb256b3dd640f72c13068a572559bd67b5820
+Printed page label: None
+Printed heading: RUDRAKSHA ACADEMY — Gather To Learn — Class 9 – Physics — Important Questions (Motion & Force and Laws of Motion)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed question sheet with two sections: Motion (Q1-Q10), Force and Laws of Motion (Q11-Q20).
+- Q1-Q20 recorded. No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Motion]
+
+1. Define distance and displacement. Give two differences between them.
+
+[Motion]
+
+2. What is uniform motion and non-uniform motion? Give one example of each.
+
+[Motion]
+
+3. A car travels 120 km in 3 hours. Calculate its average speed.
+
+[Motion]
+
+4. Differentiate between speed and velocity with suitable examples.
+
+[Motion]
+
+5. A body starts from rest and reaches a velocity of 20 m/s in 5 s. Find its acceleration.
+
+[Motion]
+
+6. Derive the three equations of motion using a velocity-time graph.
+
+[Motion]
+
+7. A car moving at 15 m/s is brought to rest uniformly in 5 seconds. Calculate its acceleration and distance travelled.
+
+[Motion]
+
+8. What does the slope of a distance-time graph represent? Explain with the help of a graph.
+
+[Motion]
+
+9. A train starts from rest and accelerates uniformly at 0.5 m/s² for 20 s. Find: (a) final velocity (b) distance travelled.
+
+[Motion]
+
+10. A body is moving with a velocity of 10 m/s. It accelerates uniformly at 2 m/s² for 5 seconds. Find its final velocity and distance travelled.
+
+[Force and Laws of Motion]
+
+11. Define force. Explain how force can change the state of motion of an object.
+
+[Force and Laws of Motion]
+
+12. State Newton's First Law of Motion and explain why it is also called the law of inertia.
+
+[Force and Laws of Motion]
+
+13. What is inertia? Explain the three types of inertia with suitable examples.
+
+[Force and Laws of Motion]
+
+14. State Newton's Second Law of Motion and derive the relation F = ma.
+
+[Force and Laws of Motion]
+
+15. A force of 20 N acts on a body of mass 5 kg. Calculate its acceleration.
+
+[Force and Laws of Motion]
+
+16. State Newton's Third Law of Motion. Give three examples from daily life.
+
+[Force and Laws of Motion]
+
+17. Why does a passenger fall forward when a moving bus suddenly stops? Explain using Newton's laws.
+
+[Force and Laws of Motion]
+
+18. A body of mass 10 kg is moving with a velocity of 5 m/s. Calculate its momentum.
+
+[Force and Laws of Motion]
+
+19. A force of 50 N acts on a body of mass 10 kg initially at rest. Find its acceleration and velocity after 4 seconds.
+
+[Force and Laws of Motion]
+
+20. A bullet of mass 20 g moving with a velocity of 400 m/s strikes a wooden block and comes to rest in 0.02 s. Calculate the change in momentum and the average force exerted by the block on the bullet.

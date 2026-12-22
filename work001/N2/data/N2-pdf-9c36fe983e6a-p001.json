@@ -1,0 +1,41 @@
+{
+ "page_id": "N2-pdf-9c36fe983e6a-p001",
+ "archive": "N2",
+ "source_file": "cell assignment .pdf",
+ "page_number": 1,
+ "printed_page_label": "Page 1",
+ "printed_heading": "Rudraksha Academy — STD 9 Science [Exploration] — Date : 01-06-2026 — Total Marks : 42 — cell",
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 42",
+ "figure_reference": null,
+ "page_notes": [
+  "Header: Rudraksha Academy; STD 9 Science [Exploration]; Date : 01-06-2026; Total Marks : 42; cell.",
+  "Section mark printed at right: [42] for 'Answer the Questions in brief.'",
+  "Q11 has printed subparts a–d; Q12 has printed subparts a–b.",
+  "Printed wording kept as printed: Q15 has 'plasma, membrane'; Q17 ends with a full stop.",
+  "Text-layer extraction put question numbers after text. Numbers here follow the printed page image."
+ ],
+ "questions": [
+  {"n": 1, "section": "Answer the Questions in brief. [42]", "stem": "“Lysosomes are known as suicide bags.” Why?"},
+  {"n": 2, "stem": "Name the biomolecules present in plasma membrane."},
+  {"n": 3, "stem": "Name the largest plant cell."},
+  {"n": 4, "stem": "Name two cell organelles, which contain their own genetic material."},
+  {"n": 5, "stem": "What are three main functional regions of the cell?"},
+  {"n": 6, "stem": "What for ATP stand?"},
+  {"n": 7, "stem": "What is meant by selectively permeable membrane?"},
+  {"n": 8, "stem": "What is plasma membrane?"},
+  {"n": 9, "stem": "What is the characteristic of nuclear envelope?"},
+  {"n": 10, "stem": "What is the chemical composition of cell wall in plants and fungi respectively?"},
+  {"n": 11, "stem": "What is the location of following in the cell:", "subparts": ["a. Chromatin.", "b. Chromosome.", "c. Tonoplast.", "d. Nucleolus."]},
+  {"n": 12, "stem": "What is the main function of each of the following organelles?", "subparts": ["a. Ribosome.", "b. Cell wall."]},
+  {"n": 13, "stem": "What structures are involved in the formation of chromatin?"},
+  {"n": 14, "stem": "What will happen in a cell if its nucleus is removed? Give reasons in support of your answer."},
+  {"n": 15, "stem": "Where do lipids and proteins constituting the plasma, membrane get synthesised?"},
+  {"n": 16, "stem": "Whether ATP molecules are consumed in the process of osmosis?"},
+  {"n": 17, "stem": "Which molecules are present in chromatin."},
+  {"n": 18, "stem": "Which organelle is the “power plant” of eukaryotic cell. Write in brief its functions."},
+  {"n": 19, "stem": "Which types of ribosomes are found in prokaryotes and eukaryotes?"},
+  {"n": 20, "stem": "Why does viruses form an exception to cell theory?"},
+  {"n": 21, "stem": "Why is nucleus called director of the cell?"}
+ ]
+}

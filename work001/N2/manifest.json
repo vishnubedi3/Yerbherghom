@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-22",
+ "archive": "N2",
+ "pages": [
+  {
+   "page_id": "N2-pdf-3d17ce5d3607-p001",
+   "source_file": "cell test 2.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 15,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 15
+   }
+  },
+  {
+   "page_id": "N2-pdf-4d7d6d7f8446-p001",
+   "source_file": "cell test 1.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 14,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 14
+   }
+  },
+  {
+   "page_id": "N2-pdf-9c36fe983e6a-p001",
+   "source_file": "cell assignment .pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 21,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 21
+   }
+  },
+  {
+   "page_id": "N2-pdf-cc597916edb3-p001",
+   "source_file": "Cell_Questions_-2.pdf",
+   "source_page": 1,
+   "printed_page_label": "1",
+   "question_count": 19,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 19
+   }
+  }
+ ],
+ "totals": {
+  "pages": 4,
+  "questions": 69,
+  "statuses": {
+   "AI_VERIFIED_COMPLETE": 69
+  }
+ }
+}

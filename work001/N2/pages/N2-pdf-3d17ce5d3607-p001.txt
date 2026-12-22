@@ -1,0 +1,49 @@
+Page: N2-pdf-3d17ce5d3607-p001
+Archive: N2 | File: cell test 2.pdf | PDF page: 1
+SHA-256: 3d17ce5d36071f7c6067e7d7b9fc8edf0a47c770034e51b6c992de75d6115227
+Printed page label: Page 1
+Printed heading: Rudraksha Academy — STD 9 Science [Exploration] — Date : 13-06-2026 — Total Marks : 30 — cell
+Marks: Total Marks : 30
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Rudraksha Academy; STD 9 Science [Exploration]; Date : 13-06-2026; Total Marks : 30; cell.
+- Section mark printed at right: [30] for 'Answer the Questions in brief.'
+- Q10 has printed subparts a. Ribosome. b. Cell wall.
+- Text-layer extraction put question numbers after text. Numbers here follow the printed page image.
+
+--- PRINTED QUESTIONS ---
+
+[Answer the Questions in brief. [30]]
+
+1. Name the following: (a) Kitchen of a cell; (b) Power house of cell.
+
+2. Name the largest plant cell.
+
+3. Name the smallest and the largest cell.
+
+4. Name two cell organelles, which contain their own genetic material.
+
+5. What are three main functional regions of the cell?
+
+6. What cell organelle is responsible for release of energy as ATP?
+
+7. What does the term plasmolysed mean when used to describe a cell?
+
+8. What for ATP stand?
+
+9. What is meant by selectively permeable membrane?
+
+10. What is the main function of each of the following organelles?
+   a. Ribosome.
+   b. Cell wall.
+
+11. What will happen in a cell if its nucleus is removed? Give reasons in support of your answer.
+
+12. What would happen if plasma membrane ruptures?
+
+13. Why does viruses form an exception to cell theory?
+
+14. Why is nucleus called director of the cell?
+
+15. Write names of cell organelles.

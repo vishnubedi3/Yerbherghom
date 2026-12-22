@@ -1,0 +1,59 @@
+Page: N2-pdf-cc597916edb3-p001
+Archive: N2 | File: Cell_Questions_-2.pdf | PDF page: 1
+SHA-256: cc597916edb32fb226257080e2d6ee76d190207503469db0ab03720494dfc8c4
+Printed page label: 1
+Printed heading: Cell Questions — Section A: Very Short Answer Questions — Section B: Short Answer Questions — Section C: Application and Higher-Order Thinking Questions — Section D: Long Answer Questions
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Heading: Cell Questions. Sections A–D as printed. Footer: Cell Questions 1.
+- No marks are printed. Text layer and page image agree.
+
+--- PRINTED QUESTIONS ---
+
+[Section A: Very Short Answer Questions]
+
+1. What is the limit of resolution of the human eye?
+
+2. Who first observed a cell, and in what material did he observe it?
+
+3. Name the two main lenses used in a light microscope.
+
+4. What is osmosis?
+
+5. Which cell organelle is known as the powerhouse of the cell?
+
+[Section B: Short Answer Questions]
+
+6. Differentiate between diffusion and osmosis.
+
+7. Why is the cell membrane described as selectively permeable?
+
+8. State any three functions of the cell wall in plants.
+
+9. Distinguish between prokaryotic cells and eukaryotic cells.
+
+10. Why do cheek cells shrink in a concentrated sugar solution, whereas plant cells do not show the same change in shape?
+
+11. What are chromatin, chromosomes, DNA, and genes? How are they related?
+
+12. Explain the functions of ribosomes and the endoplasmic reticulum in a cell.
+
+[Section C: Application and Higher-Order Thinking Questions]
+
+13. A potato piece is placed in plain water and another in a 20% salt solution. What changes would you expect in both pieces after some time, and why?
+
+14. Why do plant cells usually contain a large central vacuole? What happens to a plant when the vacuole loses water?
+
+15. Compare mitochondria and chloroplasts on the basis of structure and function.
+
+16. Why are lysosomes called the clean-up system of the cell?
+
+17. Why is a bacterial cell classified as a prokaryotic cell?
+
+18. Explain how the Golgi apparatus is related to the endoplasmic reticulum and the cell membrane.
+
+[Section D: Long Answer Questions]
+
+19. Describe mitosis and meiosis. Compare them with respect to the number of divisions, the number of daughter cells formed, chromosome number, and their importance.

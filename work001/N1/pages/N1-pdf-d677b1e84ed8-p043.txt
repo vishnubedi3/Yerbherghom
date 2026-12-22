@@ -1,0 +1,56 @@
+Page: N1-pdf-d677b1e84ed8-p043
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 43
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 43
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 43
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 43 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q16, Check Your Understanding Q17.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+8. Explain why Bohr’s model works well for hydrogen but not for multi-electron atoms.
+
+[Check Your Understanding]
+
+9. State two limitations of Rutherford’s model.
+
+[Check Your Understanding]
+
+10. Rutherford’s model explained the structure of the atom but failed to explain atomic stability and spectra. Discuss.
+
+[Check Your Understanding]
+
+11. What was the main drawback of Rutherford’s model regarding electron motion? What assumption was made by Bohr to overcome this problem.
+
+[Check Your Understanding]
+
+12. How does Bohr’s model explain line spectrum of hydrogen?
+
+[Check Your Understanding]
+
+13. Outline the limitations of Bohr’s model.
+
+[Check Your Understanding]
+
+14. Define line spectrum and continuous spectrum with one example each.
+
+[Check Your Understanding]
+
+15. Write two main postulates of Bohr’s model.
+
+[Check Your Understanding]
+
+16. What is meant by fine structure in hydrogen spectrum?
+
+[Check Your Understanding]
+
+17. What is the significance of Rydberg equation?

@@ -1,0 +1,50 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p015",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 15,
+ "printed_page_label": "15",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 15",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 15 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 6,
+   "section": "Check Your Understanding",
+   "stem": "Give two everyday examples of vector quantities."
+  },
+  {
+   "n": 7,
+   "section": "Check Your Understanding",
+   "stem": "Draw two vectors of 4 units east and 3 units north and find the resultant using the triangle method."
+  },
+  {
+   "n": 8,
+   "section": "Check Your Understanding",
+   "stem": "Explain how vector subtraction is performed graphically."
+  },
+  {
+   "n": 9,
+   "section": "Check Your Understanding",
+   "stem": "Draw two opposite vectors of equal magnitude. Calculate its resultant."
+  },
+  {
+   "n": 10,
+   "section": "Check Your Understanding",
+   "stem": "A body starts from rest and accelerates at 4 m/s². Find the distance travelled in the 6th second."
+  },
+  {
+   "n": 11,
+   "section": "Check Your Understanding",
+   "stem": "A car with initial velocity 8 m/s accelerates at 2 m/s². Find the distance covered in the 5th second. ************************************************************************************************"
+  }
+ ]
+}

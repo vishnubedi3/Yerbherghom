@@ -1,0 +1,32 @@
+Page: N1-pdf-d677b1e84ed8-p018
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 18
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 18
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 18
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 18 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3, Quick Check Q4.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Quick Check]
+
+1. In which type of reference frame are Newton’s laws valid?
+
+[Quick Check]
+
+2. Define pseudo force and write its formula.
+
+[Quick Check]
+
+3. A lift accelerates upward at 4.5𝑚 𝑠ିଶ. Calculate the pseudo force experienced by a 60 kg person inside the lift.
+
+[Quick Check]
+
+4. Why does pseudo force disappear in an inertial frame? 3.2 Gravitation Orbital Motion: Why the Earth and Moon Do Not Fall Despite Gravity? Concept of Centripetal and Centrifugal forces The Sun and the Earth both have mass, so they attract each other with a gravitational force. According to Newton’s law of gravitation, the force between them is equal in magnitude and opposite in direction. However, because the Sun’s mass is much greater than the Earth’s mass, the Earth experiences a much larger acceleration as compared to the Sun. That is why the Earth appears to revolve around the Sun. The Sun’s gravitational pull on the Earth provides the centripetal force needed to keep the Earth in its orbit. Earth is revolving around the Sun and it is moving with very high tangential velocity. So, due to its inertia, it should tend to continue moving in a straight line. On the other hand, the gravitational force of the sun is continuously attracting it towards the centre of the sun. This changes its direction of motion. As a result of these two aspects, the Earth does not move in a straight line but follows a fixed curved path called an orbit. Let us think: Imagine the Earth suddenly slows down. Take a moment to picture what would happen if its forward (tangential) speed decreases, but the Sun’s gravitational pull remains just as strong as before. Would the balance still exist? How would this change affect the Earth’s path? Think about why slowing down would cause the Earth to drift closer to the Sun instead of continuing smoothly along its usual orbit. Try to get the answer with the help of the following activity. Activity 3.2: Steps:

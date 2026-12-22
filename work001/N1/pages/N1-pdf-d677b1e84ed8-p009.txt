@@ -1,0 +1,36 @@
+Page: N1-pdf-d677b1e84ed8-p009
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 9
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 9
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 9
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 9 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q16, Check Your Understanding Q17.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+13. Match the following: Column A Column B CGS Kelvin FPS Pound SI International system MKS Meter-Kilogram-Second
+
+[Check Your Understanding]
+
+14. What problems might occur if every country used its own system of units for measurement?
+
+[Check Your Understanding]
+
+15. A scientist measures length in feet and another in meters. What difficulties may it lead to?
+
+[Check Your Understanding]
+
+16. If 1 meter was defined differently in different countries, what would happen to international trade?
+
+[Check Your Understanding]
+
+17. A shopkeeper sells rice using kilograms. A foreign customer asks for rice in pounds. Why is unit conversion necessary here? If 1 kg = 2.2 pounds, how many pounds are there in 5 kg? ************************************************************************************************

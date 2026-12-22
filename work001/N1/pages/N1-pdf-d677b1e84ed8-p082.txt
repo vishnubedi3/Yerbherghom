@@ -1,0 +1,40 @@
+Page: N1-pdf-d677b1e84ed8-p082
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 82
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 82
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 82
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 82 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+1. Define biotechnology. Explain how microorganisms act as “life’s engineers” giving two examples.
+
+[Check Your Understanding]
+
+2. Differentiate between traditional biotechnology and modern biotechnology using suitable examples.
+
+[Check Your Understanding]
+
+3. Why are fermenters used instead of open containers for industrial production of useful substances? Give any two reasons.
+
+[Check Your Understanding]
+
+4. Explain the importance of maintaining sterility inside a fermenter. What problems may arise if sterility is not maintained?
+
+[Check Your Understanding]
+
+5. Study the diagram of a fermenter in the chapter and answer the questions. Identify any two parts responsible for maintaining microbial growth. What is the function of the stirrer in a fermenter? Why is oxygen supply important in some fermenters?
+
+[Check Your Understanding]
+
+6. The following data shows the number of microorganisms growing in a fermenter. Time (hours) Number of Microorganisms 0 20 2 30 4 70 6 140 8 145 10 140 12 90 Answer the following: During which time period does rapid microbial growth occur? Identify the stationary phase from the data. Suggest one reason why the microbial population decreases after a certain time.

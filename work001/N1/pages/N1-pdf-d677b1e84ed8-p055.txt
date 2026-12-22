@@ -1,0 +1,56 @@
+Page: N1-pdf-d677b1e84ed8-p055
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 55
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 55
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 55
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 55 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Questions Q16, Questions Q17, Questions Q18, Questions Q19, Questions Q20.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Questions]
+
+16. Assertion: Fractional distillation gives better separation than simple distillation. Reason: It involves repeated condensation and vaporization. explanation of the assertion. explanation of the assertion.
+   (A) Assertion and reason, both are correct and reason is the correct
+   (B) Assertion and reason, both are correct, but reason is not the correct
+   (C) Assertion is correct, but reason is a wrong statement.
+   (D) Assertion is wrong, but the reason is a correct statement.
+
+[Questions]
+
+17. Difference in which property forms the basis for separating components in fractional distillation?
+   (A) Solubility
+   (B) Boiling points
+   (C) Particle size
+   (D) Chemical reactivity
+
+[Questions]
+
+18. What is the main purpose of the "fractionating column" in fractional distillation?
+   (A) To heat the mixture faster.
+   (B) To cool the vapours at fast rate.
+   (C) To provide more surface area for vapours.
+   (D) To let the vapours of two liquids mix properly
+
+[Questions]
+
+19. In column chromatography, the solid substance that is filled in the column is called the:
+   (A) Mobile phase
+   (B) Solvent
+   (C) Stationary phase
+   (D) Mixture
+
+[Questions]
+
+20. That component of a mixture moves down the column at a faster rate which is ********************************************************************************
+   (A) most attracted to the stationary phase.
+   (B) having the highest boiling point.
+   (C) The one most soluble in the mobile phase (solvent)
+   (D) The one with the largest particle

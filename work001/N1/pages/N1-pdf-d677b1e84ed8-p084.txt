@@ -1,0 +1,51 @@
+Page: N1-pdf-d677b1e84ed8-p084
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 84
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 84
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 84
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 84 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q16, Check Your Understanding Q17.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+14. Genetic engineering mainly involves:
+   (a) Mixing different foods
+   (b) Transfer of genes between organisms
+   (c) Increasing natural microbial growth
+   (d) Removing microorganisms from food
+
+[Check Your Understanding]
+
+15. During which phase do microorganisms show maximum growth?
+   (a) Lag phase
+   (b) Log phase
+   (c) Stationary phase
+   (d) Death phase
+
+[Check Your Understanding]
+
+16. Assertion (A): Sterility must be maintained inside a fermenter. Reason (R): Contamination by unwanted microorganisms can reduce product 
+quality.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both A and R are true but R is not the correct explanation of A.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Printed unnumbered assertion-reason question; the ScienceAd copy numbers it 16.]
+
+[Check Your Understanding]
+
+17. Assertion (A): Modern biotechnology allows production of insulin using bacteria Reason (R): Modern biotechnology involves genetic modification techniques.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both A and R are true but R is not the correct explanation of A.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Printed unnumbered assertion-reason question; the ScienceAd copy numbers it 17.]

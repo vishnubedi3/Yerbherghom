@@ -1,0 +1,36 @@
+Page: N1-pdf-d677b1e84ed8-p014
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 14
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 14
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 14
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 14 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+1. Define a frame of reference in your own words.
+
+[Check Your Understanding]
+
+2. Give two real-life examples where motion depends on the observer.
+
+[Check Your Understanding]
+
+3. Why does a person sitting in a moving train appear at rest to another passenger?
+
+[Check Your Understanding]
+
+4. Classify the following as scalar or vector quantities: speed, velocity, displacement, distance, acceleration and mass.
+
+[Check Your Understanding]
+
+5. Explain the difference between distance and displacement with an activity diagram.

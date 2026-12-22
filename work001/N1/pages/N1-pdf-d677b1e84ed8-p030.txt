@@ -1,0 +1,36 @@
+Page: N1-pdf-d677b1e84ed8-p030
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 30
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 30
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 30
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 30 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+1. Show the direction of weight and tension for both objects m1 and m2.
+
+[Check Your Understanding]
+
+2. An 8 kg mass hangs freely from a single fixed pulley. The system is at rest. Find the tension in the rope.
+
+[Check Your Understanding]
+
+3. Observe the given diagram. Find out in which direction the rope will move? What will be the net downward force?
+
+[Check Your Understanding]
+
+4. A 6 kg mass hangs freely from a single fixed pulley. The system is at rest. Find the tension in the rope.
+
+[Check Your Understanding]
+
+5. Two objects having masses 2 kg and 6 kg are connected over a frictionless pulley with the help of rope. Find acceleration and tension in the rope. *************************************************************************************************

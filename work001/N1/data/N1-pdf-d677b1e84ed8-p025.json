@@ -1,0 +1,55 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p025",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 25,
+ "printed_page_label": "25",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 25",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 25 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Check Your Understanding",
+   "stem": "Why is it easier to open a door when you push at the handle rather than near the hinges?"
+  },
+  {
+   "n": 2,
+   "section": "Check Your Understanding",
+   "stem": "A force is applied to a wrench at different angles. At which angle will the rotating force be maximum? What happens to the turning effect when the force is applied parallel to the wrench?"
+  },
+  {
+   "n": 3,
+   "section": "Check Your Understanding",
+   "stem": "Two students apply the same force to open a gate. One pushes perpendicular to the gate at 20cm from the hinge. The other pushes perpendicular to the gate at 80 cm. Who produces greater torque? Justify"
+  },
+  {
+   "n": 4,
+   "section": "Check Your Understanding",
+   "stem": "Is it possible for a force to act on a body and still produce zero turning about a given fixed point? Give a real-life example."
+  },
+  {
+   "n": 5,
+   "section": "Check Your Understanding",
+   "stem": "Two forces act on a rod pivoted at its centre: I. 10 N downward at 0.5 m on the left II. 10 N downward at 0.5 m on the right Will the rod rotate? Explain your reasoning"
+  },
+  {
+   "n": 6,
+   "section": "Check Your Understanding",
+   "stem": "How can a mechanic loosen a tight bolt using a long spanner instead of applying a very large force? Explain using the torque formula."
+  },
+  {
+   "n": 7,
+   "section": "Check Your Understanding",
+   "stem": "A force of 20 N is applied to a door at 0.8 m from the hinge. Calculate the torque when the force is applied at (a) 90°, (b) 60° (c) 30° to the door surface. ****************************************************************************************"
+  }
+ ]
+}

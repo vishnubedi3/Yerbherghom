@@ -1,0 +1,28 @@
+Page: N1-pdf-d677b1e84ed8-p079
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 79
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 79
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 79
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 79 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Quick Check]
+
+1. Why is temperature control important in fermenters?
+
+[Quick Check]
+
+2. What happens if contamination occurs?
+
+[Quick Check]
+
+3. Explain sterilization and its importance in microbial growth. 10.5.3 Growth of Microorganisms in a Fermenter Microbial growth does not occur at a constant rate. When nutrients are supplied in a fermenter, microbes pass through different phases of growth, which together form a growth curve. The following are the phases of growth- Lag Phase: The new inoculum is added to the nutrients in the fermenter, and the microbes adapt to the new environment. This phase is also called the acclimatization phase. Log Phase: During this phase, microbial cells divide at their optimal rate, resulting in rapid population growth and maximum product formation. This phase is known as the exponential phase. Stationary Phase: This phase is also known as the Survival Phase, wherein nutrients in the fermenters start depleting, and metabolic waste starts building up. Although new cells are being produced, an equal number of cells are dying. Figure 6: Microbial growth curve

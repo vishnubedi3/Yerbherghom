@@ -1,0 +1,66 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p046",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 46,
+ "printed_page_label": "46",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 46",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 46 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3, Quick Check Q4, Quick Check Q5, Quick Check Q6, Quick Check Q7, Quick Check Q8.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Quick Check",
+   "stem": "What is meant by the octet rule?"
+  },
+  {
+   "n": 2,
+   "section": "Quick Check",
+   "stem": "Why does hydrogen not follow the octet rule?"
+  },
+  {
+   "n": 3,
+   "section": "Quick Check",
+   "stem": "Give one example each of the molecule with incomplete octet expanded octet an odd electron"
+  },
+  {
+   "n": 4,
+   "section": "Quick Check",
+   "stem": "Why can boron form compounds with only six electrons around it?"
+  },
+  {
+   "n": 5,
+   "section": "Quick Check",
+   "stem": "What is meant by a duplet configuration?"
+  },
+  {
+   "n": 6,
+   "section": "Quick Check",
+   "stem": "Why is NO considered an exception to the octet rule?"
+  },
+  {
+   "n": 7,
+   "section": "Quick Check",
+   "stem": "Draw the Lewis dot structure of BF₃ and explain why boron does not complete its octet."
+  },
+  {
+   "n": 8,
+   "section": "Quick Check",
+   "stem": "Assertion: SF₆ violates the octet rule. Reason: Sulphur can accommodate more than eight electrons. explanation of the assertion. explanation of the assertion. 7.2 Metallic Bonding You all are familiar with metals like iron, copper, aluminium, and so on. They are hard, they can be beaten into sheets, drawn into wires, and they conduct electricity. You may be wondering how can we explain these properties of metals. We can explain these in terms of a simple model known as the electron sea model for metals. You have learnt about bonding in case of ionic and covalent compounds. In these, the atoms bind by transfer or sharing of electrons between specific atoms. The electron sea model, in fact, is a simple model for bonding in metals. It involves bonding between a very large number of atoms of the metal. Let us understand this model and learn how we can explain the properties of metals by using this model. 7.2.1 Electron Sea Model A metal atom has a few electrons in its outermost shell. These outer electrons are not held very tightly by the nucleus. Because of this, when many metal atoms come together to form a solid, these outer electrons do not remain attached to any",
+   "options": {
+    "A": "Assertion and reason, both are correct and reason is the correct",
+    "B": "Assertion and reason, both are correct but reason is not the correct",
+    "C": "Assertion is correct but reason is a wrong statement.",
+    "D": "Assertion is wrong but the reason is a correct statement."
+   }
+  }
+ ]
+}

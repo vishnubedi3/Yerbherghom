@@ -1,0 +1,55 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p042",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 42,
+ "printed_page_label": "42",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 42",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 42 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Check Your Understanding",
+   "stem": "The hydrogen spectrum consists of only a few sharp spectral lines instead of a continuous spectrum. What information does it provide about the energy of electrons in an atom."
+  },
+  {
+   "n": 2,
+   "section": "Check Your Understanding",
+   "stem": "Explain why would Rutherford’s model predict a continuous spectrum rather than a line spectrum."
+  },
+  {
+   "n": 3,
+   "section": "Check Your Understanding",
+   "stem": "A discharge tube filled with an unknown gas produces a line spectrum identical to hydrogen. What can you conclude about the gas? Give reason."
+  },
+  {
+   "n": 4,
+   "section": "Check Your Understanding",
+   "stem": "If electrons in an atom were allowed to have a continuous set of energy values, what kind of spectrum would you expect? Why is this not observed?"
+  },
+  {
+   "n": 5,
+   "section": "Check Your Understanding",
+   "stem": "“Bohr’s model solved all problems of atomic structure.” Comment."
+  },
+  {
+   "n": 6,
+   "section": "Check Your Understanding",
+   "stem": "How does the concept of fixed energy levels explain the stability of atoms?"
+  },
+  {
+   "n": 7,
+   "section": "Check Your Understanding",
+   "stem": "Why do different elements produce different line spectra? Give a conceptual explanation."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p049",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 49,
+ "printed_page_label": "49",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 49",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 49 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q19, Check Your Understanding Q20, Check Your Understanding Q21.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 6,
+   "section": "Check Your Understanding",
+   "stem": "Explain how the electron sea model accounts for electrical conductivity in metals."
+  },
+  {
+   "n": 7,
+   "section": "Check Your Understanding",
+   "stem": "How does the electron sea model explain thermal conductivity in metals?"
+  },
+  {
+   "n": 8,
+   "section": "Check Your Understanding",
+   "stem": "Why can metals be beaten into thin sheets? Explain using the Electron sea model."
+  },
+  {
+   "n": 9,
+   "section": "Check Your Understanding",
+   "stem": "What is meant by ductility? How is it explained by the electron sea model?"
+  },
+  {
+   "n": 10,
+   "section": "Check Your Understanding",
+   "stem": "How is metallic bonding different from covalent bonding?"
+  },
+  {
+   "n": 11,
+   "section": "Check Your Understanding",
+   "stem": "Explain the structure of a metal according to the electron sea model."
+  },
+  {
+   "n": 12,
+   "section": "Check Your Understanding",
+   "stem": "If electrons in a metal were not free to move, which property would be most affected? Explain."
+  },
+  {
+   "n": 13,
+   "section": "Check Your Understanding",
+   "stem": "Explain why metals do not break when hammered but instead change shape."
+  },
+  {
+   "n": 14,
+   "section": "Check Your Understanding",
+   "stem": "Copper is used for electrical wiring, while rubber is not. Explain using the electron sea model."
+  },
+  {
+   "n": 15,
+   "section": "Check Your Understanding",
+   "stem": "Why are metals generally good conductors of heat as compared to non- metals?"
+  },
+  {
+   "n": 19,
+   "section": "Check Your Understanding",
+   "stem": "Assertion (A): Metals are good conductors of electricity. Reason (R): Metals contain free electrons that can move under an electric field. explanation of the assertion. explanation of the assertion.",
+   "options": {
+    "A": "Assertion and reason, both are correct and reason is the correct",
+    "B": "Assertion and reason, both are correct but reason is not the correct",
+    "C": "Assertion is correct but reason is a wrong statement.",
+    "D": "Assertion is wrong but the reason is a correct statement."
+   }
+  },
+  {
+   "n": 20,
+   "section": "Check Your Understanding",
+   "stem": "Assertion (A): Metallic bonds are non-directional. Reason (R): Electrons in metals are localised between two atoms. explanation of the assertion. explanation of the assertion.",
+   "options": {
+    "A": "Assertion and reason, both are correct and reason is the correct",
+    "B": "Assertion and reason, both are correct but reason is not the correct",
+    "C": "Assertion is correct but reason is a wrong statement.",
+    "D": "Assertion is wrong but the reason is a correct statement."
+   }
+  },
+  {
+   "n": 21,
+   "section": "Check Your Understanding",
+   "stem": "Assertion (A): Metals are malleable. Reason (R): Layers of metal ions can slide while electrons continue to hold them together. explanation of the assertion. explanation of the assertion. ************************************************************************************************",
+   "options": {
+    "A": "Assertion and reason, both are correct and reason is the correct",
+    "B": "Assertion and reason, both are correct but reason is not the correct",
+    "C": "Assertion is correct but reason is a wrong statement.",
+    "D": "Assertion is wrong but the reason is a correct statement."
+   }
+  }
+ ]
+}

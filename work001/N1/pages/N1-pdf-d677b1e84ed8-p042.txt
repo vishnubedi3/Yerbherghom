@@ -1,0 +1,44 @@
+Page: N1-pdf-d677b1e84ed8-p042
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 42
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 42
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 42
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 42 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+1. The hydrogen spectrum consists of only a few sharp spectral lines instead of a continuous spectrum. What information does it provide about the energy of electrons in an atom.
+
+[Check Your Understanding]
+
+2. Explain why would Rutherford’s model predict a continuous spectrum rather than a line spectrum.
+
+[Check Your Understanding]
+
+3. A discharge tube filled with an unknown gas produces a line spectrum identical to hydrogen. What can you conclude about the gas? Give reason.
+
+[Check Your Understanding]
+
+4. If electrons in an atom were allowed to have a continuous set of energy values, what kind of spectrum would you expect? Why is this not observed?
+
+[Check Your Understanding]
+
+5. “Bohr’s model solved all problems of atomic structure.” Comment.
+
+[Check Your Understanding]
+
+6. How does the concept of fixed energy levels explain the stability of atoms?
+
+[Check Your Understanding]
+
+7. Why do different elements produce different line spectra? Give a conceptual explanation.

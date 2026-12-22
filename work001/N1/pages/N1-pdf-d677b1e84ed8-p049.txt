@@ -1,0 +1,80 @@
+Page: N1-pdf-d677b1e84ed8-p049
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 49
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 49
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 49
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 49 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q19, Check Your Understanding Q20, Check Your Understanding Q21.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+6. Explain how the electron sea model accounts for electrical conductivity in metals.
+
+[Check Your Understanding]
+
+7. How does the electron sea model explain thermal conductivity in metals?
+
+[Check Your Understanding]
+
+8. Why can metals be beaten into thin sheets? Explain using the Electron sea model.
+
+[Check Your Understanding]
+
+9. What is meant by ductility? How is it explained by the electron sea model?
+
+[Check Your Understanding]
+
+10. How is metallic bonding different from covalent bonding?
+
+[Check Your Understanding]
+
+11. Explain the structure of a metal according to the electron sea model.
+
+[Check Your Understanding]
+
+12. If electrons in a metal were not free to move, which property would be most affected? Explain.
+
+[Check Your Understanding]
+
+13. Explain why metals do not break when hammered but instead change shape.
+
+[Check Your Understanding]
+
+14. Copper is used for electrical wiring, while rubber is not. Explain using the electron sea model.
+
+[Check Your Understanding]
+
+15. Why are metals generally good conductors of heat as compared to non- metals?
+
+[Check Your Understanding]
+
+19. Assertion (A): Metals are good conductors of electricity. Reason (R): Metals contain free electrons that can move under an electric field. explanation of the assertion. explanation of the assertion.
+   (A) Assertion and reason, both are correct and reason is the correct
+   (B) Assertion and reason, both are correct but reason is not the correct
+   (C) Assertion is correct but reason is a wrong statement.
+   (D) Assertion is wrong but the reason is a correct statement.
+
+[Check Your Understanding]
+
+20. Assertion (A): Metallic bonds are non-directional. Reason (R): Electrons in metals are localised between two atoms. explanation of the assertion. explanation of the assertion.
+   (A) Assertion and reason, both are correct and reason is the correct
+   (B) Assertion and reason, both are correct but reason is not the correct
+   (C) Assertion is correct but reason is a wrong statement.
+   (D) Assertion is wrong but the reason is a correct statement.
+
+[Check Your Understanding]
+
+21. Assertion (A): Metals are malleable. Reason (R): Layers of metal ions can slide while electrons continue to hold them together. explanation of the assertion. explanation of the assertion. ************************************************************************************************
+   (A) Assertion and reason, both are correct and reason is the correct
+   (B) Assertion and reason, both are correct but reason is not the correct
+   (C) Assertion is correct but reason is a wrong statement.
+   (D) Assertion is wrong but the reason is a correct statement.

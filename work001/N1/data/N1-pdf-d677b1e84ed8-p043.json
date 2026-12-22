@@ -1,0 +1,70 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p043",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 43,
+ "printed_page_label": "43",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 43",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 43 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q16, Check Your Understanding Q17.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 8,
+   "section": "Check Your Understanding",
+   "stem": "Explain why Bohr’s model works well for hydrogen but not for multi-electron atoms."
+  },
+  {
+   "n": 9,
+   "section": "Check Your Understanding",
+   "stem": "State two limitations of Rutherford’s model."
+  },
+  {
+   "n": 10,
+   "section": "Check Your Understanding",
+   "stem": "Rutherford’s model explained the structure of the atom but failed to explain atomic stability and spectra. Discuss."
+  },
+  {
+   "n": 11,
+   "section": "Check Your Understanding",
+   "stem": "What was the main drawback of Rutherford’s model regarding electron motion? What assumption was made by Bohr to overcome this problem."
+  },
+  {
+   "n": 12,
+   "section": "Check Your Understanding",
+   "stem": "How does Bohr’s model explain line spectrum of hydrogen?"
+  },
+  {
+   "n": 13,
+   "section": "Check Your Understanding",
+   "stem": "Outline the limitations of Bohr’s model."
+  },
+  {
+   "n": 14,
+   "section": "Check Your Understanding",
+   "stem": "Define line spectrum and continuous spectrum with one example each."
+  },
+  {
+   "n": 15,
+   "section": "Check Your Understanding",
+   "stem": "Write two main postulates of Bohr’s model."
+  },
+  {
+   "n": 16,
+   "section": "Check Your Understanding",
+   "stem": "What is meant by fine structure in hydrogen spectrum?"
+  },
+  {
+   "n": 17,
+   "section": "Check Your Understanding",
+   "stem": "What is the significance of Rydberg equation?"
+  }
+ ]
+}

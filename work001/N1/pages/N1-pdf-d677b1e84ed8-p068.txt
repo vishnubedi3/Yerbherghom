@@ -1,0 +1,72 @@
+Page: N1-pdf-d677b1e84ed8-p068
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 68
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 68
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 68
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 68 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+1. A microscope has a 10X eyepiece and a 40X objective. What is its total magnification? At this setting, the field of view is 0.4 mm. If 4 cells fit across, estimate the size of one cell.
+
+[Check Your Understanding]
+
+2. You want to watch live protozoa moving in pond water. Which microscope (light, phase-contrast, TEM, SEM) is best and why? Neha wants to study the 3D surface of a pollen grain. Which microscope should she choose and why?
+
+[Check Your Understanding]
+
+3. Riya sees a sharp onion cell image at 100X, but when she switches to 400X, the image is big but very blurred. Name the concept causing this problem. Explain the reason.
+
+[Check Your Understanding]
+
+4. Draw a ray diagram of a compound microscope.
+
+[Check Your Understanding]
+
+5. Design a simple poster “How to take care of a microscope?” with three do’s and three don’ts.
+
+[Check Your Understanding]
+
+6. At 40X total magnification, the field diameter is 4 mm. Predict the field diameter at 400X magnification (assume it is inversely proportional to magnification).
+
+[Check Your Understanding]
+
+7. A student accidentally traps many air bubbles while placing the cover slip. How will this affect observation? Suggest two ways to avoid bubbles next time.
+
+[Check Your Understanding]
+
+8. Compare TEM and SEM in terms of:  Type of image.  Best use (internal vs surface).
+
+[Check Your Understanding]
+
+9. Plan a brief investigation using a school light microscope to compare the purity of three water samples (tap water, RO-purified water, and pond water). Outline the main steps and predict your expected observations.
+
+[Check Your Understanding]
+
+10. Can we rely on electron microscopes for studying living cells? Explain the reason.
+
+[Check Your Understanding]
+
+11. List two ways how microscopes are used in hospitals and one way they are used in industries that manufacture mobile phones.
+
+[Check Your Understanding]
+
+12. Imagine you are Robert Hooke. Write a 5–6 lines diary entry about what you felt when you first saw “little boxes” (cells) in cork.
+
+[Check Your Understanding]
+
+13. Ananya says, “If we add more and more lenses, we can see anything, even atoms, with a school microscope.” Use the idea of resolution to correct this statement.
+
+[Check Your Understanding]
+
+14. Nishant wants to observe the effect of concentrated salt solution on cells of Rhoeo leaf and also wants to keep slides for future reference. Answer the following: Which type of mount should be used for this purpose? Give reason. b) Will the same slide be suitable for long-term storage? Elucidate the reason.

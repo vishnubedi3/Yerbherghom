@@ -1,0 +1,101 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p054",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 54,
+ "printed_page_label": "54",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 54",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 54 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Questions Q1, Questions Q2, Questions Q3, Questions Q4, Questions Q5, Questions Q6, Questions Q7, Questions Q8, Questions Q9, Questions Q10, Questions Q11, Questions Q12, Questions Q13, Questions Q14, Questions Q15.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Questions",
+   "stem": "What is chromatography? Mention its two main phases."
+  },
+  {
+   "n": 2,
+   "section": "Questions",
+   "stem": "Who discovered chromatography and in which year?"
+  },
+  {
+   "n": 3,
+   "section": "Questions",
+   "stem": "What is meant by stationary phase and mobile phase?"
+  },
+  {
+   "n": 4,
+   "section": "Questions",
+   "stem": "Name two common adsorbents used in column chromatography."
+  },
+  {
+   "n": 5,
+   "section": "Questions",
+   "stem": "What is an eluent in column chromatography?"
+  },
+  {
+   "n": 6,
+   "section": "Questions",
+   "stem": "Why do different substances move at different speeds in column chromatography?"
+  },
+  {
+   "n": 7,
+   "section": "Questions",
+   "stem": "What is fractional distillation?"
+  },
+  {
+   "n": 8,
+   "section": "Questions",
+   "stem": "When is fractional distillation preferred over simple distillation?"
+  },
+  {
+   "n": 9,
+   "section": "Questions",
+   "stem": "What is the role of the fractionating column?"
+  },
+  {
+   "n": 10,
+   "section": "Questions",
+   "stem": "In column chromatography, a mixture of two compounds A and B is separated. A comes out first. What can you say about its interaction with the stationary phase?"
+  },
+  {
+   "n": 11,
+   "section": "Questions",
+   "stem": "A mixture of ethanol (b.p. 78°C) and water (b.p. 100°C) is to be separated. Which method will you use and why?"
+  },
+  {
+   "n": 12,
+   "section": "Questions",
+   "stem": "Explain why repeated condensation and vaporization improve separation in fractional distillation."
+  },
+  {
+   "n": 13,
+   "section": "Questions",
+   "stem": "In a fractional distillation column, why does temperature decrease from bottom to top?"
+  },
+  {
+   "n": 14,
+   "section": "Questions",
+   "stem": "Why is simple distillation not suitable for separating liquids with close boiling points?"
+  },
+  {
+   "n": 15,
+   "section": "Questions",
+   "stem": "Assertion: In chromatography, separation occurs due to difference in boiling points. Reason: Components move at different speeds in the column. explanation of the assertion. explanation of the assertion.",
+   "options": {
+    "A": "Assertion and reason, both are correct and reason is the correct",
+    "B": "Assertion and reason, both are correct but reason is not the correct",
+    "C": "Assertion is correct but reason is a wrong statement.",
+    "D": "Assertion is wrong but the reason is a correct statement."
+   }
+  }
+ ]
+}

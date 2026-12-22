@@ -1,0 +1,36 @@
+Page: N1-pdf-d677b1e84ed8-p032
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 32
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 32
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 32
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 32 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3, Quick Check Q4, Quick Check Q5.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Quick Check]
+
+1. Define a conservative force with one example.
+
+[Quick Check]
+
+2. Why is gravitational force called a conservative force?
+
+[Quick Check]
+
+3. Why is friction called a non-conservative force?
+
+[Quick Check]
+
+4. What happens to energy when a non-conservative force acts on an object?
+
+[Quick Check]
+
+5. If there were no friction on Earth, how would motion be different? Explain. 5.2 Potential Energy of a Spring Activity 5.2: Collect the following items: A spring, a stand, a weight hanger, slotted weights, a ruler.

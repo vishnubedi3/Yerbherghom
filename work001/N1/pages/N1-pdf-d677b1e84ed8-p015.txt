@@ -1,0 +1,40 @@
+Page: N1-pdf-d677b1e84ed8-p015
+Archive: N1 | File: Science Advance level_Grade 9.pdf | PDF page: 15
+SHA-256: d677b1e84ed8de5a5f4dac665b87d4c0dfa18a7eb150fc089854c52e1cf02153
+Printed page label: 15
+Printed heading: Science at Advanced Level (Optional), Grade 9 — page 15
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 15 (Science at Advanced Level, Grade 9, CBSE 2026-27).
+- Question records on this page: Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11.
+- Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
+- Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+6. Give two everyday examples of vector quantities.
+
+[Check Your Understanding]
+
+7. Draw two vectors of 4 units east and 3 units north and find the resultant using the triangle method.
+
+[Check Your Understanding]
+
+8. Explain how vector subtraction is performed graphically.
+
+[Check Your Understanding]
+
+9. Draw two opposite vectors of equal magnitude. Calculate its resultant.
+
+[Check Your Understanding]
+
+10. A body starts from rest and accelerates at 4 m/s². Find the distance travelled in the 6th second.
+
+[Check Your Understanding]
+
+11. A car with initial velocity 8 m/s accelerates at 2 m/s². Find the distance covered in the 5th second. ************************************************************************************************

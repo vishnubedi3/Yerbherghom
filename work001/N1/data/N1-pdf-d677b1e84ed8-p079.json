@@ -1,0 +1,35 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p079",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 79,
+ "printed_page_label": "79",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 79",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 79 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Quick Check",
+   "stem": "Why is temperature control important in fermenters?"
+  },
+  {
+   "n": 2,
+   "section": "Quick Check",
+   "stem": "What happens if contamination occurs?"
+  },
+  {
+   "n": 3,
+   "section": "Quick Check",
+   "stem": "Explain sterilization and its importance in microbial growth. 10.5.3 Growth of Microorganisms in a Fermenter Microbial growth does not occur at a constant rate. When nutrients are supplied in a fermenter, microbes pass through different phases of growth, which together form a growth curve. The following are the phases of growth- Lag Phase: The new inoculum is added to the nutrients in the fermenter, and the microbes adapt to the new environment. This phase is also called the acclimatization phase. Log Phase: During this phase, microbial cells divide at their optimal rate, resulting in rapid population growth and maximum product formation. This phase is known as the exponential phase. Stationary Phase: This phase is also known as the Survival Phase, wherein nutrients in the fermenters start depleting, and metabolic waste starts building up. Although new cells are being produced, an equal number of cells are dying. Figure 6: Microbial growth curve"
+  }
+ ]
+}

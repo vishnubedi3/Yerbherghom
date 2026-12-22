@@ -1,0 +1,98 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p008",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 8,
+ "printed_page_label": "8",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 8",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 8 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Check Your Understanding",
+   "stem": "Which of the following is not an SI unit?",
+   "options": {
+    "a": "Meter",
+    "b": "Kilogram",
+    "c": "Second",
+    "d": "foot"
+   }
+  },
+  {
+   "n": 2,
+   "section": "Check Your Understanding",
+   "stem": "The SI unit of mass is:",
+   "options": {
+    "a": "Gram",
+    "b": "Kilogram",
+    "c": "Pound",
+    "d": "tonne"
+   }
+  },
+  {
+   "n": 3,
+   "section": "Check Your Understanding",
+   "stem": "Name the system of units used internationally."
+  },
+  {
+   "n": 4,
+   "section": "Check Your Understanding",
+   "stem": "Why is a common system of units necessary?"
+  },
+  {
+   "n": 5,
+   "section": "Check Your Understanding",
+   "stem": "Why is measurement necessary in physics?"
+  },
+  {
+   "n": 6,
+   "section": "Check Your Understanding",
+   "stem": "Why was there a need for a common system of units?"
+  },
+  {
+   "n": 7,
+   "section": "Check Your Understanding",
+   "stem": "Explain the relation: Magnitude = Numerical value × Unit"
+  },
+  {
+   "n": 8,
+   "section": "Check Your Understanding",
+   "stem": "Why does the same classroom floor give different numerical values when measured with sticks of different lengths? Answer questions 9 to 11 that are based on Activity 1.1 (Measuring Classroom Floor) Suppose: Stick Length Length of Wall Breadth of Wall 1 unit 30 units 20 units 2 units 15 units 10 units 3 units 10 units 6.6 units"
+  },
+  {
+   "n": 9,
+   "section": "Check Your Understanding",
+   "stem": "Why are numerical values different?"
+  },
+  {
+   "n": 10,
+   "section": "Check Your Understanding",
+   "stem": "Is the actual size of the classroom different? Why or Why not?"
+  },
+  {
+   "n": 11,
+   "section": "Check Your Understanding",
+   "stem": "What conclusion can you draw about units and measurement from this activity?"
+  },
+  {
+   "n": 12,
+   "section": "Check Your Understanding",
+   "stem": "Fill in the blanks __________ quantity. e. The modern internationally accepted system of units is called __________.",
+   "options": {
+    "a": "Measurement is the process of comparing an unknown quantity with a",
+    "b": "The SI unit of mass is __________.",
+    "c": "In CGS system, the unit of length is __________.",
+    "d": "1 km = __________ m."
+   }
+  }
+ ]
+}

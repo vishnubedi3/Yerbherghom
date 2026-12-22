@@ -1,0 +1,73 @@
+{
+ "page_id": "N1-pdf-d677b1e84ed8-p083",
+ "archive": "N1",
+ "source_file": "Science Advance level_Grade 9.pdf",
+ "page_number": 83,
+ "printed_page_label": "83",
+ "printed_heading": "Science at Advanced Level (Optional), Grade 9 — page 83",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook page 83 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
+  "Question records on this page: Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13.",
+  "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
+  "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
+  "No marks printed."
+ ],
+ "questions": [
+  {
+   "n": 7,
+   "section": "Check Your Understanding",
+   "stem": "Microbes are used in food production, medicine and environmental protection. Analyse how biotechnology helps improve human life using any three examples."
+  },
+  {
+   "n": 8,
+   "section": "Check Your Understanding",
+   "stem": "A scientist wants to produce insulin using bacteria. Explain how modern biotechnology makes this possible. Why has traditional biotechnology not achieved this?"
+  },
+  {
+   "n": 9,
+   "section": "Check Your Understanding",
+   "stem": "Biotechnology has helped increase food production, but some people have ethical concerns regarding GM crops. Evaluate both advantages and concerns."
+  },
+  {
+   "n": 10,
+   "section": "Check Your Understanding",
+   "stem": "Design a simple biotechnology product that can help solve an environmental problem in your community. Describe:  The microorganism or enzyme you would use  The problem it solves  How it benefits society"
+  },
+  {
+   "n": 11,
+   "section": "Check Your Understanding",
+   "stem": "Which of the following is an example of traditional biotechnology?",
+   "options": {
+    "a": "Production of insulin using bacteria",
+    "b": "Preparation of curd from milk",
+    "c": "Development of disease-resistant crops",
+    "d": "Gene transfer between organisms"
+   }
+  },
+  {
+   "n": 12,
+   "section": "Check Your Understanding",
+   "stem": "Which microorganism is commonly used in bread making?",
+   "options": {
+    "a": "Bacteria",
+    "b": "Virus",
+    "c": "Yeast",
+    "d": "Algae"
+   }
+  },
+  {
+   "n": 13,
+   "section": "Check Your Understanding",
+   "stem": "Which of the following conditions is necessary for proper functioning of a fermenter?",
+   "options": {
+    "a": "Contamination",
+    "b": "Controlled temperature",
+    "c": "Open environment",
+    "d": "Absence of nutrients"
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+Page: N1-pdf-328598681de2-p003
+Archive: N1 | File: New Doc 09-25-2026 16.02.pdf | PDF page: 3
+SHA-256: 328598681de2c0da5d3de04438afa8c6887b7b14b23704942c4fd1ec311750f5
+Printed page label: None
+Printed heading: Section- B (CHEMISTRY) 25 marks — MCQs / Assertion-Reason (8x1 = 8 marks)
+Marks: 25 marks
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Page 3 of 5 of the Half Yearly Examination (2026-27) Class IX Science Set-B paper (New Doc 09-25-2026 16.02.pdf).
+- Section- B (CHEMISTRY) 25 marks; MCQs / Assertion-Reason heading: (8x1 = 8 marks).
+- Q17-Q22 are MCQs (options A)-(D); Q23-Q24 are Assertion-Reason with options (A)-(D) printed individually under each.
+- Q28 starts 'Case-Based Question:- (1x4=4marks)' and its subparts (a)-(d) are on this page.
+
+--- PRINTED QUESTIONS ---
+
+[Section- B (CHEMISTRY) — MCQs]
+
+17. Which of the following is a heterogeneous mixture?
+   [Marks: (1)]
+   (A) Salt solution
+   (B) Air.
+   (C) Brass
+   (D) Milk
+
+18. Which of the following mixtures can be separated by using a separating funnel?
+   [Marks: (1)]
+   (A) Salt and water
+   (B) Oil and water
+   (C) Sand and water
+   (D) Camphor and sand
+
+19. Which technique is based on the direct change of a solid into vapour and its subsequent cooling?
+   [Marks: (1)]
+   (A) Distillation
+   (B) Sublimation
+   (C) Filtration
+   (D) Crystallisation
+
+20. Which subatomic particle has no electrical charge?
+   [Marks: (1)]
+   (A) Electron
+   (B) Proton
+   (C) Neutron
+   (D) Nucleus
+
+21. The maximum number of electrons that can be accommodated in the K-shell is:
+   [Marks: (1)]
+   (A) 2
+   (B) 8
+   (C) 18
+   (D) 32
+
+22. The mass number of an atom is equal to the total number of:
+   [Marks: (1)]
+   (A) electrons and protons
+   (B) protons and neutrons
+   (C) electrons and neutrons
+   (D) only neutrons
+
+23. Assertion (A): A suspension can be separated by filtration. Reason (R): The particles of a suspension are sufficiently large to be retained by a filter.
+   [Marks: (1)]
+   (A) Both A and R are true, and R is the correct explanation of A.
+   (B) Both A and R are true, but R is not the correct explanation of A.
+   (C) A is true, but R is false.
+   (D) A is false, but R is true.
+
+24. Assertion (A): The valency of oxygen is 2. Reason (R): Oxygen has electronic configuration 2, 6 and needs two electrons to complete its octet.
+   [Marks: (1)]
+   (A) Both A and R are true, and R is the correct explanation of A.
+   (B) Both A and R are true, but R is not the correct explanation of A.
+   (C) A is true, but R is false.
+   (D) A is false, but R is true.
+
+25. What is meant by concentration of a solution? Write the expression for mass by mass percentage.
+   [Marks: (2)]
+
+26. Explain why a separating funnel is suitable for separating oil and water. State the property on which this method is based.
+   [Marks: (3)]
+
+27. An atom has atomic number 17 and mass number 35 Determine its (i) number of protons, (ii) number of neutrons, (iii) number of electrons, and write its electronic configuration.
+   [Marks: (3)]
+
+[Case-Based Question:- (1x4=4marks)]
+
+28. Read the following case carefully and answer the questions that follow. A student prepares a mixture of salt and water. The salt dissolves completely and the mixture appears uniform. Later, the teacher asks the student to obtain solid salt from the mixture and explains that different separation methods are chosen according to the physical properties of the components.
+   [Marks: (1x4=4marks)]
+   (a) Is the salt-water mixture homogeneous or heterogeneous?
+   (b) What is the solute in this mixture?
+   (c) Which method can be used to obtain solid salt from the solution?
+   (d) Why is filtration not suitable for separating dissolved salt from water?

@@ -1,0 +1,105 @@
+Page: N1-pdf-328598681de2-p001
+Archive: N1 | File: New Doc 09-25-2026 16.02.pdf | PDF page: 1
+SHA-256: 328598681de2c0da5d3de04438afa8c6887b7b14b23704942c4fd1ec311750f5
+Printed page label: None
+Printed heading: SKILL-ED GLOBIZENS SCHOOL — HALF YEARLY EXAMINATION (2026-27) — SCIENCE-086 — SET-B — CLASS-IX — Section -A Biology (30 MARKS)
+Marks: Max. Marks: 80; Time Allowed: 3 hours
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Scanned printed question paper (OKEN Scanner), 5 pages. Page 1 of 5.
+- Header: SKILL-ED GLOBIZENS SCHOOL; HALF YEARLY EXAMINATION (2026-27); SCIENCE-086; SET-B; CLASS-IX; Max. Marks: 80; Time Allowed: 3 hours.
+- General Instructions: This question paper consists of 39 questions in 3 sections. Section A is Biology, Section B is Chemistry and Section C is Physics. All questions are compulsory. However, an internal choice is provided in some questions. A student is expected to attempt only one of these questions.
+- Section -A Biology (30 MARKS); Multiple choice questions - (1x9=9marks).
+- Q8 & Q9 Assertion-Reason share the printed option set (a)-(d) printed above Q8; repeated on each question.
+- Q13 has printed part (a) on this page and part (b) at the top of page 2; both stored once here.
+- Marks printed in brackets at the right of each question.
+
+--- PRINTED QUESTIONS ---
+
+[Section -A Biology (30 MARKS) — Multiple choice questions]
+
+1. Why do plant cells not show contact inhibition?
+   [Marks: (1)]
+   (a) lack of nucleus
+   (b) presence of rigid cell wall
+   (c) absence of cytoplasm
+   (d) smaller size
+
+2. Which joint does not allow any movement?
+   [Marks: (1)]
+   (a) ball and socket joint
+   (b) fixed joint
+   (c) hing joint
+   (d) pivot joint
+   [CHECK NOTE: Option (c) printed as 'hing joint' (typo for hinge); kept as printed.]
+
+3. Where are proteins synthesised inside the cells?
+   [Marks: [1]]
+   (a) Over centrosome
+   (b) Over the Nucleus
+   (c) Over the Ribosomes
+   (d) Over Golgi bodies
+   [CHECK NOTE: Options printed as a) Over centrosome (b) Over the Nucleus c) Over the Ribosomes (d) Over Golgi bodies.]
+
+4. Cylindrical muscle fibres which show alternate light and dark bands are
+   [Marks: [1]]
+   (a) Smooth muscles
+   (b) cardiac muscle fibres
+   (c) skeletal muscles
+   (d) tendon
+
+5. Blood is a type of:
+   [Marks: [1]]
+   (a) Muscular tissue
+   (b) Nervous tissue
+   (c) Connective tissue
+   (d) Epithelial tissue
+   [CHECK NOTE: Book prints option letters a), b), b), d); the third option is meant as (c) Connective tissue. Option letters normalised to a-d; wording kept as printed.]
+
+6. A student observes image of the knee bones of a person who is suffering from a condition called arthritis due to inflammation of joints. Which connective tissue can likely be added between the bones to ease the movement of joint
+   [Marks: [1]]
+   (a) Blood as it contains protein
+   (b) areolar tissue as it repair that issue
+   (c) ligament as it joins the two bones easily
+   (d) cartilage as it smoothen surface of the bones
+
+7. Programmed Cell Death (PCD) helps in
+   [Marks: [1]]
+   (a) Increasing cell size
+   (b) forming new tissues randomly
+   (c) removing unwanted cells during development
+   (d) stopping all cell activities
+
+[Questions 8 & 9 Assertion-Reason]
+
+8. Assertion (A): The rib cage cannot move. Reason (R): Ribs are connected by flexible cartilage.
+   [Marks: [1]]
+   (a) Both A and R are true and R is the correct explanation of A
+   (b) Both A and R are true but R is not the correct explanation of A
+   (c) A is true but R is false
+   (d) A is false but R is true
+   [CHECK NOTE: Shared Assertion-Reason option set printed once above Q8; repeated here.]
+
+9. Assertion (A): Cancer cells divide uncontrollably. Reason (R): They gain the property of contact inhibition.
+   [Marks: [1]]
+   (a) Both A and R are true and R is the correct explanation of A
+   (b) Both A and R are true but R is not the correct explanation of A
+   (c) A is true but R is false
+   (d) A is false but R is true
+   [CHECK NOTE: Shared Assertion-Reason option set printed once above Q8; repeated here.]
+
+10. If the skin cells start dividing by meiosis instead of mitosis, what do you think will happen to a cut on the skin?
+   [Marks: (2)]
+
+11. Draw a labelled diagram of neuron.
+   [Marks: (2)]
+
+12. What outcome do you expect, if all the mitochondria are removed from a eukaryotic cell?
+   [Marks: (2)]
+
+13. 
+   [Marks: (1.5 + 1.5)]
+   (a) Explain why do meristematic cells lack vacuoles. (1.5)
+   (b) Coconut husk fibres are used for mats which are tough and fibrous. Which tissue has structural features suitable for providing this strength? Explain why living parenchyma could not serve the same purpose. (1.5)
+   [CHECK NOTE: Part (b) is printed at the top of page 2 of the paper (p002); stored once here in full.]

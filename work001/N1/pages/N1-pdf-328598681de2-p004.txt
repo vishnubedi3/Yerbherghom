@@ -1,0 +1,67 @@
+Page: N1-pdf-328598681de2-p004
+Archive: N1 | File: New Doc 09-25-2026 16.02.pdf | PDF page: 4
+SHA-256: 328598681de2c0da5d3de04438afa8c6887b7b14b23704942c4fd1ec311750f5
+Printed page label: None
+Printed heading: Section-C (25 marks) Physics
+Marks: 25 marks
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Page 4 of 5 of the Half Yearly Examination (2026-27) Class IX Science Set-B paper (New Doc 09-25-2026 16.02.pdf).
+- Q29 is the last Chemistry question (answer the following, subparts i-iii); no mark value is printed next to Q29 in the scan.
+- SECTION-C (25 marks) Physics begins at Q30. Q30-Q32 are 1 mark each.
+- Q33 and Q34 have printed figures (sailor jumping from boat; velocity-time graph).
+- Q35 starts at the bottom of this page with (i); part (ii) is at the top of page 5 and is stored once here in full. Marks (3) printed next to (ii) on page 5.
+- A few stray cut-off characters from the previous page's edge appear down the left margin of the scan; not question text.
+
+--- PRINTED QUESTIONS ---
+
+[Section- B (CHEMISTRY)]
+
+29. Answer the following:
+   (i) State the main observations of Rutherford's gold foil experiment.
+   (ii) Explain how these observations led to the idea of a small, dense nucleus.
+   (iii) State one limitation of Rutherford's model and mention the feature introduced by Bohr to explain atomic stability.
+   [CHECK NOTE: No mark value is printed next to Q29 in the scan.]
+
+[SECTION-C (25 marks) Physics]
+
+30. The position-time graph for four objects A, B, C and D moving along a straight line are given in Fig. A net force acts on:
+   [Marks: (1)]
+   (a) (a) Object A
+   (b) (b) Object B
+   (c) (c) Object C
+   (d) (d) Object D
+   [Figure: Four printed position-time graphs: Object A straight line rising from origin; Object B horizontal line; Object C curve bending upward; Object D straight line falling to time axis.]
+   [CHECK NOTE: The figure caption in the printed paper reads 'A net force acts on:' (the words 'suitable' are not there); OCR read 'A suitab net force actson'. Wording kept as visible in the image: 'A net force acts on:'.]
+
+31. Two blocks P and Q on a smooth horizontal surface are shown in Fig. Two forces of magnitudes 4 N and 5 N are acting in opposite directions on block P, while block Q is moving with a constant velocity.
+   [Marks: (1)]
+   (a) P experiences a net force and Q does not experience a net force.
+   (b) P does not experience a net force and Q experiences a net force.
+   (c) Both P and Q experience a net force.
+   (d) Neither P nor Q experiences a net force.
+   [Figure: Block P with arrows 5 N to the right and 4 N to the left; block Q on the same horizontal surface.]
+   [CHECK NOTE: Question stem then 'Which of the following statement is correct?' then options (a)-(d); stem includes the lead-in.]
+
+32. ASSERTION: The area under a velocity-time graph represents displacement. REASON: Displacement equals velocity multiplied by time for every type of motion.
+   [Marks: (1)]
+   (a) Assertion and Reason are true and Reason is correct explanation of Assertion.
+   (b) Assertion and Reason are true but Reason is not the correct explanation of Assertion.
+   (c) Assertion is true but Reason is false.
+   (d) Assertion is false and Reason are true
+   [CHECK NOTE: Printed 'ASSERTION'/'REASON' in capitals; option (d) printed 'Assertion is false and Reason are true'.]
+
+33. A sailor jumps out from a small boat to the shore. As the sailor jumps forward, will the boat move? If yes, in which direction and why.
+   [Marks: (2)]
+   [Figure: Printed illustration of a sailor jumping from a boat to the shore.]
+
+34. The velocity-time graph of an object of mass 10 kg moving along a straight line is shown in Fig. Calculate the force acting on the object by using the graph.
+   [Marks: (2)]
+   [Figure: Velocity-time graph: velocity axis 0-30 m s^-1, time axis 0-8 s, straight line from (0,10) to (8,30).]
+
+35. 
+   [Marks: (3)]
+   (i) Define Uniform Acceleration and Non-Uniform Acceleration.
+   (ii) Draw v-t graph for Uniform Acceleration and Non-Uniform Acceleration.
+   [CHECK NOTE: Part (i) is at the bottom of page 4; part (ii) is at the top of page 5. The marks '(3)' is printed next to part (ii) on page 5. Stored once here in full.]

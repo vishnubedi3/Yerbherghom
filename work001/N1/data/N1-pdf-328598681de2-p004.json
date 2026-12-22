@@ -1,0 +1,28 @@
+{
+ "page_id": "N1-pdf-328598681de2-p004",
+ "archive": "N1",
+ "source_file": "New Doc 09-25-2026 16.02.pdf",
+ "page_number": 4,
+ "printed_page_label": null,
+ "printed_heading": "Section-C (25 marks) Physics",
+ "page_type": "printed_worksheet",
+ "marks": "25 marks",
+ "figure_reference": "Q30 four position-time graphs (Object A-D); Q31 blocks P and Q figure; Q33 sailor and boat figure; Q34 velocity-time graph; Q35 v-t graph asked",
+ "page_notes": [
+  "Page 4 of 5 of the Half Yearly Examination (2026-27) Class IX Science Set-B paper (New Doc 09-25-2026 16.02.pdf).",
+  "Q29 is the last Chemistry question (answer the following, subparts i-iii); no mark value is printed next to Q29 in the scan.",
+  "SECTION-C (25 marks) Physics begins at Q30. Q30-Q32 are 1 mark each.",
+  "Q33 and Q34 have printed figures (sailor jumping from boat; velocity-time graph).",
+  "Q35 starts at the bottom of this page with (i); part (ii) is at the top of page 5 and is stored once here in full. Marks (3) printed next to (ii) on page 5.",
+  "A few stray cut-off characters from the previous page's edge appear down the left margin of the scan; not question text."
+ ],
+ "questions": [
+  {"n": 29, "section": "Section- B (CHEMISTRY)", "stem": "Answer the following:", "subparts": ["(i) State the main observations of Rutherford's gold foil experiment.", "(ii) Explain how these observations led to the idea of a small, dense nucleus.", "(iii) State one limitation of Rutherford's model and mention the feature introduced by Bohr to explain atomic stability."], "check_note": "No mark value is printed next to Q29 in the scan."},
+  {"n": 30, "section": "SECTION-C (25 marks) Physics", "stem": "The position-time graph for four objects A, B, C and D moving along a straight line are given in Fig. A net force acts on:", "options": {"a": "(a) Object A", "b": "(b) Object B", "c": "(c) Object C", "d": "(d) Object D"}, "marks": "(1)", "figure_reference": "Four printed position-time graphs: Object A straight line rising from origin; Object B horizontal line; Object C curve bending upward; Object D straight line falling to time axis.", "check_note": "The figure caption in the printed paper reads 'A net force acts on:' (the words 'suitable' are not there); OCR read 'A suitab net force actson'. Wording kept as visible in the image: 'A net force acts on:'."},
+  {"n": 31, "stem": "Two blocks P and Q on a smooth horizontal surface are shown in Fig. Two forces of magnitudes 4 N and 5 N are acting in opposite directions on block P, while block Q is moving with a constant velocity.", "options": {"a": "P experiences a net force and Q does not experience a net force.", "b": "P does not experience a net force and Q experiences a net force.", "c": "Both P and Q experience a net force.", "d": "Neither P nor Q experiences a net force."}, "marks": "(1)", "figure_reference": "Block P with arrows 5 N to the right and 4 N to the left; block Q on the same horizontal surface.", "check_note": "Question stem then 'Which of the following statement is correct?' then options (a)-(d); stem includes the lead-in."},
+  {"n": 32, "stem": "ASSERTION: The area under a velocity-time graph represents displacement. REASON: Displacement equals velocity multiplied by time for every type of motion.", "options": {"a": "Assertion and Reason are true and Reason is correct explanation of Assertion.", "b": "Assertion and Reason are true but Reason is not the correct explanation of Assertion.", "c": "Assertion is true but Reason is false.", "d": "Assertion is false and Reason are true"}, "marks": "(1)", "check_note": "Printed 'ASSERTION'/'REASON' in capitals; option (d) printed 'Assertion is false and Reason are true'."},
+  {"n": 33, "stem": "A sailor jumps out from a small boat to the shore. As the sailor jumps forward, will the boat move? If yes, in which direction and why.", "marks": "(2)", "figure_reference": "Printed illustration of a sailor jumping from a boat to the shore."},
+  {"n": 34, "stem": "The velocity-time graph of an object of mass 10 kg moving along a straight line is shown in Fig. Calculate the force acting on the object by using the graph.", "marks": "(2)", "figure_reference": "Velocity-time graph: velocity axis 0-30 m s^-1, time axis 0-8 s, straight line from (0,10) to (8,30)."},
+  {"n": 35, "stem": "", "subparts": ["(i) Define Uniform Acceleration and Non-Uniform Acceleration.", "(ii) Draw v-t graph for Uniform Acceleration and Non-Uniform Acceleration."], "marks": "(3)", "check_note": "Part (i) is at the bottom of page 4; part (ii) is at the top of page 5. The marks '(3)' is printed next to part (ii) on page 5. Stored once here in full."}
+ ]
+}

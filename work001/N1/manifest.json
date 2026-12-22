@@ -115,6 +115,56 @@
    }
   },
   {
+   "page_id": "N1-pdf-328598681de2-p001",
+   "source_file": "New Doc 09-25-2026 16.02.pdf",
+   "source_page": 1,
+   "printed_page_label": null,
+   "question_count": 13,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 13
+   }
+  },
+  {
+   "page_id": "N1-pdf-328598681de2-p002",
+   "source_file": "New Doc 09-25-2026 16.02.pdf",
+   "source_page": 2,
+   "printed_page_label": null,
+   "question_count": 3,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 3
+   }
+  },
+  {
+   "page_id": "N1-pdf-328598681de2-p003",
+   "source_file": "New Doc 09-25-2026 16.02.pdf",
+   "source_page": 3,
+   "printed_page_label": null,
+   "question_count": 12,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 12
+   }
+  },
+  {
+   "page_id": "N1-pdf-328598681de2-p004",
+   "source_file": "New Doc 09-25-2026 16.02.pdf",
+   "source_page": 4,
+   "printed_page_label": null,
+   "question_count": 7,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 7
+   }
+  },
+  {
+   "page_id": "N1-pdf-328598681de2-p005",
+   "source_file": "New Doc 09-25-2026 16.02.pdf",
+   "source_page": 5,
+   "printed_page_label": null,
+   "question_count": 4,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 4
+   }
+  },
+  {
    "page_id": "N2-pdf-3d17ce5d3607-p001",
    "source_file": "cell test 2.pdf",
    "source_page": 1,
@@ -457,10 +507,10 @@
   }
  ],
  "totals": {
-  "pages": 45,
-  "questions": 577,
+  "pages": 50,
+  "questions": 616,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 574,
+   "AI_VERIFIED_COMPLETE": 613,
    "RECOVERY_REQUIRED": 3
   }
  }

@@ -1,0 +1,35 @@
+{
+ "page_id": "N1-pdf-328598681de2-p001",
+ "archive": "N1",
+ "source_file": "New Doc 09-25-2026 16.02.pdf",
+ "page_number": 1,
+ "printed_page_label": null,
+ "printed_heading": "SKILL-ED GLOBIZENS SCHOOL — HALF YEARLY EXAMINATION (2026-27) — SCIENCE-086 — SET-B — CLASS-IX — Section -A Biology (30 MARKS)",
+ "page_type": "printed_worksheet",
+ "marks": "Max. Marks: 80; Time Allowed: 3 hours",
+ "figure_reference": null,
+ "page_notes": [
+  "Scanned printed question paper (OKEN Scanner), 5 pages. Page 1 of 5.",
+  "Header: SKILL-ED GLOBIZENS SCHOOL; HALF YEARLY EXAMINATION (2026-27); SCIENCE-086; SET-B; CLASS-IX; Max. Marks: 80; Time Allowed: 3 hours.",
+  "General Instructions: This question paper consists of 39 questions in 3 sections. Section A is Biology, Section B is Chemistry and Section C is Physics. All questions are compulsory. However, an internal choice is provided in some questions. A student is expected to attempt only one of these questions.",
+  "Section -A Biology (30 MARKS); Multiple choice questions - (1x9=9marks).",
+  "Q8 & Q9 Assertion-Reason share the printed option set (a)-(d) printed above Q8; repeated on each question.",
+  "Q13 has printed part (a) on this page and part (b) at the top of page 2; both stored once here.",
+  "Marks printed in brackets at the right of each question."
+ ],
+ "questions": [
+  {"n": 1, "section": "Section -A Biology (30 MARKS) — Multiple choice questions", "stem": "Why do plant cells not show contact inhibition?", "options": {"a": "lack of nucleus", "b": "presence of rigid cell wall", "c": "absence of cytoplasm", "d": "smaller size"}, "marks": "(1)"},
+  {"n": 2, "stem": "Which joint does not allow any movement?", "options": {"a": "ball and socket joint", "b": "fixed joint", "c": "hing joint", "d": "pivot joint"}, "marks": "(1)", "check_note": "Option (c) printed as 'hing joint' (typo for hinge); kept as printed."},
+  {"n": 3, "stem": "Where are proteins synthesised inside the cells?", "options": {"a": "Over centrosome", "b": "Over the Nucleus", "c": "Over the Ribosomes", "d": "Over Golgi bodies"}, "marks": "[1]", "check_note": "Options printed as a) Over centrosome (b) Over the Nucleus c) Over the Ribosomes (d) Over Golgi bodies."},
+  {"n": 4, "stem": "Cylindrical muscle fibres which show alternate light and dark bands are", "options": {"a": "Smooth muscles", "b": "cardiac muscle fibres", "c": "skeletal muscles", "d": "tendon"}, "marks": "[1]"},
+  {"n": 5, "stem": "Blood is a type of:", "options": {"a": "Muscular tissue", "b": "Nervous tissue", "c": "Connective tissue", "d": "Epithelial tissue"}, "marks": "[1]", "check_note": "Book prints option letters a), b), b), d); the third option is meant as (c) Connective tissue. Option letters normalised to a-d; wording kept as printed."},
+  {"n": 6, "stem": "A student observes image of the knee bones of a person who is suffering from a condition called arthritis due to inflammation of joints. Which connective tissue can likely be added between the bones to ease the movement of joint", "options": {"a": "Blood as it contains protein", "b": "areolar tissue as it repair that issue", "c": "ligament as it joins the two bones easily", "d": "cartilage as it smoothen surface of the bones"}, "marks": "[1]"},
+  {"n": 7, "stem": "Programmed Cell Death (PCD) helps in", "options": {"a": "Increasing cell size", "b": "forming new tissues randomly", "c": "removing unwanted cells during development", "d": "stopping all cell activities"}, "marks": "[1]"},
+  {"n": 8, "section": "Questions 8 & 9 Assertion-Reason", "stem": "Assertion (A): The rib cage cannot move. Reason (R): Ribs are connected by flexible cartilage.", "options": {"a": "Both A and R are true and R is the correct explanation of A", "b": "Both A and R are true but R is not the correct explanation of A", "c": "A is true but R is false", "d": "A is false but R is true"}, "marks": "[1]", "check_note": "Shared Assertion-Reason option set printed once above Q8; repeated here."},
+  {"n": 9, "stem": "Assertion (A): Cancer cells divide uncontrollably. Reason (R): They gain the property of contact inhibition.", "options": {"a": "Both A and R are true and R is the correct explanation of A", "b": "Both A and R are true but R is not the correct explanation of A", "c": "A is true but R is false", "d": "A is false but R is true"}, "marks": "[1]", "check_note": "Shared Assertion-Reason option set printed once above Q8; repeated here."},
+  {"n": 10, "stem": "If the skin cells start dividing by meiosis instead of mitosis, what do you think will happen to a cut on the skin?", "marks": "(2)"},
+  {"n": 11, "stem": "Draw a labelled diagram of neuron.", "marks": "(2)"},
+  {"n": 12, "stem": "What outcome do you expect, if all the mitochondria are removed from a eukaryotic cell?", "marks": "(2)"},
+  {"n": 13, "stem": "", "subparts": ["(a) Explain why do meristematic cells lack vacuoles. (1.5)", "(b) Coconut husk fibres are used for mats which are tough and fibrous. Which tissue has structural features suitable for providing this strength? Explain why living parenchyma could not serve the same purpose. (1.5)"], "marks": "(1.5 + 1.5)", "check_note": "Part (b) is printed at the top of page 2 of the paper (p002); stored once here in full."}
+ ]
+}

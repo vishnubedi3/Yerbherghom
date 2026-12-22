@@ -1,0 +1,25 @@
+{
+ "page_id": "N2-pdf-a4c648556c52-p001",
+ "archive": "N2",
+ "source_file": "Class_9_Physics_Motion_Test_260822_180632.pdf",
+ "page_number": 1,
+ "printed_page_label": "Page 1 of 2",
+ "printed_heading": "RUDRAKSHA ACADEMY — CLASS IX: PHYSICS (MOTION) TEST — Time: 1 Hour — Max Marks: 25 Marks",
+ "page_type": "printed_worksheet",
+ "marks": "Max Marks: 25 Marks",
+ "figure_reference": null,
+ "page_notes": [
+  "Header: RUDRAKSHA ACADEMY; CLASS IX: PHYSICS (MOTION) TEST; Time: 1 Hour; Max Marks: 25 Marks; Student Name blank; Date blank.",
+  "General Instructions: 1. All questions are compulsory. 2. Section A contains 5 Multiple Choice Questions (1 Mark each). 3. Section B contains 4 Short Answer Questions (2 Marks each). 4. Section C contains 4 Numerical Problems (3 Marks each).",
+  "Section headings with marks: SECTION A: MULTIPLE CHOICE QUESTIONS (5 × 1 = 5 Marks); SECTION B: SHORT ANSWER QUESTIONS (4 × 2 = 8 Marks).",
+  "Footer: Rudraksha Academy — Class 9 Physics (Motion); Page 1 of 2."
+ ],
+ "questions": [
+  {"n": 1, "section": "SECTION A: MULTIPLE CHOICE QUESTIONS (5 × 1 = 5 Marks)", "stem": "A particle moves along a semicircular path of radius R. The ratio of the distance covered to its displacement is:", "options": {"a": "2 : π", "b": "π : 2", "c": "π : 1", "d": "1 : 1"}},
+  {"n": 2, "stem": "Which of the following physical quantities cannot be zero for a moving body?", "options": {"a": "Displacement", "b": "Average velocity", "c": "Distance", "d": "Acceleration"}},
+  {"n": 3, "stem": "The numerical ratio of average velocity to average speed for a moving object is always:", "options": {"a": "Less than 1", "b": "Equal to 1", "c": "More than 1", "d": "Equal to or less than 1"}},
+  {"n": 4, "stem": "What does the slope of a distance-time graph represent?", "options": {"a": "Acceleration", "b": "Speed", "c": "Displacement", "d": "Velocity"}},
+  {"n": 5, "stem": "Uniform circular motion is an example of an:", "options": {"a": "Non-accelerated motion", "b": "Accelerated motion with constant velocity", "c": "Accelerated motion with constant speed", "d": "Motion with variable speed"}},
+  {"n": 6, "section": "SECTION B: SHORT ANSWER QUESTIONS (4 × 2 = 8 Marks)", "stem": "Distinguish clearly between scalar and vector physical quantities. Give one example of each."}
+ ]
+}

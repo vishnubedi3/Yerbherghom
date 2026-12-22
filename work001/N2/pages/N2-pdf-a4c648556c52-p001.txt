@@ -1,0 +1,51 @@
+Page: N2-pdf-a4c648556c52-p001
+Archive: N2 | File: Class_9_Physics_Motion_Test_260822_180632.pdf | PDF page: 1
+SHA-256: a4c648556c52f797388524c4f5f6c1c1462404a50e770e4be256f51155caa765
+Printed page label: Page 1 of 2
+Printed heading: RUDRAKSHA ACADEMY — CLASS IX: PHYSICS (MOTION) TEST — Time: 1 Hour — Max Marks: 25 Marks
+Marks: Max Marks: 25 Marks
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: RUDRAKSHA ACADEMY; CLASS IX: PHYSICS (MOTION) TEST; Time: 1 Hour; Max Marks: 25 Marks; Student Name blank; Date blank.
+- General Instructions: 1. All questions are compulsory. 2. Section A contains 5 Multiple Choice Questions (1 Mark each). 3. Section B contains 4 Short Answer Questions (2 Marks each). 4. Section C contains 4 Numerical Problems (3 Marks each).
+- Section headings with marks: SECTION A: MULTIPLE CHOICE QUESTIONS (5 × 1 = 5 Marks); SECTION B: SHORT ANSWER QUESTIONS (4 × 2 = 8 Marks).
+- Footer: Rudraksha Academy — Class 9 Physics (Motion); Page 1 of 2.
+
+--- PRINTED QUESTIONS ---
+
+[SECTION A: MULTIPLE CHOICE QUESTIONS (5 × 1 = 5 Marks)]
+
+1. A particle moves along a semicircular path of radius R. The ratio of the distance covered to its displacement is:
+   (a) 2 : π
+   (b) π : 2
+   (c) π : 1
+   (d) 1 : 1
+
+2. Which of the following physical quantities cannot be zero for a moving body?
+   (a) Displacement
+   (b) Average velocity
+   (c) Distance
+   (d) Acceleration
+
+3. The numerical ratio of average velocity to average speed for a moving object is always:
+   (a) Less than 1
+   (b) Equal to 1
+   (c) More than 1
+   (d) Equal to or less than 1
+
+4. What does the slope of a distance-time graph represent?
+   (a) Acceleration
+   (b) Speed
+   (c) Displacement
+   (d) Velocity
+
+5. Uniform circular motion is an example of an:
+   (a) Non-accelerated motion
+   (b) Accelerated motion with constant velocity
+   (c) Accelerated motion with constant speed
+   (d) Motion with variable speed
+
+[SECTION B: SHORT ANSWER QUESTIONS (4 × 2 = 8 Marks)]
+
+6. Distinguish clearly between scalar and vector physical quantities. Give one example of each.

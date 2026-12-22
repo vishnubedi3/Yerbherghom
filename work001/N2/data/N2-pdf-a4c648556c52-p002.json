@@ -1,0 +1,24 @@
+{
+ "page_id": "N2-pdf-a4c648556c52-p002",
+ "archive": "N2",
+ "source_file": "Class_9_Physics_Motion_Test_260822_180632.pdf",
+ "page_number": 2,
+ "printed_page_label": "Page 2 of 2",
+ "printed_heading": "RUDRAKSHA ACADEMY — CLASS IX: PHYSICS (MOTION) TEST",
+ "page_type": "printed_worksheet",
+ "marks": "Max Marks: 25 Marks",
+ "figure_reference": null,
+ "page_notes": [
+  "Continuation of the Class IX Physics (Motion) Test. Q7–Q9 continue Section B; Q10–Q13 are Section C: NUMERICAL PROBLEMS (4 × 3 = 12 Marks).",
+  "Footer: Rudraksha Academy — Class 9 Physics (Motion); Page 2 of 2."
+ ],
+ "questions": [
+  {"n": 7, "section": "SECTION B: SHORT ANSWER QUESTIONS (4 × 2 = 8 Marks)", "stem": "State the core difference between uniform motion and non-uniform motion. Provide a realistic everyday example for both."},
+  {"n": 8, "stem": "An object can have zero displacement even after covering a non-zero distance. Support this statement with a suitable real-world situation."},
+  {"n": 9, "stem": "Explain why uniform circular motion is classified as an accelerated motion even if the speed of the body remains entirely constant."},
+  {"n": 10, "section": "SECTION C: NUMERICAL PROBLEMS (4 × 3 = 12 Marks)", "stem": "An athlete completes one full round of a circular track of diameter 140 m in exactly 40 seconds. Determine the magnitude of his distance and displacement at the end of 2 minutes and 20 seconds."},
+  {"n": 11, "stem": "A car travels the first half of a total distance at a uniform speed of 40 km/h and the second half at a uniform speed of 60 km/h. Calculate the true average speed of the car for the entire journey."},
+  {"n": 12, "stem": "A train starting from a railway station accelerates uniformly from rest and acquires a velocity of 54 km/h in 10 seconds. Find (i) its acceleration, and (ii) the total distance traveled during this interval."},
+  {"n": 13, "stem": "A ball is thrown vertically upwards with an initial velocity of 20 m/s. Calculate the maximum height it reaches before coming to a momentary rest, and the total time taken to return to the ground. (Take g = 10 m/s²)"}
+ ]
+}

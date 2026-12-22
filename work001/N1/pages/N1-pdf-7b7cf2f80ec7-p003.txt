@@ -1,0 +1,19 @@
+Page: N1-pdf-7b7cf2f80ec7-p003
+Archive: N1 | File: cell assignment.pdf | PDF page: 3
+SHA-256: 7b7cf2f80ec77f61d09782e67e492b7c7bbb7438724e0d41ee0f6ca20ce290fa
+Printed page label: Page 3
+Printed heading: Rudraksha academy — cell assignment continued
+Marks: Total Marks : 67
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Top of page holds subparts (b)–(d) and figure of Q13 from page 2; they are not a question on this page.
+- Q14–Q16 are printed under the section heading '* Answer the Questions in detail. [45]' carried from page 2. No new section heading is printed. Footer: ----- -----.
+
+--- PRINTED QUESTIONS ---
+
+14. Compare mitosis and meiosis on the basis of: (a) occurrence, (b) number of divisions, (c) daughter cells produced, (d) chromosome number, (e) genetic nature of daughter cells and (f) significance.
+
+15. State Cell Theory. Name the scientists who formulated it. What is contact inhibition and how does its failure cause cancer? What role does Programmed Cell Death (PCD) play in the body?
+
+16. Describe the structure and functions of mitochondria. Why are they called the powerhouse of the cell?

@@ -1,0 +1,65 @@
+Page: N1-pdf-59e66e9cb943-p001
+Archive: N1 | File: cell (1).pdf | PDF page: 1
+SHA-256: 59e66e9cb943406a52f9ee5d8f0c32fd627262a6701ee7c0658776256fbbdc2b
+Printed page label: 1
+Printed heading: Rudraksha Academy — Extra Question - Cell
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: Rudraksha Academy; Extra Question - Cell. No marks or date printed.
+- The page prints the SAME Q1–Q19 set twice in two side-by-side columns. The right column is a repeated column (with subpart letters g–l and e–h); it is not a second set of questions. Recorded once from the left column.
+- Q17 is printed as 'Q-17'; Q12 subparts a–f, Q18 subparts a–d, Q9 subparts 1) and 2).
+- Q12(f) quote is printed without a closing quote mark; copied as printed.
+
+--- PRINTED QUESTIONS ---
+
+Q1. Define cell?
+
+Q2. Cell is called the structural and fundamental unit of life. Justify your answer.
+
+Q3. What are different types of cells on the basis of nuclear material found inside cell?
+
+Q4. What are Eukaryotic cells?
+
+Q5. What are prokaryotic cells?
+
+Q6. Name a cell which do not possess a well defined nucleus?
+
+Q7. Differentiate between unicellular and multicellular organism?
+
+Q8. Differentiate between prokaryotic and eukaryotic
+
+Q9. Draw a labelled diagram of
+   1) Plant Cell
+   2) Animal Cell
+
+Q10. Write the different characteristics of a cell.
+
+Q11. Why is virus an exception to cell theory?
+
+Q12. Name the scientist
+   a) Who discovered cell for the first time?
+   b) Who discovered cell in pond water with advance microscope?
+   c) Who discovered nucleus in cell?
+   d) Who proposed cell theory?
+   e) Who coined the term protoplasm?
+   f) Who give the concept “Cell arise from pre existing cells?
+
+Q13. To which substance does Robert Hooke sees the resemblance of slice of the cork
+
+Q14. Name the book written by Robert Hooke on the discovery of cell.
+
+Q15. Name the largest cell found?
+
+Q16. Name the largest and smallest cell present in human body.
+
+Q-17. Name the cell present in body which is of greatest length.
+
+Q18. Give an example of
+   a. Prokaryotic organism
+   b. Eukaryotic organism
+   c. Unicellular organism
+   d. Multicellular organism
+
+Q19. What is the basic cell  structures present in a Eukaryotic cell?

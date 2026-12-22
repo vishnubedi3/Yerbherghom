@@ -1,0 +1,110 @@
+{
+ "page_id": "N1-pdf-7b7cf2f80ec7-p002",
+ "archive": "N1",
+ "source_file": "cell assignment.pdf",
+ "page_number": 2,
+ "printed_page_label": "Page 2",
+ "printed_heading": "Rudraksha academy — STD 9 Science [Exploration] — cell — * case study based quetion. [4] — * Answer the Questions in detail. [45]",
+ "page_type": "printed_worksheet",
+ "marks": "Total Marks : 67; sections [4] and [45]",
+ "figure_reference": null,
+ "page_notes": [
+  "Section headings: * case study based quetion. [4] for Q7; * Answer the Questions in detail. [45] for Q8–Q16.",
+  "Q7 is printed as 'case study based quetion.' and includes an OR option. Q8 is a table. Q9 has two-beaker carrot figure. Q13 starts here and its subparts continue on page 3."
+ ],
+ "questions": [
+  {
+   "n": 7,
+   "section": "case study based quetion. [4]",
+   "stem": "A student observed the cells of an onion peel under a microscope. The cells appeared rectangular in shape and had a rigid outer covering. He could also observe the nucleus, cytoplasm and vacuole inside the cells.",
+   "subparts": [
+    "i) Name the rigid outer covering of a plant cell.",
+    "ii) Write one major function of the nucleus.",
+    "iii) Write one difference between a plant cell and an animal cell.",
+    "OR",
+    "Write one function of the vacuole."
+   ]
+  },
+  {
+   "n": 8,
+   "section": "Answer the Questions in detail. [45]",
+   "stem": "Indicate the presence or absence of following structures in bacterial and animal cells:",
+   "table": [
+    [
+     "Structures in a cell",
+     "Bacterial cell",
+     "Animal cell"
+    ],
+    [
+     "Chromosome",
+     "",
+     ""
+    ],
+    [
+     "Nucleus",
+     "",
+     ""
+    ],
+    [
+     "Mitochondria",
+     "",
+     ""
+    ],
+    [
+     "Golgi complex",
+     "",
+     ""
+    ],
+    [
+     "Chromoplasts",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "A researcher carried out an experiment in which she took two carrots of similar size. She placed one carrot in plain water and the other carrot in concentrated salt solution. After 24 hours she recorded her observations.",
+   "figure_reference": "Two beakers A and B with carrots",
+   "subparts": [
+    "(i) What hypothesis does she want to test through this experiment?",
+    "(ii) What would you suggest for the improvement of this experiment?",
+    "(iii) Why does the carrot in plain water stay stiff and crunchy, but the carrot in concentrated salt solution become rubbery and limp?"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "Mitochondria and chloroplasts are two important organelles in a plant cell. Discuss how these two organelles are structurally and functionally similar to each other, and different from each other."
+  },
+  {
+   "n": 11,
+   "stem": "A farmer, Deepa, was very happy with the harvest of amla (Indian Gooseberry) and lemons on her farm. However, she could sell only one-fourth of the produce in the local market. Recognising that a significant amount of produce may be lost post-harvest, she employed a traditional yet scientifically sound method to extend the shelf life of amla and lemons. She turned perishable produce into profitable products, such as pickles and sharbat. She used the excess produce to prepare pickles, murabbas, and sharbat by adding appropriate amounts of salt, sugar, or jaggery to small pieces of fruit and their juices. These were then stored in small glass bottles for sale, helping her prevent the wastage of post-harvest produce. This shift from farming to agro-processing would strengthen food security and boost the local economy, creating a sustainable model that cuts waste while increasing her income. Based on the above passage answer the following questions:",
+   "subparts": [
+    "(i) Which scientific concept has the farmer applied in the preservation of the farm produce?",
+    "(ii) How does the addition of high concentrations of salt and sugar create an environment that prevents the growth of spoilage-causing bacteria and fungi?",
+    "(iii) Suggest a healthy recipe of this kind for food preservation.",
+    "(iv) What are the scientific values addressed in this case?"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "The cell membrane of a cell is made up of proteins and lipids. Which cell organelles help in the synthesis of cell membrane? Write the path of these compounds from their site of synthesis to the cell membrane and show this through a labelled diagram."
+  },
+  {
+   "n": 13,
+   "stem": "Carry out the following experiment: Take four peeled potato halves and scoop each one out to make potato cups. One of these potato cups should be made from a boiled potato. Place each of the potato cups in a beaker containing containing water. Now, set up the experiment as follows:",
+   "subparts": [
+    "(a) Keep Cup A empty.",
+    "(b) Add one teaspoon sugar in Cup B.",
+    "(c) Add one teaspoon salt in Cup C.",
+    "(d) Add one teaspoon sugar in the boiled potato in Cup D.",
+    "Observe the four potato cups at least two hours and answer the following questions:",
+    "(i) Explain why water gathers in the hollowed portion of Cup B and Cup C.",
+    "(ii) Why is Cup A necessary for this experiment?",
+    "(iii) Explain why water does not gather in the hollowed portions of Cups A and D."
+   ],
+   "figure_reference": "Diagram of beakers A, B, C and D with potato cups on page 3",
+   "check_note": "Subparts (b)–(d) and (i)–(iii) are printed on page 3; read from page 3 image."
+  }
+ ]
+}

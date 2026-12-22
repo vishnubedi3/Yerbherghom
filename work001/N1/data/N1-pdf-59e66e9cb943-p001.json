@@ -1,0 +1,132 @@
+{
+ "page_id": "N1-pdf-59e66e9cb943-p001",
+ "archive": "N1",
+ "source_file": "cell (1).pdf",
+ "page_number": 1,
+ "printed_page_label": "1",
+ "printed_heading": "Rudraksha Academy — Extra Question - Cell",
+ "page_type": "printed_worksheet",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Header: Rudraksha Academy; Extra Question - Cell. No marks or date printed.",
+  "The page prints the SAME Q1–Q19 set twice in two side-by-side columns. The right column is a repeated column (with subpart letters g–l and e–h); it is not a second set of questions. Recorded once from the left column.",
+  "Q17 is printed as 'Q-17'; Q12 subparts a–f, Q18 subparts a–d, Q9 subparts 1) and 2).",
+  "Q12(f) quote is printed without a closing quote mark; copied as printed."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "printed_label": "Q1",
+   "stem": "Define cell?"
+  },
+  {
+   "n": 2,
+   "printed_label": "Q2",
+   "stem": "Cell is called the structural and fundamental unit of life. Justify your answer."
+  },
+  {
+   "n": 3,
+   "printed_label": "Q3",
+   "stem": "What are different types of cells on the basis of nuclear material found inside cell?"
+  },
+  {
+   "n": 4,
+   "printed_label": "Q4",
+   "stem": "What are Eukaryotic cells?"
+  },
+  {
+   "n": 5,
+   "printed_label": "Q5",
+   "stem": "What are prokaryotic cells?"
+  },
+  {
+   "n": 6,
+   "printed_label": "Q6",
+   "stem": "Name a cell which do not possess a well defined nucleus?"
+  },
+  {
+   "n": 7,
+   "printed_label": "Q7",
+   "stem": "Differentiate between unicellular and multicellular organism?"
+  },
+  {
+   "n": 8,
+   "printed_label": "Q8",
+   "stem": "Differentiate between prokaryotic and eukaryotic"
+  },
+  {
+   "n": 9,
+   "printed_label": "Q9",
+   "stem": "Draw a labelled diagram of",
+   "subparts": [
+    "1) Plant Cell",
+    "2) Animal Cell"
+   ]
+  },
+  {
+   "n": 10,
+   "printed_label": "Q10",
+   "stem": "Write the different characteristics of a cell."
+  },
+  {
+   "n": 11,
+   "printed_label": "Q11",
+   "stem": "Why is virus an exception to cell theory?"
+  },
+  {
+   "n": 12,
+   "printed_label": "Q12",
+   "stem": "Name the scientist",
+   "subparts": [
+    "a) Who discovered cell for the first time?",
+    "b) Who discovered cell in pond water with advance microscope?",
+    "c) Who discovered nucleus in cell?",
+    "d) Who proposed cell theory?",
+    "e) Who coined the term protoplasm?",
+    "f) Who give the concept “Cell arise from pre existing cells?"
+   ]
+  },
+  {
+   "n": 13,
+   "printed_label": "Q13",
+   "stem": "To which substance does Robert Hooke sees the resemblance of slice of the cork"
+  },
+  {
+   "n": 14,
+   "printed_label": "Q14",
+   "stem": "Name the book written by Robert Hooke on the discovery of cell."
+  },
+  {
+   "n": 15,
+   "printed_label": "Q15",
+   "stem": "Name the largest cell found?"
+  },
+  {
+   "n": 16,
+   "printed_label": "Q16",
+   "stem": "Name the largest and smallest cell present in human body."
+  },
+  {
+   "n": 17,
+   "printed_label": "Q-17",
+   "stem": "Name the cell present in body which is of greatest length."
+  },
+  {
+   "n": 18,
+   "printed_label": "Q18",
+   "stem": "Give an example of",
+   "subparts": [
+    "a. Prokaryotic organism",
+    "b. Eukaryotic organism",
+    "c. Unicellular organism",
+    "d. Multicellular organism"
+   ]
+  },
+  {
+   "n": 19,
+   "printed_label": "Q19",
+   "stem": "What is the basic cell  structures present in a Eukaryotic cell?"
+  }
+ ]
+}

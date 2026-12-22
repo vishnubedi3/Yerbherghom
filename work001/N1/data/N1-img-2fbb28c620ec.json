@@ -1,0 +1,21 @@
+{
+ "page_id": "N1-img-2fbb28c620ec",
+ "archive": "N1",
+ "source_file": "IMG-20260818-WA0001.jpg",
+ "page_number": null,
+ "printed_page_label": null,
+ "printed_heading": "Questions Based on High Order Thinking Skills (HOTS) — continuation",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Top of the photo continues Q73 subparts (b)-(g) from N1-img-23b5db12e320. That question is stored once on the previous page; it is not repeated here.",
+  "Q74 and Q75 are recorded on this page.",
+  "Page number 19? is partly visible at top right, cut off.",
+  "No marks are printed on this page."
+ ],
+ "questions": [
+  {"n": 74, "stem": "An atom of an element X may be written as 9/4 X .", "subparts": ["(a) What does the figure 9 indicate ?", "(b) What does the figure 4 indicate ?", "(c) What is the number of protons in atom X ?", "(d) What is the number of neutrons in atom X ?", "(e) What is the number of electrons in atom X ?", "(f) How many electrons are there in the outermost shell of an atom of element X ?", "(g) Write the symbol of ion formed by an atom of element X."], "check_note": "Printed symbol is 9 over 4 X; stored as 9/4 X."},
+  {"n": 75, "stem": "The electronic configuration of an element Z is 2, 8, 8.", "subparts": ["(a) What is the atomic number of the element ?", "(b) State whether element Z is a metal or a non-metal.", "(c) What type of ion (if any) will be formed by an atom of element Z ? Why ?", "(d) What is special about the outermost electron shell of the atom of this element ?", "(e) Give the name and symbol of element Z.", "(f) Name the group of elements to which Z belongs."]}
+ ]
+}

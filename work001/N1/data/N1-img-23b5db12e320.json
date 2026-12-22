@@ -1,0 +1,33 @@
+{
+ "page_id": "N1-img-23b5db12e320",
+ "archive": "N1",
+ "source_file": "IMG-20260818-WA0002.jpg",
+ "page_number": null,
+ "printed_page_label": "19",
+ "printed_heading": "Multiple Choice Questions (MCQs) — Questions Based on High Order Thinking Skills (HOTS)",
+ "page_type": "printed_textbook_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed textbook question page (page number 19 partly visible at right edge of the next photo). Headings: Multiple Choice Questions (MCQs); Questions Based on High Order Thinking Skills (HOTS).",
+  "Q60-Q70 are MCQs with options (a)-(d). Q71-Q73 are HOTS questions.",
+  "Q73 continues on the next photograph, N1-img-2fbb28c620ec: printed subparts (b)-(g) are there. They are stored once here in full; the next page records only Q74 and Q75 and notes the Q73 continuation.",
+  "No marks are printed on this page."
+ ],
+ "questions": [
+  {"n": 60, "stem": "Rutherford's alpha particle scattering experiment led to the discovery of :", "options": {"a": "Nucleus", "b": "Electrons", "c": "Protons", "d": "Neutrons"}},
+  {"n": 61, "stem": "Which of the following is the correct electronic configuration of sodium ?", "options": {"a": "2, 8, 1", "b": "8, 2, 1", "c": "2, 1, 8", "d": "2, 8, 2"}},
+  {"n": 62, "stem": "The particle not present in an ordinary hydrogen atom is :", "options": {"a": "proton", "b": "neutron", "c": "nucleus", "d": "electron"}},
+  {"n": 63, "stem": "The subatomic particle called electron was discovered by :", "options": {"a": "J.J. Thomson", "b": "Neils Bohr", "c": "James Chadwick", "d": "E. Goldstein"}},
+  {"n": 64, "stem": "Which of the following represents the correct electron distribution in magnesium ion ?", "options": {"a": "2, 8", "b": "2, 8, 1", "c": "2, 8, 2", "d": "2, 8, 3"}},
+  {"n": 65, "stem": "The correct electronic configuration of a chloride ion is :", "options": {"a": "2, 8", "b": "2, 8, 4", "c": "2, 8, 8", "d": "2, 8, 7"}},
+  {"n": 66, "stem": "Goldstein's experiments which involved passing high voltage electricity through gases at very low pressure resulted in the discovery of :", "options": {"a": "electron", "b": "proton", "c": "nucleus", "d": "neutron"}, "check_note": "Option (d) is printed with a (b)-like glyph in the book ('(b) neutron'); copied as option (d) neutron because it is the fourth option in the row. Printed typo kept in wording."},
+  {"n": 67, "stem": "The number of electrons in the atom of an element X is 15 and the number of neutrons is 16. Which of the following is the correct representation of an atom of this element ?", "options": {"a": "31/15 X", "b": "31/16 X", "c": "16/15 X", "d": "15/16 X"}, "check_note": "Nuclide symbols printed with mass number over atomic number: (a) 31 over 15 X; (b) 31 over 16 X; (c) 16 over 15 X; (d) 15 over 16 X. Stored as 31/15 X style."},
+  {"n": 68, "stem": "The ion of an element has 3 positive charges. The mass number of atom of this element is 27 and the number of neutrons is 14. What is the number of electrons in the ion ?", "options": {"a": "13", "b": "10", "c": "14", "d": "16"}},
+  {"n": 69, "stem": "The first model of an atom was given by :", "options": {"a": "Neils Bohr", "b": "Ernest Rutherford", "c": "J.J. Thomson", "d": "Eugen Goldstein"}},
+  {"n": 70, "stem": "Which of the following statement is always correct ?", "options": {"a": "an atom has equal number of electrons and protons", "b": "an atom has equal number of electrons and neutrons", "c": "an atom has equal number of protons and neutrons", "d": "an atom has equal number of electrons, protons and neutrons"}},
+  {"n": 71, "stem": "From the symbol 31/15 P, state :", "subparts": ["(i) mass number of phosphorus,", "(ii) atomic number of phosphorus, and", "(iii) electron configuration of phosphorus."], "check_note": "Printed symbol is 31 over 15 P; stored as 31/15 P."},
+  {"n": 72, "stem": "The atom of an element X has 7 electrons in its M shell.", "subparts": ["(a) Write the electronic configuration of element X.", "(b) What is the atomic number of element X ?", "(c) Is it a metal or a non-metal ?", "(d) What type of ion will be formed by an atom of element X ? Write the symbol of the ion formed.", "(e) What could element X be ?"]},
+  {"n": 73, "stem": "An atom of element E contains 3 protons, 3 electrons and 4 neutrons :", "subparts": ["(a) What is its atomic number ?", "(b) What is its mass number ?", "(c) Write the electronic configuration of the element E.", "(d) State whether element E is a metal or non-metal. Why ?", "(e) What type of ion, cation or anion, will be formed by an atom of element E ? Why ?", "(f) Write the symbol of the ion formed by an atom of element E.", "(g) What could element X be ?"], "check_note": "Subparts (a) is on this photo; subparts (b)-(g) are printed on the next page photo N1-img-2fbb28c620ec. Subpart (g) prints 'element X' in the book although the stem names element E."}
+ ]
+}

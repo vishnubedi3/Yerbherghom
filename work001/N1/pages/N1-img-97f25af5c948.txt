@@ -1,0 +1,86 @@
+Page: N1-img-97f25af5c948
+Archive: N1 | File: IMG-20260725-WA0009.jpg | PDF page: None
+SHA-256: 97f25af5c948dcc7d98cd2871eab5c1fd06fe91170f81715b73a9226c4090002
+Printed page label: None
+Printed heading: Section-A/B (Chemistry) ... Section-C (Physics 12 marks)
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Photograph of a printed test paper page on a clipboard. The top of the page is cut off: the page starts mid-way through Q1 (only the option lines of Q1 are in frame; its stem and question number line are above the frame).
+- Q1 is marked RECOVERY_REQUIRED because its stem is not in the photograph.
+- The printed line '(1×2=2marks)' after Q2 applies to Q1-Q2; each is stored with marks (1).
+- Assertion-Reason note printed once before Q3/Q4 with choices (a)-(d); Q3 and Q4 have no printed marks visible.
+- Short question heading: '(2×2=4marks)' applies to Q5-Q6.
+- Case based questions heading: '(1×4=4marks)'; Q7 is a passage with printed sub-questions 1-4, each 1 mark.
+- Section-C (Physics 12 marks) starts with Q1-Q5 on this page. The photo cuts off Q5 after '(i) the total vertical distance travelled, and'. Q3, Q4 and Q5 appear again in full on the next page photograph N1-img-9a55bc6dfdc7. To keep each printed question once, only Physics Q1 and Q2 are recorded on this page; Physics Q3-Q7 are recorded on N1-img-9a55bc6dfdc7.
+- A second photograph of this same page is N1-img-50a14204ee35 (IMG-20260725-WA0013.jpg). It is a duplicate capture, not a second set.
+- Marks on the page are per section/question as printed.
+
+--- PRINTED QUESTIONS ---
+
+[Chemistry (Section-A/B)]
+
+1. 
+   (a) starch and water.
+   (d) acetone and water
+   [CHECK NOTE: Top of page cut off. Only the tail of option (a) 'starch and water.', option (d) 'acetone and water' and the choice lines 'A) a and b. B) b and d. C) a and c. D) c and d' are in the frame. The stem, the question number line, and options (b) and (c) are not visible. Needs a photo showing the top of the page.]
+
+2. Which of the following substances shows sublimation?
+   [Marks: (1)]
+   (a) A) Salt
+   (b) B) Sand
+   (c) C) Ammonium chloride.
+   (d) D) Sugar
+   [CHECK NOTE: Options printed as A) Salt. B) Sand. C) Ammonium chloride. D) Sugar. Marks line '(1×2=2marks)' is printed once after Q2 for Q1-Q2.]
+
+3. Assertion (A): Sedimentation helps in separating heavy insoluble particles from a liquid. Reason (R): Heavy particles settle down at the bottom when left undisturbed.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both A and R are true but R is not the correct explanation of A.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Assertion-Reason option set (a)-(d) is printed once above Q3 and applies to Q3 and Q4; repeated here. No mark is printed next to Q3/Q4.]
+
+4. Assertion (A): Evaporation is used to obtain dissolved solids from a solution. Reason (R): On heating, the liquid changes into vapour leaving the solid behind.
+   (a) Both A and R are true and R is the correct explanation of A.
+   (b) Both A and R are true but R is not the correct explanation of A.
+   (c) A is true but R is false.
+   (d) A is false but R is true.
+   [CHECK NOTE: Shared Assertion-Reason option set printed once above Q3; repeated here. No mark is printed next to Q3/Q4.]
+
+[Short question]
+
+5. If 25 g of sugar is dissolved in 75 g of water, calculate the mass by mass percentage of the solution.
+   [Marks: (2)]
+   [CHECK NOTE: Printed numbering begins at 5. after Q4 (question numbers 1-2 were on the cut-off top part).]
+
+6. What is chromatography? Explain.
+   [Marks: (2)]
+
+[Case based questions]
+
+7. Read the passage and answer all the questions- During a science fair, a student demonstrated how to purify muddy water. First, she added a small amount of alum (fitkari) to the water and stirred it. After some time, the dirt particles clumped together and settled at the bottom. Then she carefully poured the clear water into another container and finally passed it through a filter paper to obtain clean water. Questions:
+   [Marks: (1×4=4marks)]
+   1. What is the process called when alum helps particles to settle
+   2. Name the process used when clear water is carefully poured into another container.
+   3. Which method is used at the final stage to purify water?
+   4. Why is alum added to muddy water?
+
+[Section-C (Physics 12 marks)]
+
+Physics Q1. A particle is moving in a circular path of radius r. The displacement after half a circle would be?
+   [Marks: (1)]
+   (a) (a) 2π
+   (b) (b) 2πR
+   (c) (c) 2R
+   (d) (d) πR
+   [CHECK NOTE: Section C numbered Q1-Q5 separately from the earlier Chemistry Q1-Q7. Options printed lowercase (a)-(d).]
+
+[Section-C (Physics 12 marks)]
+
+Physics Q2. When a body falls from a height under the influence of gravity (neglecting air resistance), it experiences
+   [Marks: (1)]
+   (a) (a) Uniform motion
+   (b) (b) uniform speed
+   (c) (c) Uniform acceleration
+   (d) (d) Non-uniform acceleration

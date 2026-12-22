@@ -1,0 +1,45 @@
+Page: N1-pdf-ad8d9935fcc5-p002
+Archive: N1 | File: Science_Class_9_Asexual_Reproduction.pdf | PDF page: 2
+SHA-256: ad8d9935fcc558735eeadd39bf2fc23551f68a243a65a7537681aff02cc4cbf9
+Printed page label: Page 2
+Printed heading: SCIENCE – CLASS IX — Asexual Reproduction — continued
+Marks: Maximum Marks: 40
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Q16–Q18 are the rest of Section C; SECTION D – Application and Reasoning (2 × 4 = 8 Marks) starts before Q19.
+- Q19 has subparts a, b and c with marks [1], [1], [2] printed at the right. Q20 is an Assertion–Reason question with options a–d. Marks [4] apply to the full question.
+
+--- PRINTED QUESTIONS ---
+
+[SECTION C – Descriptive Questions — 4 × 3 = 12 Marks]
+
+16. Explain the process of grafting. Why is the wound or slit protected after grafting?
+   [Marks: [3]]
+
+[SECTION C – Descriptive Questions — 4 × 3 = 12 Marks]
+
+17. What is tissue culture? Explain how it has helped in banana farming.
+   [Marks: [3]]
+
+[SECTION C – Descriptive Questions — 4 × 3 = 12 Marks]
+
+18. What is spore formation? Explain how spores help fungi such as Rhizopus in reproduction.
+   [Marks: [3]]
+
+[SECTION D – Application and Reasoning — 2 × 4 = 8 Marks]
+
+19. A farmer wants to produce a large number of new plants having the same desirable characteristics as an existing plant.
+   [Marks: [4]]
+   a) Which type of reproduction would be suitable? [1]
+   b) Why would this method help retain the desirable characteristics? [1]
+   c) Name two methods of vegetative propagation that could be used. [2]
+
+[SECTION D – Application and Reasoning — 2 × 4 = 8 Marks]
+
+20. Read the following Assertion and Reason carefully. Assertion (A): Asexual reproduction can help organisms increase their population rapidly under favourable conditions. Reason (R): Asexual reproduction involves mitosis and produces offspring that are genetically identical to the parent. Choose the correct option:
+   [Marks: [4]]
+   (a) Both A and R are true, and R is the correct explanation of A.
+   (b) Both A and R are true, but R is not the correct explanation of A.
+   (c) A is true, but R is false.
+   (d) A is false, but R is true.

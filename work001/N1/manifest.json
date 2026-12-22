@@ -3,6 +3,16 @@
  "archive": "N1",
  "pages": [
   {
+   "page_id": "N1-pdf-0ac0cde4c22a-p001",
+   "source_file": "Self_Assignment_Three_Diversity_in_the_Living_World.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1 of 1",
+   "question_count": 10,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 10
+   }
+  },
+  {
    "page_id": "N1-pdf-21ec1656e0da-p001",
    "source_file": "cell -1.pdf",
    "source_page": 1,
@@ -113,6 +123,16 @@
    }
   },
   {
+   "page_id": "N1-pdf-7c5666571d99-p001",
+   "source_file": "Self_Assignment_Two_Diversity_in_the_Living_World.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1 of 1",
+   "question_count": 10,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 10
+   }
+  },
+  {
    "page_id": "N1-pdf-896b0d1b6ea1-p001",
    "source_file": "1786095090003_tissue -1.pdf",
    "source_page": 1,
@@ -140,6 +160,26 @@
    "question_count": 21,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 21
+   }
+  },
+  {
+   "page_id": "N1-pdf-ad8d9935fcc5-p001",
+   "source_file": "Science_Class_9_Asexual_Reproduction.pdf",
+   "source_page": 1,
+   "printed_page_label": "Page 1",
+   "question_count": 15,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 15
+   }
+  },
+  {
+   "page_id": "N1-pdf-ad8d9935fcc5-p002",
+   "source_file": "Science_Class_9_Asexual_Reproduction.pdf",
+   "source_page": 2,
+   "printed_page_label": "Page 2",
+   "question_count": 5,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 5
    }
   },
   {
@@ -305,10 +345,10 @@
   }
  ],
  "totals": {
-  "pages": 30,
-  "questions": 419,
+  "pages": 34,
+  "questions": 459,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 418,
+   "AI_VERIFIED_COMPLETE": 458,
    "RECOVERY_REQUIRED": 1
   }
  }

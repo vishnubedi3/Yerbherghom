@@ -1,0 +1,43 @@
+Page: N1-pdf-0ac0cde4c22a-p001
+Archive: N1 | File: Self_Assignment_Three_Diversity_in_the_Living_World.pdf | PDF page: 1
+SHA-256: 0ac0cde4c22ae93b025bc4566ebf66b150efe4d71810a5593ae4618e647f08b9
+Printed page label: Page 1 of 1
+Printed heading: CLASS IX SCIENCE — SELF ASSIGNMENT THREE — Diversity in the Living World — Questions 1 to 10 — Maximum Marks: 25
+Marks: Maximum Marks: 25
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Header: CLASS IX SCIENCE; SELF ASSIGNMENT THREE; Diversity in the Living World — Questions 1 to 10; Questions: 10; Maximum Marks: 25. Footer: END OF QUESTION PAPER.
+- Question labels printed as Q1–Q10.
+
+--- PRINTED QUESTIONS ---
+
+Q1. Who were the scientists who revised the five-kingdom classification system in 1982?
+   [Marks: [2]]
+
+Q2. Give two examples of organisms included in Kingdom Protista.
+   [Marks: [2]]
+
+Q3. Give five characteristics of Kingdom Protista.
+   [Marks: [5]]
+
+Q4. Name the modes of nutrition and the organelles used for locomotion in organisms belonging to Kingdom Protista.
+   [Marks: [3]]
+
+Q5. Name the compounds that fungi use to store food.
+   [Marks: [2]]
+
+Q6. Name the types or forms of heterotrophic nutrition used by fungi.
+   [Marks: [2]]
+
+Q7. Give three general characteristics of the Plant Kingdom.
+   [Marks: [3]]
+
+Q8. Give two examples of fungi.
+   [Marks: [2]]
+
+Q9. What is the cell wall of fungi mainly made up of?
+   [Marks: [1]]
+
+Q10. Why are fungi called heterotrophic organisms? Explain briefly using their mode of nutrition.
+   [Marks: [3]]

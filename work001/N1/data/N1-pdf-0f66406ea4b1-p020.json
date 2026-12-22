@@ -1,0 +1,185 @@
+{
+ "page_id": "N1-pdf-0f66406ea4b1-p020",
+ "archive": "N1",
+ "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+ "page_number": 20,
+ "printed_page_label": "Page 20",
+ "printed_heading": "Multiple Choice Questions Q14-Q28",
+ "page_type": "printed_notes_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 20 (printed page label Page 20).",
+  "Heading on page: Multiple Choice Questions Q14-Q28.",
+  "Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).",
+  "Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.",
+  "Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page."
+ ],
+ "questions": [
+  {
+   "n": 14,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which physical quantity is described by the rate of change of velocity?",
+   "options": {
+    "a": "Speed",
+    "b": "Acceleration",
+    "c": "Force",
+    "d": "Displacement"
+   }
+  },
+  {
+   "n": 15,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "The slope of a velocity-time graph represents:",
+   "options": {
+    "a": "Displacement",
+    "b": "Distance",
+    "c": "Acceleration",
+    "d": "Speed"
+   }
+  },
+  {
+   "n": 16,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A car moves with a constant speed. Which of the following statements is correct?",
+   "options": {
+    "a": "Its velocity is constant",
+    "b": "Its acceleration is zero",
+    "c": "It is uniformly accelerating",
+    "d": "It is decelerating"
+   }
+  },
+  {
+   "n": 17,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "If velocity of an object changes, it is said to be:",
+   "options": {
+    "a": "At rest",
+    "b": "Uniform motion",
+    "c": "Accelerated",
+    "d": "Stationary"
+   }
+  },
+  {
+   "n": 18,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which graph shows a body at rest?",
+   "options": {
+    "a": "Slope in v-t graph",
+    "b": "Horizontal line in s-t graph",
+    "c": "Steep curve in s-t graph",
+    "d": "Steep slope in v-t graph"
+   }
+  },
+  {
+   "n": 19,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "What is the unit of acceleration?",
+   "options": {
+    "a": "m/s",
+    "b": "m²/s",
+    "c": "m/s²",
+    "d": "s/m"
+   }
+  },
+  {
+   "n": 20,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "When a car is speeding up, its acceleration is:",
+   "options": {
+    "a": "Zero",
+    "b": "Negative",
+    "c": "Positive",
+    "d": "Constantly zero"
+   }
+  },
+  {
+   "n": 21,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Uniform motion means:",
+   "options": {
+    "a": "Speed increases",
+    "b": "Speed decreases",
+    "c": "Constant speed",
+    "d": "Motion in a curve"
+   }
+  },
+  {
+   "n": 22,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following equations is not a equation of motion?",
+   "options": {
+    "a": "v = u + at",
+    "b": "s = ut + ½at²",
+    "c": "v² = u² + 2as",
+    "d": "F = ma"
+   }
+  },
+  {
+   "n": 23,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Displacement and distance are equal when:",
+   "options": {
+    "a": "Path is curved",
+    "b": "There is a turn",
+    "c": "Motion is in straight line",
+    "d": "Object returns to start"
+   }
+  },
+  {
+   "n": 24,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following can be negative?",
+   "options": {
+    "a": "Distance",
+    "b": "Speed",
+    "c": "Displacement",
+    "d": "Time"
+   }
+  },
+  {
+   "n": 25,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "What is the average speed of a car that travels 60 km in 2 hours?",
+   "options": {
+    "a": "25 km/h",
+    "b": "30 km/h",
+    "c": "40 km/h",
+    "d": "20 km/h"
+   }
+  },
+  {
+   "n": 26,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "In which of the following cases is the acceleration uniform?",
+   "options": {
+    "a": "Car moving on a crowded road",
+    "b": "Free fall of an object",
+    "c": "Movement of a pendulum",
+    "d": "Car turning"
+   }
+  },
+  {
+   "n": 27,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "SI unit of displacement is:",
+   "options": {
+    "a": "cm",
+    "b": "m",
+    "c": "km",
+    "d": "mm"
+   }
+  },
+  {
+   "n": 28,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Motion of the earth around the sun is:",
+   "options": {
+    "a": "Linear",
+    "b": "Random",
+    "c": "Uniform circular",
+    "d": "Oscillatory"
+   }
+  }
+ ]
+}

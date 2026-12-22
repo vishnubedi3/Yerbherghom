@@ -1,0 +1,163 @@
+{
+ "page_id": "N1-pdf-0f66406ea4b1-p019",
+ "archive": "N1",
+ "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+ "page_number": 19,
+ "printed_page_label": "Page 19",
+ "printed_heading": "Practice Questions for Exams — Multiple Choice Questions (MCQs) Q1-Q13",
+ "page_type": "printed_notes_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 19 (printed page label Page 19).",
+  "Heading on page: Practice Questions for Exams — Multiple Choice Questions (MCQs) Q1-Q13.",
+  "Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).",
+  "Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.",
+  "Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page."
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following is the SI unit of speed?",
+   "options": {
+    "a": "km/h",
+    "b": "m/s",
+    "c": "cm/s",
+    "d": "m/h"
+   }
+  },
+  {
+   "n": 2,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A body is said to be in motion when:",
+   "options": {
+    "a": "It changes its shape",
+    "b": "It moves in a straight line",
+    "c": "It changes its position with respect to time",
+    "d": "It moves in a circle"
+   }
+  },
+  {
+   "n": 3,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A body moving along a circular path is said to be:",
+   "options": {
+    "a": "At rest",
+    "b": "In linear motion",
+    "c": "In vibratory motion",
+    "d": "In accelerated motion"
+   }
+  },
+  {
+   "n": 4,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "What does the slope of a distance-time graph indicate?",
+   "options": {
+    "a": "Speed",
+    "b": "Acceleration",
+    "c": "Distance",
+    "d": "Time"
+   }
+  },
+  {
+   "n": 5,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which of the following is not a vector quantity?",
+   "options": {
+    "a": "Displacement",
+    "b": "Acceleration",
+    "c": "Speed",
+    "d": "Velocity"
+   }
+  },
+  {
+   "n": 6,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "The area under a velocity-time graph gives:",
+   "options": {
+    "a": "Displacement",
+    "b": "Acceleration",
+    "c": "Time",
+    "d": "Speed"
+   }
+  },
+  {
+   "n": 7,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A body moving with uniform velocity has:",
+   "options": {
+    "a": "Constant acceleration",
+    "b": "Zero acceleration",
+    "c": "Increasing speed",
+    "d": "Decreasing speed"
+   }
+  },
+  {
+   "n": 8,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "If the initial velocity is 0 and acceleration is constant, then distance is proportional to:",
+   "options": {
+    "a": "t",
+    "b": "t²",
+    "c": "1/t",
+    "d": "t³"
+   }
+  },
+  {
+   "n": 9,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "The motion of a freely falling object is an example of:",
+   "options": {
+    "a": "Uniform motion",
+    "b": "Uniform circular motion",
+    "c": "Uniformly accelerated motion",
+    "d": "Random motion"
+   }
+  },
+  {
+   "n": 10,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "The acceleration of a body is zero when:",
+   "options": {
+    "a": "Speed increases",
+    "b": "Speed decreases",
+    "c": "Velocity changes",
+    "d": "Velocity is constant"
+   }
+  },
+  {
+   "n": 11,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Displacement can be:",
+   "options": {
+    "a": "Only positive",
+    "b": "Only negative",
+    "c": "Zero, positive or negative",
+    "d": "Only zero"
+   }
+  },
+  {
+   "n": 12,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A car moves with a speed of 60 km/h for 0.5 hours. The distance covered is:",
+   "options": {
+    "a": "60 km",
+    "b": "20 km",
+    "c": "30 km",
+    "d": "40 km"
+   }
+  },
+  {
+   "n": 13,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "If a body returns to its initial position, its displacement is:",
+   "options": {
+    "a": "Equal to the distance",
+    "b": "Zero",
+    "c": "More than distance",
+    "d": "Negative"
+   }
+  }
+ ]
+}

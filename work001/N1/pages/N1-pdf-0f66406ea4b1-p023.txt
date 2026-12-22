@@ -1,0 +1,180 @@
+Page: N1-pdf-0f66406ea4b1-p023
+Archive: N1 | File: Class 9 - Physics - Motion - Class Notes.pdf | PDF page: 23
+SHA-256: 0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c
+Printed page label: Page 23
+Printed heading: Short Answer Type Quetions Q1-Q41
+Marks: None
+Page type: printed_notes_questions
+
+--- PAGE NOTES ---
+- Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 23 (printed page label Page 23).
+- Heading on page: Short Answer Type Quetions Q1-Q41.
+- Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).
+- Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.
+- Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page.
+
+--- PRINTED QUESTIONS ---
+
+[Short Answer Type Quetions]
+
+1. Define motion. Give one example.
+
+[Short Answer Type Quetions]
+
+2. Differentiate between distance and displacement.
+
+[Short Answer Type Quetions]
+
+3. What is meant by uniform and non-uniform motion? Give examples.
+
+[Short Answer Type Quetions]
+
+4. Define speed. What is its SI unit?
+
+[Short Answer Type Quetions]
+
+5. Define velocity. How is it different from speed?
+
+[Short Answer Type Quetions]
+
+6. What is acceleration? State its SI unit.
+
+[Short Answer Type Quetions]
+
+7. A car is moving with a uniform velocity. What will be its acceleration?
+
+[Short Answer Type Quetions]
+
+8. What do you mean by retardation (negative acceleration)?
+
+[Short Answer Type Quetions]
+
+9. Draw a distance-time graph for uniform motion.
+
+[Short Answer Type Quetions]
+
+10. What information do we get from the slope of a distance-time graph?
+
+[Short Answer Type Quetions]
+
+11. Write the three equations of motion.
+
+[Short Answer Type Quetions]
+
+12. State the physical quantities denoted by the slope of a velocity-time graph.
+
+[Short Answer Type Quetions]
+
+13. Give one example of a body having constant speed but variable velocity.
+
+[Short Answer Type Quetions]
+
+14. What does the area under a velocity-time graph represent?
+
+[Short Answer Type Quetions]
+
+15. If the displacement of a body is zero, is it necessary that the distance covered is also zero? Explain.
+
+[Short Answer Type Quetions]
+
+16. Can a body have zero velocity and still be accelerating? Give an example.
+
+[Short Answer Type Quetions]
+
+17. Under what condition is the magnitude of average velocity equal to average speed?
+
+[Short Answer Type Quetions]
+
+18. What is the nature of the distance-time graph for an object in non-uniform motion?
+
+[Short Answer Type Quetions]
+
+19. A body starts from rest. What is the initial velocity?
+
+[Short Answer Type Quetions]
+
+20. What does a straight line parallel to the time axis in a velocity-time graph indicate?
+
+[Short Answer Type Quetions]
+
+21. What is the relation between distance, speed, and time?
+
+[Short Answer Type Quetions]
+
+22. Define average speed and give its formula.
+
+[Short Answer Type Quetions]
+
+23. How can you say motion is relative?
+
+[Short Answer Type Quetions]
+
+24. What is the acceleration of an object thrown vertically upwards at its highest point?
+
+[Short Answer Type Quetions]
+
+25. Give two differences between scalar and vector quantities.
+
+[Short Answer Type Quetions]
+
+26. Can displacement be greater than distance? Justify your answer.
+
+[Short Answer Type Quetions]
+
+27. Define instantaneous speed.
+
+[Short Answer Type Quetions]
+
+28. What does negative velocity indicate?
+
+[Short Answer Type Quetions]
+
+29. A car accelerates from 5 m/s to 20 m/s in 3 seconds. Find the acceleration.
+
+[Short Answer Type Quetions]
+
+30. Write one use of each of the three equations of motion.
+
+[Short Answer Type Quetions]
+
+31. What kind of motion does a freely falling object have?
+
+[Short Answer Type Quetions]
+
+32. Why do we take acceleration due to gravity as negative in upward motion?
+
+[Short Answer Type Quetions]
+
+33. Give one example each of translational, rotational, and oscillatory motion.
+
+[Short Answer Type Quetions]
+
+34. Define one-dimensional and two-dimensional motion.
+
+[Short Answer Type Quetions]
+
+35. What is the nature of the velocity-time graph for uniform acceleration?
+
+[Short Answer Type Quetions]
+
+36. State the condition when the displacement of a moving object is equal to the distance travelled by it.
+
+[Short Answer Type Quetions]
+
+37. Differentiate between uniform speed and uniform velocity.
+
+[Short Answer Type Quetions]
+
+38. Why is the motion of a train along a straight track considered one-dimensional?
+
+[Short Answer Type Quetions]
+
+39. What is the numerical ratio of average velocity to average speed when an object moves in a straight line and does not return?
+
+[Short Answer Type Quetions]
+
+40. What is meant by non-uniform acceleration? Give an example.
+
+[Short Answer Type Quetions]
+
+41. What is the significance of the +ve and -ve signs of velocity and acceleration?

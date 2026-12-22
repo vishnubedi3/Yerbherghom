@@ -75,6 +75,126 @@
    }
   },
   {
+   "page_id": "N1-pdf-0f66406ea4b1-p019",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 19,
+   "printed_page_label": "Page 19",
+   "question_count": 13,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 13
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p020",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 20,
+   "printed_page_label": "Page 20",
+   "question_count": 15,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 15
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p021",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 21,
+   "printed_page_label": "Page 21",
+   "question_count": 16,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 16
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p022",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 22,
+   "printed_page_label": "Page 22",
+   "question_count": 6,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 6
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p023",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 23,
+   "printed_page_label": "Page 23",
+   "question_count": 41,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 41
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p024",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 24,
+   "printed_page_label": "Page 24",
+   "question_count": 16,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 16
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p025",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 25,
+   "printed_page_label": "Page 25",
+   "question_count": 17,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 17
+   }
+  },
+  {
+   "page_id": "N1-pdf-0f66406ea4b1-p026",
+   "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+   "source_page": 26,
+   "printed_page_label": "Page 26",
+   "question_count": 15,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 15
+   }
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p019",
+   "source_file": "iesc105_copy.pdf",
+   "source_page": 19,
+   "printed_page_label": "90",
+   "question_count": 3,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 3
+   }
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p020",
+   "source_file": "iesc105_copy.pdf",
+   "source_page": 20,
+   "printed_page_label": "91",
+   "question_count": 7,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 7
+   }
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p021",
+   "source_file": "iesc105_copy.pdf",
+   "source_page": 21,
+   "printed_page_label": "92",
+   "question_count": 4,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 4
+   }
+  },
+  {
+   "page_id": "N1-pdf-1bcf5a296b5b-p022",
+   "source_file": "iesc105_copy.pdf",
+   "source_page": 22,
+   "printed_page_label": "93",
+   "question_count": 1,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 1
+   }
+  },
+  {
    "page_id": "N1-pdf-21ec1656e0da-p001",
    "source_file": "cell -1.pdf",
    "source_page": 1,
@@ -1021,10 +1141,10 @@
   }
  ],
  "totals": {
-  "pages": 102,
-  "questions": 726,
+  "pages": 114,
+  "questions": 880,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 723,
+   "AI_VERIFIED_COMPLETE": 877,
    "RECOVERY_REQUIRED": 3
   }
  }

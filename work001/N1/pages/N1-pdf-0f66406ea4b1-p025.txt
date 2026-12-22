@@ -1,0 +1,84 @@
+Page: N1-pdf-0f66406ea4b1-p025
+Archive: N1 | File: Class 9 - Physics - Motion - Class Notes.pdf | PDF page: 25
+SHA-256: 0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c
+Printed page label: Page 25
+Printed heading: Numericals for Practice (continued)
+Marks: None
+Page type: printed_notes_questions
+
+--- PAGE NOTES ---
+- Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 25 (printed page label Page 25).
+- Heading on page: Numericals for Practice (continued).
+- Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).
+- Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.
+- Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page.
+
+--- PRINTED QUESTIONS ---
+
+[Numericals for Practice]
+
+17. 17. A train travels 20 km at a uniform speed of 60 km/h and the next 20 km at a uniform speed of 80 km/hr.Calculate its average speed.
+
+[Numericals for Practice]
+
+18. 18. An object dropped from a leaf false with a constant acceleration of 10 m/s2 . Find its Speed 2 second after it was dropped.
+
+[Numericals for Practice]
+
+19. 19. A body starts from rest and moves with a unifrom acceleration of 2 m/s
+
+[Numericals for Practice]
+
+20. 20. A body moves with an initial velocity of 2m/s and uniform acceleration of 3 m/s2 . Calculate the velocity when it has traveled a distance of 77 m.
+
+[Numericals for Practice]
+
+21. 21. An athlete completes one round of circular track of diameter 50 m in 10 second. What will be the distance cover and the displacement at the end of 45 second?
+
+[Numericals for Practice]
+
+22. 22. An object moves with an initial velocity of 10m/s and uniform acceleration of 0.5 m/s2 . Calculate the velocity after 10 second and distance travelled in this time.
+
+[Numericals for Practice]
+
+23. 23. An object is dropped from rest at a height of 150 m and simultaneously another object is dropped from rest at a height 100 m. What is the difference in their heights after 2 second if both objects drop with same acceleration, how does the difference in heights vary with time?
+
+[Numericals for Practice]
+
+24. 24. An object starting from rest travels 20 m in first 2 second and 160 m in next 4 second. What will be the velocity after 7 second from the start?
+
+[Numericals for Practice]
+
+25. 25. A ball is thrown upwards with a speed of 15 m/s. What is its maximum height reached?
+
+[Numericals for Practice]
+
+26. 26. An object is projected upwards with an initial speed of 25 m/s. What is its velocity after 4 seconds?
+
+[Numericals for Practice]
+
+27. 27. A stone is dropped from a height of 80 meters. What is its speed just before it hits the ground? (Take g = 9.8 m/s2 )
+
+[Numericals for Practice]
+
+28. 28. A body moves upwards with a uniform velocity of 10 m/s. What is the distance traveled by it in 2 seconds?
+
+[Numericals for Practice]
+
+29. 29. An object is thrown downwards with an initial speed of 12 m/s. What is its velocity after 3 seconds? (Take g = 9.8 m/s2 )
+
+[Numericals for Practice]
+
+30. 30. A ball is thrown upwards with an initial speed of 18 m/s. What is its acceleration after 2 seconds?
+
+[Numericals for Practice]
+
+31. 31. A body falls from rest and travels 49 meters in 3.1 seconds. What is its acceleration? (Take g = 9.8 m/s2 )
+
+[Numericals for Practice]
+
+32. 32. An object is projected upwards with an initial speed of 30 m/s. What is its velocity after 5 seconds? (Take g = 9.8 m/s2 )
+
+[Numericals for Practice]
+
+33. 33. The velocity time graph of an ascending passenger lift is given below. What is the acceleration of the lift: (i) during the first two seconds (ii) between 2nd and 10th second (iii) during the last two seconds .

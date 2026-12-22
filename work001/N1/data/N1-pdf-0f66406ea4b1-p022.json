@@ -1,0 +1,87 @@
+{
+ "page_id": "N1-pdf-0f66406ea4b1-p022",
+ "archive": "N1",
+ "source_file": "Class 9 - Physics - Motion - Class Notes.pdf",
+ "page_number": 22,
+ "printed_page_label": "Page 22",
+ "printed_heading": "Multiple Choice Questions Q45-Q50",
+ "page_type": "printed_notes_questions",
+ "marks": null,
+ "figure_reference": null,
+ "page_notes": [
+  "Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 22 (printed page label Page 22).",
+  "Heading on page: Multiple Choice Questions Q45-Q50.",
+  "Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).",
+  "Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.",
+  "Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page.",
+  "Page also prints the start of the Answer Key for MCQs 1-50; that answer key is excluded."
+ ],
+ "questions": [
+  {
+   "n": 45,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A body has uniform acceleration if:",
+   "options": {
+    "a": "Velocity increases unequally",
+    "b": "Acceleration decreases",
+    "c": "Velocity increases equally in equal intervals",
+    "d": "It is stationary"
+   }
+  },
+  {
+   "n": 46,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "A boy walks 4 km east and then 3 km west. Displacement is:",
+   "options": {
+    "a": "1 km",
+    "b": "7 km",
+    "c": "5 km",
+    "d": "3.5 km"
+   }
+  },
+  {
+   "n": 47,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "What is zero in uniform circular motion?",
+   "options": {
+    "a": "Speed",
+    "b": "Velocity",
+    "c": "Acceleration",
+    "d": "Displacement"
+   }
+  },
+  {
+   "n": 48,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which of these cannot be negative?",
+   "options": {
+    "a": "Displacement",
+    "b": "Velocity",
+    "c": "Speed",
+    "d": "Acceleration"
+   }
+  },
+  {
+   "n": 49,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "If a moving object covers equal distances in equal intervals of time, it has:",
+   "options": {
+    "a": "Non-uniform speed",
+    "b": "Uniform speed",
+    "c": "No motion",
+    "d": "Variable speed"
+   }
+  },
+  {
+   "n": 50,
+   "section": "Practice Questions for Exams — Multiple Choice Questions (MCQs)",
+   "stem": "Which graph shows uniform acceleration?",
+   "options": {
+    "a": "Straight line in v-t graph",
+    "b": "Horizontal line in s-t graph",
+    "c": "Curved line in s-t graph",
+    "d": "Both a and c"
+   }
+  }
+ ]
+}

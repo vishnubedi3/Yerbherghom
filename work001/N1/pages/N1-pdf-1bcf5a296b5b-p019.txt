@@ -1,0 +1,30 @@
+Page: N1-pdf-1bcf5a296b5b-p019
+Archive: N1 | File: iesc105_copy.pdf | PDF page: 19
+SHA-256: 1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb
+Printed page label: 90
+Printed heading: End-of-chapter questions — Revise, Reflect, Refine (Q1-Q3)
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Textbook page 90, printed book page number 90. Heading: Revise, Reflect, Refine (at the end of the question set on this page).
+- Q1-Q3 are the end-of-chapter questions printed on this page.
+- Figure/table references: Table 5.2 (blank answer table).
+- Marks are not printed.
+
+--- PRINTED QUESTIONS ---
+
+1. Which of the following mixtures are correctly classified as homogeneous (Hm) and heterogeneous (Ht)? Choose the correct option.
+   (i) Air — Hm, Milk — Ht, Sugar solution — Hm, Smoke — Hm
+   (ii) Brass — Ht, Fog — Ht, Vinegar — Ht, Muddy water — Hm
+   (iii) Copper sulfate solution — Hm, Salt solution — Hm, Milk — Hm, Bronze — Hm
+   (iv) Muddy water — Ht, Milk — Ht, Blood — Ht, Brass — Hm
+
+2. Choose the correct options, and explain the reason for the correct and incorrect options. Which among the following mixtures show the Tyndall Effect? A mixture of: (a) air and dust particles (b) copper sulfate and water (c) starch and water (d) acetone and water
+   (i) a and b
+   (ii) b and d
+   (iii) a and c
+   (iv) c and d
+
+3. A mixture can be categorised as a solution, a suspension, or a colloid, each possessing distinct properties. Utilise the words or phrases provided in the box to fill in the Table 5.2. Words and Phrases: Large-sized particles; Particles remain evenly distributed; Small-sized particles (less than 1 nm diameter); Moderate-sized particles (1 – 1000 nm); Settles down when left undisturbed (more than 1000 nm in diameter); Does not settle down; Scatters light; Separates by filtration; Transparent; Salt solution; Milk; Sand in water; Smoke; Heterogeneous mixture; Cannot be separated by filtration; Mud; Butter; Brass. Complete the Table 5.2 (Solution / Suspension / Colloid: Properties, Examples).
+   [CHECK NOTE: Table 5.2 is printed with blank answer spaces for Properties and Examples under Solution, Suspension and Colloid.]

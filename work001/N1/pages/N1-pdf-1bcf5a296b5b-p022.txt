@@ -1,0 +1,20 @@
+Page: N1-pdf-1bcf5a296b5b-p022
+Archive: N1 | File: iesc105_copy.pdf | PDF page: 22
+SHA-256: 1bcf5a296b5ba157134624330148cadf1ef517e32bd01883adc33e7a69efb6fb
+Printed page label: 93
+Printed heading: End-of-chapter questions (Q15) and The Journey Beyond
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Textbook page 93. Q15 is the last end-of-chapter question.
+- The remainder of the page is 'The Journey Beyond' extension/project prompts (e.g., demonstrate the Tyndall effect, make crystals, paper chromatography investigation, design a game, distillation in camping, PhET links) and 'The Quest Continues …' — these are unnumbered extension activities, not numbered questions; kept in this note only.
+- No marks printed.
+
+--- PRINTED QUESTIONS ---
+
+15. Examine Fig. 5.26.
+   (i) Identify the separation technique marked as ‘S’.
+   (ii) Label the apparatus A, B and C.
+   (iii) Which of the following mixtures can be separated by the technique identified above? Use the data given in Table 5.5. Mixtures: (a) water — acetone (b) water — salt (c) acetone — alcohol (d) sand — salt (e) alcohol — chloroform (f) alcohol — benzene
+   [Figure: Fig. 5.26 distillation apparatus diagram with labels S, A, B, C; Table 5.5 boiling points: Water 100 °C, Acetone 56 °C, Alcohol 78 °C, Chloroform 61 °C, Benzene 80 °C.]

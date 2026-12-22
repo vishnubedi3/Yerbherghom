@@ -1,0 +1,65 @@
+Page: N1-pdf-0f66406ea4b1-p022
+Archive: N1 | File: Class 9 - Physics - Motion - Class Notes.pdf | PDF page: 22
+SHA-256: 0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c
+Printed page label: Page 22
+Printed heading: Multiple Choice Questions Q45-Q50
+Marks: None
+Page type: printed_notes_questions
+
+--- PAGE NOTES ---
+- Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 22 (printed page label Page 22).
+- Heading on page: Multiple Choice Questions Q45-Q50.
+- Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).
+- Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.
+- Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page.
+- Page also prints the start of the Answer Key for MCQs 1-50; that answer key is excluded.
+
+--- PRINTED QUESTIONS ---
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+45. A body has uniform acceleration if:
+   (a) Velocity increases unequally
+   (b) Acceleration decreases
+   (c) Velocity increases equally in equal intervals
+   (d) It is stationary
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+46. A boy walks 4 km east and then 3 km west. Displacement is:
+   (a) 1 km
+   (b) 7 km
+   (c) 5 km
+   (d) 3.5 km
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+47. What is zero in uniform circular motion?
+   (a) Speed
+   (b) Velocity
+   (c) Acceleration
+   (d) Displacement
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+48. Which of these cannot be negative?
+   (a) Displacement
+   (b) Velocity
+   (c) Speed
+   (d) Acceleration
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+49. If a moving object covers equal distances in equal intervals of time, it has:
+   (a) Non-uniform speed
+   (b) Uniform speed
+   (c) No motion
+   (d) Variable speed
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+50. Which graph shows uniform acceleration?
+   (a) Straight line in v-t graph
+   (b) Horizontal line in s-t graph
+   (c) Curved line in s-t graph
+   (d) Both a and c

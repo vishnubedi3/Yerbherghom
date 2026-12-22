@@ -1,0 +1,136 @@
+Page: N1-pdf-0f66406ea4b1-p020
+Archive: N1 | File: Class 9 - Physics - Motion - Class Notes.pdf | PDF page: 20
+SHA-256: 0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c
+Printed page label: Page 20
+Printed heading: Multiple Choice Questions Q14-Q28
+Marks: None
+Page type: printed_notes_questions
+
+--- PAGE NOTES ---
+- Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 20 (printed page label Page 20).
+- Heading on page: Multiple Choice Questions Q14-Q28.
+- Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).
+- Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.
+- Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page.
+
+--- PRINTED QUESTIONS ---
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+14. Which physical quantity is described by the rate of change of velocity?
+   (a) Speed
+   (b) Acceleration
+   (c) Force
+   (d) Displacement
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+15. The slope of a velocity-time graph represents:
+   (a) Displacement
+   (b) Distance
+   (c) Acceleration
+   (d) Speed
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+16. A car moves with a constant speed. Which of the following statements is correct?
+   (a) Its velocity is constant
+   (b) Its acceleration is zero
+   (c) It is uniformly accelerating
+   (d) It is decelerating
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+17. If velocity of an object changes, it is said to be:
+   (a) At rest
+   (b) Uniform motion
+   (c) Accelerated
+   (d) Stationary
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+18. Which graph shows a body at rest?
+   (a) Slope in v-t graph
+   (b) Horizontal line in s-t graph
+   (c) Steep curve in s-t graph
+   (d) Steep slope in v-t graph
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+19. What is the unit of acceleration?
+   (a) m/s
+   (b) m²/s
+   (c) m/s²
+   (d) s/m
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+20. When a car is speeding up, its acceleration is:
+   (a) Zero
+   (b) Negative
+   (c) Positive
+   (d) Constantly zero
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+21. Uniform motion means:
+   (a) Speed increases
+   (b) Speed decreases
+   (c) Constant speed
+   (d) Motion in a curve
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+22. Which of the following equations is not a equation of motion?
+   (a) v = u + at
+   (b) s = ut + ½at²
+   (c) v² = u² + 2as
+   (d) F = ma
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+23. Displacement and distance are equal when:
+   (a) Path is curved
+   (b) There is a turn
+   (c) Motion is in straight line
+   (d) Object returns to start
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+24. Which of the following can be negative?
+   (a) Distance
+   (b) Speed
+   (c) Displacement
+   (d) Time
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+25. What is the average speed of a car that travels 60 km in 2 hours?
+   (a) 25 km/h
+   (b) 30 km/h
+   (c) 40 km/h
+   (d) 20 km/h
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+26. In which of the following cases is the acceleration uniform?
+   (a) Car moving on a crowded road
+   (b) Free fall of an object
+   (c) Movement of a pendulum
+   (d) Car turning
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+27. SI unit of displacement is:
+   (a) cm
+   (b) m
+   (c) km
+   (d) mm
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+28. Motion of the earth around the sun is:
+   (a) Linear
+   (b) Random
+   (c) Uniform circular
+   (d) Oscillatory

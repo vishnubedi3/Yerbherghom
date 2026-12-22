@@ -1,0 +1,120 @@
+Page: N1-pdf-0f66406ea4b1-p019
+Archive: N1 | File: Class 9 - Physics - Motion - Class Notes.pdf | PDF page: 19
+SHA-256: 0f66406ea4b1ea2edbd0c847578f67150641dee44a23093b60e5cf04a564550c
+Printed page label: Page 19
+Printed heading: Practice Questions for Exams — Multiple Choice Questions (MCQs) Q1-Q13
+Marks: None
+Page type: printed_notes_questions
+
+--- PAGE NOTES ---
+- Printed Class Notes by Shwet Vashist Sir, Rudraksha Academy: MOTION, Class 9 Physics. PDF page 19 (printed page label Page 19).
+- Heading on page: Practice Questions for Exams — Multiple Choice Questions (MCQs) Q1-Q13.
+- Question sets: 'Practice Questions for Exams' MCQs (Q1-Q50), 'Short Answer Type Quetions' (Q1-Q41), 'Numericals for Practice' (Q1-Q48).
+- Printed 'Answer Key' (pages 27-28) gives answers/worked solutions. It is excluded from the question archive.
+- Marks are not printed. Figures referenced as 'below figure'/'in Fig' are not included in the notes PDF; figures not present in the source PDF page.
+
+--- PRINTED QUESTIONS ---
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+1. Which of the following is the SI unit of speed?
+   (a) km/h
+   (b) m/s
+   (c) cm/s
+   (d) m/h
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+2. A body is said to be in motion when:
+   (a) It changes its shape
+   (b) It moves in a straight line
+   (c) It changes its position with respect to time
+   (d) It moves in a circle
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+3. A body moving along a circular path is said to be:
+   (a) At rest
+   (b) In linear motion
+   (c) In vibratory motion
+   (d) In accelerated motion
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+4. What does the slope of a distance-time graph indicate?
+   (a) Speed
+   (b) Acceleration
+   (c) Distance
+   (d) Time
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+5. Which of the following is not a vector quantity?
+   (a) Displacement
+   (b) Acceleration
+   (c) Speed
+   (d) Velocity
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+6. The area under a velocity-time graph gives:
+   (a) Displacement
+   (b) Acceleration
+   (c) Time
+   (d) Speed
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+7. A body moving with uniform velocity has:
+   (a) Constant acceleration
+   (b) Zero acceleration
+   (c) Increasing speed
+   (d) Decreasing speed
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+8. If the initial velocity is 0 and acceleration is constant, then distance is proportional to:
+   (a) t
+   (b) t²
+   (c) 1/t
+   (d) t³
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+9. The motion of a freely falling object is an example of:
+   (a) Uniform motion
+   (b) Uniform circular motion
+   (c) Uniformly accelerated motion
+   (d) Random motion
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+10. The acceleration of a body is zero when:
+   (a) Speed increases
+   (b) Speed decreases
+   (c) Velocity changes
+   (d) Velocity is constant
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+11. Displacement can be:
+   (a) Only positive
+   (b) Only negative
+   (c) Zero, positive or negative
+   (d) Only zero
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+12. A car moves with a speed of 60 km/h for 0.5 hours. The distance covered is:
+   (a) 60 km
+   (b) 20 km
+   (c) 30 km
+   (d) 40 km
+
+[Practice Questions for Exams — Multiple Choice Questions (MCQs)]
+
+13. If a body returns to its initial position, its displacement is:
+   (a) Equal to the distance
+   (b) Zero
+   (c) More than distance
+   (d) Negative

@@ -185,6 +185,77 @@
    }
   },
   {
+   "page_id": "N1-img-c04e8f629555",
+   "source_file": "IMG-20261009-WA0002.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 50,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 50
+   }
+  },
+  {
+   "page_id": "N1-img-c4c98e5c8265",
+   "source_file": "IMG-20261023-WA0002.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 19,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 19
+   }
+  },
+  {
+   "page_id": "N1-img-d24e07afc605",
+   "source_file": "IMG-20260917-WA0027.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 18,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 18
+   }
+  },
+  {
+   "page_id": "N1-img-d7d9d4de16ff",
+   "source_file": "IMG-20260917-WA0030.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 9,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 8,
+    "RECOVERY_REQUIRED": 1
+   }
+  },
+  {
+   "page_id": "N1-img-dc0770119964",
+   "source_file": "IMG-20260921-WA0012.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 1,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 1
+   }
+  },
+  {
+   "page_id": "N1-img-e878846a823c",
+   "source_file": "IMG-20261014-WA0000.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 42,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 42
+   }
+  },
+  {
+   "page_id": "N1-img-fabc195210a0",
+   "source_file": "IMG-20260924-WA0001.jpg",
+   "source_page": null,
+   "printed_page_label": null,
+   "question_count": 50,
+   "statuses": {
+    "AI_VERIFIED_COMPLETE": 50
+   }
+  },
+  {
    "page_id": "N1-pdf-0ac0cde4c22a-p001",
    "source_file": "Self_Assignment_Three_Diversity_in_the_Living_World.pdf",
    "source_page": 1,
@@ -2175,11 +2246,11 @@
   }
  ],
  "totals": {
-  "pages": 229,
-  "questions": 1366,
+  "pages": 236,
+  "questions": 1555,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 1363,
-   "RECOVERY_REQUIRED": 3
+   "AI_VERIFIED_COMPLETE": 1551,
+   "RECOVERY_REQUIRED": 4
   }
  }
 }

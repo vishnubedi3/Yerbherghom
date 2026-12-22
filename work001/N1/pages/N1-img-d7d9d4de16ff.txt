@@ -1,0 +1,65 @@
+Page: N1-img-d7d9d4de16ff
+Archive: N1 | File: IMG-20260917-WA0030.jpg | PDF page: None
+SHA-256: d7d9d4de16ffb6bb8ec27f0e475da735ed580e6da647645cd6f0e24f7ae02351
+Printed page label: None
+Printed heading: Pradeep's SCIENCE : CHEMISTRY — IS MATTER AROUND US PURE ? (2/46) — Multiple Choice Questions Q19-Q27
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook page 2/46, Pradeep's Science: Chemistry. Q19-Q26 transcribed with all options from page image.
+- Q27 statements I-IV visible; options cut off at bottom edge, marked RECOVERY_REQUIRED. Right-column Q28-Q32 are cut off at photo edge (partial lines only).
+- Top of page shows Q18 continuation and options for Q18 (recorded on N1-img-d24e07afc605).
+
+--- PRINTED QUESTIONS ---
+
+19. The most metallic and most non-metallic liquid elements respectively, are
+   (A) Fr, Hg
+   (B) Hg, Ga
+   (C) Cs, Ge
+   (D) Fr, Br₂
+
+20. Which one of the following set contains only gases present in the atmosphere ?
+   (A) oxygen, nitrogen, helium
+   (B) oxygen, nitrogen, argon
+   (C) nitrogen, fluorine, radon
+   (D) oxygen, chlorine helium
+
+21. Two substances P and Q react to form a third substance, PQ₂ according to the following equation. P + 2Q → PQ₂. Which of the following statements about the above reaction are wrong ? (i) The product PQ₂ shows the properties of substance P and Q (ii) The product PQ₂ will always have fixed composition (iii) The product PQ₂ cannot be classified as a compound (iv) The product thus formed is an element
+   (A) (i), (ii) and (iii)
+   (B) (i), (ii) and (iv)
+   (C) (i), (iii) and (iv)
+   (D) (ii), (iii) and (iv)
+
+22. Two substances X and Y combine together to form a product Z which contains both X and Y. X + Y → Z. X and Y cannot be broken down into simpler substances by simple chemical reaction. Which of the following statements about X, Y and Z are correct ? (I) Z is a compound (II) X and Y are compounds (III) X and Y are elements (IV) Z has a fixed composition
+   (A) (I), (II), and (III)
+   (B) (I), (II) and (IV)
+   (C) (II), (III) and (IV)
+   (D) (I), (III) and (IV)
+
+23. Carbon burns in air to form carbon dioxide. Which of the following property of carbon dioxide is not correct ?
+   (A) It is a pure substance
+   (B) It contains carbon and oxygen in the ratio 1 : 2 by mass
+   (C) Its properties are similar to those of carbon and oxygen
+   (D) Its properties are totally different from both carbon and oxygen
+
+24. A student mixed iron filings and sulphur powder in a pestle and mortar and tried to mix them as intimately as possible. The material thus produced gave the following tests : I. On treating with dilute HCl, the material produced H₂ gas. II. On shaking with carbon disulphide, sulphur dissolved leaving the iron filings behind. III. Iron and sulphur can be separated by moving a magnet in the material. On the basis of the above tests, the material is
+   (A) pure substance
+   (B) compound
+   (C) homogeneous mixture
+   (D) heterogeneous mixture
+
+25. A student mixed 7 g of iron filings and 4 g of sulphur powder in a hard glass test-tube and heated the mixture strongly. The material thus obtained gave the following results. I. On treating with dil. HCl, H₂S gas with rotten eggs smell was obtained. II. On shaking the material with carbon disulphide, sulphur did not get separated from iron. III. When a magnet was moved in the material, iron did not get separated from sulphur. On the basis of above tests, the material is which of the following ?
+   (A) element
+   (B) compound
+   (C) heterogeneous mixture
+   (D) homogeneous mixture
+
+26. Which of the following is not a chemical change ?
+   (A) Conversion of milk into cheese
+   (B) Making of bread from wheat flour
+   (C) Diluting sulphuric acid
+   (D) Reacting zinc metal with dilute hydrochloric acid
+
+27. In which of the following chemical changes, the physical state of the substance also undergoes change ? (I) Burning of magnesium ribbon (II) Heating of iron and sulphur together (III) Burning of carbon (IV) Electrolysis of water
+   [CHECK NOTE: The options (a)-(d) for Q27 are not visible in the photo; the page is cut off below statement IV. Needs a fuller photo of page 2/46.]

@@ -1,0 +1,24 @@
+Page: N1-img-dc0770119964
+Archive: N1 | File: IMG-20260921-WA0012.jpg | PDF page: None
+SHA-256: dc077011996427a547007e9f9c99ab01240d4162bf136d6ed8efae0901a22435
+Printed page label: None
+Printed heading: Printed textbook question — Which separation techniques will you apply for the separation of the following?
+Marks: None
+Page type: printed_textbook_questions
+
+--- PAGE NOTES ---
+- Printed textbook question with subparts (a)-(j). Stem and all ten subparts recorded as one question.
+
+--- PRINTED QUESTIONS ---
+
+1. Which separation techniques will you apply for the separation of the following?
+   a) Sodium chloride from its solution in water.
+   b) Ammonium chloride from a mixture containing sodium chloride and ammonium chloride.
+   c) Small pieces of metal in the engine oil of a car.
+   d) Different pigments from an extract of flower petals.
+   e) Butter from curd.
+   f) Oil from water.
+   g) Tea leaves from tea.
+   h) Iron pins from sand.
+   i) Wheat grains from husk.
+   j) Fine mud particles suspended in water.

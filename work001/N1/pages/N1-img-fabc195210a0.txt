@@ -1,0 +1,213 @@
+Page: N1-img-fabc195210a0
+Archive: N1 | File: IMG-20260924-WA0001.jpg | PDF page: None
+SHA-256: fabc195210a07e341060ecfa878b3058863209963d6f96e9c2bbdcf5aea1e005
+Printed page label: None
+Printed heading: RUDRAKSHA ACADEMY — CLASS 9 – SCIENCE ASSIGNMENT — CHAPTER: JOURNEY OF AN ATOM
+Marks: None
+Page type: printed_worksheet
+
+--- PAGE NOTES ---
+- Printed assignment (Rudraksha Academy). Five sections A-E with 50 questions; Q50 asks for comparison.
+- Q1-Q50 recorded. Footer: Gather To Learn.
+
+--- PRINTED QUESTIONS ---
+
+[Section A – Very Short Answer Questions (1–10)]
+
+1. What is an atom?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+2. Who proposed the first scientific theory of the atom?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+3. State Dalton's atomic theory.
+
+[Section A – Very Short Answer Questions (1–10)]
+
+4. Name the three fundamental particles of an atom.
+
+[Section A – Very Short Answer Questions (1–10)]
+
+5. What is the charge of an electron?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+6. What is the charge of a proton?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+7. What is the charge of a neutron?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+8. Where are protons and neutrons present in an atom?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+9. Where are electrons present in an atom?
+
+[Section A – Very Short Answer Questions (1–10)]
+
+10. Who discovered the electron?
+
+[Section B – Short Answer Questions (11–20)]
+
+11. Describe Thomson's model of an atom.
+
+[Section B – Short Answer Questions (11–20)]
+
+12. What were the main observations of Rutherford's alpha-particle scattering experiment?
+
+[Section B – Short Answer Questions (11–20)]
+
+13. What conclusions did Rutherford draw from his experiment?
+
+[Section B – Short Answer Questions (11–20)]
+
+14. Mention two limitations of Rutherford's atomic model.
+
+[Section B – Short Answer Questions (11–20)]
+
+15. Describe Bohr's model of the atom.
+
+[Section B – Short Answer Questions (11–20)]
+
+16. What are electron shells?
+
+[Section B – Short Answer Questions (11–20)]
+
+17. What is meant by the electronic configuration of an atom?
+
+[Section B – Short Answer Questions (11–20)]
+
+18. State the maximum number of electrons that can be accommodated in the K, L and M shells.
+
+[Section B – Short Answer Questions (11–20)]
+
+19. What is meant by the valency of an element?
+
+[Section B – Short Answer Questions (11–20)]
+
+20. How is the valency of an element determined from its electronic configuration?
+
+[Section C – Answer in Detail (21–30)]
+
+21. Explain Dalton's atomic theory and write its important postulates.
+
+[Section C – Answer in Detail (21–30)]
+
+22. Explain Thomson's atomic model with a suitable diagram.
+
+[Section C – Answer in Detail (21–30)]
+
+23. Describe Rutherford's alpha-particle scattering experiment.
+
+[Section C – Answer in Detail (21–30)]
+
+24. Explain Rutherford's atomic model.
+
+[Section C – Answer in Detail (21–30)]
+
+25. Explain the limitations of Rutherford's atomic model.
+
+[Section C – Answer in Detail (21–30)]
+
+26. Describe Bohr's atomic model in detail.
+
+[Section C – Answer in Detail (21–30)]
+
+27. Explain the distribution of electrons in different shells.
+
+[Section C – Answer in Detail (21–30)]
+
+28. Differentiate between Thomson's, Rutherford's and Bohr's atomic models.
+
+[Section C – Answer in Detail (21–30)]
+
+29. Explain why an atom is electrically neutral.
+
+[Section C – Answer in Detail (21–30)]
+
+30. Explain the relationship between the number of protons and the atomic number.
+
+[Section D – Concept-Based Questions (31–40)]
+
+31. Why did most alpha particles pass straight through the gold foil in Rutherford's experiment?
+
+[Section D – Concept-Based Questions (31–40)]
+
+32. Why were a few alpha particles deflected through large angles?
+
+[Section D – Concept-Based Questions (31–40)]
+
+33. What did Rutherford conclude that most of the space inside an atom is empty?
+
+[Section D – Concept-Based Questions (31–40)]
+
+34. Why are electrons not present inside the nucleus?
+
+[Section D – Concept-Based Questions (31–40)]
+
+35. Why is the nucleus positively charged?
+
+[Section D – Concept-Based Questions (31–40)]
+
+36. Why does an atom have no overall charge?
+
+[Section D – Concept-Based Questions (31–40)]
+
+37. What happens to the charge of an atom when it loses an electron?
+
+[Section D – Concept-Based Questions (31–40)]
+
+38. What happens when an atom gains or loses electrons?
+
+[Section D – Concept-Based Questions (31–40)]
+
+39. Why do electrons occupy different shells around the nucleus?
+
+[Section D – Concept-Based Questions (31–40)]
+
+40. Why do atoms of different elements have different atomic numbers?
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+41. An atom has 11 protons and 11 electrons. Identify the element and state its atomic number.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+42. An atom has 17 electrons. Write its electronic configuration and valency.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+43. An element has atomic number 12. Write its electronic configuration.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+44. An atom has 6 protons, 8 neutrons and 6 electrons. Find its atomic number and mass number.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+45. An atom has 15 protons and 16 neutrons. Calculate its atomic number and mass number.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+46. An element has electronic configuration 2, 8, 1. Identify the element and state its valency.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+47. An element has electronic configuration 2, 8, 7. Identify the element and state its valency.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+48. An atom has 26 protons and 30 neutrons. Calculate its atomic number and mass number.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+49. An element has atomic number 19. Write its electronic configuration and predict whether it will gain or lose electrons to attain stability.
+
+[Section E – Numerical & Application-Based Questions (41–50)]
+
+50. Compare an atom and its ion in terms of the number of protons, electrons and overall charge. Give one suitable example.

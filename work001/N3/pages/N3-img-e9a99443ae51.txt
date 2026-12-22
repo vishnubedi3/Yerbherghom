@@ -10,6 +10,7 @@ Page type: printed_worksheet
 - Section heading: A. Objective Type Questions (1 Mark each). Subheading: I. Multiple Choice Questions. Bullet: NCERT Exemplar Problems:.
 - Right column is partly cut at the right page edge in the photograph. Q15 shows only options (a) and (b); options (c) and (d) are not in the frame.
 - Q14 option (b) is printed as '(ii) and iv' without parentheses around iv; copied as printed.
+- Quality audit wording check 2026-12-23: Q14 option b punctuation corrected; Q15 remains RECOVERY_REQUIRED (options c/d cut off).
 
 --- PRINTED QUESTIONS ---
 
@@ -105,9 +106,10 @@ Page type: printed_worksheet
    (iii) Presence of tubular branched hyphae
    (iv) Formation of round shaped sporangia
    (a) (i) and (iii)
-   (b) (ii) and iv
+   (b) (ii) and (iv)
    (c) (i) and (ii)
    (d) (iii) and (iv)
+   [CHECK NOTE: Quality audit wording check 2026-12-23: option b corrected to printed "(ii) and (iv)".]
 
 15. Length of pollen tube depends on the distance between :
    (a) Pollen grain and upper surface of stigma

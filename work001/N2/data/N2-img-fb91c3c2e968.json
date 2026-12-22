@@ -10,7 +10,8 @@
  "figure_reference": null,
  "page_notes": [
   "Printed assignment sheet (Rudraksha Academy). Section A – Motion Q1-Q15; Section B – Force and Laws of Motion Q16-Q30.",
-  "Q1-Q30 recorded. Footer: Small Steps... Big Dreams... No marks printed."
+  "Q1-Q30 recorded. Footer: Small Steps... Big Dreams... No marks printed.",
+  "Quality audit wording check 2026-12-23: Q5, Q8, Q12, Q26 and Q30 corrected against page image."
  ],
  "questions": [
   {
@@ -36,7 +37,8 @@
   {
    "n": 5,
    "section": "Section A – Motion",
-   "stem": "A body travels 20 m in the first 5 s and 40 m in the next 10 s. Calculate its average speed."
+   "stem": "A body travels 20 m in the first 5 s and 40 m in the next 5 s. Is its motion uniform? Justify.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 6,
@@ -51,7 +53,8 @@
   {
    "n": 8,
    "section": "Section A – Motion",
-   "stem": "A train moving at 20 m/s comes to rest in 10 s. Calculate its retardation."
+   "stem": "A train moving at 20 m/s comes to rest in 10 s. Find its acceleration.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 9,
@@ -71,7 +74,8 @@
   {
    "n": 12,
    "section": "Section A – Motion",
-   "stem": "A cyclist moving at 10 m/s applies brakes and stops in 5 s. Find the retardation and distance travelled."
+   "stem": "A cyclist moving at 15 m/s applies brakes and stops in 5 s. Find the retardation and distance travelled.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 13,
@@ -141,7 +145,8 @@
   {
    "n": 26,
    "section": "Section B – Force and Laws of Motion",
-   "stem": "How does a gun recoil when a bullet is fired? Explain using Newton's third law."
+   "stem": "How does a gun recoil when a bullet is fired? Explain using Newton's laws of motion.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 27,
@@ -161,7 +166,8 @@
   {
    "n": 30,
    "section": "Section B – Force and Laws of Motion",
-   "stem": "Numerical: A 2 kg object moving with a velocity of 10 m/s is acted upon by a force of 6 N in the direction of motion for 5 s. Calculate: (a) final velocity (b) change in momentum."
+   "stem": "Numerical: A 2 kg object moving with a velocity of 10 m/s is acted upon by a force of 6 N in the direction of motion for 5 s. Calculate: (a) acceleration (b) final velocity (c) change in momentum.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   }
  ]
 }

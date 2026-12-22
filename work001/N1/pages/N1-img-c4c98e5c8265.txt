@@ -1,7 +1,7 @@
 Page: N1-img-c4c98e5c8265
 Archive: N1 | File: IMG-20261023-WA0002.jpg | PDF page: None
 SHA-256: c4c98e5c8265d2d3e5f07d5ae74eea4d965ce62fa92c872ac520e365c9d194d3
-Printed page label: None
+Printed page label: 3/37
 Printed heading: HOW DO ORGANISMS REPRODUCE ? (3/37) — ADDITIONAL QUESTIONS — A. OBJECTIVE TYPE QUESTIONS — I. Multiple Choice Questions
 Marks: None
 Page type: printed_textbook_questions
@@ -9,6 +9,7 @@ Page type: printed_textbook_questions
 --- PAGE NOTES ---
 - Printed textbook page 3/37, Pradeep's Science: Biology 10. MCQs Q1-Q19 transcribed with all four options from page image.
 - Q1-Q19 recorded.
+- Quality audit wording check 2026-12-23: printed page label set to 3/37.
 
 --- PRINTED QUESTIONS ---
 

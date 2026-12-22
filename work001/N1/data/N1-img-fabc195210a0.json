@@ -10,7 +10,8 @@
  "figure_reference": null,
  "page_notes": [
   "Printed assignment (Rudraksha Academy). Five sections A-E with 50 questions; Q50 asks for comparison.",
-  "Q1-Q50 recorded. Footer: Gather To Learn."
+  "Q1-Q50 recorded. Footer: Gather To Learn.",
+  "Quality audit wording check 2026-12-23: full page re-read; 7 stems corrected (Q33, 36, 38, 41, 43, 44, 48)."
  ],
  "questions": [
   {
@@ -176,7 +177,8 @@
   {
    "n": 33,
    "section": "Section D – Concept-Based Questions (31–40)",
-   "stem": "What did Rutherford conclude that most of the space inside an atom is empty?"
+   "stem": "Why did Rutherford conclude that most of the space inside an atom is empty?",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 34,
@@ -191,7 +193,8 @@
   {
    "n": 36,
    "section": "Section D – Concept-Based Questions (31–40)",
-   "stem": "Why does an atom have no overall charge?"
+   "stem": "Why does an atom usually have no overall charge?",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 37,
@@ -201,7 +204,8 @@
   {
    "n": 38,
    "section": "Section D – Concept-Based Questions (31–40)",
-   "stem": "What happens when an atom gains or loses electrons?"
+   "stem": "What happens when an atom gains one or more electrons?",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 39,
@@ -216,7 +220,8 @@
   {
    "n": 41,
    "section": "Section E – Numerical & Application-Based Questions (41–50)",
-   "stem": "An atom has 11 protons and 11 electrons. Identify the element and state its atomic number."
+   "stem": "An atom has 11 protons and 11 electrons. Identify the element and calculate its atomic number.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 42,
@@ -226,12 +231,14 @@
   {
    "n": 43,
    "section": "Section E – Numerical & Application-Based Questions (41–50)",
-   "stem": "An element has atomic number 12. Write its electronic configuration."
+   "stem": "An element has atomic number 12. Write its electronic configuration and determine its valency.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 44,
    "section": "Section E – Numerical & Application-Based Questions (41–50)",
-   "stem": "An atom has 6 protons, 8 neutrons and 6 electrons. Find its atomic number and mass number."
+   "stem": "An atom has 8 protons, 8 neutrons and 8 electrons. Find its atomic number and mass number.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 45,
@@ -251,7 +258,8 @@
   {
    "n": 48,
    "section": "Section E – Numerical & Application-Based Questions (41–50)",
-   "stem": "An atom has 26 protons and 30 neutrons. Calculate its atomic number and mass number."
+   "stem": "An atom has 20 protons and 20 neutrons. Calculate its atomic number and mass number.",
+   "check_note": "Quality audit wording check 2026-12-23: corrected against page image."
   },
   {
    "n": 49,

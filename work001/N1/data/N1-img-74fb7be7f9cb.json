@@ -3,44 +3,59 @@
  "archive": "N1",
  "source_file": "IMG-20260917-WA0028.jpg",
  "page_number": null,
- "printed_page_label": null,
+ "printed_page_label": "2/47",
  "printed_heading": "SCIENCE : CHEMISTRY — IS MATTER AROUND US PURE? (2/47) — Multiple Choice Questions",
  "page_type": "printed_textbook_questions",
  "marks": null,
  "figure_reference": null,
  "page_notes": [
-  "Photo of open printed textbook (Is Matter Around Us Pure?, pages 2/47 and facing page). Q29-Q42 on page 2/47 transcribed from page image. Facing-page questions Q9-Q18 and Q25-Q28 are cut off at the photo edge (partial lines only); need a fuller photo to transcribe them."
+  "Photo of open printed textbook (Is Matter Around Us Pure?, pages 2/47 and facing page). Q29-Q42 on page 2/47 transcribed from page image. Facing-page questions Q9-Q18 and Q25-Q28 are cut off at the photo edge (partial lines only); need a fuller photo to transcribe them.",
+  "Quality audit wording check 2026-12-23: page label set to printed 2/47; added missing Q31 (chemical changes); renumbered Q28-Q32 to printed numbers and corrected Q30 options."
  ],
  "questions": [
   {
-   "n": 29,
+   "n": 28,
    "stem": "Which of the following is a chemical change?",
    "options": {
     "A": "Adding concentrated sulphuric acid to sugar",
     "B": "Dissolution of water",
     "C": "Kneading of wheat flour",
     "D": "Sublimation of ammonium chloride"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: printed number is 28 (was recorded as 29)."
   },
   {
-   "n": 30,
+   "n": 29,
    "stem": "Which of the following is not a physical change?",
    "options": {
     "A": "Glowing of a fluorescent tube",
     "B": "Burning of a magnesium wire",
     "C": "Adding water to anhydrous copper sulphate",
     "D": "Dissolving sulphur in carbon disulphide"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: printed number is 29 (was recorded as 30)."
+  },
+  {
+   "n": 30,
+   "stem": "Which of the following are physical changes ? (i) Converting carbon dioxide into dry ice (ii) Growth of plant (iii) Making silver foil from silver metal (iv) Making bangles from gold metal (v) Stopping blood from wound by applying alum (vi) Heating an intimate mixture of 7 g of iron and 4 g of sulphur powder (vii) Cutting of trees (viii) Passing electricity through an aqueous or molten solution of sodium chloride",
+   "options": {
+    "A": "(i), (iii), (v), (viii)",
+    "B": "(ii), (iv), (v), (viii)",
+    "C": "(i), (iii), (iv)",
+    "D": "(i), (v), (vi) (viii)"
+   },
+   "check_note": "Quality audit wording check 2026-12-23: printed number is 30 (was recorded as 31); options corrected against page image."
   },
   {
    "n": 31,
-   "stem": "Which of the following are physical changes? (i) Converting carbon dioxide into dry ice (ii) Growth of plant (iii) Making silver foil from silver metal (iv) Making bangles from gold metal (v) Stopping blood from wound by applying alum (vi) Heating an intimate mixture of 7 g of iron and 4 g of sulphur powder (vii) Cutting of trees (viii) Passing electricity through an aqueous or molten solution of sodium chloride",
+   "stem": "Which of the following are chemical changes ? (i) Slowly adding conc. H₂SO₄ to water to make dil. H₂SO₄. (ii) Change in the colour of the black tea by adding lemon juice to it. (iii) Shaking granulated zinc pieces with a solution of mercuric chloride. (iv) Sodium metal is pulverized ? (v) Heating calcium carbonate. (vi) Dry ice is kept under room temperature and one atmosphere. (vii) Converting iron into steel by adding carbon and some other elements. (viii) Zinc is treated with dil. HCl. (ix) Converting quick lime to slaked lime. (x) A saturated solution is allowed to cool.",
    "options": {
-    "A": "(i), (iii), (iv), (viii)",
-    "B": "(ii), (iv), (v), (viii)",
-    "C": "(i), (iii), (iv)",
-    "D": "(i), (v), (vii)"
-   }
+    "A": "(i), (ii), (iii), (v), (x)",
+    "B": "(ii), (v), (viii), (ix)",
+    "C": "(i), (iii), (v), (ix), (x)",
+    "D": "(ii), (v), (viii), (ix), (x)"
+   },
+   "check_note": "Quality audit wording check 2026-12-23: this printed question Q31 was missing from the page data and has been added from the page image."
   },
   {
    "n": 32,
@@ -50,7 +65,8 @@
     "B": "10⁻⁵ cm to 10⁻⁷ cm",
     "C": "10⁻⁴ cm – 10⁻³ cm",
     "D": "10⁻⁷ cm to 10⁻⁹ cm"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: printed number is 32 (was recorded as 32 but preceded by missing Q28, Q31)."
   },
   {
    "n": 33,
@@ -60,7 +76,8 @@
     "B": "Bleaching powder",
     "C": "Lime water",
     "D": "Potassium permanganate"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 34,
@@ -70,7 +87,8 @@
     "B": "liquid dispersed in a gas",
     "C": "solid dispersed in a liquid",
     "D": "solid dispersed in solid"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 35,
@@ -80,7 +98,8 @@
     "B": "starch and sodium chloride solutions",
     "C": "sodium chloride and copper sulphate solutions",
     "D": "milk and sugar solution"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 36,
@@ -90,7 +109,8 @@
     "B": "alum is added to muddy water",
     "C": "light is passed through an aqueous solution of common salt",
     "D": "sulphur dissolves in carbon disulphide"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 37,
@@ -100,7 +120,8 @@
     "B": "hitting of colloidal particles by the particles of dispersion medium due to their kinetic motion from all sides",
     "C": "attraction between particles of dispersion medium and the colloidal particles",
     "D": "repulsion between colloidal particles"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 38,
@@ -110,7 +131,8 @@
     "B": "NaCl",
     "C": "MgCl₂",
     "D": "AlCl₃"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 39,
@@ -120,7 +142,8 @@
     "B": "Haemoglobin",
     "C": "Arsenic sulphide",
     "D": "Mud"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 40,
@@ -130,7 +153,8 @@
     "B": "alcohol",
     "C": "sodium chloride",
     "D": "alum"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 41,
@@ -140,7 +164,8 @@
     "B": "Gel – butter",
     "C": "Sol – soap lather",
     "D": "Foam – mist"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   },
   {
    "n": 42,
@@ -150,7 +175,8 @@
     "B": "Common salt in water",
     "C": "Sugar in water",
     "D": "Alcohol in water"
-   }
+   },
+   "check_note": "Quality audit wording check 2026-12-23: checked against page image."
   }
  ]
 }

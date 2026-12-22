@@ -1,7 +1,7 @@
 Page: N1-img-2fbb28c620ec
 Archive: N1 | File: IMG-20260818-WA0001.jpg | PDF page: None
 SHA-256: 2fbb28c620ec8b46b5220557075d907add011dcbd99a936c9417583d57169c9e
-Printed page label: None
+Printed page label: 19
 Printed heading: Questions Based on High Order Thinking Skills (HOTS) — continuation
 Marks: None
 Page type: printed_textbook_questions
@@ -11,6 +11,7 @@ Page type: printed_textbook_questions
 - Q74 and Q75 are recorded on this page.
 - Page number 19? is partly visible at top right, cut off.
 - No marks are printed on this page.
+- Quality audit wording check 2026-12-23: printed page label set to 19.
 
 --- PRINTED QUESTIONS ---
 

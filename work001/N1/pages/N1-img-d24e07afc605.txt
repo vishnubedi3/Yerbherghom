@@ -1,7 +1,7 @@
 Page: N1-img-d24e07afc605
 Archive: N1 | File: IMG-20260917-WA0027.jpg | PDF page: None
 SHA-256: d24e07afc605751c8600a4394a0c599ebfb3d4c2fa63e3080f94bc9614a31751
-Printed page label: None
+Printed page label: 2/45
 Printed heading: IS MATTER AROUND US PURE ? (2/45) — ADDITIONAL QUESTIONS — A. OBJECTIVE TYPE QUESTIONS — I. Multiple Choice Questions
 Marks: None
 Page type: printed_textbook_questions
@@ -9,6 +9,7 @@ Page type: printed_textbook_questions
 --- PAGE NOTES ---
 - Printed textbook page 2/45, Pradeep's Science: Chemistry. MCQs Q1-Q18 transcribed with options from page image. Q18 statements III and IV and its four options are printed on the facing page 2/46 (photo N1-img-d7d9d4de16ff); combined here.
 - Q1-Q18 recorded.
+- Quality audit wording check 2026-12-23: printed page label set to 2/45.
 
 --- PRINTED QUESTIONS ---
 

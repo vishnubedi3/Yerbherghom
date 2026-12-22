@@ -9,6 +9,7 @@ Page type: printed_worksheet
 --- PAGE NOTES ---
 - Printed assignment sheet (Rudraksha Academy). Instructions: Answer all questions, Draw diagrams wherever required, Show proper calculations in numerical questions.
 - Q1-Q10 and Bonus Question recorded. Diagrams printed for Q3-Q10 (distance/displacement arrows).
+- Quality audit wording check 2026-12-23: Q11 corrected.
 
 --- PRINTED QUESTIONS ---
 
@@ -54,4 +55,5 @@ Page type: printed_worksheet
 
 [Bonus Question]
 
-11. BONUS QUESTION: Why is displacement called a vector quantity while distance is considered a scalar quantity?
+11. Why is displacement considered a vector quantity while distance is considered a scalar quantity?
+   [CHECK NOTE: Quality audit wording check 2026-12-23: stem corrected against page image (printed BONUS QUESTION label kept in section).]

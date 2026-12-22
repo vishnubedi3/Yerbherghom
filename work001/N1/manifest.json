@@ -26,7 +26,7 @@
    "page_id": "N1-img-2fbb28c620ec",
    "source_file": "IMG-20260818-WA0001.jpg",
    "source_page": null,
-   "printed_page_label": null,
+   "printed_page_label": "19",
    "question_count": 2,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 2
@@ -66,7 +66,7 @@
    "page_id": "N1-img-5ae2c55ccdf9",
    "source_file": "IMG-20261128-WA0033.jpg",
    "source_page": null,
-   "printed_page_label": null,
+   "printed_page_label": "4/36",
    "question_count": 1,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 1
@@ -86,17 +86,17 @@
    "page_id": "N1-img-74fb7be7f9cb",
    "source_file": "IMG-20260917-WA0028.jpg",
    "source_page": null,
-   "printed_page_label": null,
-   "question_count": 14,
+   "printed_page_label": "2/47",
+   "question_count": 15,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 14
+    "AI_VERIFIED_COMPLETE": 15
    }
   },
   {
    "page_id": "N1-img-7ea718b94c30",
    "source_file": "IMG-20261023-WA0003.jpg",
    "source_page": null,
-   "printed_page_label": null,
+   "printed_page_label": "3/38",
    "question_count": 21,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 21
@@ -198,7 +198,7 @@
    "page_id": "N1-img-c4c98e5c8265",
    "source_file": "IMG-20261023-WA0002.jpg",
    "source_page": null,
-   "printed_page_label": null,
+   "printed_page_label": "3/37",
    "question_count": 19,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 19
@@ -208,7 +208,7 @@
    "page_id": "N1-img-d24e07afc605",
    "source_file": "IMG-20260917-WA0027.jpg",
    "source_page": null,
-   "printed_page_label": null,
+   "printed_page_label": "2/45",
    "question_count": 18,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 18
@@ -218,7 +218,7 @@
    "page_id": "N1-img-d7d9d4de16ff",
    "source_file": "IMG-20260917-WA0030.jpg",
    "source_page": null,
-   "printed_page_label": null,
+   "printed_page_label": "2/46",
    "question_count": 9,
    "statuses": {
     "AI_VERIFIED_COMPLETE": 8,
@@ -240,9 +240,9 @@
    "source_file": "IMG-20261014-WA0000.jpg",
    "source_page": null,
    "printed_page_label": null,
-   "question_count": 42,
+   "question_count": 43,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 42
+    "AI_VERIFIED_COMPLETE": 43
    }
   },
   {
@@ -2247,9 +2247,9 @@
  ],
  "totals": {
   "pages": 236,
-  "questions": 1555,
+  "questions": 1557,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 1551,
+   "AI_VERIFIED_COMPLETE": 1553,
    "RECOVERY_REQUIRED": 4
   }
  }

@@ -9,6 +9,7 @@ Page type: printed_worksheet
 --- PAGE NOTES ---
 - Printed assignment (Rudraksha Academy). Section A MCQs Q1-Q10; Section B one-mark Q11-Q25; Section C two-mark Q26-Q40; Section D five-mark Q41-Q42 (Q41 contains an OR alternative).
 - Q1-Q42 recorded. All questions are compulsory. Header has Name/Class IX/Section/Roll No/Date blanks. Footer: Knowledge today builds a brighter tomorrow.
+- Quality audit wording check 2026-12-23: full page re-read; options, stems, spellings and printed Q43 corrected; the OR part of Q41 recorded as Q42.
 
 --- PRINTED QUESTIONS ---
 
@@ -25,10 +26,11 @@ Page type: printed_worksheet
 
 2. The fusion of male and female gametes is called
    [Marks: (1)]
-   (A) Fertilization
+   (A) Fertilisation
    (B) Pollination
    (C) Germination
    (D) Budding
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
@@ -50,21 +52,23 @@ Page type: printed_worksheet
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
-5. Which layer of the flower develops into a fruit after fertilization?
+5. Which layer of the flower develops into a fruit after fertilisation?
    [Marks: (1)]
    (A) Sepal
    (B) Petal
    (C) Ovary
    (D) Anther
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
-6. In gymnosperms, the male cone is found in
+6. In gymnosperms, the ovule is found in:
    [Marks: (1)]
-   (A) Cone
-   (B) Stem
-   (C) Flower
-   (D) Fruit
+   (A) Fruit
+   (B) Flower
+   (C) Cone
+   (D) Stem
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
@@ -79,19 +83,21 @@ Page type: printed_worksheet
 
 8. The process of transfer of pollen grains from anther to stigma is called:
    [Marks: (1)]
-   (A) Fertilization
+   (A) Fertilisation
    (B) Pollination
    (C) Germination
    (D) Budding
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
-9. Which of the following is an example of vegetative propagation?
+9. Which of the following is an example of vegetative part used for reproduction?
    [Marks: (1)]
    (A) Potato
-   (B) Bread mould
-   (C) Sponge
-   (D) Ferns
+   (B) Seed
+   (C) Spore
+   (D) Pollen
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
@@ -109,8 +115,9 @@ Page type: printed_worksheet
 
 [Section B – One Mark Questions (1 mark each)]
 
-12. Define pollination.
+12. What is pollination?
    [Marks: (1)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section B – One Mark Questions (1 mark each)]
 
@@ -144,8 +151,9 @@ Page type: printed_worksheet
 
 [Section B – One Mark Questions (1 mark each)]
 
-19. What is the name of the male reproductive part in flowering plants?
+19. Name the common example of a monoecious plant.
    [Marks: (1)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section B – One Mark Questions (1 mark each)]
 
@@ -189,8 +197,9 @@ Page type: printed_worksheet
 
 [Section C – Two Mark Questions (2 marks each)]
 
-28. Describe the process of fertilization in flowering plants.
+28. Describe the process of fertilisation in flowering plants.
    [Marks: (2)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section C – Two Mark Questions (2 marks each)]
 
@@ -239,8 +248,9 @@ Page type: printed_worksheet
 
 [Section C – Two Mark Questions (2 marks each)]
 
-38. Explain the role of the sperm in the fertilization process.
+38. Explain the role of sperms in the fertilisation process.
    [Marks: (2)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section C – Two Mark Questions (2 marks each)]
 
@@ -254,10 +264,18 @@ Page type: printed_worksheet
 
 [Section D – Five Mark Questions (5 marks each)]
 
-41. Describe the structure of a typical flower and explain how it helps in sexual reproduction in plants. (Answer should include labels and functions of different parts of a flower, and the role of each part in sexual reproduction.) OR Explain the process of fertilization in human beings in detail. Include the roles of the following: (i) Ovary and ovum (ii) Fallopian tube (iii) Uterus and placenta (iv) Hormones involved.
+41. Describe the structure of a typical flower and explain how it helps in sexual reproduction in plants. (Answer should include labels and functions of different parts of a flower, and the role of each part in sexual reproduction.) OR Explain the process of fertilisation in human beings in detail. Include the roles of the following: (i) Ovary and ovum (ii) Fallopian tube (iii) Uterus and placenta (iv) Hormones involved.
    [Marks: (5)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: Q41 prints an OR alternative that is unnumbered; both parts kept in Q41 as printed.]
 
 [Section D – Five Mark Questions (5 marks each)]
 
-42. Compare sexual reproduction in plants and animals on the basis of: (i) Formation of gametes (ii) Site of fertilization (iii) Development of zygote (iv) Advantages.
+42. Explain the process of fertilisation in human beings in detail. Include the roles of the following: (i) Ovary and ovum (ii) Fallopian tube (iii) Uterus and placenta (iv) Hormones involved.
    [Marks: (5)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: printed as the OR alternative under Q41; stored here as separate OR record matching printed items (i)-(iv).]
+
+[Section D – Five Mark Questions (5 marks each)]
+
+43. Compare sexual reproduction in plants and animals on the basis of: (i) Formation of gametes (ii) Site of fertilisation (iii) Examples (iv) Advantages.
+   [Marks: (5)]
+   [CHECK NOTE: Quality audit wording check 2026-12-23: printed question number is 43; corrected from 42. Missing subpart (iii) Examples restored.]

@@ -9,6 +9,7 @@ Page type: printed_worksheet
 --- PAGE NOTES ---
 - Printed assignment sheet (Rudraksha Academy). Section A – Motion Q1-Q15; Section B – Force and Laws of Motion Q16-Q30.
 - Q1-Q30 recorded. Footer: Small Steps... Big Dreams... No marks printed.
+- Quality audit wording check 2026-12-23: Q5, Q8, Q12, Q26 and Q30 corrected against page image.
 
 --- PRINTED QUESTIONS ---
 
@@ -30,7 +31,8 @@ Page type: printed_worksheet
 
 [Section A – Motion]
 
-5. A body travels 20 m in the first 5 s and 40 m in the next 10 s. Calculate its average speed.
+5. A body travels 20 m in the first 5 s and 40 m in the next 5 s. Is its motion uniform? Justify.
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Motion]
 
@@ -42,7 +44,8 @@ Page type: printed_worksheet
 
 [Section A – Motion]
 
-8. A train moving at 20 m/s comes to rest in 10 s. Calculate its retardation.
+8. A train moving at 20 m/s comes to rest in 10 s. Find its acceleration.
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Motion]
 
@@ -58,7 +61,8 @@ Page type: printed_worksheet
 
 [Section A – Motion]
 
-12. A cyclist moving at 10 m/s applies brakes and stops in 5 s. Find the retardation and distance travelled.
+12. A cyclist moving at 15 m/s applies brakes and stops in 5 s. Find the retardation and distance travelled.
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section A – Motion]
 
@@ -114,7 +118,8 @@ Page type: printed_worksheet
 
 [Section B – Force and Laws of Motion]
 
-26. How does a gun recoil when a bullet is fired? Explain using Newton's third law.
+26. How does a gun recoil when a bullet is fired? Explain using Newton's laws of motion.
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]
 
 [Section B – Force and Laws of Motion]
 
@@ -130,4 +135,5 @@ Page type: printed_worksheet
 
 [Section B – Force and Laws of Motion]
 
-30. Numerical: A 2 kg object moving with a velocity of 10 m/s is acted upon by a force of 6 N in the direction of motion for 5 s. Calculate: (a) final velocity (b) change in momentum.
+30. Numerical: A 2 kg object moving with a velocity of 10 m/s is acted upon by a force of 6 N in the direction of motion for 5 s. Calculate: (a) acceleration (b) final velocity (c) change in momentum.
+   [CHECK NOTE: Quality audit wording check 2026-12-23: corrected against page image.]

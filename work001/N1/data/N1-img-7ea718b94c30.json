@@ -3,13 +3,15 @@
  "archive": "N1",
  "source_file": "IMG-20261023-WA0003.jpg",
  "page_number": null,
- "printed_page_label": null,
+ "printed_page_label": "3/38",
  "printed_heading": "Pradeep's SCIENCE : BIOLOGY 10 — Multiple Choice Questions (page 3/38) — Chapter: Reproduction",
  "page_type": "printed_textbook_questions",
  "marks": null,
  "figure_reference": null,
  "page_notes": [
-  "Photo of printed textbook page 3/38, Pradeep's Science: Biology 10. MCQs Q20-Q40 transcribed; Q41-Q42 are cut off at the right edge of the photo (need a fuller photo)."
+  "Photo of printed textbook page 3/38, Pradeep's Science: Biology 10. MCQs Q20-Q40 transcribed; Q41-Q42 are cut off at the right edge of the photo (need a fuller photo).",
+  "Quality audit wording check 2026-12-23: page label set to printed 3/38; Q24 options corrected.",
+  "Quality audit wording check 2026-12-23: Q23 options corrected."
  ],
  "questions": [
   {
@@ -48,19 +50,21 @@
    "options": {
     "A": "Calyx and corolla",
     "B": "Androecium and gynoecium",
-    "C": "Calyx and androecium",
-    "D": "Corolla and gynoecium"
-   }
+    "C": "Stamen and carpels",
+    "D": "Anther and filament"
+   },
+   "check_note": "Quality audit wording check 2026-12-23: options corrected against page image."
   },
   {
    "n": 24,
    "stem": "Puberty is attained in human male between the age of",
    "options": {
-    "A": "18 to 19 years",
+    "A": "10 to 12 years",
     "B": "13 to 14 years",
-    "C": "10 to 12 years",
-    "D": "16 to 18 years"
-   }
+    "C": "around 18 years",
+    "D": "around 21 years"
+   },
+   "check_note": "Quality audit wording check 2026-12-23: options corrected against page image."
   },
   {
    "n": 25,
@@ -148,9 +152,10 @@
    "options": {
     "A": "Hydra",
     "B": "Spirogyra",
-    "C": "Amoeba",
-    "D": "Paramecium"
-   }
+    "C": "Both (a) and (b)",
+    "D": "neither (a) nor (b)"
+   },
+   "check_note": "Quality audit wording check 2026-12-23: options corrected against page image."
   },
   {
    "n": 34,

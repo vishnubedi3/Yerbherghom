@@ -1,96 +1,118 @@
 Page: N1-img-74fb7be7f9cb
 Archive: N1 | File: IMG-20260917-WA0028.jpg | PDF page: None
 SHA-256: 74fb7be7f9cbaef0d30b0d33974c8c49e728233bd8f2fcbc710e3d8b9ba8b7cc
-Printed page label: None
+Printed page label: 2/47
 Printed heading: SCIENCE : CHEMISTRY — IS MATTER AROUND US PURE? (2/47) — Multiple Choice Questions
 Marks: None
 Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
 - Photo of open printed textbook (Is Matter Around Us Pure?, pages 2/47 and facing page). Q29-Q42 on page 2/47 transcribed from page image. Facing-page questions Q9-Q18 and Q25-Q28 are cut off at the photo edge (partial lines only); need a fuller photo to transcribe them.
+- Quality audit wording check 2026-12-23: page label set to printed 2/47; added missing Q31 (chemical changes); renumbered Q28-Q32 to printed numbers and corrected Q30 options.
 
 --- PRINTED QUESTIONS ---
 
-29. Which of the following is a chemical change?
+28. Which of the following is a chemical change?
    (A) Adding concentrated sulphuric acid to sugar
    (B) Dissolution of water
    (C) Kneading of wheat flour
    (D) Sublimation of ammonium chloride
+   [CHECK NOTE: Quality audit wording check 2026-12-23: printed number is 28 (was recorded as 29).]
 
-30. Which of the following is not a physical change?
+29. Which of the following is not a physical change?
    (A) Glowing of a fluorescent tube
    (B) Burning of a magnesium wire
    (C) Adding water to anhydrous copper sulphate
    (D) Dissolving sulphur in carbon disulphide
+   [CHECK NOTE: Quality audit wording check 2026-12-23: printed number is 29 (was recorded as 30).]
 
-31. Which of the following are physical changes? (i) Converting carbon dioxide into dry ice (ii) Growth of plant (iii) Making silver foil from silver metal (iv) Making bangles from gold metal (v) Stopping blood from wound by applying alum (vi) Heating an intimate mixture of 7 g of iron and 4 g of sulphur powder (vii) Cutting of trees (viii) Passing electricity through an aqueous or molten solution of sodium chloride
-   (A) (i), (iii), (iv), (viii)
+30. Which of the following are physical changes ? (i) Converting carbon dioxide into dry ice (ii) Growth of plant (iii) Making silver foil from silver metal (iv) Making bangles from gold metal (v) Stopping blood from wound by applying alum (vi) Heating an intimate mixture of 7 g of iron and 4 g of sulphur powder (vii) Cutting of trees (viii) Passing electricity through an aqueous or molten solution of sodium chloride
+   (A) (i), (iii), (v), (viii)
    (B) (ii), (iv), (v), (viii)
    (C) (i), (iii), (iv)
-   (D) (i), (v), (vii)
+   (D) (i), (v), (vi) (viii)
+   [CHECK NOTE: Quality audit wording check 2026-12-23: printed number is 30 (was recorded as 31); options corrected against page image.]
+
+31. Which of the following are chemical changes ? (i) Slowly adding conc. H₂SO₄ to water to make dil. H₂SO₄. (ii) Change in the colour of the black tea by adding lemon juice to it. (iii) Shaking granulated zinc pieces with a solution of mercuric chloride. (iv) Sodium metal is pulverized ? (v) Heating calcium carbonate. (vi) Dry ice is kept under room temperature and one atmosphere. (vii) Converting iron into steel by adding carbon and some other elements. (viii) Zinc is treated with dil. HCl. (ix) Converting quick lime to slaked lime. (x) A saturated solution is allowed to cool.
+   (A) (i), (ii), (iii), (v), (x)
+   (B) (ii), (v), (viii), (ix)
+   (C) (i), (iii), (v), (ix), (x)
+   (D) (ii), (v), (viii), (ix), (x)
+   [CHECK NOTE: Quality audit wording check 2026-12-23: this printed question Q31 was missing from the page data and has been added from the page image.]
 
 32. The size of the particles in a colloidal solution is
    (A) 10⁻⁵ cm – 10⁻³ cm
    (B) 10⁻⁵ cm to 10⁻⁷ cm
    (C) 10⁻⁴ cm – 10⁻³ cm
    (D) 10⁻⁷ cm to 10⁻⁹ cm
+   [CHECK NOTE: Quality audit wording check 2026-12-23: printed number is 32 (was recorded as 32 but preceded by missing Q28, Q31).]
 
 33. Which of the following is not a suspension ?
    (A) Paints
    (B) Bleaching powder
    (C) Lime water
    (D) Potassium permanganate
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 34. Cloud is an example of
    (A) solid dispersed in a gas
    (B) liquid dispersed in a gas
    (C) solid dispersed in a liquid
    (D) solid dispersed in solid
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 35. The pair of solutions which show Tyndall effect is
    (A) starch, milk
    (B) starch and sodium chloride solutions
    (C) sodium chloride and copper sulphate solutions
    (D) milk and sugar solution
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 36. Brownian motion is observed when
    (A) pollen grains suspended in water are seen under a microscope
    (B) alum is added to muddy water
    (C) light is passed through an aqueous solution of common salt
    (D) sulphur dissolves in carbon disulphide
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 37. The cause of Brownian movement is
    (A) hitting of particles of dispersion medium by colloidal particles
    (B) hitting of colloidal particles by the particles of dispersion medium due to their kinetic motion from all sides
    (C) attraction between particles of dispersion medium and the colloidal particles
    (D) repulsion between colloidal particles
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 38. A negatively charged sol is best coagulated by
    (A) KCl
    (B) NaCl
    (C) MgCl₂
    (D) AlCl₃
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 39. Which of following sols contain only positively charged dispersed phase ?
    (A) Starch
    (B) Haemoglobin
    (C) Arsenic sulphide
    (D) Mud
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 40. Blood can be best coagulated by
    (A) barium chloride
    (B) alcohol
    (C) sodium chloride
    (D) alum
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 41. Which one of the following is correctly matched ?
    (A) Emulsion – smoke
    (B) Gel – butter
    (C) Sol – soap lather
    (D) Foam – mist
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]
 
 42. Which of the following is a non-aqueous solution ?
    (A) Iodine in alcohol
    (B) Common salt in water
    (C) Sugar in water
    (D) Alcohol in water
+   [CHECK NOTE: Quality audit wording check 2026-12-23: checked against page image.]

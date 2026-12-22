@@ -1,7 +1,7 @@
 Page: N1-img-5ae2c55ccdf9
 Archive: N1 | File: IMG-20261128-WA0033.jpg | PDF page: None
 SHA-256: 5ae2c55ccdf9051117981d734e2adfe9dce0a19b5adf81c050b66230105b3262
-Printed page label: None
+Printed page label: 4/36
 Printed heading: Pradeep's SCIENCE : CHEMISTRY — Q.10 (average atomic mass of bromine)
 Marks: None
 Page type: printed_textbook_questions
@@ -9,6 +9,7 @@ Page type: printed_textbook_questions
 --- PAGE NOTES ---
 - Close-up photo of printed question Q.10. Page header fragment: 'Pradeep's SCIENCE : CHEMISTRY' and page 4/36.
 - Q.10 recorded; lower/right part of the photo is cut off but the full sentence is visible.
+- Quality audit wording check 2026-12-23: printed page label set to 4/36.
 
 --- PRINTED QUESTIONS ---
 

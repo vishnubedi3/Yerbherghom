@@ -15,6 +15,7 @@ Page type: printed_worksheet
 - The Long Question block prints items a)-e), each with (1) mark, under the heading 'IV – Long Question / Give Reason (Any 20 of 25 words)'. They are stored as questions 8-12 with printed labels a)-e).
 - Section B Q1 prints options (a) and (b) only; the rest of the question is cut off at the bottom of the photograph. Marked RECOVERY_REQUIRED.
 - A second photograph, N1-img-fd2346c908b6 (IMG-20260725-WA0007.jpg), shows the same page. It is not a second set; the ledger notes it as a duplicate capture.
+- Quality audit wording check 2026-12-23: Q1 option ii corrected to printed wording.
 
 --- PRINTED QUESTIONS ---
 
@@ -23,9 +24,10 @@ Page type: printed_worksheet
 1. If a cell is placed in a hypertonic solution, what will happen to the cell?
    [Marks: (1)]
    i) It will swell up
-   ii) It will shrink
+   ii) It will shrunk
    iii) It will remain of same size
    iv) It will burst immediately
+   [CHECK NOTE: Quality audit wording check 2026-12-23: statement ii corrected to printed "It will shrunk".]
 
 2. Which organelle plays a crucial role in detoxifying many poisons and drugs in the liver of vertebrates ?1
    i) Golgi apparatus

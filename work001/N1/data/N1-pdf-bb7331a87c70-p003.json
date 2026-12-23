@@ -158,8 +158,11 @@
    "stem": "Which type of Endoplasmic Reticulum is involved in the synthesis of fats and hormones?",
    "options": {
     "A": "Rough Endoplasmic Reticulum (RER)",
-    "B": "Smooth Endoplasmic Reticulum (SER)"
-   }
+    "B": "Smooth Endoplasmic Reticulum (SER)",
+    "C": "Both RER and SER equally",
+    "D": "Neither type"
+   },
+   "check_note": "Quality audit sample three 2026-12-23: added missing options (C) and (D) printed at top of page 4."
   }
  ]
 }

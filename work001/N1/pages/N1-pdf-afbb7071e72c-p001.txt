@@ -42,7 +42,8 @@ Page type: printed_worksheet
 
 11. You have been given a suspension and a solution. How could you tell the difference between them by their appearance?
 
-12. You are given two samples of water labelled as ‘A’ and ‘B’. Sample ‘A’ boils at 100°C and sample ‘B’ boils at 102°C. Which sample of water will not freeze at 0°C? Comment.
+12. You are given two samples of water labelled as ‘A’ and ‘B’. Sample ‘A’ boils at 100°C and sample ‘B’ boilsa 102°C. Which sample of water will not freeze at 0°C? Comment.
+   [CHECK NOTE: Quality audit sample three 2026-12-23: restored printed typo boilsa.]
 
 13. Why is sodium a metal whereas carbon non-metal?
 

@@ -16,13 +16,14 @@
  "questions": [
   {
    "n": 1,
-   "stem": "[50] What is the primary function of lysosomes in a cell?",
+   "stem": "What is the primary function of lysosomes in a cell?",
    "options": {
     "A": "Protein synthesis",
     "B": "Energy production",
     "C": "Digestion of waste materials",
     "D": "Storage of water"
-   }
+   },
+   "check_note": "Quality audit sample three 2026-12-23: removed header mark [50] from stem; printed Q1 stem starts at What."
   },
   {
    "n": 2,
@@ -140,8 +141,10 @@
    "options": {
     "A": "Cells die",
     "B": "Cells stop dividing when touching",
-    "C": "Cells grow faster"
-   }
+    "C": "Cells grow faster",
+    "D": "Cells move"
+   },
+   "check_note": "Quality audit sample three 2026-12-23: added missing option (D) Cells move printed at top of page 2."
   }
  ]
 }

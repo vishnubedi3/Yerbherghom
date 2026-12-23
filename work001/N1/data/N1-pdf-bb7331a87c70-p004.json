@@ -14,13 +14,14 @@
  "questions": [
   {
    "n": 48,
-   "stem": "(C) Both RER and SER equally (D) Neither type Which organelle acts like the cell's \"post office\" by modifying, sorting, and packaging proteins?",
+   "stem": "Which organelle acts like the cell's \"post office\" by modifying, sorting, and packaging proteins?",
    "options": {
     "A": "Ribosome",
     "B": "Lysosome",
     "C": "Endoplasmic reticulum",
     "D": "Golgi apparatus"
-   }
+   },
+   "check_note": "Quality audit sample three 2026-12-23: removed Q47 options (C) and (D) that were merged into this stem."
   },
   {
    "n": 49,

@@ -22,10 +22,11 @@ Page type: printed_worksheet
    c. Name the liquids which would behave like (i) A (ii) B and (iii) C.
 
 32. The liquid air has three components X, Y and Z whose boiling points are: -186°C, -183°C and -196°C, respectively. When liquid air is fed into a tall fractional distillation column from near its bottom and warmed up slowly:
-   a. Which component will be collected from near the bottom of the fractional distillation column? Why?
+   a. Which component will be collected from near the bottom of the fraction distillation column? Why?
    b. Which component will be collected from the top part of the fractional distillation column? Why?
    c. Which component will be collected from the middle part of the fractional distillation column? Why?
    d. What could the component X, Y and Z be?
+   [CHECK NOTE: Quality audit sample three 2026-12-23: restored printed typo fraction in subpart a.]
 
 33. The given mixture contains three constituents A, B and C. The constituent A is a yellow coloured, solid element which dissolves in a liquid D. The constituents B is a blue coloured salt which is insoluble in liquid D but dissolves easily in another liquid E. The constituent C is a liquid which is used in cooking food and forms a solid fat on hydrogenation.
    a. What do you think could (i) constituent A, and (ii) liquid D be?

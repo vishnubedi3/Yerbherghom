@@ -11,11 +11,12 @@ Page type: printed_worksheet
 
 --- PRINTED QUESTIONS ---
 
-48. (C) Both RER and SER equally (D) Neither type Which organelle acts like the cell's "post office" by modifying, sorting, and packaging proteins?
+48. Which organelle acts like the cell's "post office" by modifying, sorting, and packaging proteins?
    (A) Ribosome
    (B) Lysosome
    (C) Endoplasmic reticulum
    (D) Golgi apparatus
+   [CHECK NOTE: Quality audit sample three 2026-12-23: removed Q47 options (C) and (D) that were merged into this stem.]
 
 49. Why are mitochondria called the “powerhouse of the cell”?
    (A) They control all cell activities

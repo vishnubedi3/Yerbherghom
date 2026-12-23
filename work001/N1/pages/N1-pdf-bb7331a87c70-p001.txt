@@ -13,11 +13,12 @@ Page type: printed_worksheet
 
 --- PRINTED QUESTIONS ---
 
-1. [50] What is the primary function of lysosomes in a cell?
+1. What is the primary function of lysosomes in a cell?
    (A) Protein synthesis
    (B) Energy production
    (C) Digestion of waste materials
    (D) Storage of water
+   [CHECK NOTE: Quality audit sample three 2026-12-23: removed header mark [50] from stem; printed Q1 stem starts at What.]
 
 2. Which structure helps increase the surface area inside mitochondria for energy production?
    (A) Stroma
@@ -89,3 +90,5 @@ Page type: printed_worksheet
    (A) Cells die
    (B) Cells stop dividing when touching
    (C) Cells grow faster
+   (D) Cells move
+   [CHECK NOTE: Quality audit sample three 2026-12-23: added missing option (D) Cells move printed at top of page 2.]

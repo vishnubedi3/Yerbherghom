@@ -67,7 +67,8 @@
   },
   {
    "n": 12,
-   "stem": "You are given two samples of water labelled as ‘A’ and ‘B’. Sample ‘A’ boils at 100°C and sample ‘B’ boils at 102°C. Which sample of water will not freeze at 0°C? Comment."
+   "stem": "You are given two samples of water labelled as ‘A’ and ‘B’. Sample ‘A’ boils at 100°C and sample ‘B’ boilsa 102°C. Which sample of water will not freeze at 0°C? Comment.",
+   "check_note": "Quality audit sample three 2026-12-23: restored printed typo boilsa."
   },
   {
    "n": 13,

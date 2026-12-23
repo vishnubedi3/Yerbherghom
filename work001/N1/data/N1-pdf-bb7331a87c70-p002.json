@@ -15,13 +15,14 @@
  "questions": [
   {
    "n": 14,
-   "stem": "(D) Cells move Virchow stated",
+   "stem": "Virchow stated",
    "options": {
     "A": "Cells are dead",
     "B": "Cells arise from cells",
     "C": "Cells form tissues",
     "D": "Cells are proteins"
-   }
+   },
+   "check_note": "Quality audit sample three 2026-12-23: removed previous Q13 option (D) Cells move that was merged into this stem."
   },
   {
    "n": 15,

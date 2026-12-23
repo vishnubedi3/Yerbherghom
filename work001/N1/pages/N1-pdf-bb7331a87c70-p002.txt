@@ -12,11 +12,12 @@ Page type: printed_worksheet
 
 --- PRINTED QUESTIONS ---
 
-14. (D) Cells move Virchow stated
+14. Virchow stated
    (A) Cells are dead
    (B) Cells arise from cells
    (C) Cells form tissues
    (D) Cells are proteins
+   [CHECK NOTE: Quality audit sample three 2026-12-23: removed previous Q13 option (D) Cells move that was merged into this stem.]
 
 15. Who stated animals are made of cells?
    (A) Schleiden

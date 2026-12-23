@@ -364,3 +364,82 @@ Record IDs are `<page_id>-Q<nn>` for the question numbers listed below.
 - `N2-pdf-d5a6f7def893-p019`: Q1-19 (19 records)
 - `N2-pdf-d5a6f7def893-p020`: Q20-23 (4 records)
 - `N2-pdf-d5a6f7def893-p021`: Q1-20 (20 records)
+
+
+---
+
+## Pass: quality audit sample three (2026-12-23)
+
+### Sample design and state before the pass
+
+- Branch `001` at start: clean, HEAD `0a4ba8e`. `git status` was clean and the branch was `001`; `main` was not opened or changed.
+- `python3 work001/validate_archive.py` before the pass: `pages=269 records=2138`; statuses `AI_VERIFIED_COMPLETE=2038`, `DUPLICATE_OF_N1=95`, `RECOVERY_REQUIRED=5`; `PASS: all checks passed`.
+- Seed: `20261229` (`random.Random(20261229)`), sample size **300** of the 2,038 `AI_VERIFIED_COMPLETE` records, allocated in proportion to the current source-class sizes with largest remainder.
+- Classes used for this sample (these classes match the ledger audit marks; `other_pdf` and ledger pages with no records had population 0):
+  - `text_layer_pdf`: population 627, sampled **92** — non-ledger PDF records read from PDF text layer and page images.
+  - `scanned_pdf_checked`: population 767, sampled **113** — ledger scanned PDF pages, all 121 pages already whole-page audited at `f0bf8c5`.
+  - `photo_wording_checked`: population 489, sampled **72** — N1/N2 photo pages marked `wording_checked=98453f5`.
+  - `N3`: population 155, sampled **23** — N3 photo pages marked `wording_checked=98453f5`.
+- The sample covers **129 pages** and is saved outside the repo at `work_cache/audit_sample_20261229.json`.
+
+### Method
+
+- Each of the 300 sampled records was checked word for word for stem, subparts, statements, table text, every option, option order, printed marks and question number. Whole-page reading was done for every sampled page, not only the sampled question.
+- Text-layer PDFs were compared against PDF page text and rendered page images; every mismatch was inspected as a full-resolution page crop. Scanned PDFs were checked against PDF page text, and image-only scanned pages against OCR and rendered page images; all 121 scanned pages were already audited in full at `f0bf8c5`.
+- Photo and N3 records were checked against the original page images. Every sampled page was read in full; where a sampled record was wrong, the whole page was re-read.
+- No question was missing from any sampled page and no missing question had to be added. No record was moved and no ledger page count changed. The 5 `RECOVERY_REQUIRED` records were not touched.
+
+### Defects in the sampled records
+
+| Record id | Class | Defect class | Serious? | Detail |
+|---|---|---|---|---|
+| `N1-pdf-bb7331a87c70-p002-Q14` | `text_layer_pdf` | Two questions merged / stray option text in stem | Yes | Record stem was `(D) Cells move Virchow stated`; `(D) Cells move` is Q13's last option printed at the top of page 2. Printed Q14 stem is `Virchow stated`. |
+| `N1-img-c04e8f629555-Q45` | `photo_wording_checked` | Wrong or missing stem words | Yes | Record said `produces new plants from runners. Which type of reproduction is this?`; printed stem says `produces new plants. Which method of asexual reproduction is this?` Added words also hinted at the answer. |
+
+- **Sampled defects: 2 records, both serious, 0 non-serious.**
+- Defects per class in the sample: `text_layer_pdf` 1 serious (1/92 = 1.09%); `photo_wording_checked` 1 serious (1/72 = 1.39%); `scanned_pdf_checked` 0/113; `N3` 0/23.
+
+### Additional defects fixed on page re-checks and cross-checks
+
+| Record id | Class | Defect class | Serious? | Detail |
+|---|---|---|---|---|
+| `N1-pdf-bb7331a87c70-p001-Q01` | `text_layer_pdf` | Wrong stem text (header mark added) | No | Stem began with `[50]`, the section/header mark; printed Q1 stem starts `What is the primary function...`. |
+| `N1-pdf-bb7331a87c70-p001-Q13` | `text_layer_pdf` | Missing option | Yes | Option `(D) Cells move`, printed at the top of page 2, was missing from the page-1 record. |
+| `N1-pdf-bb7331a87c70-p003-Q47` | `text_layer_pdf` | Missing options | Yes | Options `(C) Both RER and SER equally` and `(D) Neither type`, printed at the top of page 4, were missing from the page-3 record. |
+| `N1-pdf-bb7331a87c70-p004-Q48` | `text_layer_pdf` | Two questions merged / stray option text in stem | Yes | Stem began with Q47's spilled options `(C) Both RER and SER equally (D) Neither type` before the printed Q48 stem. |
+| `N1-pdf-afbb7071e72c-p001-Q12` | `text_layer_pdf` | Wrong or missing stem words (printed typo not kept) | No | Printed `boilsa 102°C`; record had `boils at 102°C`. Restored as printed. |
+| `N1-pdf-afbb7071e72c-p003-Q32` | `text_layer_pdf` | Wrong or missing stem words (printed typo not kept) | No | Subpart a printed `fraction distillation column`; record had `fractional`. Restored as printed. |
+
+- Additional fixed records: **6 records (3 serious, 3 non-serious)**, all in `text_layer_pdf`.
+- The `N2-pdf-7ea25520df0a-p001-Q18` wording (`vacuoles`) was re-checked at high resolution and matches the page image; no change was made. The `cell mcq.pdf` page-break checks also confirmed Q47 options and Q48 stem after the fixes.
+
+### Records fixed
+
+- **8 records fixed across 7 pages: 5 serious and 3 non-serious.**
+- By class: `text_layer_pdf` 7 records (4 serious, 3 non-serious); `photo_wording_checked` 1 record (1 serious, 0 non-serious); `scanned_pdf_checked` 0; `N3` 0; ledger pages with no records 0.
+- Of these, 2 are sampled-record defects (both serious: `Q14`, `Q45`) and 6 are additional defects found on page re-checks/cross-checks (3 serious, 3 non-serious).
+- No records were added or moved; ledger counts are unchanged.
+- Fix commit: `d58ffcc`.
+- The 5 `RECOVERY_REQUIRED` records were not edited.
+
+### Validator after fixes
+
+`python3 work001/validate_archive.py` result after the fixes:
+
+- `pages=269 records=2138`
+- `statuses={"AI_VERIFIED_COMPLETE": 2038, "DUPLICATE_OF_N1": 95, "RECOVERY_REQUIRED": 5}`
+- `PASS: all checks passed`
+
+### Serious-defect rate and trust statement
+
+- Serious-defect rate in sample three: **2 / 300 = 0.67%** (all sampled defects: 2 / 300 = 0.67%; no non-serious sampled defects).
+- Exact 95% confidence interval for the sampled proportion (Clopper-Pearson binomial): **0.08% to 2.39%**.
+- Estimated serious-defect rate over the whole archive: **0.67% (about 14 records of 2,038), with a 95% range of 0.08% to 2.39% (about 2 to 49 records)**. This uses the proportional stratified sample rate and the same exact binomial interval (the class weights match the archive population).
+- **Trust statement: the archive is better than after sample two (2.0% serious), but it is not yet fully trustworthy and should not go to `main` as clean.** Sample three still found 1 serious defect in 150 records, and whole-page re-checks found 3 more serious defects. The **`text_layer_pdf` class is still the weak class**: it is the largest class (627 records), it had never had a whole-page wording audit, it supplied 7 of the 8 fixed records and all 3 additional serious defects, and page breaks in its PDFs created split options and merged stems. The `photo_wording_checked` class also needs a spot follow-up because the serious Q45 paraphrase survived its earlier wording-check pass; scanned PDF and N3 sampled clean.
+
+### Still not checked
+
+- 1,738 of the 2,038 `AI_VERIFIED_COMPLETE` records were not in the 300-record sample.
+- Pages outside the 129 sampled pages and the affected pages re-checked here were not re-read in full in this pass; the 627-record `text_layer_pdf` class remains the highest un-audited risk.
+- No ledger page without records entered the sample because the class population is 0.
+- The five `RECOVERY_REQUIRED` records remain unchanged and still wait on better photos.

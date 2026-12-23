@@ -13,7 +13,8 @@
   "Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12.",
   "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
   "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
-  "No marks printed."
+  "No marks printed.",
+  "Q9-Q11 share the printed instruction and Activity 1.1 table (stored as Q9 table)."
  ],
  "questions": [
   {
@@ -66,22 +67,47 @@
   {
    "n": 8,
    "section": "Check Your Understanding",
-   "stem": "Why does the same classroom floor give different numerical values when measured with sticks of different lengths? Answer questions 9 to 11 that are based on Activity 1.1 (Measuring Classroom Floor) Suppose: Stick Length Length of Wall Breadth of Wall 1 unit 30 units 20 units 2 units 15 units 10 units 3 units 10 units 6.6 units"
+   "stem": "Why does the same classroom floor give different numerical values when measured with sticks of different lengths?"
   },
   {
    "n": 9,
    "section": "Check Your Understanding",
-   "stem": "Why are numerical values different?"
+   "stem": "Why are numerical values different?",
+   "table": [
+    [
+     "Stick Length",
+     "Length of Wall",
+     "Breadth of Wall"
+    ],
+    [
+     "1 unit",
+     "30 units",
+     "20 units"
+    ],
+    [
+     "2 units",
+     "15 units",
+     "10 units"
+    ],
+    [
+     "3 units",
+     "10 units",
+     "6.6 units"
+    ]
+   ],
+   "check_note": "Instruction and table printed above Q9, shared by Q9-Q11: 'Answer questions 9 to 11 that are based on Activity 1.1 (Measuring Classroom Floor) Suppose:'; table stored here."
   },
   {
    "n": 10,
    "section": "Check Your Understanding",
-   "stem": "Is the actual size of the classroom different? Why or Why not?"
+   "stem": "Is the actual size of the classroom different? Why or Why not?",
+   "check_note": "Shares the Activity 1.1 instruction and table stored with Q9 on this page."
   },
   {
    "n": 11,
    "section": "Check Your Understanding",
-   "stem": "What conclusion can you draw about units and measurement from this activity?"
+   "stem": "What conclusion can you draw about units and measurement from this activity?",
+   "check_note": "Shares the Activity 1.1 instruction and table stored with Q9 on this page."
   },
   {
    "n": 12,

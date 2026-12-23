@@ -16,13 +16,55 @@
   {
    "n": 28,
    "section": "SCIENCE",
-   "stem": "Aarohi tabulated some elements on the basis of the number of letters used in writing their chemical symbols. Table: I One-letter Copper, Two-letter Aluminium; II One-letter Fluorine, Two-letter Argon; III One-letter Chlorine, Two-letter Oxygen; IV One-letter Potassium, Two-letter Gold; V One-letter Boron, Two-letter Iron; VI One-letter Iodine, Two-letter Bromine; VII One-letter Carbon, Two-letter Silver. Which of the given classifications are incorrect?",
+   "stem": "Aarohi tabulated some elements on the basis of the number of letters used in writing their chemical symbols. Which of the given classifications are incorrect?",
    "options": {
     "A": "II, IV, V, VI and VII only",
     "B": "I, III and VI only",
     "C": "I and III only",
     "D": "II and III only"
-   }
+   },
+   "table": [
+    [
+     "S. No.",
+     "One-letter symbol",
+     "Two-letter symbol"
+    ],
+    [
+     "I",
+     "Copper",
+     "Aluminium"
+    ],
+    [
+     "II",
+     "Fluorine",
+     "Argon"
+    ],
+    [
+     "III",
+     "Chlorine",
+     "Oxygen"
+    ],
+    [
+     "IV",
+     "Potassium",
+     "Gold"
+    ],
+    [
+     "V",
+     "Boron",
+     "Iron"
+    ],
+    [
+     "VI",
+     "Iodine",
+     "Bromine"
+    ],
+    [
+     "VII",
+     "Carbon",
+     "Silver"
+    ]
+   ]
   },
   {
    "n": 29,
@@ -44,9 +86,9 @@
     "A": "I only",
     "B": "II and III only",
     "C": "II only",
-    "D": "I and II only"
+    "D": "I and III only"
    },
-   "check_note": "Two atomic shell diagrams labelled P and Q with proton/neutron counts (P: 6p, 12n; Q: 7p, 12n shown as 12p/12n? see figure)."
+   "check_note": "Two atomic shell diagrams labelled P and Q."
   },
   {
    "n": 31,
@@ -96,13 +138,35 @@
   {
    "n": 35,
    "section": "SCIENCE",
-   "stem": "Refer to the given table and select the option that correctly identifies any two among P, Q, R and S. Table: Cell organelle P — Function Helps to maintain the osmotic pressure in a cell; Lysosome — Q; R — Helps in the transmission of hereditary traits; Leucoplast — S.",
+   "stem": "Refer to the given table and select the option that correctly identifies any two among P, Q, R and S.",
    "options": {
     "A": "P – Endoplasmic reticulum, Q – Helps in the detoxification of toxic substances in the liver",
     "B": "R – Golgi apparatus, S – Stores the reserve food in the form of starch grains",
     "C": "Q – Helps in intracellular digestion, R – Nucleus",
     "D": "P – Ribosome, R – Mitochondria"
-   }
+   },
+   "table": [
+    [
+     "Cell organelle",
+     "Function"
+    ],
+    [
+     "P",
+     "Helps to maintain the osmotic pressure in a cell"
+    ],
+    [
+     "Lysosome",
+     "Q"
+    ],
+    [
+     "R",
+     "Helps in the transmission of hereditary traits"
+    ],
+    [
+     "Leucoplast",
+     "S"
+    ]
+   ]
   }
  ]
 }

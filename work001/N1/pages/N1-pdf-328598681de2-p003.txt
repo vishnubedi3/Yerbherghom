@@ -19,7 +19,7 @@ Page type: printed_worksheet
 17. Which of the following is a heterogeneous mixture?
    [Marks: (1)]
    (A) Salt solution
-   (B) Air.
+   (B) Air
    (C) Brass
    (D) Milk
 
@@ -78,7 +78,7 @@ Page type: printed_worksheet
 26. Explain why a separating funnel is suitable for separating oil and water. State the property on which this method is based.
    [Marks: (3)]
 
-27. An atom has atomic number 17 and mass number 35 Determine its (i) number of protons, (ii) number of neutrons, (iii) number of electrons, and write its electronic configuration.
+27. An atom has atomic number 17 and mass number 35. Determine its (i) number of protons, (ii) number of neutrons, (iii) number of electrons, and write its electronic configuration.
    [Marks: (3)]
 
 [Case-Based Question:- (1x4=4marks)]

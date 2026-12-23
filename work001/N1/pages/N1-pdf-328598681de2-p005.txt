@@ -32,7 +32,7 @@ Page type: printed_worksheet
    (iv) If Kavya took a total time of 50 seconds to run from O to A and then back to B, what was her average velocity? (a) 8 m/s (b) 4 m/s (c) 6 m/s (d) 2 m/s
    [CHECK NOTE: Sub-questions are printed as multiple-choice items with options (a)-(d) inside each subpart.]
 
-39. (a) State Newton's Second Law of Motion. Mathematically derive the relation F = m a. (b) The acceleration-mass graph for the acceleration produced by a force on objects of different masses is plotted in Fig. Plot the force-mass graph for this case.
+39. 
    [Marks: (5)]
    (a) State Newton's Second Law of Motion. Mathematically derive the relation F = m a.
    (b) The acceleration-mass graph for the acceleration produced by a force on objects of different masses is plotted in Fig. Plot the force-mass graph for this case.

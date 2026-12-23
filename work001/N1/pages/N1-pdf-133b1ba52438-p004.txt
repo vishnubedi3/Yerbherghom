@@ -14,7 +14,16 @@ Page type: printed_worksheet
 
 [SCIENCE]
 
-28. Aarohi tabulated some elements on the basis of the number of letters used in writing their chemical symbols. Table: I One-letter Copper, Two-letter Aluminium; II One-letter Fluorine, Two-letter Argon; III One-letter Chlorine, Two-letter Oxygen; IV One-letter Potassium, Two-letter Gold; V One-letter Boron, Two-letter Iron; VI One-letter Iodine, Two-letter Bromine; VII One-letter Carbon, Two-letter Silver. Which of the given classifications are incorrect?
+28. Aarohi tabulated some elements on the basis of the number of letters used in writing their chemical symbols. Which of the given classifications are incorrect?
+   [Table]
+   | S. No. | One-letter symbol | Two-letter symbol |
+   | I | Copper | Aluminium |
+   | II | Fluorine | Argon |
+   | III | Chlorine | Oxygen |
+   | IV | Potassium | Gold |
+   | V | Boron | Iron |
+   | VI | Iodine | Bromine |
+   | VII | Carbon | Silver |
    (A) II, IV, V, VI and VII only
    (B) I, III and VI only
    (C) I and III only
@@ -35,8 +44,8 @@ Page type: printed_worksheet
    (A) I only
    (B) II and III only
    (C) II only
-   (D) I and II only
-   [CHECK NOTE: Two atomic shell diagrams labelled P and Q with proton/neutron counts (P: 6p, 12n; Q: 7p, 12n shown as 12p/12n? see figure).]
+   (D) I and III only
+   [CHECK NOTE: Two atomic shell diagrams labelled P and Q.]
 
 [SCIENCE]
 
@@ -73,7 +82,13 @@ Page type: printed_worksheet
 
 [SCIENCE]
 
-35. Refer to the given table and select the option that correctly identifies any two among P, Q, R and S. Table: Cell organelle P — Function Helps to maintain the osmotic pressure in a cell; Lysosome — Q; R — Helps in the transmission of hereditary traits; Leucoplast — S.
+35. Refer to the given table and select the option that correctly identifies any two among P, Q, R and S.
+   [Table]
+   | Cell organelle | Function |
+   | P | Helps to maintain the osmotic pressure in a cell |
+   | Lysosome | Q |
+   | R | Helps in the transmission of hereditary traits |
+   | Leucoplast | S |
    (A) P – Endoplasmic reticulum, Q – Helps in the detoxification of toxic substances in the liver
    (B) R – Golgi apparatus, S – Stores the reserve food in the form of starch grains
    (C) Q – Helps in intracellular digestion, R – Nucleus

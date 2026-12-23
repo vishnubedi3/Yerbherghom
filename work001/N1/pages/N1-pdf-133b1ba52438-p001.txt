@@ -28,18 +28,18 @@ Page type: printed_worksheet
    (D) [figure]
    [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
 
-3. Select a figure from the options which satisfies the same conditions of placement of dots as in the given figure.
-   (A) [figure]
-   (B) [figure]
-   (C) [figure]
-   (D) [figure]
-   [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
-
-4. The given number is to be coded with the following conditions: Digits 4 7 2 3 1 5 8 9 6 Codes M O Q R N P U T S. (i) If the first and the last digits of the number are odd, then both odd digits are to be coded as x. (ii) If the first digit of a number is even, then it will be coded as Y. (iii) If only the first digit of a number is odd, then it will be coded as Z. (iv) If 5 or 8 is neither the first digit nor the last digit of the number, then each of them will be coded as w. (v) If the first and the last digits of the number are even, then both even digits are to be coded as v. Find the code for 51536079.
+3. The given number is to be coded with the following conditions: Digits 4 7 2 3 1 5 8 9 6 0 Codes M O Q R N P U T S L (i) If the first and the last digits of the number are odd, then both odd digits are to be coded as X. (ii) If the first digit of a number is even, then it will be coded as Y. (iii) If only the first digit of a number is odd, then it will be coded as Z. (iv) If 5 or 8 is neither the first digit nor the last digit of the number, then each of them will be coded as W. (v) If the first and the last digits of the number are even, then both even digits are to be coded as V. Find the code for 51536079.
    (A) XNWRSLOX
    (B) XNPRSLOX
    (C) WNWRSLOX
    (D) XNPRSLOT
+   [CHECK NOTE: Printed digit-code table and condition letters stored as printed.]
+
+4. Find the number of triangles formed in the given figure.
+   (A) 26
+   (B) 28
+   (C) 24
+   (D) None of these
 
 5. If '+' is written as '×', '×' is written as '-', '-' is written as '+' and '÷' is written as '÷', then what is the value of 126-18+4×28÷12 ?
    (A) 26
@@ -54,17 +54,18 @@ Page type: printed_worksheet
    (D) [figure]
    [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
 
-7. Aruna starts from her house, walks 15 m towards East, then turns left and walks 10 m. She then turns left, walks 25 m. How far and in which direction is she now from her starting point?
+7. Aruna is facing towards West, turning to her right she walks 90 m, then turns right and walks 35 m. Then turning to the right, walks 60 m and then turning to her left, walks 25 m. How far and in which direction is she now from her starting point?
    (A) 30√5 m, North-East
    (B) 30√5 m, South-East
    (C) 38 m, East
    (D) 40√3 m, North-West
 
-8. Find the number of triangles formed in the given figure.
-   (A) 26
-   (B) 28
-   (C) 24
-   (D) None of these
+8. Select a figure from the options which satisfies the same conditions of placement of dots as in the given figure.
+   (A) [figure]
+   (B) [figure]
+   (C) [figure]
+   (D) [figure]
+   [CHECK NOTE: Options are printed figures/diagrams; wording not text. See page image.]
 
 9. A word and number arrangement machine when given an input line of words and numbers, rearranges them following a particular rule in each step. The following is an illustration of input and steps of rearrangement. Input: wind packet 19 7 back 12 task 34; Step I: 34 wind packet 19 7 back 12 task; Step II: 34 back wind packet 19 7 12 task; Step III: 34 back 19 wind packet 7 12 task; Step IV: 34 back 19 packet wind 7 12 task; Step V: 34 back 19 packet 12 wind 7 task; Step VI: 34 back 19 packet 12 task wind 7; Step VII: 34 back 19 packet 12 task 7 wind; and Step VII is the last step of above input. As per the rules followed in the above steps, if Step II of an input is "37 desk 34 garden 5 father victory 17", then which of the following steps will be the last step?
    (A) Step III

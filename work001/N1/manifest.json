@@ -1555,9 +1555,9 @@
    "source_file": "Science Advance level_Grade 9.pdf",
    "source_page": 14,
    "printed_page_label": "14",
-   "question_count": 5,
+   "question_count": 4,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 5
+    "AI_VERIFIED_COMPLETE": 4
    }
   },
   {
@@ -1565,9 +1565,9 @@
    "source_file": "Science Advance level_Grade 9.pdf",
    "source_page": 15,
    "printed_page_label": "15",
-   "question_count": 6,
+   "question_count": 7,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 6
+    "AI_VERIFIED_COMPLETE": 7
    }
   },
   {
@@ -1771,9 +1771,9 @@
    "source_file": "Science Advance level_Grade 9.pdf",
    "source_page": 39,
    "printed_page_label": "39",
-   "question_count": 9,
+   "question_count": 8,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 9
+    "AI_VERIFIED_COMPLETE": 8
    }
   },
   {
@@ -1781,9 +1781,9 @@
    "source_file": "Science Advance level_Grade 9.pdf",
    "source_page": 40,
    "printed_page_label": "40",
-   "question_count": 1,
+   "question_count": 2,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 1
+    "AI_VERIFIED_COMPLETE": 2
    }
   },
   {
@@ -2239,17 +2239,17 @@
    "source_file": "iesc102 (1).pdf",
    "source_page": 20,
    "printed_page_label": null,
-   "question_count": 3,
+   "question_count": 4,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 3
+    "AI_VERIFIED_COMPLETE": 4
    }
   }
  ],
  "totals": {
   "pages": 236,
-  "questions": 1557,
+  "questions": 1558,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 1553,
+   "AI_VERIFIED_COMPLETE": 1554,
    "RECOVERY_REQUIRED": 4
   }
  }

@@ -38,24 +38,25 @@
   },
   {
    "n": 3,
-   "stem": "Select a figure from the options which satisfies the same conditions of placement of dots as in the given figure.",
-   "options": {
-    "A": "[figure]",
-    "B": "[figure]",
-    "C": "[figure]",
-    "D": "[figure]"
-   },
-   "check_note": "Options are printed figures/diagrams; wording not text. See page image."
-  },
-  {
-   "n": 4,
-   "stem": "The given number is to be coded with the following conditions: Digits 4 7 2 3 1 5 8 9 6 Codes M O Q R N P U T S. (i) If the first and the last digits of the number are odd, then both odd digits are to be coded as x. (ii) If the first digit of a number is even, then it will be coded as Y. (iii) If only the first digit of a number is odd, then it will be coded as Z. (iv) If 5 or 8 is neither the first digit nor the last digit of the number, then each of them will be coded as w. (v) If the first and the last digits of the number are even, then both even digits are to be coded as v. Find the code for 51536079.",
+   "stem": "The given number is to be coded with the following conditions: Digits 4 7 2 3 1 5 8 9 6 0 Codes M O Q R N P U T S L (i) If the first and the last digits of the number are odd, then both odd digits are to be coded as X. (ii) If the first digit of a number is even, then it will be coded as Y. (iii) If only the first digit of a number is odd, then it will be coded as Z. (iv) If 5 or 8 is neither the first digit nor the last digit of the number, then each of them will be coded as W. (v) If the first and the last digits of the number are even, then both even digits are to be coded as V. Find the code for 51536079.",
    "options": {
     "A": "XNWRSLOX",
     "B": "XNPRSLOX",
     "C": "WNWRSLOX",
     "D": "XNPRSLOT"
-   }
+   },
+   "check_note": "Printed digit-code table and condition letters stored as printed."
+  },
+  {
+   "n": 4,
+   "stem": "Find the number of triangles formed in the given figure.",
+   "options": {
+    "A": "26",
+    "B": "28",
+    "C": "24",
+    "D": "None of these"
+   },
+   "check_note": null
   },
   {
    "n": 5,
@@ -80,7 +81,7 @@
   },
   {
    "n": 7,
-   "stem": "Aruna starts from her house, walks 15 m towards East, then turns left and walks 10 m. She then turns left, walks 25 m. How far and in which direction is she now from her starting point?",
+   "stem": "Aruna is facing towards West, turning to her right she walks 90 m, then turns right and walks 35 m. Then turning to the right, walks 60 m and then turning to her left, walks 25 m. How far and in which direction is she now from her starting point?",
    "options": {
     "A": "30√5 m, North-East",
     "B": "30√5 m, South-East",
@@ -90,13 +91,14 @@
   },
   {
    "n": 8,
-   "stem": "Find the number of triangles formed in the given figure.",
+   "stem": "Select a figure from the options which satisfies the same conditions of placement of dots as in the given figure.",
    "options": {
-    "A": "26",
-    "B": "28",
-    "C": "24",
-    "D": "None of these"
-   }
+    "A": "[figure]",
+    "B": "[figure]",
+    "C": "[figure]",
+    "D": "[figure]"
+   },
+   "check_note": "Options are printed figures/diagrams; wording not text. See page image."
   },
   {
    "n": 9,

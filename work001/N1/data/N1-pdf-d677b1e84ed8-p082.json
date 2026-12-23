@@ -39,12 +39,57 @@
   {
    "n": 5,
    "section": "Check Your Understanding",
-   "stem": "Study the diagram of a fermenter in the chapter and answer the questions. Identify any two parts responsible for maintaining microbial growth. What is the function of the stirrer in a fermenter? Why is oxygen supply important in some fermenters?"
+   "stem": "Study the diagram of a fermenter in the chapter and answer the questions.",
+   "subparts": [
+    "A. Identify any two parts responsible for maintaining microbial growth.",
+    "B. What is the function of the stirrer in a fermenter?",
+    "C. Why is oxygen supply important in some fermenters?"
+   ]
   },
   {
    "n": 6,
    "section": "Check Your Understanding",
-   "stem": "The following data shows the number of microorganisms growing in a fermenter. Time (hours) Number of Microorganisms 0 20 2 30 4 70 6 140 8 145 10 140 12 90 Answer the following: During which time period does rapid microbial growth occur? Identify the stationary phase from the data. Suggest one reason why the microbial population decreases after a certain time."
+   "stem": "The following data shows the number of microorganisms growing in a fermenter.",
+   "table": [
+    [
+     "Time (hours)",
+     "Number of Microorganisms"
+    ],
+    [
+     "0",
+     "20"
+    ],
+    [
+     "2",
+     "30"
+    ],
+    [
+     "4",
+     "70"
+    ],
+    [
+     "6",
+     "140"
+    ],
+    [
+     "8",
+     "145"
+    ],
+    [
+     "10",
+     "140"
+    ],
+    [
+     "12",
+     "90"
+    ]
+   ],
+   "subparts": [
+    "a) During which time period does rapid microbial growth occur?",
+    "b) Identify the stationary phase from the data.",
+    "c) Suggest one reason why the microbial population decreases after a certain time."
+   ],
+   "check_note": "Data table and subparts a)-c) are printed on page 83; stored once here with Q6."
   }
  ]
 }

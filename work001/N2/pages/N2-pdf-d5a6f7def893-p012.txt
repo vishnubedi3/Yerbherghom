@@ -96,4 +96,8 @@ Page type: printed_worksheet
    (d) 5 kg m/s
 
 15. Force is equal to:
+   (a) mass × acceleration
+   (b) mass / acceleration
+   (c) momentum / time
+   (d) (a) and (c)
    [CHECK NOTE: Printed option (d) refers to options (a) and (c).]

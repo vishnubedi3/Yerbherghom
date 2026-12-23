@@ -11,7 +11,8 @@
  "page_notes": [
   "Textbook chapter Cell: The Building Block of Life (Grade 9 Exploration), PDF page 20. End-of-chapter question set; Q14-Q16 printed on this page.",
   "Questions only recorded (subparts/options kept inline as printed in the text layer). Marks are not printed.",
-  "No answer key page in this chapter."
+  "No answer key page in this chapter.",
+  "Unnumbered question after Q16 subparts recorded as Q17."
  ],
  "questions": [
   {
@@ -24,7 +25,22 @@
   },
   {
    "n": 16,
-   "stem": "A farmer, Deepa, was very happy with the harvest of amla (Indian Gooseberry) and lemons on her farm. However, she could sell only one- fourth of the produce in the local market. Recognising that a significant amount of produce may be lost post-harvest, she employed a traditional yet scientifically sound method to extend the shelf life of amla and lemons. She turned perishable produce into profitable products, such as pickles and sharbat. She used the excess produce to prepare pickles, murabbas, and sharbat by adding appropriate amounts of salt, sugar, or jaggery to small pieces of fruit and their juices. These were then stored in small glass bottles for sale, helping her prevent the wastage of post-harvest produce. This shift from farming to agro-processing would strengthen food security and boost the local economy, creating a sustainable model that cuts waste while increasing her income. Based on the above passage answer the following questions: (i) Which scientific concept has the farmer applied in the preservation of the farm produce? (ii) How does the addition of high concentrations of salt and sugar create an environment that prevents the growth of spoilage-causing bacteria and fungi? (iii) Suggest a healthy recipe of this kind for food preservation. (iv) What are the scientific values addressed in this case? What is the future of the development of synthetic cells using non-living chemicals? If a synthetic cell is developed, what may be the related ethical issues?"
+   "stem": "A farmer, Deepa, was very happy with the harvest of amla (Indian Gooseberry) and lemons on her farm. However, she could sell only one-fourth of the produce in the local market. Recognising that a significant amount of produce may be lost post-harvest, she employed a traditional yet scientifically sound method to extend the shelf life of amla and lemons. She turned perishable produce into profitable products, such as pickles and sharbat. She used the excess produce to prepare pickles, murabbas, and sharbat by adding appropriate amounts of salt, sugar, or jaggery to small pieces of fruit and their juices. These were then stored in small glass bottles for sale, helping her prevent the wastage of post-harvest produce. This shift from farming to agro-processing would strengthen food security and boost the local economy, creating a sustainable model that cuts waste while increasing her income. Based on the above passage answer the following questions:",
+   "subparts": [
+    "(i) Which scientific concept has the farmer applied in the preservation of the farm produce?",
+    "(ii) How does the addition of high concentrations of salt and sugar create an environment that prevents the growth of spoilage-causing bacteria and fungi?",
+    "(iii) Suggest a healthy recipe of this kind for food preservation.",
+    "(iv) What are the scientific values addressed in this case?"
+   ],
+   "check_note": null
+  },
+  {
+   "n": 17,
+   "stem": "What is the future of the development of synthetic cells using non-living chemicals? If a synthetic cell is developed, what may be the related ethical issues?",
+   "subparts": null,
+   "table": null,
+   "options": null,
+   "check_note": "Unnumbered question printed after Q16 subparts; recorded as Q17."
   }
  ]
 }

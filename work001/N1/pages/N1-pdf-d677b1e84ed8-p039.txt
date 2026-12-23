@@ -8,7 +8,7 @@ Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
 - Printed textbook page 39 (Science at Advanced Level, Grade 9, CBSE 2026-27).
-- Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3, Quick Check Q4, Quick Check Q5, Quick Check Q6, Quick Check Q7, Quick Check Q8, Quick Check Q9.
+- Question records on this page: Quick Check Q1, Quick Check Q2, Quick Check Q3, Quick Check Q4, Quick Check Q5, Quick Check Q6, Quick Check Q7, Quick Check Q8.
 - Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
 - Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
 - No marks printed.
@@ -46,7 +46,3 @@ Page type: printed_textbook_questions
 [Quick Check]
 
 8. In an experiment with canal rays, different gases are used and different masses of particles are observed. What conclusion can be drawn about the nature of canal rays?
-
-[Quick Check]
-
-9. Why did scientists feel the need to propose the existence of neutral particles even after discovering electrons and protons? Explain using the example of helium.

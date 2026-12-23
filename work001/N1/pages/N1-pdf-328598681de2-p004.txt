@@ -28,21 +28,20 @@ Page type: printed_worksheet
 
 30. The position-time graph for four objects A, B, C and D moving along a straight line are given in Fig. A net force acts on:
    [Marks: (1)]
-   (a) (a) Object A
-   (b) (b) Object B
-   (c) (c) Object C
-   (d) (d) Object D
+   (a) Object A
+   (b) Object B
+   (c) Object C
+   (d) Object D
    [Figure: Four printed position-time graphs: Object A straight line rising from origin; Object B horizontal line; Object C curve bending upward; Object D straight line falling to time axis.]
    [CHECK NOTE: The figure caption in the printed paper reads 'A net force acts on:' (the words 'suitable' are not there); OCR read 'A suitab net force actson'. Wording kept as visible in the image: 'A net force acts on:'.]
 
-31. Two blocks P and Q on a smooth horizontal surface are shown in Fig. Two forces of magnitudes 4 N and 5 N are acting in opposite directions on block P, while block Q is moving with a constant velocity.
+31. Two blocks P and Q on a smooth horizontal surface are shown in Fig. Two forces of magnitudes 4 N and 5 N are acting in opposite directions on block P, while block Q is moving with a constant velocity. Which of the following statement is correct?
    [Marks: (1)]
    (a) P experiences a net force and Q does not experience a net force.
    (b) P does not experience a net force and Q experiences a net force.
    (c) Both P and Q experience a net force.
    (d) Neither P nor Q experiences a net force.
    [Figure: Block P with arrows 5 N to the right and 4 N to the left; block Q on the same horizontal surface.]
-   [CHECK NOTE: Question stem then 'Which of the following statement is correct?' then options (a)-(d); stem includes the lead-in.]
 
 32. ASSERTION: The area under a velocity-time graph represents displacement. REASON: Displacement equals velocity multiplied by time for every type of motion.
    [Marks: (1)]

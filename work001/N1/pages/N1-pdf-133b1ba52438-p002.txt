@@ -15,12 +15,12 @@ Page type: printed_worksheet
 
 [SCIENCE]
 
-11. The given figure shows two forces, F₁ and F₂, displacing an object by the same distance d along a horizontal track. If the total work done on the object in both cases is equal, what is the ratio of forces F₁ and F₂?
-   (A) √2 : 1
-   (B) 3 : 1
-   (C) 2 : 1
-   (D) 1 : 2
-   [CHECK NOTE: Two F-d diagrams printed.]
+11. The given figure shows two forces, F_p and F_q, displacing an object by the same distance d along a horizontal track. If the total work done on the object in both cases is equal, what is the ratio of forces F_p and F_q?
+   (A) 1/√3
+   (B) 1/√2
+   (C) 1/√5
+   (D) 1/2
+   [CHECK NOTE: Two F-d diagrams printed; options as printed.]
 
 12. A block of mass 10 kg is being pulled up on a ramp by a force F at a constant speed, as shown in the given figure. Assume the surface is frictionless, the force required to bring the block to the top of the ramp is (g = 10 N kg⁻¹)
    (A) 80 N
@@ -32,9 +32,8 @@ Page type: printed_worksheet
 13. Read the given statements and select the option that identifies correct ones. (i) A sound wave may have high amplitude but still be inaudible to humans and it may be audible even if its amplitude is small. (ii) A note is a sound of mixture of only two frequencies. (iii) The speed of sound depends on temperature. (iv) If a tuning fork produces 512 vibrations per second, then its time period is 512 s.
    (A) (i) and (iv) only
    (B) (ii) and (iii) only
-   (C) (i) and (iv) only
-   (D) (i) and (ii) only
-   [CHECK NOTE: Printed option C repeats the same wording as option A ('(i) and (iv) only'); kept as printed in the scan.]
+   (C) (ii) and (iv) only
+   (D) (i) and (iii) only
 
 14. A tank has three outlets at different heights P, Q, and R, as shown in the given figure. Which outlet gives the maximum water pressure, and which gives the shortest jet distance?
    (A) Maximum pressure P; Shortest jet distance Q
@@ -71,9 +70,9 @@ Page type: printed_worksheet
    (D) 1.05 m
    [CHECK NOTE: Compression-rarefaction diagram figure.]
 
-19. An inflated balloon is attached to a straw on a string as shown in the given figure. The neck of the balloon is then released. Based on given information, read the given statements and select the option that identifies the correct one(s). (i) The balloon moves in opposite direction i.e., left to right due to an equal and opposite reaction force from the escaping air. (ii) The action and reaction forces act on two different objects. (iii) The action and reaction forces cancel each other, so the net force on the balloon is zero.
+19. An inflated balloon is attached to a straw on a string as shown in the given figure. The neck of the balloon is then released. Based on given information, read the given statements and select the option that identifies the correct one(s). (i) The balloon moves in opposite direction i.e., right to left due to an equal and opposite reaction force from the escaping air. (ii) The action and reaction forces act on two different objects. (iii) The action and reaction forces cancel each other, so the net force on the balloon is zero.
    (A) (i) only
-   (B) (i) and (ii) only
-   (C) (i) and (iii) only
+   (B) (ii) and (iii) only
+   (C) (i) and (ii) only
    (D) (i), (ii) and (iii)
    [CHECK NOTE: Balloon-straw figure.]

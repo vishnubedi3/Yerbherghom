@@ -27,18 +27,69 @@
   },
   {
    "n": 6,
-   "stem": "Assertion (A): Solutions do not exhibit the Tyndall effect. Reason (R): The particles in solutions are larger than 100 nm, so they cannot scatter light. Choose the correct option:",
+   "stem": "Assertion (A): Solutions do not exhibit the Tyndall effect. Reason (R): The particles in solutions are larger than 100 nm, so they cannot scatter light. Choose the correct option: (i) Both A and R are true, and R is the correct explanation of A. (ii) Both A and R are true, but R is not the correct explanation of A. (iii) A is true, but R is false. (iv) A is false, but R is true.",
    "statements": [
     "(i) Both A and R are true, and R is the correct explanation of A.",
     "(ii) Both A and R are true, but R is not the correct explanation of A.",
     "(iii) A is true, but R is false.",
     "(iv) A is false, but R is true."
-   ]
+   ],
+   "check_note": "Options (i)-(iv) stored inline in stem."
   },
   {
    "n": 7,
-   "stem": "How would you separate the mixtures given in Table 5.3? Mention the reason for choosing your method. If a mixture cannot be separated, explain why. Table 5.3 Mixture: Mud from muddy water; Plasma from other components in the blood sample; Naphthalene and sand; Chalk powder and common salt; Common salt and water; Oil from water; Pigments of the flower (columns: Mixture / Method of separation / Reason for selection).",
-   "check_note": "Table 5.3 has blank answer columns for Method of separation and Reason for selection."
+   "stem": "How would you separate the mixtures given in Table 5.3? Mention the reason for choosing your method. If a mixture cannot be separated, explain why.",
+   "check_note": "Table 5.3 has blank answer columns for Method of separation and Reason for selection.",
+   "table": [
+    [
+     "Table 5.3",
+     "Mixture",
+     "Method of separation",
+     "Reason for selection"
+    ],
+    [
+     "",
+     "Mud from muddy water",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Plasma from other components in the blood sample",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Naphthalene and sand",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Chalk powder and common salt",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Common salt and water",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Oil from water",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Pigments of the flower",
+     "",
+     ""
+    ]
+   ]
   },
   {
    "n": 8,

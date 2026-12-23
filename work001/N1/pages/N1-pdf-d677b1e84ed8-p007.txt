@@ -29,4 +29,4 @@ Page type: printed_textbook_questions
 
 [Quick Check]
 
-4. Convert 1000 kg/L into kg/m3. Check Your Understanding
+4. Convert 1000 kg/L into kg/m3.

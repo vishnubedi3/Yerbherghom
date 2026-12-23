@@ -10,16 +10,21 @@
  "figure_reference": null,
  "page_notes": [
   "Printed textbook page 40 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
-  "Question records on this page: Quick Check Q10.",
+  "Question records on this page: Quick Check Q9, Quick Check Q10.",
   "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
   "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
   "No marks printed."
  ],
  "questions": [
   {
+   "n": 9,
+   "section": "Quick Check",
+   "stem": "Why did scientists feel the need to propose the existence of neutral particles even after discovering electrons and protons? Explain using the example of helium."
+  },
+  {
    "n": 10,
    "section": "Quick Check",
-   "stem": "In Chadwick’s experiment, the emitted particles were not deflected by electric or magnetic fields. What does this observation indicate about the nature of these particles? 6.2. Spectrum When white light passes through a glass prism, what do we observe? We see a rainbow, that consists of a continuous spread of many colours from violet to red (VIBGYOR). Such a spread is called a continuous spectrum in which the colours are present without any gap. Fig 6.3 Continuous Spectrum Now, suppose we take a sodium vapour lamp, which you would have seen at street lights or in parks, and pass the ‘yellow light’ given out by it, through a prism. We find that we do not get all the colours but only a few bright coloured lines. Two of these are intense yellow lines. We may do a similar experiment with mercury vapour lamp and observe another set of distinct lines. Such a spectrum that contains distinct lines is called a line spectrum. Fig 6.4 (a) Sodium vapour lamp Fig 6.4 (b) Lines Spectrum of Sodium Line spectrum means only specific radiation are emitted, not all. It is important to know that the line spectrum is characteristic of the element causing it. This fact is used to identify elements present in stars by studying their spectra. Even without going to the star, we can know what it is made of."
+   "stem": "In Chadwick’s experiment, the emitted particles were not deflected by electric or magnetic fields. What does this observation indicate about the nature of these particles?"
   }
  ]
 }

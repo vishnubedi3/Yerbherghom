@@ -156,10 +156,10 @@
    "n": 15,
    "stem": "Force is equal to:",
    "options": {
-    "A": "mass × acceleration",
-    "B": "mass / acceleration",
-    "C": "momentum / time",
-    "D": "(a) and (c)"
+    "a": "mass × acceleration",
+    "b": "mass / acceleration",
+    "c": "momentum / time",
+    "d": "(a) and (c)"
    },
    "check_note": "Printed option (d) refers to options (a) and (c)."
   }

@@ -18,7 +18,7 @@ Page type: printed_worksheet
    (A) P-(i); Q-(iv); R-(iii)
    (B) P-(iv); Q-(ii); R-(i)
    (C) P-(ii); Q-(iii); R-(iv)
-   (D) P-(ii); Q-(ii); R-(iii)
+   (D) P-(i); Q-(iii); R-(iii)
 
 [SCIENCE]
 

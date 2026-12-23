@@ -19,9 +19,9 @@
    "stem": "Read the given statements and select the correct option. Statement I: Two forces acting in perpendicular directions cannot be balanced. Statement II: The function of mudguard is based on the inertia of direction.",
    "options": {
     "A": "Both statements I and II are correct.",
-    "B": "Statement I is incorrect but statement II is correct.",
+    "B": "Statement I is correct but statement II is incorrect.",
     "C": "Both statements I and II are incorrect.",
-    "D": "Statement I is correct but statement II is incorrect."
+    "D": "Statement I is incorrect but statement II is correct."
    }
   },
   {
@@ -51,11 +51,11 @@
   {
    "n": 23,
    "section": "SCIENCE",
-   "stem": "Read the given passage and fill in the blanks by selecting the correct option. An atom M has 19 protons, (i) neutrons and a mass number of 39. After losing an electron, it becomes a (ii) charged ion but the number of (iii) remains unchanged. A cation X of an element (X) contains 10 electrons and 12 neutrons. The element (X) is (iv) with mass number (v).",
+   "stem": "Read the given passage and fill in the blanks by selecting the correct option. An atom M has 19 protons, (i) neutrons and a mass number of 39. After losing an electron, it becomes a (ii) charged ion but the number of (iii) remains unchanged. A cation X⁺ of an element (X) contains 10 electrons and 12 neutrons. The element (X) is (iv) with mass number (v).",
    "options": {
     "A": "(i) 20, (ii) Positively, (iii) Neutrons, (iv) Sodium, (v) 27",
     "B": "(i) 19, (ii) Positively, (iii) Protons, (iv) Magnesium, (v) 27",
-    "C": "(i) 15, (ii) Negatively, (iii) Sodium, (iv) Sodium, (v) 26",
+    "C": "(i) 15, (ii) Negatively, (iii) Protons, (iv) Sodium, (v) 26",
     "D": "(i) 20, (ii) Positively, (iii) Neutrons, (iv) Magnesium, (v) 24"
    }
   },
@@ -65,22 +65,45 @@
    "stem": "Read the given statements and select the correct option. Statement I: A colloid appears homogeneous to the naked eye but is actually heterogeneous. Statement II: The solute particles settle down when a colloid is left undisturbed.",
    "options": {
     "A": "Both statements I and II are correct.",
-    "B": "Statement I is correct but statement II is incorrect.",
-    "C": "Both statements I and II are incorrect.",
+    "B": "Both statements I and II are incorrect.",
+    "C": "Statement I is correct but statement II is incorrect.",
     "D": "Statement I is incorrect but statement II is correct."
    }
   },
   {
    "n": 25,
    "section": "SCIENCE",
-   "stem": "Two vertical plane mirrors, P and Q, are arranged parallel to each other and separated by a fixed distance of 10 cm. A point object O is positioned in the space between the mirrors, at a distance of 2 cm from the reflecting surface of mirror P as shown in the given figure. The distance of the second nearest image behind mirror P from the object (O) is",
+   "stem": "The following diagram summarises the schematic view of Rutherford's α-particles scattering experiment. Which of the following observations is/are correctly matched with its respective conclusion according to the Rutherford's α-particles scattering experiment?",
    "options": {
-    "A": "12 cm",
-    "B": "20 cm",
-    "C": "14 cm",
-    "D": "16 cm"
+    "A": "I and II only",
+    "B": "III only",
+    "C": "II only",
+    "D": "I, II and III"
    },
-   "check_note": "Second mirror question printed with the same mirror figure as Q21; wording as printed."
+   "check_note": "Diagram and observation/conclusion table stored; options as printed.",
+   "table": [
+    [
+     "S. No.",
+     "Observations",
+     "Conclusions"
+    ],
+    [
+     "I.",
+     "Most of the α-particles passed through the gold foil undeflected.",
+     "The positive charge of the atom is concentrated in a very small region called the nucleus."
+    ],
+    [
+     "II.",
+     "A small fraction of α-particles was deflected by small angles.",
+     "Most of the space inside the atom is empty."
+    ],
+    [
+     "III.",
+     "A very few α-particles (about 1 in 20,000) bounced back (deflected by nearly 180°).",
+     "The nucleus occupies a negligibly small volume compared to the total volume of the atom."
+    ]
+   ],
+   "subparts": null
   },
   {
    "n": 26,

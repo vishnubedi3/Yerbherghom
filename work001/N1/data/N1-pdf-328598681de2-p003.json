@@ -15,17 +15,121 @@
   "Q28 starts 'Case-Based Question:- (1x4=4marks)' and its subparts (a)-(d) are on this page."
  ],
  "questions": [
-  {"n": 17, "section": "Section- B (CHEMISTRY) — MCQs", "stem": "Which of the following is a heterogeneous mixture?", "options": {"A": "Salt solution", "B": "Air.", "C": "Brass", "D": "Milk"}, "marks": "(1)"},
-  {"n": 18, "stem": "Which of the following mixtures can be separated by using a separating funnel?", "options": {"A": "Salt and water", "B": "Oil and water", "C": "Sand and water", "D": "Camphor and sand"}, "marks": "(1)"},
-  {"n": 19, "stem": "Which technique is based on the direct change of a solid into vapour and its subsequent cooling?", "options": {"A": "Distillation", "B": "Sublimation", "C": "Filtration", "D": "Crystallisation"}, "marks": "(1)"},
-  {"n": 20, "stem": "Which subatomic particle has no electrical charge?", "options": {"A": "Electron", "B": "Proton", "C": "Neutron", "D": "Nucleus"}, "marks": "(1)"},
-  {"n": 21, "stem": "The maximum number of electrons that can be accommodated in the K-shell is:", "options": {"A": "2", "B": "8", "C": "18", "D": "32"}, "marks": "(1)"},
-  {"n": 22, "stem": "The mass number of an atom is equal to the total number of:", "options": {"A": "electrons and protons", "B": "protons and neutrons", "C": "electrons and neutrons", "D": "only neutrons"}, "marks": "(1)"},
-  {"n": 23, "stem": "Assertion (A): A suspension can be separated by filtration. Reason (R): The particles of a suspension are sufficiently large to be retained by a filter.", "options": {"A": "Both A and R are true, and R is the correct explanation of A.", "B": "Both A and R are true, but R is not the correct explanation of A.", "C": "A is true, but R is false.", "D": "A is false, but R is true."}, "marks": "(1)"},
-  {"n": 24, "stem": "Assertion (A): The valency of oxygen is 2. Reason (R): Oxygen has electronic configuration 2, 6 and needs two electrons to complete its octet.", "options": {"A": "Both A and R are true, and R is the correct explanation of A.", "B": "Both A and R are true, but R is not the correct explanation of A.", "C": "A is true, but R is false.", "D": "A is false, but R is true."}, "marks": "(1)"},
-  {"n": 25, "stem": "What is meant by concentration of a solution? Write the expression for mass by mass percentage.", "marks": "(2)"},
-  {"n": 26, "stem": "Explain why a separating funnel is suitable for separating oil and water. State the property on which this method is based.", "marks": "(3)"},
-  {"n": 27, "stem": "An atom has atomic number 17 and mass number 35 Determine its (i) number of protons, (ii) number of neutrons, (iii) number of electrons, and write its electronic configuration.", "marks": "(3)"},
-  {"n": 28, "section": "Case-Based Question:- (1x4=4marks)", "stem": "Read the following case carefully and answer the questions that follow. A student prepares a mixture of salt and water. The salt dissolves completely and the mixture appears uniform. Later, the teacher asks the student to obtain solid salt from the mixture and explains that different separation methods are chosen according to the physical properties of the components.", "subparts": ["(a) Is the salt-water mixture homogeneous or heterogeneous?", "(b) What is the solute in this mixture?", "(c) Which method can be used to obtain solid salt from the solution?", "(d) Why is filtration not suitable for separating dissolved salt from water?"], "marks": "(1x4=4marks)"}
+  {
+   "n": 17,
+   "section": "Section- B (CHEMISTRY) — MCQs",
+   "stem": "Which of the following is a heterogeneous mixture?",
+   "options": {
+    "A": "Salt solution",
+    "B": "Air",
+    "C": "Brass",
+    "D": "Milk"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 18,
+   "stem": "Which of the following mixtures can be separated by using a separating funnel?",
+   "options": {
+    "A": "Salt and water",
+    "B": "Oil and water",
+    "C": "Sand and water",
+    "D": "Camphor and sand"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 19,
+   "stem": "Which technique is based on the direct change of a solid into vapour and its subsequent cooling?",
+   "options": {
+    "A": "Distillation",
+    "B": "Sublimation",
+    "C": "Filtration",
+    "D": "Crystallisation"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 20,
+   "stem": "Which subatomic particle has no electrical charge?",
+   "options": {
+    "A": "Electron",
+    "B": "Proton",
+    "C": "Neutron",
+    "D": "Nucleus"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 21,
+   "stem": "The maximum number of electrons that can be accommodated in the K-shell is:",
+   "options": {
+    "A": "2",
+    "B": "8",
+    "C": "18",
+    "D": "32"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 22,
+   "stem": "The mass number of an atom is equal to the total number of:",
+   "options": {
+    "A": "electrons and protons",
+    "B": "protons and neutrons",
+    "C": "electrons and neutrons",
+    "D": "only neutrons"
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 23,
+   "stem": "Assertion (A): A suspension can be separated by filtration. Reason (R): The particles of a suspension are sufficiently large to be retained by a filter.",
+   "options": {
+    "A": "Both A and R are true, and R is the correct explanation of A.",
+    "B": "Both A and R are true, but R is not the correct explanation of A.",
+    "C": "A is true, but R is false.",
+    "D": "A is false, but R is true."
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 24,
+   "stem": "Assertion (A): The valency of oxygen is 2. Reason (R): Oxygen has electronic configuration 2, 6 and needs two electrons to complete its octet.",
+   "options": {
+    "A": "Both A and R are true, and R is the correct explanation of A.",
+    "B": "Both A and R are true, but R is not the correct explanation of A.",
+    "C": "A is true, but R is false.",
+    "D": "A is false, but R is true."
+   },
+   "marks": "(1)"
+  },
+  {
+   "n": 25,
+   "stem": "What is meant by concentration of a solution? Write the expression for mass by mass percentage.",
+   "marks": "(2)"
+  },
+  {
+   "n": 26,
+   "stem": "Explain why a separating funnel is suitable for separating oil and water. State the property on which this method is based.",
+   "marks": "(3)"
+  },
+  {
+   "n": 27,
+   "stem": "An atom has atomic number 17 and mass number 35. Determine its (i) number of protons, (ii) number of neutrons, (iii) number of electrons, and write its electronic configuration.",
+   "marks": "(3)"
+  },
+  {
+   "n": 28,
+   "section": "Case-Based Question:- (1x4=4marks)",
+   "stem": "Read the following case carefully and answer the questions that follow. A student prepares a mixture of salt and water. The salt dissolves completely and the mixture appears uniform. Later, the teacher asks the student to obtain solid salt from the mixture and explains that different separation methods are chosen according to the physical properties of the components.",
+   "subparts": [
+    "(a) Is the salt-water mixture homogeneous or heterogeneous?",
+    "(b) What is the solute in this mixture?",
+    "(c) Which method can be used to obtain solid salt from the solution?",
+    "(d) Why is filtration not suitable for separating dissolved salt from water?"
+   ],
+   "marks": "(1x4=4marks)"
+  }
  ]
 }

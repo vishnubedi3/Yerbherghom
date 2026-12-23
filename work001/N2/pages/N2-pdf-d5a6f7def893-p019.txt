@@ -47,4 +47,4 @@ Page type: printed_worksheet
 
 18. An object of 2 kg initially moving at 5 m/s is acted upon by a force of 8 N for 3 seconds. Find its final velocity.
 
-19. A 0.1 kg ball moving at 10 m/s hits a wall and returns with the same speed. Find the change in momentum
+19. A 0.1 kg ball moving at 10 m/s hits a wall and returns with the same speed. Find the change in momentum and impulse.

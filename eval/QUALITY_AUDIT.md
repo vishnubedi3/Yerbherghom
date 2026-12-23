@@ -164,3 +164,203 @@ The serious-defect rate in the sample is **5 / 250 = 2.0%** (all sampled defects
 - Pages outside the 115 sampled pages and the affected pages re-checked here were not re-read in full; the remaining scanned PDF pages are the highest risk.
 - No ledger page without records entered the sample because the class population is 0.
 - The five `RECOVERY_REQUIRED` records remain unchanged and still wait on better photos.
+
+---
+
+## Pass: scanned-PDF wording audit (2026-12-23)
+
+### Scope: every scanned-PDF ledger page and record
+
+Ledger definition used here: page rows with `state == "question_records"` and source file ending `.pdf`. This gives **121 pages** and **766 existing records** at the start of the pass; one missing unnumbered question was added (iesc102 page 20 Q17), so the class now holds **767 records**. 110 pages have a PDF text layer (678 records now) and 11 pages are image-only (89 records); all 11 image-only pages were read from rendered full-size page images.
+
+| Source file | Pages | Records now | Image-only pages |
+|---|---:|---:|---:|
+| `New Doc 09-25-2026 16.02.pdf` | 5 | 39 | 5 |
+| `ch9.pdf` | 49 | 110 | 0 |
+| `iesc105_copy.pdf` | 4 | 15 | 0 |
+| `Class 9 - Physics - Motion - Class Notes.pdf` | 8 | 139 | 0 |
+| `iesc102 (1).pdf` | 4 | 17 | 0 |
+| `iesc103.pdf` | 3 | 15 | 0 |
+| `iesc109.pdf` | 3 | 15 | 0 |
+| `iesc111.pdf` | 2 | 13 | 0 |
+| `SOF ISO.pdf` | 6 | 50 | 6 |
+| `Science Advance level_Grade 9.pdf` | 27 | 171 | 0 |
+| `Chapter - 8  Force and Laws of Motion.pdf` | 10 | 183 | 0 |
+| **Total** | **121** | **767** | **11** |
+
+Records checked: **121 pages / 767 records** (766 existing records re-read word for word plus 1 added question). All 121 pages were read whole at full page size, including all 11 image-only pages (`SOF ISO.pdf` p001-p006 and `New Doc 09-25-2026 16.02.pdf` p001-p005). Pages that could not be read well enough: **0**. The 5 `RECOVERY_REQUIRED` records were not touched.
+
+### Defects found and fixed
+
+- **Defects fixed: 102** across **98 records** on **33 pages**: 97 existing records corrected and 1 missing question added (`N1-pdf-f50bf0b4d8a7-p020-Q17`).
+- Fixes by source file: Science Advance 10 defects; N2 Force and Laws of Motion 4; Motion notes 51; iesc105 7; iesc102 4; iesc103 2; SOF ISO 17; New Doc 7; ch9 0; iesc109 0; iesc111 0.
+- Main fix classes: 48 leading printed question numbers removed from Motion records; 4 truncated stems completed (Motion p024 Q2, p025 Q19, p026 Q37; N2 p019 Q19); 2 misplaced questions moved (Science Advance p014 Q5 to p015, p039 Q9 to p040); 6 stems trimmed of swallowed headings/sections/stars; 11 printed tables restored with exact rows/captions (Science Advance Q9/Q6, iesc105 four, iesc103 one, SOF four); 3 missing option sets added (iesc105 p019 Q1/Q2 and p020 Q6); SOF p003 Q25 duplicate mirror question replaced with printed Rutherford-scattering question; SOF p001 Q3/Q4/Q8 renumbered to printed Q3/Q4/Q8; 2 paraphrase/invented stems corrected (New Doc Q14 removed, iesc105 tables/stems restored); 1 missing question added (iesc102 p020 Q17).
+- Ledger counts updated on 5 pages: Science Advance p014 (5→4), p015 (6→7), p039 (9→8), p040 (1→2), iesc102 p020 (3→4).
+- Commit with all fixes: `f0bf8c5`.
+- Scanned-PDF class state after this pass: **121/121 pages** marked `wording_checked: "f0bf8c5"` and `wording_checked_date: "2026-12-23"` in `work001/ledger.jsonl`; **0/121** scanned pages remain unmarked. Total ledger pages carrying `wording_checked` is now 156 (35 photo pages at `98453f5` + 121 scanned pages at `f0bf8c5`).
+
+### Validator after fixes
+
+`python3 work001/validate_archive.py` result:
+
+- `pages=269 records=2138`
+- `statuses={"AI_VERIFIED_COMPLETE": 2038, "DUPLICATE_OF_N1": 95, "RECOVERY_REQUIRED": 5}`
+- `PASS: all checks passed`
+
+### Appendix: every scanned-PDF ledger page and its records
+
+Record IDs are `<page_id>-Q<nn>` for the question numbers listed below.
+
+**New Doc 09-25-2026 16.02.pdf** — 5 pages, 39 records
+
+- `N1-pdf-328598681de2-p001`: Q1-13 (13 records)
+- `N1-pdf-328598681de2-p002`: Q14-16 (3 records)
+- `N1-pdf-328598681de2-p003`: Q17-28 (12 records)
+- `N1-pdf-328598681de2-p004`: Q29-35 (7 records)
+- `N1-pdf-328598681de2-p005`: Q36-39 (4 records)
+
+**ch9.pdf** — 49 pages, 110 records
+
+- `N1-pdf-8b9cb34460cc-p001`: Q1-3 (3 records)
+- `N1-pdf-8b9cb34460cc-p002`: Q4-7 (4 records)
+- `N1-pdf-8b9cb34460cc-p003`: Q8-11 (4 records)
+- `N1-pdf-8b9cb34460cc-p004`: Q12-13 (2 records)
+- `N1-pdf-8b9cb34460cc-p005`: Q14-15 (2 records)
+- `N1-pdf-8b9cb34460cc-p006`: Q16-17 (2 records)
+- `N1-pdf-8b9cb34460cc-p007`: Q18-19 (2 records)
+- `N1-pdf-8b9cb34460cc-p008`: Q20-22 (3 records)
+- `N1-pdf-8b9cb34460cc-p010`: Q23-24 (2 records)
+- `N1-pdf-8b9cb34460cc-p011`: Q25-28 (4 records)
+- `N1-pdf-8b9cb34460cc-p012`: Q29-32 (4 records)
+- `N1-pdf-8b9cb34460cc-p013`: Q33-34 (2 records)
+- `N1-pdf-8b9cb34460cc-p014`: Q35 (1 record)
+- `N1-pdf-8b9cb34460cc-p015`: Q36-38 (3 records)
+- `N1-pdf-8b9cb34460cc-p016`: Q39-42 (4 records)
+- `N1-pdf-8b9cb34460cc-p017`: Q43-46 (4 records)
+- `N1-pdf-8b9cb34460cc-p018`: Q47-48 (2 records)
+- `N1-pdf-8b9cb34460cc-p019`: Q49-50 (2 records)
+- `N1-pdf-8b9cb34460cc-p020`: Q51 (1 record)
+- `N1-pdf-8b9cb34460cc-p021`: Q52-53 (2 records)
+- `N1-pdf-8b9cb34460cc-p022`: Q54-55 (2 records)
+- `N1-pdf-8b9cb34460cc-p023`: Q56 (1 record)
+- `N1-pdf-8b9cb34460cc-p024`: Q57-58 (2 records)
+- `N1-pdf-8b9cb34460cc-p025`: Q59-61 (3 records)
+- `N1-pdf-8b9cb34460cc-p026`: Q62-64 (3 records)
+- `N1-pdf-8b9cb34460cc-p027`: Q65-66 (2 records)
+- `N1-pdf-8b9cb34460cc-p028`: Q67-68 (2 records)
+- `N1-pdf-8b9cb34460cc-p029`: Q69-70 (2 records)
+- `N1-pdf-8b9cb34460cc-p030`: Q71-72 (2 records)
+- `N1-pdf-8b9cb34460cc-p031`: Q73-74 (2 records)
+- `N1-pdf-8b9cb34460cc-p032`: Q75-76 (2 records)
+- `N1-pdf-8b9cb34460cc-p033`: Q1 (1 record)
+- `N1-pdf-8b9cb34460cc-p034`: Q2-3 (2 records)
+- `N1-pdf-8b9cb34460cc-p035`: Q1 (1 record)
+- `N1-pdf-8b9cb34460cc-p036`: Q2-3 (2 records)
+- `N1-pdf-8b9cb34460cc-p037`: Q4 (1 record)
+- `N1-pdf-8b9cb34460cc-p038`: Q5, 1 (2 records)
+- `N1-pdf-8b9cb34460cc-p039`: Q2-3, 1 (3 records)
+- `N1-pdf-8b9cb34460cc-p040`: Q2 (1 record)
+- `N1-pdf-8b9cb34460cc-p042`: Q3, 1 (2 records)
+- `N1-pdf-8b9cb34460cc-p043`: Q2 (1 record)
+- `N1-pdf-8b9cb34460cc-p044`: Q3-4 (2 records)
+- `N1-pdf-8b9cb34460cc-p045`: Q5-7 (3 records)
+- `N1-pdf-8b9cb34460cc-p046`: Q8-10 (3 records)
+- `N1-pdf-8b9cb34460cc-p047`: Q11-12 (2 records)
+- `N1-pdf-8b9cb34460cc-p048`: Q13-15 (3 records)
+- `N1-pdf-8b9cb34460cc-p049`: Q16 (1 record)
+- `N1-pdf-8b9cb34460cc-p050`: Q17-18 (2 records)
+- `N1-pdf-8b9cb34460cc-p051`: Q19-20 (2 records)
+
+**iesc105_copy.pdf** — 4 pages, 15 records
+
+- `N1-pdf-1bcf5a296b5b-p019`: Q1-3 (3 records)
+- `N1-pdf-1bcf5a296b5b-p020`: Q4-10 (7 records)
+- `N1-pdf-1bcf5a296b5b-p021`: Q11-14 (4 records)
+- `N1-pdf-1bcf5a296b5b-p022`: Q15 (1 record)
+
+**Class 9 - Physics - Motion - Class Notes.pdf** — 8 pages, 139 records
+
+- `N1-pdf-0f66406ea4b1-p019`: Q1-13 (13 records)
+- `N1-pdf-0f66406ea4b1-p020`: Q14-28 (15 records)
+- `N1-pdf-0f66406ea4b1-p021`: Q29-44 (16 records)
+- `N1-pdf-0f66406ea4b1-p022`: Q45-50 (6 records)
+- `N1-pdf-0f66406ea4b1-p023`: Q1-41 (41 records)
+- `N1-pdf-0f66406ea4b1-p024`: Q1-16 (16 records)
+- `N1-pdf-0f66406ea4b1-p025`: Q17-33 (17 records)
+- `N1-pdf-0f66406ea4b1-p026`: Q34-48 (15 records)
+
+**iesc102 (1).pdf** — 4 pages, 17 records
+
+- `N1-pdf-f50bf0b4d8a7-p017`: Q1-2 (2 records)
+- `N1-pdf-f50bf0b4d8a7-p018`: Q3-7 (5 records)
+- `N1-pdf-f50bf0b4d8a7-p019`: Q8-13 (6 records)
+- `N1-pdf-f50bf0b4d8a7-p020`: Q14-17 (4 records)
+
+**iesc103.pdf** — 3 pages, 15 records
+
+- `N1-pdf-a0d1f9b22e6b-p017`: Q1-6 (6 records)
+- `N1-pdf-a0d1f9b22e6b-p018`: Q7-8 (2 records)
+- `N1-pdf-a0d1f9b22e6b-p019`: Q9-15 (7 records)
+
+**iesc109.pdf** — 3 pages, 15 records
+
+- `N1-pdf-d588c71178ea-p020`: Q1-6 (6 records)
+- `N1-pdf-d588c71178ea-p021`: Q7-12 (6 records)
+- `N1-pdf-d588c71178ea-p022`: Q13-15 (3 records)
+
+**iesc111.pdf** — 2 pages, 13 records
+
+- `N1-pdf-e00c130dbb0b-p018`: Q1-9 (9 records)
+- `N1-pdf-e00c130dbb0b-p019`: Q10-13 (4 records)
+
+**SOF ISO.pdf** — 6 pages, 50 records
+
+- `N1-pdf-133b1ba52438-p001`: Q1-10 (10 records)
+- `N1-pdf-133b1ba52438-p002`: Q11-19 (9 records)
+- `N1-pdf-133b1ba52438-p003`: Q20-27 (8 records)
+- `N1-pdf-133b1ba52438-p004`: Q28-35 (8 records)
+- `N1-pdf-133b1ba52438-p005`: Q36-45 (10 records)
+- `N1-pdf-133b1ba52438-p006`: Q46-50 (5 records)
+
+**Science Advance level_Grade 9.pdf** — 27 pages, 171 records
+
+- `N1-pdf-d677b1e84ed8-p007`: Q1-4 (4 records)
+- `N1-pdf-d677b1e84ed8-p008`: Q1-12 (12 records)
+- `N1-pdf-d677b1e84ed8-p009`: Q13-17 (5 records)
+- `N1-pdf-d677b1e84ed8-p014`: Q1-4 (4 records)
+- `N1-pdf-d677b1e84ed8-p015`: Q5-11 (7 records)
+- `N1-pdf-d677b1e84ed8-p018`: Q1-4 (4 records)
+- `N1-pdf-d677b1e84ed8-p023`: Q1-5 (5 records)
+- `N1-pdf-d677b1e84ed8-p025`: Q1-7 (7 records)
+- `N1-pdf-d677b1e84ed8-p027`: Q1-2 (2 records)
+- `N1-pdf-d677b1e84ed8-p030`: Q1-5 (5 records)
+- `N1-pdf-d677b1e84ed8-p032`: Q1-5 (5 records)
+- `N1-pdf-d677b1e84ed8-p039`: Q1-8 (8 records)
+- `N1-pdf-d677b1e84ed8-p040`: Q9-10 (2 records)
+- `N1-pdf-d677b1e84ed8-p042`: Q1-6 (6 records)
+- `N1-pdf-d677b1e84ed8-p043`: Q7-17 (11 records)
+- `N1-pdf-d677b1e84ed8-p046`: Q1-8 (8 records)
+- `N1-pdf-d677b1e84ed8-p048`: Q1-4 (4 records)
+- `N1-pdf-d677b1e84ed8-p049`: Q5-15, 19-21 (14 records)
+- `N1-pdf-d677b1e84ed8-p054`: Q1-15 (15 records)
+- `N1-pdf-d677b1e84ed8-p055`: Q16-20 (5 records)
+- `N1-pdf-d677b1e84ed8-p068`: Q1-13 (13 records)
+- `N1-pdf-d677b1e84ed8-p069`: Q14-15 (2 records)
+- `N1-pdf-d677b1e84ed8-p071`: Q1-3 (3 records)
+- `N1-pdf-d677b1e84ed8-p079`: Q1-3 (3 records)
+- `N1-pdf-d677b1e84ed8-p082`: Q1-6 (6 records)
+- `N1-pdf-d677b1e84ed8-p083`: Q7-12 (6 records)
+- `N1-pdf-d677b1e84ed8-p084`: Q13-17 (5 records)
+
+**Chapter - 8  Force and Laws of Motion.pdf** — 10 pages, 183 records
+
+- `N2-pdf-d5a6f7def893-p012`: Q1-15 (15 records)
+- `N2-pdf-d5a6f7def893-p013`: Q16-32 (17 records)
+- `N2-pdf-d5a6f7def893-p014`: Q33-49 (17 records)
+- `N2-pdf-d5a6f7def893-p015`: Q1-6, 50 (7 records)
+- `N2-pdf-d5a6f7def893-p016`: Q1-24 (24 records)
+- `N2-pdf-d5a6f7def893-p017`: Q1-32 (32 records)
+- `N2-pdf-d5a6f7def893-p018`: Q23-50 (28 records)
+- `N2-pdf-d5a6f7def893-p019`: Q1-19 (19 records)
+- `N2-pdf-d5a6f7def893-p020`: Q20-23 (4 records)
+- `N2-pdf-d5a6f7def893-p021`: Q1-20 (20 records)

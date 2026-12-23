@@ -8,7 +8,7 @@ Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
 - Printed textbook page 48 (Science at Advanced Level, Grade 9, CBSE 2026-27).
-- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5.
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4.
 - Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
 - Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
 - No marks printed.
@@ -30,7 +30,3 @@ Page type: printed_textbook_questions
 [Check Your Understanding]
 
 4. Why are metallic bonds called non-directional?
-
-[Check Your Understanding]
-
-5. Name two properties of metals explained by the electron sea model.

@@ -10,12 +10,23 @@
  "figure_reference": null,
  "page_notes": [
   "Printed textbook page 84 (Science at Advanced Level, Grade 9, CBSE 2026-27).",
-  "Question records on this page: Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q16, Check Your Understanding Q17.",
+  "Question records on this page: Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q16, Check Your Understanding Q17.",
   "Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.",
   "Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.",
   "No marks printed."
  ],
  "questions": [
+  {
+   "n": 13,
+   "section": "Check Your Understanding",
+   "stem": "Which of the following conditions is necessary for proper functioning of a fermenter?",
+   "options": {
+    "a": "Contamination",
+    "b": "Controlled temperature",
+    "c": "Open environment",
+    "d": "Absence of nutrients"
+   }
+  },
   {
    "n": 14,
    "section": "Check Your Understanding",

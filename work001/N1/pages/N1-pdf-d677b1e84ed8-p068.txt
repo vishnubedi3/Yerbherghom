@@ -8,7 +8,7 @@ Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
 - Printed textbook page 68 (Science at Advanced Level, Grade 9, CBSE 2026-27).
-- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14.
+- Question records on this page: Check Your Understanding Q1, Check Your Understanding Q2, Check Your Understanding Q3, Check Your Understanding Q4, Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13.
 - Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
 - Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
 - No marks printed.
@@ -17,11 +17,15 @@ Page type: printed_textbook_questions
 
 [Check Your Understanding]
 
-1. A microscope has a 10X eyepiece and a 40X objective. What is its total magnification? At this setting, the field of view is 0.4 mm. If 4 cells fit across, estimate the size of one cell.
+1. A microscope has a 10X eyepiece and a 40X objective.
+   a) What is its total magnification?
+   b) At this setting, the field of view is 0.4 mm. If 4 cells fit across, estimate the size of one cell.
 
 [Check Your Understanding]
 
-2. You want to watch live protozoa moving in pond water. Which microscope (light, phase-contrast, TEM, SEM) is best and why? Neha wants to study the 3D surface of a pollen grain. Which microscope should she choose and why?
+2. 
+   a) You want to watch live protozoa moving in pond water. Which microscope (light, phase-contrast, TEM, SEM) is best and why?
+   b) Neha wants to study the 3D surface of a pollen grain. Which microscope should she choose and why?
 
 [Check Your Understanding]
 
@@ -66,7 +70,3 @@ Page type: printed_textbook_questions
 [Check Your Understanding]
 
 13. Ananya says, “If we add more and more lenses, we can see anything, even atoms, with a school microscope.” Use the idea of resolution to correct this statement.
-
-[Check Your Understanding]
-
-14. Nishant wants to observe the effect of concentrated salt solution on cells of Rhoeo leaf and also wants to keep slides for future reference. Answer the following: Which type of mount should be used for this purpose? Give reason. b) Will the same slide be suitable for long-term storage? Elucidate the reason.

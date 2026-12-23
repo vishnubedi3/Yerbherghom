@@ -8,6 +8,7 @@ Page type: printed_worksheet
 
 --- PAGE NOTES ---
 - Printed class notes page 17. Theory Q21-Q30 and numericals A Q1-Q15, B Q16-Q22 recorded.
+- Quality audit sample two 2026-12-28: removed stray heading 'B. Momentum and Impulse' from Q25 stem.
 
 --- PRINTED QUESTIONS ---
 
@@ -133,7 +134,7 @@ Page type: printed_worksheet
 
 [Topic wise Numericals for Practice (printed Q1-Q22)]
 
-25. A car of mass 1000 kg accelerates at 2 m/s². Calculate the force required. B. Momentum and Impulse
+25. A car of mass 1000 kg accelerates at 2 m/s². Calculate the force required.
    [CHECK NOTE: Printed question number 15.]
 
 [Topic wise Numericals for Practice (printed Q1-Q22)]

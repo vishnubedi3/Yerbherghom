@@ -19,10 +19,10 @@
   {
    "n": 16,
    "section": "Questions",
-   "stem": "Assertion: Fractional distillation gives better separation than simple distillation. Reason: It involves repeated condensation and vaporization. explanation of the assertion. explanation of the assertion.",
+   "stem": "Assertion: Fractional distillation gives better separation than simple distillation. Reason: It involves repeated condensation and vaporization.",
    "options": {
-    "A": "Assertion and reason, both are correct and reason is the correct",
-    "B": "Assertion and reason, both are correct, but reason is not the correct",
+    "A": "Assertion and reason, both are correct and reason is the correct explanation of the assertion.",
+    "B": "Assertion and reason, both are correct, but reason is not the correct explanation of the assertion.",
     "C": "Assertion is correct, but reason is a wrong statement.",
     "D": "Assertion is wrong, but the reason is a correct statement."
    }
@@ -63,7 +63,7 @@
   {
    "n": 20,
    "section": "Questions",
-   "stem": "That component of a mixture moves down the column at a faster rate which is ********************************************************************************",
+   "stem": "That component of a mixture moves down the column at a faster rate which is",
    "options": {
     "A": "most attracted to the stationary phase.",
     "B": "having the highest boiling point.",

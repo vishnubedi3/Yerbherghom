@@ -9,7 +9,7 @@
  "marks": null,
  "figure_reference": null,
  "page_notes": [
-  "Printed class notes page 16. Assertion-Reason Q7-Q10 (printed answers noted) and Theory Questions Q1-Q20 recorded."
+  "Printed class notes page 16. Assertion-Reason Q7-Q10 (printed answers noted) and Theory Questions Q1-Q20 recorded in printed order: records Q01-Q04 are Assertion Q7-Q10, Q05-Q24 are Theory Q1-Q20. Quality audit sample two 2026-12-28: reordered scrambled questions and moved Rockets assertion Q10 here from page 15."
  ],
  "questions": [
   {
@@ -50,24 +50,6 @@
   },
   {
    "n": 4,
-   "stem": "Define inertia. On what factors does it depend?",
-   "section": "Assertion - Reason Questions (printed Q7-Q10)",
-   "check_note": "Printed question number 7."
-  },
-  {
-   "n": 5,
-   "stem": "Why do passengers jerk forward when a moving bus stops suddenly?",
-   "section": "Theory Questions For Practice (printed Q1-Q20)",
-   "check_note": "Printed question number 8."
-  },
-  {
-   "n": 6,
-   "stem": "Why do we tend to fall backwards when a bus starts suddenly?",
-   "section": "Theory Questions For Practice (printed Q1-Q20)",
-   "check_note": "Printed question number 9."
-  },
-  {
-   "n": 7,
    "stem": "Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.",
    "options": {
     "A": "Both A and R are true and R is the correct explanation of A.",
@@ -76,43 +58,61 @@
     "D": "A is false but R is true."
    },
    "check_note": "Printed answer marked in the notes: C. Printed question number 10.",
-   "section": "Theory Questions For Practice (printed Q1-Q20)"
+   "section": "Assertion - Reason Questions (printed Q7-Q10)"
   },
   {
-   "n": 8,
+   "n": 5,
    "stem": "Define force.",
    "section": "Theory Questions For Practice (printed Q1-Q20)",
    "check_note": "Printed question number 1."
   },
   {
-   "n": 9,
+   "n": 6,
    "stem": "What is meant by a balanced force?",
    "section": "Theory Questions For Practice (printed Q1-Q20)",
    "check_note": "Printed question number 2."
   },
   {
-   "n": 10,
+   "n": 7,
    "stem": "State Newton’s First Law of Motion.",
    "section": "Theory Questions For Practice (printed Q1-Q20)",
    "check_note": "Printed question number 3."
   },
   {
-   "n": 11,
+   "n": 8,
    "stem": "Give an example to show inertia of rest.",
    "section": "Theory Questions For Practice (printed Q1-Q20)",
    "check_note": "Printed question number 4."
   },
   {
-   "n": 12,
+   "n": 9,
    "stem": "Give an example to show inertia of motion.",
    "section": "Theory Questions For Practice (printed Q1-Q20)",
    "check_note": "Printed question number 5."
   },
   {
-   "n": 13,
+   "n": 10,
    "stem": "Give an example to show inertia of direction.",
    "section": "Theory Questions For Practice (printed Q1-Q20)",
    "check_note": "Printed question number 6."
+  },
+  {
+   "n": 11,
+   "stem": "Define inertia. On what factors does it depend?",
+   "section": "Theory Questions For Practice (printed Q1-Q20)",
+   "check_note": "Printed question number 7."
+  },
+  {
+   "n": 12,
+   "stem": "Why do passengers jerk forward when a moving bus stops suddenly?",
+   "section": "Theory Questions For Practice (printed Q1-Q20)",
+   "check_note": "Printed question number 8."
+  },
+  {
+   "n": 13,
+   "stem": "Why do we tend to fall backwards when a bus starts suddenly?",
+   "section": "Theory Questions For Practice (printed Q1-Q20)",
+   "check_note": "Printed question number 9."
   },
   {
    "n": 14,

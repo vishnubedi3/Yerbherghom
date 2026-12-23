@@ -2,13 +2,13 @@ Page: N2-pdf-d5a6f7def893-p015
 Archive: N2 | File: Chapter - 8  Force and Laws of Motion.pdf | PDF page: 15
 SHA-256: d5a6f7def893a80ed0a8c022e9a3f4e4dda52f42eccec17fd370cdf48ef9cc0b
 Printed page label: Page 15
-Printed heading: FORCE AND LAWS OF MOTION — Assertion - Reason Questions (Q1-Q6)
+Printed heading: FORCE AND LAWS OF MOTION — Multiple Choice Question (Q50) and Assertion - Reason Questions (Q1-Q6)
 Marks: None
 Page type: printed_worksheet
 
 --- PAGE NOTES ---
-- Printed class notes. Instruction printed once: Each question consists of two statements – Assertion (A) and Reason (R). Select the correct option: (A) Both A and R are true and R is the correct explanation of A. (B) Both A and R are true but R is not the correct explanation of A. (C) A is true but R is false. (D) A is false but R is true.
-- Q1-Q6 recorded from text layer; printed answers noted in check_note.
+- Printed class notes page 15. Instruction printed once: Each question consists of two statements – Assertion (A) and Reason (R). Select the correct option: (A) Both A and R are true and R is the correct explanation of A. (B) Both A and R are true but R is not the correct explanation of A. (C) A is true but R is false. (D) A is false but R is true.
+- Q1-Q6 Assertion-Reason recorded from text layer; printed answers noted in check_note. MCQ Q50 recorded from text layer. Printed answer list on page is not archive content. Quality audit sample two 2026-12-28: removed Rockets Q10 (misplaced from page 16) and added missing Q50.
 
 --- PRINTED QUESTIONS ---
 
@@ -42,7 +42,10 @@ Page type: printed_worksheet
 6. Assertion (A): A passenger standing in a moving bus falls backward when the bus suddenly stops. Reason (R): The lower part of his body comes to rest with the bus while the upper part continues to move due to inertia.
    [CHECK NOTE: Printed answer marked in the notes: A.]
 
-[Assertion - Reason Questions]
+[Multiple Choice Questions (MCQs)]
 
-10. Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.
-   [CHECK NOTE: Printed answer marked in the notes: C.]
+50. When two bodies collide, total momentum is:
+   (a) always zero
+   (b) conserved
+   (c) lost
+   (d) doubled

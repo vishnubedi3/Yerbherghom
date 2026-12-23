@@ -7,7 +7,7 @@ Marks: None
 Page type: printed_worksheet
 
 --- PAGE NOTES ---
-- Printed class notes page 16. Assertion-Reason Q7-Q10 (printed answers noted) and Theory Questions Q1-Q20 recorded.
+- Printed class notes page 16. Assertion-Reason Q7-Q10 (printed answers noted) and Theory Questions Q1-Q20 recorded in printed order: records Q01-Q04 are Assertion Q7-Q10, Q05-Q24 are Theory Q1-Q20. Quality audit sample two 2026-12-28: reordered scrambled questions and moved Rockets assertion Q10 here from page 15.
 
 --- PRINTED QUESTIONS ---
 
@@ -28,53 +28,53 @@ Page type: printed_worksheet
 
 [Assertion - Reason Questions (printed Q7-Q10)]
 
-4. Define inertia. On what factors does it depend?
-   [CHECK NOTE: Printed question number 7.]
-
-[Theory Questions For Practice (printed Q1-Q20)]
-
-5. Why do passengers jerk forward when a moving bus stops suddenly?
-   [CHECK NOTE: Printed question number 8.]
-
-[Theory Questions For Practice (printed Q1-Q20)]
-
-6. Why do we tend to fall backwards when a bus starts suddenly?
-   [CHECK NOTE: Printed question number 9.]
-
-[Theory Questions For Practice (printed Q1-Q20)]
-
-7. Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.
+4. Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.
    [CHECK NOTE: Printed answer marked in the notes: C. Printed question number 10.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 
-8. Define force.
+5. Define force.
    [CHECK NOTE: Printed question number 1.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 
-9. What is meant by a balanced force?
+6. What is meant by a balanced force?
    [CHECK NOTE: Printed question number 2.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 
-10. State Newton’s First Law of Motion.
+7. State Newton’s First Law of Motion.
    [CHECK NOTE: Printed question number 3.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 
-11. Give an example to show inertia of rest.
+8. Give an example to show inertia of rest.
    [CHECK NOTE: Printed question number 4.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 
-12. Give an example to show inertia of motion.
+9. Give an example to show inertia of motion.
    [CHECK NOTE: Printed question number 5.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 
-13. Give an example to show inertia of direction.
+10. Give an example to show inertia of direction.
    [CHECK NOTE: Printed question number 6.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+11. Define inertia. On what factors does it depend?
+   [CHECK NOTE: Printed question number 7.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+12. Why do passengers jerk forward when a moving bus stops suddenly?
+   [CHECK NOTE: Printed question number 8.]
+
+[Theory Questions For Practice (printed Q1-Q20)]
+
+13. Why do we tend to fall backwards when a bus starts suddenly?
+   [CHECK NOTE: Printed question number 9.]
 
 [Theory Questions For Practice (printed Q1-Q20)]
 

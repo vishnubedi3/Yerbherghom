@@ -89,10 +89,10 @@
   {
    "n": 15,
    "section": "Questions",
-   "stem": "Assertion: In chromatography, separation occurs due to difference in boiling points. Reason: Components move at different speeds in the column. explanation of the assertion. explanation of the assertion.",
+   "stem": "Assertion: In chromatography, separation occurs due to difference in boiling points. Reason: Components move at different speeds in the column.",
    "options": {
-    "A": "Assertion and reason, both are correct and reason is the correct",
-    "B": "Assertion and reason, both are correct but reason is not the correct",
+    "A": "Assertion and reason, both are correct and reason is the correct explanation of the assertion.",
+    "B": "Assertion and reason, both are correct but reason is not the correct explanation of the assertion.",
     "C": "Assertion is correct but reason is a wrong statement.",
     "D": "Assertion is wrong but the reason is a correct statement."
    }

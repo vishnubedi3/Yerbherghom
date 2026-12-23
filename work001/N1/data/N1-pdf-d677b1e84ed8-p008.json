@@ -86,13 +86,14 @@
   {
    "n": 12,
    "section": "Check Your Understanding",
-   "stem": "Fill in the blanks __________ quantity. e. The modern internationally accepted system of units is called __________.",
-   "options": {
-    "a": "Measurement is the process of comparing an unknown quantity with a",
-    "b": "The SI unit of mass is __________.",
-    "c": "In CGS system, the unit of length is __________.",
-    "d": "1 km = __________ m."
-   }
+   "stem": "Fill in the blanks",
+   "subparts": [
+    "a. Measurement is the process of comparing an unknown quantity with a __________ quantity.",
+    "b. The SI unit of mass is __________.",
+    "c. In CGS system, the unit of length is __________.",
+    "d. 1 km = __________ m.",
+    "e. The modern internationally accepted system of units is called __________."
+   ]
   }
  ]
 }

@@ -8,12 +8,16 @@ Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
 - Printed textbook page 49 (Science at Advanced Level, Grade 9, CBSE 2026-27).
-- Question records on this page: Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q19, Check Your Understanding Q20, Check Your Understanding Q21.
+- Question records on this page: Check Your Understanding Q5, Check Your Understanding Q6, Check Your Understanding Q7, Check Your Understanding Q8, Check Your Understanding Q9, Check Your Understanding Q10, Check Your Understanding Q11, Check Your Understanding Q12, Check Your Understanding Q13, Check Your Understanding Q14, Check Your Understanding Q15, Check Your Understanding Q19, Check Your Understanding Q20, Check Your Understanding Q21.
 - Questions are stored on the page where they are printed. Unnumbered reflection prompts ('Reflect on the following', 'Reflect and Discuss') are kept as page notes, not records.
 - Check Your Understanding Q16-Q18 in the Electron Sea Model set are not printed in the book; the set jumps from Q15 to Q19.
 - No marks printed.
 
 --- PRINTED QUESTIONS ---
+
+[Check Your Understanding]
+
+5. Name two properties of metals explained by the electron sea model.
 
 [Check Your Understanding]
 
@@ -57,24 +61,24 @@ Page type: printed_textbook_questions
 
 [Check Your Understanding]
 
-19. Assertion (A): Metals are good conductors of electricity. Reason (R): Metals contain free electrons that can move under an electric field. explanation of the assertion. explanation of the assertion.
-   (A) Assertion and reason, both are correct and reason is the correct
-   (B) Assertion and reason, both are correct but reason is not the correct
+19. Assertion (A): Metals are good conductors of electricity. Reason (R): Metals contain free electrons that can move under an electric field.
+   (A) Assertion and reason, both are correct and reason is the correct explanation of the assertion.
+   (B) Assertion and reason, both are correct but reason is not the correct explanation of the assertion.
    (C) Assertion is correct but reason is a wrong statement.
    (D) Assertion is wrong but the reason is a correct statement.
 
 [Check Your Understanding]
 
-20. Assertion (A): Metallic bonds are non-directional. Reason (R): Electrons in metals are localised between two atoms. explanation of the assertion. explanation of the assertion.
-   (A) Assertion and reason, both are correct and reason is the correct
-   (B) Assertion and reason, both are correct but reason is not the correct
+20. Assertion (A): Metallic bonds are non-directional. Reason (R): Electrons in metals are localised between two atoms.
+   (A) Assertion and reason, both are correct and reason is the correct explanation of the assertion.
+   (B) Assertion and reason, both are correct but reason is not the correct explanation of the assertion.
    (C) Assertion is correct but reason is a wrong statement.
    (D) Assertion is wrong but the reason is a correct statement.
 
 [Check Your Understanding]
 
-21. Assertion (A): Metals are malleable. Reason (R): Layers of metal ions can slide while electrons continue to hold them together. explanation of the assertion. explanation of the assertion. ************************************************************************************************
-   (A) Assertion and reason, both are correct and reason is the correct
-   (B) Assertion and reason, both are correct but reason is not the correct
+21. Assertion (A): Metals are malleable. Reason (R): Layers of metal ions can slide while electrons continue to hold them together.
+   (A) Assertion and reason, both are correct and reason is the correct explanation of the assertion.
+   (B) Assertion and reason, both are correct but reason is not the correct explanation of the assertion.
    (C) Assertion is correct but reason is a wrong statement.
    (D) Assertion is wrong but the reason is a correct statement.

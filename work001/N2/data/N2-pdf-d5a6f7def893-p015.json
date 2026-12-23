@@ -4,13 +4,13 @@
  "source_file": "Chapter - 8  Force and Laws of Motion.pdf",
  "page_number": 15,
  "printed_page_label": "Page 15",
- "printed_heading": "FORCE AND LAWS OF MOTION — Assertion - Reason Questions (Q1-Q6)",
+ "printed_heading": "FORCE AND LAWS OF MOTION — Multiple Choice Question (Q50) and Assertion - Reason Questions (Q1-Q6)",
  "page_type": "printed_worksheet",
  "marks": null,
  "figure_reference": null,
  "page_notes": [
-  "Printed class notes. Instruction printed once: Each question consists of two statements – Assertion (A) and Reason (R). Select the correct option: (A) Both A and R are true and R is the correct explanation of A. (B) Both A and R are true but R is not the correct explanation of A. (C) A is true but R is false. (D) A is false but R is true.",
-  "Q1-Q6 recorded from text layer; printed answers noted in check_note."
+  "Printed class notes page 15. Instruction printed once: Each question consists of two statements – Assertion (A) and Reason (R). Select the correct option: (A) Both A and R are true and R is the correct explanation of A. (B) Both A and R are true but R is not the correct explanation of A. (C) A is true but R is false. (D) A is false but R is true.",
+  "Q1-Q6 Assertion-Reason recorded from text layer; printed answers noted in check_note. MCQ Q50 recorded from text layer. Printed answer list on page is not archive content. Quality audit sample two 2026-12-28: removed Rockets Q10 (misplaced from page 16) and added missing Q50."
  ],
  "questions": [
   {
@@ -86,16 +86,15 @@
    "section": "Assertion - Reason Questions"
   },
   {
-   "n": 10,
-   "stem": "Assertion (A): Rockets move forward by pushing the ground backwards. Reason (R): The gases expelled from the rocket exert a backward force.",
+   "n": 50,
+   "section": "Multiple Choice Questions (MCQs)",
+   "stem": "When two bodies collide, total momentum is:",
    "options": {
-    "A": "Both A and R are true and R is the correct explanation of A.",
-    "B": "Both A and R are true but R is not the correct explanation of A.",
-    "C": "A is true but R is false.",
-    "D": "A is false but R is true."
-   },
-   "check_note": "Printed answer marked in the notes: C.",
-   "section": "Assertion - Reason Questions"
+    "a": "always zero",
+    "b": "conserved",
+    "c": "lost",
+    "d": "doubled"
+   }
   }
  ]
 }

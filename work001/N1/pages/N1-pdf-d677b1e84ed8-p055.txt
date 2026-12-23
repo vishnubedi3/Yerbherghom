@@ -17,9 +17,9 @@ Page type: printed_textbook_questions
 
 [Questions]
 
-16. Assertion: Fractional distillation gives better separation than simple distillation. Reason: It involves repeated condensation and vaporization. explanation of the assertion. explanation of the assertion.
-   (A) Assertion and reason, both are correct and reason is the correct
-   (B) Assertion and reason, both are correct, but reason is not the correct
+16. Assertion: Fractional distillation gives better separation than simple distillation. Reason: It involves repeated condensation and vaporization.
+   (A) Assertion and reason, both are correct and reason is the correct explanation of the assertion.
+   (B) Assertion and reason, both are correct, but reason is not the correct explanation of the assertion.
    (C) Assertion is correct, but reason is a wrong statement.
    (D) Assertion is wrong, but the reason is a correct statement.
 
@@ -49,7 +49,7 @@ Page type: printed_textbook_questions
 
 [Questions]
 
-20. That component of a mixture moves down the column at a faster rate which is ********************************************************************************
+20. That component of a mixture moves down the column at a faster rate which is
    (A) most attracted to the stationary phase.
    (B) having the highest boiling point.
    (C) The one most soluble in the mobile phase (solvent)

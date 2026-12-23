@@ -39,7 +39,11 @@
   {
    "n": 17,
    "section": "Check Your Understanding",
-   "stem": "A shopkeeper sells rice using kilograms. A foreign customer asks for rice in pounds. Why is unit conversion necessary here? If 1 kg = 2.2 pounds, how many pounds are there in 5 kg? ************************************************************************************************"
+   "stem": "A shopkeeper sells rice using kilograms. A foreign customer asks for rice in pounds.",
+   "subparts": [
+    "a. Why is unit conversion necessary here?",
+    "b. If 1 kg = 2.2 pounds, how many pounds are there in 5 kg?"
+   ]
   }
  ]
 }

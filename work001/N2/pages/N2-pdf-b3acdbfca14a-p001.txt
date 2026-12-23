@@ -43,9 +43,10 @@ Page type: printed_worksheet
 
 5. Bulk transport occurs through:
    (a) Endocytosis
-   (b) Exocytosis
+   (b) Exoctosis
    (c) Endosmosis
    (d) Both A and B
+   [CHECK NOTE: Quality audit text-layer pass 2026-12-23: option b kept as printed on the page, Exoctosis.]
 
 6. Cell inclusions are:
    (a) Non-living materials present in the cytoplasm.

@@ -62,10 +62,11 @@
    "stem": "Bulk transport occurs through:",
    "options": {
     "a": "Endocytosis",
-    "b": "Exocytosis",
+    "b": "Exoctosis",
     "c": "Endosmosis",
     "d": "Both A and B"
-   }
+   },
+   "check_note": "Quality audit text-layer pass 2026-12-23: option b kept as printed on the page, Exoctosis."
   },
   {
    "n": 6,

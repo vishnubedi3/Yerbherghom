@@ -11,6 +11,7 @@ Page type: printed_worksheet
 - Q1-Q43 recorded. Header has Name/Class IX/Section/Roll No/Date blanks. Footer: Knowledge today builds a brighter tomorrow.
 - Quality audit wording check 2026-12-23: full page re-read; options, stems, spellings and printed Q43 corrected; the OR part of Q41 recorded as Q42.
 - Quality audit sample two 2026-12-28: Q41 stem restored to its printed text (Q42 had been merged into it); Q2 colon restored.
+- Photo spot check 2026-12-25: Q10, Q17 and Q24 "fertilisation" spelling and Q43 colon corrected against page image; ledger count corrected to 43 records.
 
 --- PRINTED QUESTIONS ---
 
@@ -102,12 +103,13 @@ Page type: printed_worksheet
 
 [Section A – Multiple Choice Questions (MCQs) (1 mark each)]
 
-10. Which type of fertilization takes place in human beings?
+10. Which type of fertilisation takes place in human beings?
    [Marks: (1)]
    (A) External
    (B) Internal
    (C) Both
    (D) None
+   [CHECK NOTE: Photo spot check 2026-12-25: printed British spelling "fertilisation" restored.]
 
 [Section B – One Mark Questions (1 mark each)]
 
@@ -142,8 +144,9 @@ Page type: printed_worksheet
 
 [Section B – One Mark Questions (1 mark each)]
 
-17. Name the first cell formed after fertilization in plants.
+17. Name the first cell formed after fertilisation in plants.
    [Marks: (1)]
+   [CHECK NOTE: Photo spot check 2026-12-25: printed British spelling "fertilisation" restored.]
 
 [Section B – One Mark Questions (1 mark each)]
 
@@ -178,8 +181,9 @@ Page type: printed_worksheet
 
 [Section B – One Mark Questions (1 mark each)]
 
-24. Which organ develops into the fruit after fertilization?
+24. Which organ develops into the fruit after fertilisation?
    [Marks: (1)]
+   [CHECK NOTE: Photo spot check 2026-12-25: printed British spelling "fertilisation" restored.]
 
 [Section B – One Mark Questions (1 mark each)]
 
@@ -277,6 +281,6 @@ Page type: printed_worksheet
 
 [Section D – Five Mark Questions (5 marks each)]
 
-43. Compare sexual reproduction in plants and animals on the basis of: (i) Formation of gametes (ii) Site of fertilisation (iii) Examples (iv) Advantages.
+43. Compare sexual reproduction in plants and animals on the basis of (i) Formation of gametes (ii) Site of fertilisation (iii) Examples (iv) Advantages.
    [Marks: (5)]
-   [CHECK NOTE: Quality audit wording check 2026-12-23: printed question number is 43; corrected from 42. Missing subpart (iii) Examples restored.]
+   [CHECK NOTE: Photo spot check 2026-12-25: removed colon after "basis of" to match printed text; printed question number is 43; missing subpart (iii) Examples restored earlier.]

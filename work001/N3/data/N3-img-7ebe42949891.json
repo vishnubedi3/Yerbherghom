@@ -11,7 +11,7 @@
  "page_notes": [
   "Header: 3/38; Pradeep's SCIENCE : BIOLOGY 10th.",
   "Two columns: Q20–Q31 left, Q32–Q40 right. Continues the Multiple Choice Questions from 3/37. No marks printed.",
-  "Quality audit wording check 2026-12-23: Q24 options corrected against page image."
+  "Photo spot check 2026-12-25: Q24 options corrected against page image (previous wording check had left wrong values)."
  ],
  "questions": [
   {
@@ -58,12 +58,12 @@
    "n": 24,
    "stem": "Puberty is attained in human male between the age of",
    "options": {
-    "a": "10 to 12 years",
+    "a": "18 to 19 years",
     "b": "13 to 14 years",
-    "c": "around 18 years",
-    "d": "around 21 years"
+    "c": "10 to 12 years",
+    "d": "16 to 18 years"
    },
-   "check_note": "Quality audit wording check 2026-12-23: options corrected against page image."
+   "check_note": "Photo spot check 2026-12-25: Q24 options corrected against page image (printed (a) 18 to 19 years, (b) 13 to 14 years, (c) 10 to 12 years, (d) 16 to 18 years)."
   },
   {
    "n": 25,

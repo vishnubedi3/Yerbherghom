@@ -8,8 +8,8 @@ Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
 - Photo of printed textbook page 3/38, Pradeep's Science: Biology 10. MCQs Q20-Q40 transcribed; Q41-Q42 are cut off at the right edge of the photo (need a fuller photo).
-- Quality audit wording check 2026-12-23: page label set to printed 3/38; Q24 options corrected.
 - Quality audit wording check 2026-12-23: Q23 options corrected.
+- Photo spot check 2026-12-25: Q24 options corrected against page image; Q41-Q42 remain cut off at the right edge.
 
 --- PRINTED QUESTIONS ---
 
@@ -39,11 +39,11 @@ Page type: printed_textbook_questions
    [CHECK NOTE: Quality audit wording check 2026-12-23: options corrected against page image.]
 
 24. Puberty is attained in human male between the age of
-   (A) 10 to 12 years
+   (A) 18 to 19 years
    (B) 13 to 14 years
-   (C) around 18 years
-   (D) around 21 years
-   [CHECK NOTE: Quality audit wording check 2026-12-23: options corrected against page image.]
+   (C) 10 to 12 years
+   (D) 16 to 18 years
+   [CHECK NOTE: Photo spot check 2026-12-25: Q24 options corrected against page image (printed (a) 18 to 19 years, (b) 13 to 14 years, (c) 10 to 12 years, (d) 16 to 18 years).]
 
 25. Which is the most effective means of birth control?
    (A) IUDs

@@ -12,7 +12,8 @@
   "Printed assignment (Rudraksha Academy). Section A MCQs Q1-Q10; Section B one-mark Q11-Q25; Section C two-mark Q26-Q40; Section D five-mark Q41-Q43 (Q42 is printed as the OR alternative to Q41).",
   "Q1-Q43 recorded. Header has Name/Class IX/Section/Roll No/Date blanks. Footer: Knowledge today builds a brighter tomorrow.",
   "Quality audit wording check 2026-12-23: full page re-read; options, stems, spellings and printed Q43 corrected; the OR part of Q41 recorded as Q42.",
-  "Quality audit sample two 2026-12-28: Q41 stem restored to its printed text (Q42 had been merged into it); Q2 colon restored."
+  "Quality audit sample two 2026-12-28: Q41 stem restored to its printed text (Q42 had been merged into it); Q2 colon restored.",
+  "Photo spot check 2026-12-25: Q10, Q17 and Q24 \"fertilisation\" spelling and Q43 colon corrected against page image; ledger count corrected to 43 records."
  ],
  "questions": [
   {
@@ -131,14 +132,15 @@
   {
    "n": 10,
    "section": "Section A – Multiple Choice Questions (MCQs) (1 mark each)",
-   "stem": "Which type of fertilization takes place in human beings?",
+   "stem": "Which type of fertilisation takes place in human beings?",
    "options": {
     "A": "External",
     "B": "Internal",
     "C": "Both",
     "D": "None"
    },
-   "marks": "(1)"
+   "marks": "(1)",
+   "check_note": "Photo spot check 2026-12-25: printed British spelling \"fertilisation\" restored."
   },
   {
    "n": 11,
@@ -180,8 +182,9 @@
   {
    "n": 17,
    "section": "Section B – One Mark Questions (1 mark each)",
-   "stem": "Name the first cell formed after fertilization in plants.",
-   "marks": "(1)"
+   "stem": "Name the first cell formed after fertilisation in plants.",
+   "marks": "(1)",
+   "check_note": "Photo spot check 2026-12-25: printed British spelling \"fertilisation\" restored."
   },
   {
    "n": 18,
@@ -223,8 +226,9 @@
   {
    "n": 24,
    "section": "Section B – One Mark Questions (1 mark each)",
-   "stem": "Which organ develops into the fruit after fertilization?",
-   "marks": "(1)"
+   "stem": "Which organ develops into the fruit after fertilisation?",
+   "marks": "(1)",
+   "check_note": "Photo spot check 2026-12-25: printed British spelling \"fertilisation\" restored."
   },
   {
    "n": 25,
@@ -341,9 +345,9 @@
   {
    "n": 43,
    "section": "Section D – Five Mark Questions (5 marks each)",
-   "stem": "Compare sexual reproduction in plants and animals on the basis of: (i) Formation of gametes (ii) Site of fertilisation (iii) Examples (iv) Advantages.",
+   "stem": "Compare sexual reproduction in plants and animals on the basis of (i) Formation of gametes (ii) Site of fertilisation (iii) Examples (iv) Advantages.",
    "marks": "(5)",
-   "check_note": "Quality audit wording check 2026-12-23: printed question number is 43; corrected from 42. Missing subpart (iii) Examples restored."
+   "check_note": "Photo spot check 2026-12-25: removed colon after \"basis of\" to match printed text; printed question number is 43; missing subpart (iii) Examples restored earlier."
   }
  ]
 }

@@ -10,7 +10,8 @@
  "figure_reference": null,
  "page_notes": [
   "Printed assignment (Rudraksha Academy). Q1-Q10 Very Short Answer (1 mark each), Q11-Q20 Short Answer (2 marks each), Q21-Q30 Long Answer (3 marks each), Q31-Q40 HOTS (4 marks each), Q41-Q50 Case Based/Application (5 marks each).",
-  "Q1-Q50 recorded. Four small labelled figures at bottom: Binary Fission (Amoeba), Budding (Hydra), Spore Formation (Fungi), Vegetative Propagation (Strawberry). Footer: Small Steps Make Big Dreams."
+  "Q1-Q50 recorded. Four small labelled figures at bottom: Binary Fission (Amoeba), Budding (Hydra), Spore Formation (Fungi), Vegetative Propagation (Strawberry). Footer: Small Steps Make Big Dreams.",
+  "Photo spot check 2026-12-25: Q14 \"hydra\" and Q47 \"invasive species\" corrected; Q8 printed typo \"examplees\" kept as printed."
  ],
  "questions": [
   {
@@ -96,8 +97,9 @@
   {
    "n": 14,
    "section": "Short Answer Questions (11–20)",
-   "stem": "Which type of asexual reproduction is common in Hydra?",
-   "marks": "(2 Marks each)"
+   "stem": "Which type of asexual reproduction is common in hydra?",
+   "marks": "(2 Marks each)",
+   "check_note": "Photo spot check 2026-12-25: printed lowercase \"hydra\" restored."
   },
   {
    "n": 15,
@@ -300,8 +302,9 @@
   {
    "n": 47,
    "section": "Case Based / Application Based Questions (41–50)",
-   "stem": "How does asexual reproduction help in the rapid spread of invasive plants?",
-   "marks": "(5 Marks each)"
+   "stem": "How does asexual reproduction help in the rapid spread of invasive species?",
+   "marks": "(5 Marks each)",
+   "check_note": "Photo spot check 2026-12-25: \"invasive plants\" corrected to printed \"invasive species\"."
   },
   {
    "n": 48,

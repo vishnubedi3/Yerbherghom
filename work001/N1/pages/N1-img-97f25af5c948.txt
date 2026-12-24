@@ -16,6 +16,7 @@ Page type: printed_worksheet
 - Section-C (Physics 12 marks) starts with Q1-Q5 on this page. The photo cuts off Q5 after '(i) the total vertical distance travelled, and'. Q3, Q4 and Q5 appear again in full on the next page photograph N1-img-9a55bc6dfdc7. To keep each printed question once, only Physics Q1 and Q2 are recorded on this page; Physics Q3-Q7 are recorded on N1-img-9a55bc6dfdc7.
 - A second photograph of this same page is N1-img-50a14204ee35 (IMG-20260725-WA0013.jpg). It is a duplicate capture, not a second set.
 - Marks on the page are per section/question as printed.
+- Photo spot check 2026-12-25: Q2 options A and B periods restored; Q1 remains RECOVERY_REQUIRED (top cut off).
 
 --- PRINTED QUESTIONS ---
 

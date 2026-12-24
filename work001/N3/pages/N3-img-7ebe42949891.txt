@@ -9,7 +9,7 @@ Page type: printed_worksheet
 --- PAGE NOTES ---
 - Header: 3/38; Pradeep's SCIENCE : BIOLOGY 10th.
 - Two columns: Q20–Q31 left, Q32–Q40 right. Continues the Multiple Choice Questions from 3/37. No marks printed.
-- Quality audit wording check 2026-12-23: Q24 options corrected against page image.
+- Photo spot check 2026-12-25: Q24 options corrected against page image (previous wording check had left wrong values).
 
 --- PRINTED QUESTIONS ---
 
@@ -38,11 +38,11 @@ Page type: printed_worksheet
    (d) Anther and filament
 
 24. Puberty is attained in human male between the age of
-   (a) 10 to 12 years
+   (a) 18 to 19 years
    (b) 13 to 14 years
-   (c) around 18 years
-   (d) around 21 years
-   [CHECK NOTE: Quality audit wording check 2026-12-23: options corrected against page image.]
+   (c) 10 to 12 years
+   (d) 16 to 18 years
+   [CHECK NOTE: Photo spot check 2026-12-25: Q24 options corrected against page image (printed (a) 18 to 19 years, (b) 13 to 14 years, (c) 10 to 12 years, (d) 16 to 18 years).]
 
 25. Which is the most effective means of birth control ?
    (a) IUDs

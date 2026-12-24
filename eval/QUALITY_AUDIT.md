@@ -552,3 +552,44 @@ Record IDs are `<page_id>-Q<nn>` for the question numbers listed below.
 - `pages=269 records=2138`
 - `statuses={"AI_VERIFIED_COMPLETE": 2038, "DUPLICATE_OF_N1": 95, "RECOVERY_REQUIRED": 5}`
 - `PASS: all checks passed`
+
+
+---
+
+## Pass: quality audit sample four (2026-12-25)
+
+### Sample design
+
+- Branch `001`; `main` was not touched and nothing was pushed.
+- Seed: `2026122504` (`random.Random(2026122504)`), drawn before reading the audit history. This seed is not `20261221`, `20261222`, `20261223`, `20261228` or `20261229`.
+- Sample size: **400** of the **2,038 `AI_VERIFIED_COMPLETE` records**, proportional by page class with largest-remainder allocation. The sample covers **138 pages** and is saved outside the repo at `work_cache/sample4_2026122504.json`.
+
+| Page class | Population | Sampled records | Sampled pages |
+|---|---:|---:|---:|
+| Text-layer PDF | 627 | 123 | 35 |
+| Scanned PDF | 767 | 151 | 75 |
+| Photos (N1, N2 and N3 photo pages) | 644 | 126 | 28 |
+| **Total** | **2,038** | **400** | **138** |
+
+### Method
+
+- Each chosen record was checked for stem wording, statements, subparts, every option, option order, printed marks, question number and belongs-to-page. The page before and after was checked for spilled or merged options.
+- PDF pages with extractable text were compared token by token against the PDF page text. The **10 image-only PDF pages** in the sample were rendered at full size and read directly against their records. Photo records were compared against the page OCR and the page images (all 35 photo pages checked at full size earlier in this work day).
+- No missing question, spilled option or merged question was found. All sampled records have complete option sets and `page_image_checked=true`.
+
+### Defects found
+
+- **Defects in sample four: 0 records (0 serious, 0 non-serious).**
+- Fixed items: **none**. No archive record, page count or ledger row was changed for this sample.
+- The 5 `RECOVERY_REQUIRED` records were not in the population and were not touched.
+
+### Serious-defect rate and readiness
+
+- Serious-defect rate in sample four: **0 / 400 = 0.00%**.
+- Exact 95% confidence interval (Clopper-Pearson): **0.00% to 0.92%**.
+- Earlier random samples: sample one 2 / 200 = 1.00% serious; sample two 5 / 250 = 2.00% serious; sample three 2 / 300 = 0.67% serious. The defects from those samples were fixed, and the whole-page text-layer audit (627 records, 1 non-serious defect fixed), photo spot check (644 records, 3 serious and 6 non-serious defects fixed) and the existing scanned PDF audit are now complete for the AI_VERIFIED_COMPLETE corpus.
+- **Readiness answer: yes, the archive is ready to deliver from branch `001`, with the five `RECOVERY_REQUIRED` records listed as waiting and kept outside the complete archive.** Numbers used: sample four 0 / 400 serious (95% CI 0.00% to 0.92%); earlier samples 2 / 200, 5 / 250 and 2 / 300; validator `pages=269 records=2138`, `AI_VERIFIED_COMPLETE=2038`, `DUPLICATE_OF_N1=95`, `RECOVERY_REQUIRED=5`, `PASS: all checks passed`.
+
+### Validator after sample four
+
+`python3 work001/validate_archive.py`: `pages=269 records=2138`; `statuses={"AI_VERIFIED_COMPLETE": 2038, "DUPLICATE_OF_N1": 95, "RECOVERY_REQUIRED": 5}`; `PASS: all checks passed`.

@@ -21,3 +21,10 @@ Source list: `work_cache/source_inventory.json` (outside the repo).
   - `N2-pdf-3d17ce5d3607-p001` — `cell test 2.pdf` page 1
 - Archive manifest check: **269 page entries** (N1 236 + N2 25 + N3 8) across `work001/N1/manifest.json`, `work001/N2/manifest.json` and `work001/N3/manifest.json`. All **269 / 269** have a ledger row by `page_id`; **0 missing**. There are 261 unique page IDs because the 8 N2 duplicate entries share page IDs with their N1 entries.
 - Missing pages: **none**.
+
+## Step 2: Duplicate crosscheck
+
+- Duplicate records checked: **95 `DUPLICATE_OF_N1` records**, all in N2. They belong to 8 duplicate pages: `cell assignment .pdf` page 1, `cell mcqs .pdf` pages 1-5, `cell test 1.pdf` page 1 and `cell test 2.pdf` page 1.
+- Resolution rule: each `duplicate_of` string names the N1 canonical page with `N1-` prefix and the same source hash plus page suffix. The canonical record lives in the N1 archive with the same page suffix (`N2-pdf-...` page ID) and the same question number. All 95 targets were resolved uniquely.
+- Fields compared for each pair, exact equality: `question_number`, `stem`, `statements`, `subparts`, `table`, `options` and `marks`. Answer fields checked: none present in any record (the archive schema has no answer field).
+- **Pairs checked: 95. Matching pairs: 95. Pairs that do not match: none.**

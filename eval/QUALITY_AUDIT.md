@@ -443,3 +443,112 @@ Record IDs are `<page_id>-Q<nn>` for the question numbers listed below.
 - Pages outside the 129 sampled pages and the affected pages re-checked here were not re-read in full in this pass; the 627-record `text_layer_pdf` class remains the highest un-audited risk.
 - No ledger page without records entered the sample because the class population is 0.
 - The five `RECOVERY_REQUIRED` records remain unchanged and still wait on better photos.
+
+
+---
+
+## Pass: text-layer PDF word-for-word audit (2026-12-23 to 2026-12-25)
+
+### Scope and method
+
+- Branch `001`; `main` was not touched and nothing was pushed. `plans/FINISH_PLAN.md` was not present in this workspace, so the pass followed the task instructions and the existing ledger.
+- Text-layer class: **44 unique pages from 23 PDFs**, holding **627 `AI_VERIFIED_COMPLETE` records** and **1 `RECOVERY_REQUIRED` record** (`N2-pdf-b3acdbfca14a-p004` Q44). The 95 `DUPLICATE_OF_N1` records that share these page IDs were excluded from the canonical count.
+- Pages live in N1 (39 pages) and N2 (5 pages). Every page and every canonical record was compared **word for word** against the PDF page text and the rendered page image. For each page the preceding and following PDF pages were also checked for spilled or merged options, and question-number sequences were checked for missing questions.
+- Printed spellings and typos were preserved (`Exoctosis`). Cross-page continuations correctly attached to a record were accepted. No missing question, spilled option or merged question was found.
+- Pages were marked in `work001/ledger.jsonl` with `batch="text-layer-pdf-audit"`, `state="question_records"`, `wording_checked="84bed2b"` and `wording_checked_date="2026-12-23"` (44 rows, 628 records; commit `248d2ad`).
+
+### Defects fixed
+
+| Record id | Defect | Serious? | Detail |
+|---|---|---|---|
+| `N1-pdf-b3acdbfca14a-p001-Q05` | Printed spelling not kept | No | Option b had `Exocytosis`; printed page reads `Exoctosis`. Fixed in both N1 and N2; fix commit `84bed2b`. |
+
+- **1 defect fixed on 1 page** (0 serious, 1 non-serious). No other record changed and no question was added.
+- Checked and confirmed correct (not defects): `cell mcq.pdf` Q13/Q47 and `cell mcqs .pdf` Q21/Q33 options attached from the next page; `is matter around us pure .pdf` Q17/Q30/Q37 continuations; Q33 wording; `Science_Class_9_Asexual_Reproduction.pdf` Q20 `[4]` mark; `Science_Class_9_Reproduction_Assignment_2.pdf` Q16 OR wording; `cell assignment.pdf` Q3 table placeholder; `PLANT TISSUE...pdf` Q18 `vacuoles`.
+
+### Validator after this batch
+
+`python3 work001/validate_archive.py`: `pages=269 records=2138`; `statuses={"AI_VERIFIED_COMPLETE": 2038, "DUPLICATE_OF_N1": 95, "RECOVERY_REQUIRED": 5}`; `PASS: all checks passed`.
+
+---
+
+## Pass: photo wording spot check (2026-12-25)
+
+### Scope and method
+
+- The ledger holds **35 photo pages** carrying `wording_checked=98453f5`, not 60. All **35 pages** (25 N1, 2 N2, 8 N3) and their **648 records** were checked at full size against the original page images; the four `RECOVERY_REQUIRED` records on those pages (N1 `a910200a2986` Q13, `97f25af5c948` Q1, `d7d9d4de16ff` Q27; N3 `e9a99443ae51` Q15) were left untouched.
+- Each page was checked for stem, subparts, statements, options, option order, printed marks and question number. No missing question was found.
+
+### Defects per page (all 35 checked pages)
+
+| Page id | Archive | Source image | Records | Defects |
+|---|---|---|---|---:|
+| `N1-img-97d85b4315f7` | N1 | IMG-20260621-WA0025.jpg | 11 | 0 |
+| `N1-img-a910200a2986` | N1 | IMG-20260725-WA0005.jpg | 13 | 0 |
+| `N1-img-23b5db12e320` | N1 | IMG-20260818-WA0002.jpg | 14 | 0 |
+| `N1-img-2fbb28c620ec` | N1 | IMG-20260818-WA0001.jpg | 2 | 0 |
+| `N1-img-97f25af5c948` | N1 | IMG-20260725-WA0009.jpg | 9 | 1 |
+| `N1-img-9a55bc6dfdc7` | N1 | IMG-20260725-WA0012.jpg | 5 | 0 |
+| `N1-img-2643cc5737f6` | N1 | IMG-20260921-WA0013.jpg | 1 | 0 |
+| `N1-img-51eb12d9be02` | N1 | IMG-20260917-WA0031.jpg | 12 | 0 |
+| `N1-img-57d3a6b4f40c` | N1 | IMG-20260924-WA0000.jpg | 50 | 0 |
+| `N1-img-595ac1e62f28` | N1 | IMG-20261010-WA0002.jpg | 15 | 0 |
+| `N1-img-5ae2c55ccdf9` | N1 | IMG-20261128-WA0033.jpg | 1 | 0 |
+| `N1-img-5e194b0f754a` | N1 | IMG-20260921-WA0014.jpg | 1 | 0 |
+| `N1-img-74fb7be7f9cb` | N1 | IMG-20260917-WA0028.jpg | 15 | 0 |
+| `N1-img-7ea718b94c30` | N1 | IMG-20261023-WA0003.jpg | 21 | 1 |
+| `N1-img-83951dd0e1ab` | N1 | IMG-20260924-WA0038.jpg | 50 | 0 |
+| `N1-img-9a6a36005a32` | N1 | IMG-20260921-WA0017.jpg | 20 | 0 |
+| `N1-img-a392052e667c` | N1 | IMG-20261017-WA0001.jpg | 20 | 0 |
+| `N1-img-b65b0fc368e9` | N1 | IMG-20261128-WA0032.jpg | 1 | 0 |
+| `N1-img-c04e8f629555` | N1 | IMG-20261009-WA0002.jpg | 50 | 2 |
+| `N1-img-c4c98e5c8265` | N1 | IMG-20261023-WA0002.jpg | 19 | 0 |
+| `N1-img-d24e07afc605` | N1 | IMG-20260917-WA0027.jpg | 18 | 0 |
+| `N1-img-d7d9d4de16ff` | N1 | IMG-20260917-WA0030.jpg | 9 | 0 |
+| `N1-img-dc0770119964` | N1 | IMG-20260921-WA0012.jpg | 1 | 0 |
+| `N1-img-e878846a823c` | N1 | IMG-20261014-WA0000.jpg | 43 | 4 |
+| `N1-img-fabc195210a0` | N1 | IMG-20260924-WA0001.jpg | 50 | 0 |
+| `N2-img-c936455aaea2` | N2 | IMG-20260609-WA0000.jpg | 11 | 0 |
+| `N2-img-fb91c3c2e968` | N2 | IMG-20260923-WA0024.jpg | 30 | 0 |
+| `N3-img-3d036b9c7cbc` | N3 | IMG-20261202-WA0004.jpg | 17 | 0 |
+| `N3-img-40ce8c712919` | N3 | IMG-20261210-WA0003.jpg | 3 | 0 |
+| `N3-img-56b3d5124c21` | N3 | IMG-20261201-WA0004.jpg | 50 | 0 |
+| `N3-img-7ebe42949891` | N3 | IMG-20261202-WA0002.jpg | 21 | 1 |
+| `N3-img-7f6108e76c50` | N3 | IMG-20261202-WA0001.jpg | 19 | 0 |
+| `N3-img-aa9b4978c42c` | N3 | IMG-20261202-WA0005.jpg | 7 | 0 |
+| `N3-img-b0be9d3046f7` | N3 | IMG-20261211-WA0003.jpg | 24 | 0 |
+| `N3-img-e9a99443ae51` | N3 | IMG-20261202-WA0003.jpg | 15 | 0 |
+
+- **9 records fixed across 5 pages: 3 serious and 6 non-serious.** The other 30 pages gave 0 defects. Ledger counts were corrected on 2 pages (`N1-img-74fb7be7f9cb` 14 -> 15 records, Q28-Q42; `N1-img-e878846a823c` 42 -> 43 records, Q1-Q43).
+
+| Record id | Defect | Serious? | Fix |
+|---|---|---|---|
+| `N1-img-7ea718b94c30-Q24` | All four options wrong | Yes | Restored printed options: (a) 18 to 19 years, (b) 13 to 14 years, (c) 10 to 12 years, (d) 16 to 18 years. |
+| `N3-img-7ebe42949891-Q24` | All four options wrong (same page image) | Yes | Same printed options restored. |
+| `N1-img-c04e8f629555-Q47` | Wrong stem word | Yes | `invasive plants?` -> printed `invasive species?`. |
+| `N1-img-c04e8f629555-Q14` | Capitalization | No | `Hydra?` -> printed lowercase `hydra?`. |
+| `N1-img-e878846a823c-Q10` | Spelling | No | `fertilization` -> printed `fertilisation`. |
+| `N1-img-e878846a823c-Q17` | Spelling | No | `fertilization` -> printed `fertilisation`. |
+| `N1-img-e878846a823c-Q24` | Spelling | No | `fertilization` -> printed `fertilisation`. |
+| `N1-img-e878846a823c-Q43` | Punctuation | No | Removed colon after `basis of` to match print. |
+| `N1-img-97f25af5c948-Q02` | Option punctuation | No | Restored printed periods in options A `Salt.` and B `Sand.`. |
+
+- `N1-img-c04e8f629555-Q08` reads `examplees` on the printed sheet and was kept as printed (not a defect).
+- Photo fix commit: `a785e24` (17 files). Ledger rows for all 35 pages were marked `photo_spot_check_date="2026-12-25"`, `photo_spot_check_defects` and `wording_checked="a785e24"`; ledger committed in `56ce82f`.
+
+---
+
+## Recovery package for Vishnu (2026-12-25)
+
+- Committed on branch `001`: `recovery/RECOVERY_PACKAGE_2026-12-25.zip` (3,807,837 bytes; 10 files; commit `56ce82f`).
+- Contents: `README.txt` naming each file, record and exact cut/missing part; six original JPG page images (`IMG-20261202-WA0003.jpg`, `IMG-20260917-WA0030.jpg`, `IMG-20260725-WA0005.jpg`, `IMG-20260725-WA0009.jpg`, `IMG-20261023-WA0003.jpg`, `IMG-20260917-WA0028.jpg`); rendered `cell_mcqs_p004.png` and `cell_mcqs_p005.png`; and the original `cell mcqs .pdf`.
+- Covers the five blocked records — N3 Revision Exercise Q15 options (c)/(d), `cell mcqs .pdf` Q44 option (d), Pradeep Chem page 2/46 Q27 options, N1 `IMG-20260725-WA0005.jpg` Section B Q1 cut after (b), N1 `IMG-20260725-WA0009.jpg` Q1 top cut — and the three cut-edge pages: Biology Q41-Q42 (`IMG-20261023-WA0003.jpg`), Chemistry facing pages Q9-Q18 and Q25-Q28 (`IMG-20260917-WA0028.jpg`), and Chem 2/46 Q28-Q32 (`IMG-20260917-WA0030.jpg`, same photo as Q27).
+- The five `RECOVERY_REQUIRED` records remain outside the complete archive and unchanged.
+
+### Validator after all fixes
+
+`python3 work001/validate_archive.py` result:
+
+- `pages=269 records=2138`
+- `statuses={"AI_VERIFIED_COMPLETE": 2038, "DUPLICATE_OF_N1": 95, "RECOVERY_REQUIRED": 5}`
+- `PASS: all checks passed`

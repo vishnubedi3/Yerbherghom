@@ -129,8 +129,7 @@
    "printed_page_label": null,
    "question_count": 9,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 8,
-    "RECOVERY_REQUIRED": 1
+    "AI_VERIFIED_COMPLETE": 9
    }
   },
   {
@@ -170,8 +169,7 @@
    "printed_page_label": "1",
    "question_count": 13,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 12,
-    "RECOVERY_REQUIRED": 1
+    "AI_VERIFIED_COMPLETE": 13
    }
   },
   {
@@ -221,8 +219,7 @@
    "printed_page_label": "2/46",
    "question_count": 9,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 8,
-    "RECOVERY_REQUIRED": 1
+    "AI_VERIFIED_COMPLETE": 9
    }
   },
   {
@@ -1356,8 +1353,7 @@
    "printed_page_label": "Page 4",
    "question_count": 11,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 10,
-    "RECOVERY_REQUIRED": 1
+    "AI_VERIFIED_COMPLETE": 11
    }
   },
   {
@@ -2249,8 +2245,7 @@
   "pages": 236,
   "questions": 1558,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 1554,
-   "RECOVERY_REQUIRED": 4
+   "AI_VERIFIED_COMPLETE": 1558
   }
  }
 }

@@ -10,9 +10,10 @@
  "figure_reference": null,
  "page_notes": [
   "Printed textbook page 2/46, Pradeep's Science: Chemistry. Q19-Q26 transcribed with all options from page image.",
-  "Q27 statements I-IV visible; options cut off at bottom edge, marked RECOVERY_REQUIRED. Right-column Q28-Q32 are cut off at photo edge (partial lines only).",
+  "Q27 statements I-IV are visible on IMG-20260917-WA0030.jpg; statement (V) and options (A)-(D) continue at the top of page 2/47, read from IMG-20260917-WA0028.jpg page 2/47. Right-column Q28-Q32 are cut at the photo edge (partial lines only).",
   "Top of page shows Q18 continuation and options for Q18 (recorded on N1-img-d24e07afc605).",
-  "Quality audit wording check 2026-12-23: printed page label set to 2/46."
+  "Quality audit wording check 2026-12-23: printed page label set to 2/46.",
+  "Evidence audit 2026-12-26: Q27 closed as AI_VERIFIED_COMPLETE from IMG-20260917-WA0028.jpg page 2/47."
  ],
  "questions": [
   {
@@ -97,9 +98,14 @@
   },
   {
    "n": 27,
-   "stem": "In which of the following chemical changes, the physical state of the substance also undergoes change ? (I) Burning of magnesium ribbon (II) Heating of iron and sulphur together (III) Burning of carbon (IV) Electrolysis of water",
-   "status": "RECOVERY_REQUIRED",
-   "check_note": "The options (a)-(d) for Q27 are not visible in the photo; the page is cut off below statement IV. Needs a fuller photo of page 2/46."
+   "stem": "In which of the following chemical changes, the physical state of the substance also undergoes change ? (I) Burning of magnesium ribbon (II) Heating of iron and sulphur together (III) Burning of carbon (IV) Electrolysis of water (V) Heating mercuric oxide",
+   "check_note": "Statement (V) and options (A)-(D) continue at the top of page 2/47, read from IMG-20260917-WA0028.jpg page 2/47. Right-column Q28-Q32 on page 2/46 are cut at the photo edge and not stored.",
+   "options": {
+    "A": "(I), (II), (V)",
+    "B": "(I), (III), (IV)",
+    "C": "(III), (IV), (V)",
+    "D": "(II), (IV), (V)"
+   }
   }
  ]
 }

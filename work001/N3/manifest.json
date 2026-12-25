@@ -71,8 +71,7 @@
    "printed_page_label": null,
    "question_count": 15,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 14,
-    "RECOVERY_REQUIRED": 1
+    "AI_VERIFIED_COMPLETE": 15
    }
   }
  ],
@@ -80,8 +79,7 @@
   "pages": 8,
   "questions": 156,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 155,
-   "RECOVERY_REQUIRED": 1
+   "AI_VERIFIED_COMPLETE": 156
   },
   "non_question_notes": "recorded in page notes of each page text; not questions"
  }

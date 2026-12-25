@@ -11,8 +11,9 @@
  "page_notes": [
   "Continuation of 'Choose the correct option from the given options. [45]'.",
   "Top of page holds options a–d of Q33 from page 3; they are not a question on this page.",
-  "Q44 prints only options a, b and c. Option d is not printed on this page or page 5.",
-  "Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records."
+  "Q44 prints only options a, b and c; page 4 ends after (c) and page 5 starts at Q45. Q44 is complete as printed.",
+  "Same source file also appears in N2 as a byte-identical copy; N1 is the canonical archive for these records.",
+  "Evidence audit 2026-12-26: Q44 complete as printed with options (a), (b) and (c)."
  ],
  "questions": [
   {
@@ -122,11 +123,9 @@
    "options": {
     "a": "Chloroplasts-chlorophyll.",
     "b": "Elaioplasts-starch.",
-    "c": "Amylosplasts-carbohydrates.",
-    "d": null
+    "c": "Amylosplasts-carbohydrates."
    },
-   "status": "RECOVERY_REQUIRED",
-   "check_note": "Option (d) is not printed on page 4 or page 5 of this PDF. It must be recovered from another copy of the sheet."
+   "check_note": "Page 4 ends after option (c); page 5 starts at Q45. The sheet prints only options (a), (b) and (c) for Q44; no option (d) is printed."
   }
  ]
 }

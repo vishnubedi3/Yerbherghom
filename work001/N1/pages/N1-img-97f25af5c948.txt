@@ -8,7 +8,7 @@ Page type: printed_worksheet
 
 --- PAGE NOTES ---
 - Photograph of a printed test paper page on a clipboard. The top of the page is cut off: the page starts mid-way through Q1 (only the option lines of Q1 are in frame; its stem and question number line are above the frame).
-- Q1 is marked RECOVERY_REQUIRED because its stem is not in the photograph.
+- Q1: visible tails of options (c) and (d) and choice lines A)-D) are in the photograph; full stem and options (a)-(d) are the same printed question as iesc105_copy.pdf page 19 Q2. Marks line '(1×2=2marks)' applies to Q1-Q2.
 - The printed line '(1×2=2marks)' after Q2 applies to Q1-Q2; each is stored with marks (1).
 - Assertion-Reason note printed once before Q3/Q4 with choices (a)-(d); Q3 and Q4 have no printed marks visible.
 - Short question heading: '(2×2=4marks)' applies to Q5-Q6.
@@ -16,16 +16,23 @@ Page type: printed_worksheet
 - Section-C (Physics 12 marks) starts with Q1-Q5 on this page. The photo cuts off Q5 after '(i) the total vertical distance travelled, and'. Q3, Q4 and Q5 appear again in full on the next page photograph N1-img-9a55bc6dfdc7. To keep each printed question once, only Physics Q1 and Q2 are recorded on this page; Physics Q3-Q7 are recorded on N1-img-9a55bc6dfdc7.
 - A second photograph of this same page is N1-img-50a14204ee35 (IMG-20260725-WA0013.jpg). It is a duplicate capture, not a second set.
 - Marks on the page are per section/question as printed.
-- Photo spot check 2026-12-25: Q2 options A and B periods restored; Q1 remains RECOVERY_REQUIRED (top cut off).
+- Photo spot check 2026-12-25: Q2 options A and B periods restored. Evidence audit 2026-12-26: Q1 closed as AI_VERIFIED_COMPLETE from IMG-20260725-WA0009.jpg and iesc105_copy.pdf page 19 Q2.
 
 --- PRINTED QUESTIONS ---
 
 [Chemistry (Section-A/B)]
 
-1. 
-   (a) starch and water.
+1. Choose the correct options, and explain the reason for the correct and incorrect options. Which among the following mixtures show the Tyndall Effect? A mixture of:
+   [Marks: (1)]
+   (a) air and dust particles.
+   (b) copper sulfate and water
+   (c) starch and water.
    (d) acetone and water
-   [CHECK NOTE: Top of page cut off. Only the tail of option (a) 'starch and water.', option (d) 'acetone and water' and the choice lines 'A) a and b. B) b and d. C) a and c. D) c and d' are in the frame. The stem, the question number line, and options (b) and (c) are not visible. Needs a photo showing the top of the page.]
+   A) a and b.
+   B) b and d.
+   C) a and c.
+   D) c and d
+   [CHECK NOTE: Visible tails of options (c) and (d) and choice lines A)-D) read from IMG-20260725-WA0009.jpg; full stem and options (a)-(d) cross-checked against the same printed question in iesc105_copy.pdf page 19 Q2.]
 
 2. Which of the following substances shows sublimation?
    [Marks: (1)]

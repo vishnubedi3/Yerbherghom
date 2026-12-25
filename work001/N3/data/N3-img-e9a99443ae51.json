@@ -10,9 +10,9 @@
  "figure_reference": null,
  "page_notes": [
   "Section heading: A. Objective Type Questions (1 Mark each). Subheading: I. Multiple Choice Questions. Bullet: NCERT Exemplar Problems:.",
-  "Right column is partly cut at the right page edge in the photograph. Q15 shows only options (a) and (b); options (c) and (d) are not in the frame.",
+  "Right column is partly cut at the right page edge in IMG-20261202-WA0003.jpg; Q15 options (a) and (b) are visible there. Options (c) and (d) are read from IMG-20261202-WA0004.jpg page 3/53.",
   "Q14 option (b) is printed as '(ii) and iv' without parentheses around iv; copied as printed.",
-  "Quality audit wording check 2026-12-23: Q14 option b punctuation corrected; Q15 remains RECOVERY_REQUIRED (options c/d cut off)."
+  "Quality audit wording check 2026-12-23: Q14 option b punctuation corrected. Evidence audit 2026-12-26: Q15 options (c) and (d) read from IMG-20261202-WA0004.jpg page 3/53; Q15 closed as AI_VERIFIED_COMPLETE."
  ],
  "questions": [
   {
@@ -180,11 +180,10 @@
    "options": {
     "a": "Pollen grain and upper surface of stigma",
     "b": "Pollen grain on upper surface of stigma and ovule",
-    "c": null,
-    "d": null
+    "c": "Pollen grain in anther and upper surface of stigma",
+    "d": "Upper surface of stigma and lower part of style"
    },
-   "status": "RECOVERY_REQUIRED",
-   "check_note": "Options (c) and (d) are cut off at the right edge of the photograph; they must be read from a full-width photo before verification."
+   "check_note": "Options (c) and (d) read from full-width photo IMG-20261202-WA0004.jpg page 3/53; options (a) and (b) match IMG-20261202-WA0003.jpg."
   }
  ]
 }

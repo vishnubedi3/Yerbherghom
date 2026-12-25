@@ -17,7 +17,7 @@ The cloud workspace for this chat did not contain a checked-out repository at co
 - Pages: **269** (N1 236, N2 25, N3 8)
 - Records: **2,138** (N1 1,558, N2 424, N3 156)
 - Evidence rows: **2,407** (269 page rows + 2,138 record rows)
-- Page results: **261 match**, **5 fixed**, **3 gap**
+- Page results: **261 match**, **6 fixed**, **2 gap** (gap 3 closed by cross-reference in the follow-up gap search; see `eval/GAP_SEARCH_2026-12-26.md`)
 - Record results: **2,132 match**, **6 fixed**
 - Statuses after fixes: `AI_VERIFIED_COMPLETE`: **2,043**; `DUPLICATE_OF_N1`: **95**; `RECOVERY_REQUIRED`: **0**
 
@@ -51,15 +51,15 @@ The cloud workspace for this chat did not contain a checked-out repository at co
 
 2. `N1-img-74fb7be7f9cb` — `IMG-20260917-WA0028.jpg`, Chemistry page 2/47: Q28-Q42 are complete and match the stored records. Facing-page Q9-Q18 and Q25-Q28 are cut partial lines at the photo edge. Gap: facing-page Q9-Q18 and Q25-Q28 not stored. A fuller photo of the facing page would be needed to show them.
 
-3. `N1-img-d7d9d4de16ff` — `IMG-20260917-WA0030.jpg`, Chemistry page 2/46: Q19-Q27 match the stored records after the Q27 fix. Right-column Q28-Q32 are cut partial lines at the right edge. Gap: Q28-Q32 not stored. A fuller photo of page 2/46 right column would be needed to show them.
+3. `N1-img-d7d9d4de16ff` — `IMG-20260917-WA0030.jpg`, Chemistry page 2/46: Q19-Q27 match the stored records after the Q27 fix. Right-column Q28-Q32 are cut partial lines at the right edge. **Closed on follow-up search:** these cut lines are the left column of facing page 2/47, shown fully in `IMG-20260917-WA0028.jpg` and already stored as `N1-img-74fb7be7f9cb-Q28` to `Q32`. No question is missing.
 
 ## Gaps found
 
 - `N1-img-7ea718b94c30`: Q41, Q42 — cut at right edge of `IMG-20261023-WA0003.jpg` (Biology page 3/38).
 - `N1-img-74fb7be7f9cb`: facing-page Q9-Q18 and Q25-Q28 — cut at photo edge of `IMG-20260917-WA0028.jpg`.
-- `N1-img-d7d9d4de16ff`: Q28-Q32 — cut at right edge of `IMG-20260917-WA0030.jpg` (Chemistry page 2/46).
+- `N1-img-d7d9d4de16ff`: Q28-Q32 — closed by cross-reference to `IMG-20260917-WA0028.jpg` and records `N1-img-74fb7be7f9cb-Q28` to `Q32` (see `eval/GAP_SEARCH_2026-12-26.md`).
 
-No record is `RECOVERY_REQUIRED`. The three gaps above are cut-edge partial questions outside the stored records, not partial stored records.
+No record is `RECOVERY_REQUIRED`. The two remaining gaps above are cut-edge partial questions outside the stored records, not partial stored records.
 
 ## Fixes made
 

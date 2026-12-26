@@ -56,7 +56,7 @@ These five records are **outside** the complete archive and wait for better imag
 
 These are noted cut edges, not blocked records; they need fuller photos only if those questions are wanted:
 
-1. Biology Q41-Q42 — `N1-img-7ea718b94c30` (Pradeep's Science: Biology 10, page 3/38; `IMG-20261023-WA0003.jpg`). Q41-Q42 are cut off at the right edge.
+1. Biology Q41-Q42 — `N1-img-7ea718b94c30` (Pradeep's Science: Biology 10, page 3/38; `IMG-20261023-WA0003.jpg`). Q41-Q42 are cut off at the right edge. Out of scope by owner decision (2026-12-26). Closed; no photo needed.
 2. Chemistry facing pages Q9-Q18 and Q25-Q28 — `N1-img-74fb7be7f9cb` (Is Matter Around Us Pure?, page 2/47; `IMG-20260917-WA0028.jpg`). Those facing-page questions are cut off at the photo edge.
 3. Chem 2/46 Q28-Q32 — `N1-img-d7d9d4de16ff` (Pradeep's Science: Chemistry, page 2/46; `IMG-20260917-WA0030.jpg`). Right-column Q28-Q32 are cut off at the right photo edge.
 

@@ -4,12 +4,13 @@
 
 | Gap | Page row | Source photo | Missing printed questions | Result | Source that closes it |
 |---|---|---|---|---|---|
-| 1 | `N1-img-7ea718b94c30` (printed page 3/38, Pradeep's Science: Biology 10) | `IMG-20261023-WA0003.jpg` (`7ea718b94c304303f01b904b83a6b4a43058905c898a7b1883f2e1c56980fde3`) | Q41, Q42 | **OPEN** — no held source shows either question fully | None held |
+| 1 | `N1-img-7ea718b94c30` (printed page 3/38, Pradeep's Science: Biology 10) | `IMG-20261023-WA0003.jpg` (`7ea718b94c304303f01b904b83a6b4a43058905c898a7b1883f2e1c56980fde3`) | Q41, Q42 | **CLOSED — out of scope by owner decision** (2026-12-26). No fuller photo will be supplied; no photo needed | Owner decision — out of scope |
 | 2 | `N1-img-74fb7be7f9cb` (printed page 2/47, Pradeep's Science: Chemistry) | `IMG-20260917-WA0028.jpg` (`74fb7be7f9cbaef0d30b0d33974c8c49e728233bd8f2fcbc710e3d8b9ba8b7cc`) | Facing-page Q9-Q18 and Q25-Q28 | **OPEN** — no held source shows any of these questions fully | None held |
 | 3 | `N1-img-d7d9d4de16ff` (printed page 2/46, Pradeep's Science: Chemistry) | `IMG-20260917-WA0030.jpg` (`d7d9d4de16ffb6bb8ec27f0e475da735ed580e6da647645cd6f0e24f7ae02351`) | Cut-edge Q28-Q32 | **CLOSED by cross-reference** — Q28-Q32 are printed in the left column of facing page 2/47, shown fully in `IMG-20260917-WA0028.jpg`, and already stored as `N1-img-74fb7be7f9cb-Q28` to `Q32` | `IMG-20260917-WA0028.jpg`, sha256 `74fb7be7f9cbaef0d30b0d33974c8c49e728233bd8f2fcbc710e3d8b9ba8b7cc`, page id `N1-img-74fb7be7f9cb` |
 
-- **Gaps closed: 1 of 3.**
-- **Gaps still open: 2 of 3 (gap 1 and gap 2).**
+- **Gaps closed: 2 of 3.** Gap 1 is closed as out of scope by owner decision. Gap 3 is closed by cross-reference.
+- **Gaps still open: 1 of 3 (gap 2).**
+- **Owner ruling, 2026-12-26:** gap 1 (Biology 3/38 Q41-Q42) is out of scope. No fuller photo will be supplied for it. Gap 1 is closed as out of scope and needs no photo. Gap 2 stays open.
 - No question was guessed, completed from memory, or given an invented option.
 
 ## Scope and method
@@ -45,6 +46,10 @@
 | `needed3/IMG-20261210-WA0003.jpg` | `40ce8c712919477990c69fa687b91b43255940cf05d1ecc50679c23fcd042d43` | Practice Exercise 3A (`N3-img-40ce8c712919`), Q1-Q3; the page reference `3/40` is only a solution-file cross-reference. Not Q41/Q42. |
 | `needed3/IMG-20261211-WA0003.jpg` | `b0be9d3046f7fd55e67f3c87f6d580b2953c1b5699f08d01e763555d0d400b61` | MTG CBSE Question Bank Science Class-10 page 144 (`N3-img-b0be9d3046f7`). Different book/page; not Q41/Q42. |
 | `needed3/IMG-20261201-WA0004.jpg` | `56b3d5124c21206ad951a6a769ca71db1395721f3438184e224de80329308d2f` | Rudraksha Academy Reproduction assignment Q1-Q50 (`N3-img-56b3d5124c21`). Different assignment page; not Pradeep's Biology page 3/38/3/39. |
+
+### Owner ruling (2026-12-26)
+
+Gap 1 (Biology 3/38 Q41-Q42, `N1-img-7ea718b94c30`, `IMG-20261023-WA0003.jpg`) is **out of scope by owner decision**. No fuller photo will be supplied for it. Gap 1 is **closed** as out of scope and **needs no photo**. No record is added for Q41 or Q42.
 
 ### Conclusion for gap 1
 
@@ -98,7 +103,7 @@ The cut lines at the right edge of `IMG-20260917-WA0030.jpg` are the left column
 ## Evidence row update
 
 - `eval/evidence_audit.jsonl` page row `N1-img-d7d9d4de16ff` changed from `result: gap` to `result: fixed`, with `closed_by_source: IMG-20260917-WA0028.jpg`, `closed_by_page_id: N1-img-74fb7be7f9cb` and `closed_by_records: N1-img-74fb7be7f9cb-Q28` to `Q32`.
-- Page rows `N1-img-7ea718b94c30` and `N1-img-74fb7be7f9cb` stay `result: gap` with the exact missing questions above.
+- Gap 1 page row `N1-img-7ea718b94c30` stays `result: gap` in `eval/evidence_audit.jsonl` because it is out of scope by owner decision, not recovered. Gap 2 page row `N1-img-74fb7be7f9cb` stays `result: gap` and gap 2 is still open.
 
 ## Appendix A — every file physically present under `archives/src`
 
@@ -184,7 +189,7 @@ All 166 files were included in the search. SHA-256 is computed from the held fil
 | `needed1/IMG-20261021-WA0020.jpg` | `d58af0183dd8a1f73861475e51997aa035f20c0c8e35a21fd685ffab1cc56e88` | Handwritten Rudraksha Academy How do organisms reproduce Q1-29. Handwritten notes, no printed questions. |
 | `needed1/IMG-20261023-WA0001.jpg` | `d773ee8a6b5c65b4698b5ae97b18ceacf322e9729b653c5fc0a743546197271a` | Handwritten Rudraksha Academy Sexual Reproduction Q1-19. Handwritten notes, no printed questions. |
 | `needed1/IMG-20261023-WA0002.jpg` | `c4c98e5c8265d2d3e5f07d5ae74eea4d965ce62fa92c872ac520e365c9d194d3` | Printed Pradeep's Science: Biology 10 page 3/37 MCQs Q1-Q19 recorded with options. |
-| `needed1/IMG-20261023-WA0003.jpg` | `7ea718b94c304303f01b904b83a6b4a43058905c898a7b1883f2e1c56980fde3` | Printed Pradeep's Science: Biology 10 page 3/38. MCQs Q20-Q40 transcribed from page image with options; Q41-Q42 cut off at photo edge (need fuller photo). |
+| `needed1/IMG-20261023-WA0003.jpg` | `7ea718b94c304303f01b904b83a6b4a43058905c898a7b1883f2e1c56980fde3` | Printed Pradeep's Science: Biology 10 page 3/38. MCQs Q20-Q40 transcribed from page image with options; Q41-Q42 cut off at photo edge; out of scope by owner decision (2026-12-26), no photo needed. |
 | `needed1/IMG-20261023-WA0004.jpg` | `02681a08a4fd9314222b3d6b21634fcb5b4ac9bff49b6836e0b7f8dba92ec4d1` | Handwritten answer list for an assignment (answers A-D for Q1-Q50). Handwritten answers only, no printed questions. |
 | `needed1/IMG-20261028-WA0004.jpg` | `e4ec789aecbd054bb1f6d175379ee88dad9bd3b96f1aa4a4b484acbe73162bbb` | Handwritten molecular masses worksheet (Rudraksha Academy) with list of formulas and atomic masses. Handwritten notes, no printed questions. |
 | `needed1/IMG-20261028-WA0005.jpg` | `fe17447342ffe43b14bd50606c6228fe3efa8835a692122012655cf365b9058d` | Handwritten Rudraksha Academy molecular mass worksheet with formulas and atomic masses. Handwritten notes, no printed questions. |

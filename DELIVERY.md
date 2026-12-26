@@ -62,7 +62,7 @@ These are noted cut edges, not blocked records; they need fuller photos only if 
 
 ## Recovery package
 
-`recovery/RECOVERY_PACKAGE_2026-12-25.zip`
+`recovery/RECOVERY_PACKAGE_2026-12-26.zip`
 
 The zip holds the original page images and a `README.txt` that names each file, record and missing part.
 

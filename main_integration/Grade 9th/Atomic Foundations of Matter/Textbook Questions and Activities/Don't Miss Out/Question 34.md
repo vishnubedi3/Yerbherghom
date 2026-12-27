@@ -1,0 +1,1 @@
+Zinc reacts with dilute hydrochloric acid to form zinc chloride and hydrogen gas. Zinc + Hydrochloric acid (dilute) → Zinc chloride + Hydrogen Design and perform an experiment to test the hypothesis that mass is conserved during this chemical reaction. You may use a set-up different from the one shown in Activity 9.2.

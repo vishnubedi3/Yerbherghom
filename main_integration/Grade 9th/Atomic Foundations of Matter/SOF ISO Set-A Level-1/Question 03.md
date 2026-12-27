@@ -1,0 +1,1 @@
+In CO₂ molecule, the ratio of the number of carbon atoms to oxygen atoms and the corresponding mass ratio of carbon to oxygen are, respectively (a) 1 : 2 and 3 : 8 (b) 2 : 1 and 8 : 3 (c) 2 : 1 and 3 : 8 (d) 1 : 2 and 8 : 3

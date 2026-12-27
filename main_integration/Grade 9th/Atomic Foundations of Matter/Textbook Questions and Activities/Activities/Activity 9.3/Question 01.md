@@ -1,0 +1,1 @@
+Samples of camphor, sodium chloride, copper sulfate, sugar and naphthalene are tried in water, kerosene and petrol, and are then tested for electrical conductivity in the solid state and in water. Record your observations in Table 9.2.

@@ -1,0 +1,1 @@
+When 4.2g of sodium bicarbonate, NaHCO3 is added to a solution of acetic acid (CH3COOH) weighing 10.0g, it is observed that 2.2g of CO2 is released to the atmosphere. The residue left is found to weigh 12.0g. Show that the observations are in agreement with the law of conservation of mass.

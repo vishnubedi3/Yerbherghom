@@ -1,0 +1,1 @@
+Which of the following statement is always correct ? (a) an atom has equal number of electrons and protons (b) an atom has equal number of electrons and neutrons (c) an atom has equal number of protons and neutrons (d) an atom has equal number of electrons, protons and neutrons

@@ -1,0 +1,1 @@
+The given figure shows two forces, F_p and F_q, displacing an object by the same distance d along a horizontal track. If the total work done on the object in both cases is equal, what is the ratio of forces F_p and F_q? (a) 1/√3 (b) 1/√2 (c) 1/√5 (d) 1/2

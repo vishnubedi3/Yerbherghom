@@ -1,0 +1,1 @@
+During the discussion in class, Rohan gives a statement that, “A tissue is a group of similar cells performing similar functions”. But Rajiv counter argues that, “this is true in case of simple tissues but little different in case of complex tissues”. Provide your explanation in view of the discussion in class.

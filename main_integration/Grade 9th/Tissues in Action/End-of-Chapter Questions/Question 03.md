@@ -1,0 +1,1 @@
+Why are the epithelial tissues that line an animal’s internal organs usually only one or a few cells thick? (i) To store food efficiently. (ii) To provide maximum strength. (iii) To allow quick exchange of materials across them. (iv) To reduce friction.

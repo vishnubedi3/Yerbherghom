@@ -1,0 +1,1 @@
+You can perform these two jumps (Fig. 3.21): Straight-leg jump — keep knees and ankles stiff. Normal jump — bend knees and ankles naturally. How did your ankle, knee and hip positions differ between the two jumps?

@@ -1,0 +1,1 @@
+Aamrapali observed that a young mango sapling’s stem bends flexibly during monsoon winds and does not break. Which tissue is responsible for this flexibility? Predict and provide your explanation of the impact if the existing tissue was replaced by sclerenchyma.

@@ -5,12 +5,13 @@
 | Gap | Page row | Source photo | Missing printed questions | Result | Source that closes it |
 |---|---|---|---|---|---|
 | 1 | `N1-img-7ea718b94c30` (printed page 3/38, Pradeep's Science: Biology 10) | `IMG-20261023-WA0003.jpg` (`7ea718b94c304303f01b904b83a6b4a43058905c898a7b1883f2e1c56980fde3`) | Q41, Q42 | **CLOSED — out of scope by owner decision** (2026-12-26). No fuller photo will be supplied; no photo needed | Owner decision — out of scope |
-| 2 | `N1-img-74fb7be7f9cb` (printed page 2/47, Pradeep's Science: Chemistry) | `IMG-20260917-WA0028.jpg` (`74fb7be7f9cbaef0d30b0d33974c8c49e728233bd8f2fcbc710e3d8b9ba8b7cc`) | Facing-page Q9-Q18 and Q25-Q28 | **OPEN** — no held source shows any of these questions fully | None held |
+| 2 | `N1-img-74fb7be7f9cb` (printed page 2/47, Pradeep's Science: Chemistry) | `IMG-20260917-WA0028.jpg` (`74fb7be7f9cbaef0d30b0d33974c8c49e728233bd8f2fcbc710e3d8b9ba8b7cc`) | Facing-page Q9-Q18 and Q25-Q28 | **OPEN** — owner ruled 2026-12-26 that these questions stay in scope; the recovery check found no full-page match and no full text, so 0 of 14 recovered. See `eval/FACING_PAGE_RECOVERY_2026-12-26.md` | None; no record recovered |
 | 3 | `N1-img-d7d9d4de16ff` (printed page 2/46, Pradeep's Science: Chemistry) | `IMG-20260917-WA0030.jpg` (`d7d9d4de16ffb6bb8ec27f0e475da735ed580e6da647645cd6f0e24f7ae02351`) | Cut-edge Q28-Q32 | **CLOSED by cross-reference** — Q28-Q32 are printed in the left column of facing page 2/47, shown fully in `IMG-20260917-WA0028.jpg`, and already stored as `N1-img-74fb7be7f9cb-Q28` to `Q32` | `IMG-20260917-WA0028.jpg`, sha256 `74fb7be7f9cbaef0d30b0d33974c8c49e728233bd8f2fcbc710e3d8b9ba8b7cc`, page id `N1-img-74fb7be7f9cb` |
 
 - **Gaps closed: 2 of 3.** Gap 1 is closed as out of scope by owner decision. Gap 3 is closed by cross-reference.
 - **Gaps still open: 1 of 3 (gap 2).**
 - **Owner ruling, 2026-12-26:** gap 1 (Biology 3/38 Q41-Q42) is out of scope. No fuller photo will be supplied for it. Gap 1 is closed as out of scope and needs no photo. Gap 2 stays open.
+- **Owner ruling, 2026-12-26 (second ruling):** gap 2 (Chemistry facing-page Q9-Q18 and Q25-Q28) is in scope. The held photos are good enough. Recovery must come from the held photos; no new photo is needed. The recovery check (see `eval/FACING_PAGE_RECOVERY_2026-12-26.md`) recovered 0 of 14 from the held photos. Gap 2 stays open.
 - No question was guessed, completed from memory, or given an invented option.
 
 ## Scope and method
@@ -79,9 +80,19 @@ The visible fragments of these facing/background lines are not complete question
 | `ch9.pdf` | `8b9cb34460ccbf3529d91829919fd4016cb47758a1b550ddafb1c8232c6ab400` | 52 archived pages, Chapter 9 `Atomic Foundations of Matter` question bank. Different chapter/book; no mixture Q9-Q18/Q25-Q28 text. |
 | `Class_9_Science_Worksheet_Unit_5_Unit_8_NCERT.pdf` | `b2133fd1ffd53426656eee69143ced6c26ef95ee17cc0254c472e25c0a0ea26b` | 2 archived pages of NCERT worksheet; different worksheet, not Pradeep page 2/47 facing page. |
 
+### Recovery check (2026-12-26, second owner ruling)
+
+Per-number fragments, pixel boxes and the comparison table are in `eval/FACING_PAGE_RECOVERY_2026-12-26.md`.
+
+- The cut facing page is a short-answer page (numbering Q4-Q29). It is not the same page as the four full MCQ pages we hold: 2/45 (`IMG-20260917-WA0027.jpg`, Q1-Q18), 2/46 (`IMG-20260917-WA0030.jpg`, Q19-Q27), 2/47 (`IMG-20260917-WA0028.jpg`, Q28-Q42) and 2/48 (`IMG-20260917-WA0031.jpg`, Q43-Q54).
+- For every number 9-18 and 25-28, the same-numbered question on the full pages is a different question (MCQ). No wording match exists. No full-page question matches the cut page wording under any other number either.
+- All 14 numbers stay missing. Fragments: Q9 `What difference in the pro[cut]` / `...difference in the property of two miscible liquids enables their separation by fractional distillation`; Q10 `Name one pair of sub[cut]` / `...one pair of substances whose mixture can be separated by fractional distillation`; Q11 `Name one pair of[cut]` / `...one pair of liquids which can be separated by using a separating funnel`; Q12 `State whether the following statements are true or false:` + `(a) Alcohol can be separated from a mixture of alcohol and water by a separa[cut]` + `(b) Salt and water can be recovered from an aqueous salt solutio[cut]`; Q13 `Name the source from which nitrogen and oxy[cut]`; Q14 `Name the process by which the various g[cut]`; Q15 `A carpenter wants to separate iron[cut]` + `choose?`; Q16 `Name any two solid substance[cut]`; Q17 `Name one pair of substance[cut]`; Q18 `How will you separate a mixture of[cut]`; Q25 `Name the proc[cut]`; Q26 `Name the ap[cut]`; Q27 `What dif[cut]` + `(a) Name[cut]`; Q28 `A[cut]`.
+- No larger copy of the four photos exists (all copies are 900x1600), and the photo OCR cache holds only the foreground-page text.
+- No record was added to `N1-img-74fb7be7f9cb`. No need for a new owner photo under the second ruling; the question stays open pending a readable source.
+
 ### Conclusion for gap 2
 
-No held source shows Q9-Q18 or Q25-Q28 fully. The other photos of the same spread (`IMG-20260917-WA0027.jpg`, `IMG-20260917-WA0030.jpg`, `IMG-20260917-WA0031.jpg`) show only partial background lines of the short-answer page and no full question. `iesc105_copy.pdf` is a different NCERT chapter and is not even present as a file in `archives/src`; its held archived pages do not contain these questions. The sources held do not contain the rest of Q9-Q18 or Q25-Q28. A new, fuller photo of that facing/background page is needed.
+No held source shows Q9-Q18 or Q25-Q28 fully. The other photos of the same spread (`IMG-20260917-WA0027.jpg`, `IMG-20260917-WA0030.jpg`, `IMG-20260917-WA0031.jpg`) show only partial background lines of the short-answer page and no full question, and the four full pages hold different (MCQ) questions at these numbers. `iesc105_copy.pdf` is a different NCERT chapter and is not even present as a file in `archives/src`; its held archived pages do not contain these questions. Under the owner ruling of 2026-12-26 (second ruling) gap 2 stays in scope and no new photo is requested; still, the held photos do not close it.
 
 ## Gap 3 — `N1-img-d7d9d4de16ff`, Chemistry printed page 2/46
 
@@ -103,7 +114,7 @@ The cut lines at the right edge of `IMG-20260917-WA0030.jpg` are the left column
 ## Evidence row update
 
 - `eval/evidence_audit.jsonl` page row `N1-img-d7d9d4de16ff` changed from `result: gap` to `result: fixed`, with `closed_by_source: IMG-20260917-WA0028.jpg`, `closed_by_page_id: N1-img-74fb7be7f9cb` and `closed_by_records: N1-img-74fb7be7f9cb-Q28` to `Q32`.
-- Gap 1 page row `N1-img-7ea718b94c30` stays `result: gap` in `eval/evidence_audit.jsonl` because it is out of scope by owner decision, not recovered. Gap 2 page row `N1-img-74fb7be7f9cb` stays `result: gap` and gap 2 is still open.
+- Gap 1 page row `N1-img-7ea718b94c30` stays `result: gap` in `eval/evidence_audit.jsonl` because it is out of scope by owner decision, not recovered. Gap 2 page row `N1-img-74fb7be7f9cb` stays `result: gap`; the 2026-12-26 recovery check added no records and gap 2 is still open.
 
 ## Appendix A — every file physically present under `archives/src`
 
@@ -345,5 +356,5 @@ All 166 files were included in the search. SHA-256 is computed from the held fil
 
 ## Plain statement
 
-The sources held do not contain the rest of gap 1 (Q41 and Q42) or gap 2 (facing-page Q9-Q18 and Q25-Q28). Gap 3 is closed by the full page 2/47 view in `IMG-20260917-WA0028.jpg`, whose Q28-Q32 are already stored as `N1-img-74fb7be7f9cb-Q28` to `Q32`. To close the two remaining gaps the owner must supply new photos of the missed facing pages.
+The sources held do not contain the rest of gap 1 (Q41 and Q42) or gap 2 (facing-page Q9-Q18 and Q25-Q28). Gap 3 is closed by the full page 2/47 view in `IMG-20260917-WA0028.jpg`, whose Q28-Q32 are already stored as `N1-img-74fb7be7f9cb-Q28` to `Q32`. Gap 1 is out of scope by owner decision. Gap 2 stays in scope by the second owner ruling of 2026-12-26; the held photos were re-read and the four full pages checked, but 0 of 14 questions were recovered, so gap 2 stays open. Details: `eval/FACING_PAGE_RECOVERY_2026-12-26.md`.
 

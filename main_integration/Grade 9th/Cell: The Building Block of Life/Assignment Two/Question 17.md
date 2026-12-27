@@ -1,0 +1,1 @@
+Differentiate between the following pairs of terms based on the clues given in parentheses: (i) Cell membrane and cell wall (permeability) (ii) RER and SER (structure) (iii) Chloroplasts and chromoplasts (pigments)

@@ -1,0 +1,1 @@
+The velocity-time (v-t) graph of a moving object is shown in the given figure. The total displacement covered during the time intervals when the object experiences non-zero acceleration or retardation will be (a) 50 m (b) 30 m (c) 60 m (d) 40 m

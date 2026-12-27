@@ -1,27 +1,29 @@
-# Repository Audit — 2026-12-03
+# Repository Audit — 2026-12-03 (question counts updated 2026-12-27)
+
+> **Question-count correction (2026-12-27).** This file first recorded 1,812 question Markdown files. That is the count on `main` at commit `5aaaf4d` (2026-12-03), verified on 2026-12-27 with `python3 tools/count_main_questions.py 5aaaf4d`. The current count on `main` at `f34cfc3`, run on 2026-12-27 with `python3 tools/count_main_questions.py main`, is **1,942**. The table below is updated to the 2026-12-27 count; the other findings in this file are from 2026-12-03 and are kept as written.
 
 ## Current Git inventory
 
-The recursive Git tree for `main` was retrieved successfully and was not truncated.
+The recursive Git tree for `main` at `f34cfc3` was counted on 2026-12-27 with `python3 tools/count_main_questions.py main`.
 
-- **1,812** individual question Markdown files.
+- **1,942** individual question Markdown files (2026-12-27; the 2026-12-03 count at `5aaaf4d` was 1,812).
 - **10** chapter folders.
 - **0** files under `Supplementary Original Practice`.
 - The 100 assistant-authored supplementary questions were deleted in commit `4f5a143dccf47e7e6d060ee133649332b96ddfad`.
 
-| Chapter folder | Question files |
-|---|---:|
-| Cell: The Building Block of Life | 336 |
-| Tissues in Action | 279 |
-| Describing Motion Around Us | 221 |
-| Exploring Mixtures and their Separation | 154 |
-| How Forces Affect Motion | 214 |
-| Work, Energy and Simple Machines | 1 |
-| Journey Inside the Atom | 178 |
-| Atomic Foundations of Matter | 112 |
-| Reproduction: How Life Continues | 212 |
-| Patterns in Life: Diversity and Classification | 105 |
-| **Total** | **1,812** |
+| Chapter folder | Question files (2026-12-27) | At 2026-12-03 (`5aaaf4d`) |
+|---|---:|---:|
+| Cell: The Building Block of Life | 336 | 336 |
+| Tissues in Action | 284 | 279 |
+| Describing Motion Around Us | 221 | 221 |
+| Exploring Mixtures and their Separation | 162 | 154 |
+| How Forces Affect Motion | 214 | 214 |
+| Work, Energy and Simple Machines | 1 | 1 |
+| Journey Inside the Atom | 182 | 178 |
+| Atomic Foundations of Matter | 215 | 112 |
+| Reproduction: How Life Continues | 212 | 212 |
+| Patterns in Life: Diversity and Classification | 115 | 105 |
+| **Total** | **1,942** | **1,812** |
 
 ## Previous-year material organization
 
@@ -55,4 +57,4 @@ The archives were extracted in the remote processing workspace. PDF text extract
 
 ## Audit conclusion
 
-The Git structure and deletion request are verified. The source archive bytes are accessible through Google Drive, so the chat upload failure is not a blocker. The outstanding work is to resume OCR and reconcile all 215 archive entries against the 1,812 repository question files, then recover any source-supported omissions without introducing assistant-authored questions.
+The Git structure and deletion request are verified. The source archive bytes are accessible through Google Drive, so the chat upload failure is not a blocker. The outstanding work is to resume OCR and reconcile all 215 archive entries against the repository question files (1,812 at this audit; 1,942 on 2026-12-27), then recover any source-supported omissions without introducing assistant-authored questions.

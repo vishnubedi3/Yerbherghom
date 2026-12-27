@@ -14,8 +14,13 @@ Rules:
 - Every record file must have its page text file, and the manifest totals must
   match the records on disk.
 - Non-question notes must not be numbered questions.
+- Every record must match its question object in data/<page_id>.json and the
+  page text in pages/<page_id>.txt (stem, statements, subparts, option
+  labels and option text where the page text holds the option lines). This
+  check lives in tools/check_record_consistency.py.
 """
 import glob
+import importlib.util
 import json
 import os
 import sys
@@ -115,6 +120,18 @@ def main():
                 errors.append("%s manifest total pages mismatch" % archive)
             if mt.get("questions") != sum(counted.values()):
                 errors.append("%s manifest total questions mismatch" % archive)
+    # Consistency check: records against data JSON and page text.
+    repo_root = os.path.dirname(ROOT)
+    checker_path = os.path.join(repo_root, "tools", "check_record_consistency.py")
+    try:
+        spec = importlib.util.spec_from_file_location("check_record_consistency", checker_path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        consistency_errors, _stats = module.check(repo_root)
+        for error in consistency_errors:
+            errors.append("consistency: " + error)
+    except Exception as exc:
+        errors.append("consistency check failed to run: %s" % exc)
     print("pages=%d records=%d" % (pages, records))
     print("statuses=" + json.dumps(by_status, sort_keys=True))
     if errors:

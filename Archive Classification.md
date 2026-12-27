@@ -16,7 +16,9 @@ Both archives were downloaded through the connected Google Drive account and pas
 
 ## Repository question bank
 
-The current `main` branch contains **1,812 individual question Markdown files across 10 chapter folders**. No assistant-authored supplementary questions remain. See [`Repository Audit.md`](Repository%20Audit.md) for current chapter counts and the precise source-reconciliation status.
+The current `main` branch at `f34cfc3` contains **1,942 individual question Markdown files across 10 chapter folders** (counted 2026-12-27 with `python3 tools/count_main_questions.py main`). No assistant-authored supplementary questions remain. See [`Repository Audit.md`](Repository%20Audit.md) for current chapter counts and the precise source-reconciliation status.
+
+The earlier figure of **1,812** in this file was the count on `main` at commit `5aaaf4d` (2026-12-03), verified on 2026-12-27 with `python3 tools/count_main_questions.py 5aaaf4d`; it is not the current count.
 
 ## Recovery and classification rules
 

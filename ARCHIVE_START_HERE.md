@@ -2,12 +2,29 @@
 
 This repository holds a Grade 9 Science question bank. The current `main` tree stores numbered question Markdown files under `Grade 9th/`. Branch `001` adds the sealed source archive under `work001/`, built from the Drive source PDFs and photos.
 
+The repository entry point is [`README.md`](README.md). This file is the entry point for the sealed archive.
+
+## Archive pages
+
+- Seal record: [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md) — the owner, Vishnu Bedi, ordered the seal on 2026-12-27.
+- Post-seal changes: [`SEAL_ADDENDUM_2026-12-27.md`](SEAL_ADDENDUM_2026-12-27.md) — every change after the seal, dated, with evidence. The seal stays on branch `001`; merging to `main` needs the owner's approval.
+- Page index: [`work001/INDEX.md`](work001/INDEX.md) — every page with archive, source file, printed page label, record count and status counts.
+- Archive folder READMEs, generated from each manifest and records:
+  - [`work001/N1/README.md`](work001/N1/README.md) — 236 pages, 1,560 records.
+  - [`work001/N2/README.md`](work001/N2/README.md) — 25 pages, 424 records (329 `AI_VERIFIED_COMPLETE`, 95 `DUPLICATE_OF_N1`).
+  - [`work001/N3/README.md`](work001/N3/README.md) — 8 pages, 156 records.
+- File hashes: [`work001/SEALED_SHA256SUMS.txt`](work001/SEALED_SHA256SUMS.txt), written by `tools/sealed_checksums.py`.
+- Delivery snapshot: [`DELIVERY.md`](DELIVERY.md) — state on 2026-12-25, kept as a dated snapshot; its counts are older than the seal.
+- Page ledger: [`work001/ledger.jsonl`](work001/ledger.jsonl) — 812 page rows plus 1 history-correction row.
+- Recovery zips: [`recovery/RECOVERY_PACKAGE_2026-12-26.zip`](recovery/RECOVERY_PACKAGE_2026-12-26.zip) and [`recovery/CHEMISTRY_FACING_PAGE_IMAGES_2026-12-27.zip`](recovery/CHEMISTRY_FACING_PAGE_IMAGES_2026-12-27.zip).
+
 ## What the sealed archive holds
 
 - **269 pages** in three archives: N1 (236 pages), N2 (25 pages), N3 (8 pages).
 - **2,140 records** in total.
 - **2,045 `AI_VERIFIED_COMPLETE` records** — this is the complete archive.
 - **95 `DUPLICATE_OF_N1` records** — copies in N2 of N1 records; they are not new questions.
+- **0 `RECOVERY_REQUIRED` records**.
 
 Every page has three files in `work001/<archive>/`:
 
@@ -17,11 +34,14 @@ Every page has three files in `work001/<archive>/`:
 | `data/<page_id>.json` | Page metadata and the question objects for that page. |
 | `pages/<page_id>.txt` | The page record as readable text, with page notes. |
 
-Each archive also has `manifest.json` (page list and totals). The page ledger is `work001/ledger.jsonl` (812 page rows plus 1 history-correction row).
+Each archive also has `manifest.json` (page list and totals) and a generated `README.md`.
 
 ## Open one question
 
-1. Find the page id in [`work001/INDEX.md`](work001/INDEX.md). The index lists every page with its archive, source file, printed page label, record count and status counts.
+1. Find the page id in [`work001/INDEX.md`](work001/INDEX.md), or use the search tool:
+   - by stem words: `python3 tools/find_question.py --stem "fractional distillation"`
+   - by page id: `python3 tools/find_question.py --page-id N1-img-d7d9d4de16ff`
+   - by question number: `python3 tools/find_question.py --number 54`
 2. Open `work001/<archive>/records/<page_id>.jsonl` and read the record with the wanted question number. For example, page `N1-img-d24e07afc605` is in [`work001/N1/records/N1-img-d24e07afc605.jsonl`](work001/N1/records/N1-img-d24e07afc605.jsonl).
 3. Open `work001/<archive>/data/<page_id>.json` for the page metadata and the same question objects, or `work001/<archive>/pages/<page_id>.txt` for the readable page text.
 
@@ -29,19 +49,21 @@ There are no answer or worked-solution fields in the archive records.
 
 ## Counts and totals
 
-Exact per-archive and per-page counts are in [`work001/INDEX.md`](work001/INDEX.md), generated from the record files by `tools/build_archive_index.py`. The validator counts at the seal are in [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md).
+Exact per-archive and per-page counts are in [`work001/INDEX.md`](work001/INDEX.md) and the archive folder READMEs, generated from the record files and manifests. The validator counts at the seal are in [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md).
 
-## The seal
+## Check the archive
 
-- Seal record: [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md). The owner, Vishnu Bedi, ordered the seal on 2026-12-27.
-- File hashes: [`work001/SEALED_SHA256SUMS.txt`](work001/SEALED_SHA256SUMS.txt), written by `tools/sealed_checksums.py`.
-- Check the seal:
-  - `python3 work001/validate_archive.py`
-  - `python3 tools/sealed_checksums.py --check`
-  - `python3 tools/build_archive_index.py` rebuilds the index.
-- Records are frozen after the seal commit. Any later change needs a new dated seal note that says what changed and why.
+- `python3 work001/validate_archive.py` — validator. It checks record fields, statuses, page files and manifest totals, and it runs the record consistency check (`tools/check_record_consistency.py`) against data and page text.
+- `python3 tools/check_record_consistency.py` — the consistency check as a separate command, with counts of records and option lines checked.
+- `python3 tools/sealed_checksums.py --check` — check every checksum-listed file against [`work001/SEALED_SHA256SUMS.txt`](work001/SEALED_SHA256SUMS.txt).
+- `python3 tools/build_archive_index.py` — rebuilds `work001/INDEX.md`.
+- `python3 tools/build_archive_readmes.py` — rebuilds the three archive folder READMEs.
+
+Records are frozen after the seal commit. Any later change needs a new dated seal note that says what changed and why; [`SEAL_ADDENDUM_2026-12-27.md`](SEAL_ADDENDUM_2026-12-27.md) is the first such note.
 
 ## Audit trail
+
+The index of all evaluation reports is [`eval/REPORTS_INDEX.md`](eval/REPORTS_INDEX.md) (52 reports, with date and coverage; generated by `python3 tools/build_eval_index.py`). Main reports:
 
 - [`eval/EVIDENCE_AUDIT_2026-12-26.md`](eval/EVIDENCE_AUDIT_2026-12-26.md) — page and record evidence rows; five record closures.
 - [`eval/QUALITY_AUDIT.md`](eval/QUALITY_AUDIT.md) — random samples one to four, word-for-word passes, defects fixed.
@@ -59,4 +81,4 @@ Exact per-archive and per-page counts are in [`work001/INDEX.md`](work001/INDEX.
 - **Chemistry 2/46 Q28-Q32 cut edge**: closed by cross-reference to the full records on page 2/47; no duplicate records were added to page 2/46.
 - **Blocked records:** none remain blocked; the validator shows no `RECOVERY_REQUIRED` records. The five records that were blocked at 2026-12-25 closed on 2026-12-26 and are listed in the seal record.
 
-Details and dates are in [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md).
+Details and dates are in [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md) and [`SEAL_ADDENDUM_2026-12-27.md`](SEAL_ADDENDUM_2026-12-27.md).

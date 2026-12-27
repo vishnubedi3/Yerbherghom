@@ -1,3 +1,5 @@
+> **Snapshot note (2026-12-27).** This file describes the state on 2026-12-25 and is kept as a dated snapshot; its numbers are not rewritten. The current state is 2,140 records, 2,045 `AI_VERIFIED_COMPLETE`, 0 `RECOVERY_REQUIRED`, sealed on 2026-12-27. See [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md) for the seal record and [`SEAL_ADDENDUM_2026-12-27.md`](SEAL_ADDENDUM_2026-12-27.md) for changes after the seal.
+
 # Delivery state — branch 001 (2026-12-25)
 
 ## Archive contents

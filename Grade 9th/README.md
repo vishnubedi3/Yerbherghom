@@ -1,6 +1,6 @@
 # Grade 9th
 
-Current repository inventory: **1,932 individual question files in 10 chapter folders**.
+Current repository inventory (counted 2026-12-27 on `main` at `f34cfc3` with `python3 tools/count_main_questions.py main`): **1,942 individual question files in 10 chapter folders**.
 
 | Chapter folder | Question files |
 |---|---:|
@@ -13,8 +13,8 @@ Current repository inventory: **1,932 individual question files in 10 chapter fo
 | Journey Inside the Atom | 182 |
 | Atomic Foundations of Matter | 215 |
 | Reproduction: How Life Continues | 212 |
-| Patterns in Life: Diversity and Classification | 105 |
-| **Total** | **1,932** |
+| Patterns in Life: Diversity and Classification | 115 |
+| **Total** | **1,942** |
 
 ## Folder conventions
 

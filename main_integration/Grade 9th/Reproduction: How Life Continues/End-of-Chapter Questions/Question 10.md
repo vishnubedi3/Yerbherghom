@@ -1,0 +1,1 @@
+Look at the picture given below and think in line with the given prompts and find out which type(s) of pollination might have been followed in these flowers — Tomato Wheat Papaya Stamens cover the stigma. Flowers open after pollination. Male and female flowers are often borne on different papaya trees.

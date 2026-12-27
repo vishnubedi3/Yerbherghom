@@ -1,0 +1,1 @@
+The correct sequence of reproductive stages seen in flowering plants is : (a) Gametes, zygote, embryo, seedling (b) Zygote, gametes, embryo, seedling (c) Seedling, embryo, zygote, gametes (d) Gametes, embryo, zygote, seedling

@@ -1,0 +1,1 @@
+During adolescence, several changes occur in the human body. Mark one change associated with sexual maturation in boys : (a) Loss of milk teeth (b) Increase in height (c) Cracking of voice (d) Weight gain

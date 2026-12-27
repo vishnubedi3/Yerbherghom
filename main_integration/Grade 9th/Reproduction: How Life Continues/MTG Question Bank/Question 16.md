@@ -1,0 +1,1 @@
+What are sexually transmitted diseases? List two examples each of diseases caused due to (i) bacterial infection and (ii) viral infection. Which device or devices may be used to prevent the spread of such diseases?

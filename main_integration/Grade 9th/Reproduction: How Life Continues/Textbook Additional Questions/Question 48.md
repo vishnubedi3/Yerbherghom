@@ -1,0 +1,1 @@
+In Spirogyra, asexual reproduction takes place by : (a) Breaking up of filaments into smaller bits (b) Division of a cell into two cells (c) Division of a cell into many cells (d) Formation of young cells from older cells

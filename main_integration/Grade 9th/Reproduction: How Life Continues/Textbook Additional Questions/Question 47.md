@@ -1,0 +1,1 @@
+A feature of reproduction that is common to Amoeba, Spirogyra and Yeast is that : (a) They reproduce asexually (b) They are all unicellular (c) They reproduce only sexually (d) They are all multicellular

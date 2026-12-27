@@ -1,0 +1,1 @@
+The label on a cooking oil pack says one litre (910 g). If this oil is mixed with water, will it form a separate layer? If so, which substance will be on top? How will you separate the two layers? Also, draw the diagram of the apparatus used.

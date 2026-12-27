@@ -1,0 +1,1 @@
+The cause of Brownian movement is (a) hitting of particles of dispersion medium by colloidal particles (b) hitting of colloidal particles by the particles of dispersion medium due to their kinetic motion from all sides (c) attraction between particles of dispersion medium and the colloidal particles (d) repulsion between colloidal particles

@@ -1,0 +1,1 @@
+Brownian motion is observed when (a) pollen grains suspended in water are seen under a microscope (b) alum is added to muddy water (c) light is passed through an aqueous solution of common salt (d) sulphur dissolves in carbon disulphide

@@ -1,0 +1,1 @@
+Which one of the following salts contains only impure substances ? (a) Iodized salt, Vulcanized rubber, Steel (b) Gun powder, Rectified spirit, Copper (c) Butter, Marble, Silver (d) Soil, Helium, Iron filings

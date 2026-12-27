@@ -1,0 +1,1 @@
+Which of the following statement/s is/are correct ? I. Ge and As are metalloids. II. Rn is an inert gas. III. Sand is an element. IV. Fr is an alkali metal. (a) only (I) is correct (b) only (I) and (II) are correct (c) only (I), (II) and (III) are correct (d) only (I), (II) and (IV) are correct

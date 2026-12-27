@@ -1,0 +1,1 @@
+The solubility of KNO₃ at 373 K is 62 g/100 g H₂O. What amount of KNO₃ when present in 100 g H₂O at 373 K will represent a super saturated solution ? (a) (a) 53 g (b) (b) 31 g (c) (c) 62 g (d) (d) 70 g

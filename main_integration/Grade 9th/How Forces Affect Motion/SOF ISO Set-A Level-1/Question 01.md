@@ -1,0 +1,1 @@
+A block of mass 10 kg is being pulled up on a ramp by a force F at a constant speed, as shown in the given figure. Assume the surface is frictionless, the force required to bring the block to the top of the ramp is (g = 10 N kg⁻¹) (a) 80 N (b) 20 N (c) 100 N (d) 40 N

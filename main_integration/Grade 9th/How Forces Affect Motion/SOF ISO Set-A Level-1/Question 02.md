@@ -1,0 +1,1 @@
+A tank has three outlets at different heights P, Q, and R, as shown in the given figure. Which outlet gives the maximum water pressure, and which gives the shortest jet distance? (a) Maximum pressure P; Shortest jet distance Q (b) Maximum pressure R; Shortest jet distance P (c) Maximum pressure R; Shortest jet distance R (d) Maximum pressure Q; Shortest jet distance R

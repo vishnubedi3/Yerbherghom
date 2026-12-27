@@ -87,9 +87,9 @@
    "source_file": "IMG-20260917-WA0028.jpg",
    "source_page": null,
    "printed_page_label": "2/47",
-   "question_count": 15,
+   "question_count": 17,
    "statuses": {
-    "AI_VERIFIED_COMPLETE": 15
+    "AI_VERIFIED_COMPLETE": 17
    }
   },
   {
@@ -2243,9 +2243,9 @@
  ],
  "totals": {
   "pages": 236,
-  "questions": 1558,
+  "questions": 1560,
   "statuses": {
-   "AI_VERIFIED_COMPLETE": 1558
+   "AI_VERIFIED_COMPLETE": 1560
   }
  }
 }

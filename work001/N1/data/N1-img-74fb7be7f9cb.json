@@ -11,9 +11,22 @@
  "page_notes": [
   "Photo of open printed textbook (Is Matter Around Us Pure?, pages 2/47 and facing page). Q29-Q42 on page 2/47 transcribed from page image. Facing-page questions Q9-Q18 and Q25-Q28 are cut off at the photo edge (partial lines only); need a fuller photo to transcribe them.",
   "Quality audit wording check 2026-12-23: page label set to printed 2/47; added missing Q31 (chemical changes); renumbered Q28-Q32 to printed numbers and corrected Q30 options.",
-  "Photo spot check 2026-12-25: page count corrected to 15 records (Q28-Q42); facing-page Q9-Q18 and Q25-Q28 remain cut off."
+  "Photo spot check 2026-12-25: page count corrected to 15 records (Q28-Q42); facing-page Q9-Q18 and Q25-Q28 remain cut off.",
+  "Recovery 2026-12-27: aligned composite of IMG-20260917-WA0028.jpg and IMG-20260917-WA0030.jpg (eval/FACING_PAGE_COMPOSITE_2026-12-27.png) read word by word. Facing-page Q10 and Q11 are fully readable and added (2 records). Q9, Q12-Q18 and Q25-Q28 still have cut words; see eval/FACING_PAGE_RECOVERY_2026-12-26.md."
  ],
  "questions": [
+  {
+   "n": 10,
+   "stem": "Name one pair of substances whose mixture can be separated by fractional distillation.",
+   "options": null,
+   "check_note": "Recovered 2026-12-27 from cut facing page; read from aligned composite eval/FACING_PAGE_COMPOSITE_2026-12-27.png (IMG-20260917-WA0028.jpg + IMG-20260917-WA0030.jpg)."
+  },
+  {
+   "n": 11,
+   "stem": "Name one pair of liquids which can be separated by using a separating funnel.",
+   "options": null,
+   "check_note": "Recovered 2026-12-27 from cut facing page; read from aligned composite eval/FACING_PAGE_COMPOSITE_2026-12-27.png (IMG-20260917-WA0028.jpg + IMG-20260917-WA0030.jpg)."
+  },
   {
    "n": 28,
    "stem": "Which of the following is a chemical change?",

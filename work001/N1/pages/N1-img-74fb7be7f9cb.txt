@@ -7,11 +7,18 @@ Marks: None
 Page type: printed_textbook_questions
 
 --- PAGE NOTES ---
-- Photo of open printed textbook (Is Matter Around Us Pure?, pages 2/47 and facing page). Q29-Q42 on page 2/47 transcribed from page image. Facing-page questions Q9-Q18 and Q25-Q28 are cut off at the photo edge (partial lines only); need a fuller photo to transcribe them.
+- Photo of open printed textbook (Is Matter Around Us Pure?, pages 2/47 and facing page). Q28-Q42 on page 2/47 transcribed from page image. Facing-page Q10 and Q11 recovered 2026-12-27 from the aligned composite of IMG-20260917-WA0028.jpg and IMG-20260917-WA0030.jpg; remaining facing-page Q9, Q12-Q18 and Q25-Q28 still have cut words.
 - Quality audit wording check 2026-12-23: page label set to printed 2/47; added missing Q31 (chemical changes); renumbered Q28-Q32 to printed numbers and corrected Q30 options.
 - Photo spot check 2026-12-25: page count corrected to 15 records (Q28-Q42); facing-page Q9-Q18 and Q25-Q28 remain cut off.
+- Recovery 2026-12-27: added Q10 and Q11 from the aligned composite eval/FACING_PAGE_COMPOSITE_2026-12-27.png; 17 records now (Q10, Q11, Q28-Q42). Q9, Q12-Q18 and Q25-Q28 remain cut.
 
 --- PRINTED QUESTIONS ---
+
+10. Name one pair of substances whose mixture can be separated by fractional distillation.
+   [CHECK NOTE: Recovered 2026-12-27 from cut facing page; read from aligned composite eval/FACING_PAGE_COMPOSITE_2026-12-27.png (IMG-20260917-WA0028.jpg + IMG-20260917-WA0030.jpg).]
+
+11. Name one pair of liquids which can be separated by using a separating funnel.
+   [CHECK NOTE: Recovered 2026-12-27 from cut facing page; read from aligned composite eval/FACING_PAGE_COMPOSITE_2026-12-27.png (IMG-20260917-WA0028.jpg + IMG-20260917-WA0030.jpg).]
 
 28. Which of the following is a chemical change?
    (A) Adding concentrated sulphuric acid to sugar

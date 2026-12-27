@@ -2,6 +2,10 @@
 
 A Grade 9 Science question bank containing teacher, school, examination, assignment, and previous-year material.
 
+## Sealed archive (branch `001`)
+
+Start with [`ARCHIVE_START_HERE.md`](ARCHIVE_START_HERE.md). It links the sealed archive under `work001/`, the page index, the seal record [`SEAL_2026-12-27.md`](SEAL_2026-12-27.md), the checksums and the audit trail.
+
 ## Current inventory
 
 - **10 chapter folders** under `Grade 9th/`.

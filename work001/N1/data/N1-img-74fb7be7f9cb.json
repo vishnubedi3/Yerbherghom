@@ -32,7 +32,7 @@
    "stem": "Which of the following is a chemical change?",
    "options": {
     "A": "Adding concentrated sulphuric acid to sugar",
-    "B": "Dissolution of water",
+    "B": "Distillation of water",
     "C": "Kneading of wheat flour",
     "D": "Sublimation of ammonium chloride"
    },
@@ -67,7 +67,7 @@
     "A": "(i), (ii), (iii), (v), (x)",
     "B": "(ii), (v), (viii), (ix)",
     "C": "(i), (iii), (v), (ix), (x)",
-    "D": "(ii), (v), (viii), (ix), (x)"
+    "D": "(ii), (v), (viii) (ix), (x)"
    },
    "check_note": "Quality audit wording check 2026-12-23: this printed question Q31 was missing from the page data and has been added from the page image."
   },
@@ -77,7 +77,7 @@
    "options": {
     "A": "10⁻⁵ cm – 10⁻³ cm",
     "B": "10⁻⁵ cm to 10⁻⁷ cm",
-    "C": "10⁻⁴ cm – 10⁻³ cm",
+    "C": "10⁻⁴ cm – 10⁻² cm",
     "D": "10⁻⁷ cm to 10⁻⁹ cm"
    },
    "check_note": "Quality audit wording check 2026-12-23: printed number is 32 (was recorded as 32 but preceded by missing Q28, Q31)."

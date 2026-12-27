@@ -60,7 +60,7 @@ Page type: printed_textbook_questions
    (a) (a) Whenever a saturated solution at a particular temperature is heated, it becomes unsaturated.
    (b) (b) Whenever a saturated solution is allowed to cool, some of the dissolved substance gets separated.
    (c) (c) Solubility of gases in liquids decreases when temperature is increased.
-   (d) (d) Solubility of gases in liquids decreases when pressure is increased.
+   (d) (d) Solubility of gases in liquids decreases [cut at fold] increasing the pressure.
 
 51. The solubility of KNO₃ at 373 K is 62 g/100 g H₂O. What amount of KNO₃ when present in 100 g H₂O at 373 K will represent a super saturated solution ?
    (a) (a) 53 g

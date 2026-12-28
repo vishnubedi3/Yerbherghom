@@ -1,169 +1,207 @@
 # main_integration — Step 2 staging on branch `001`
 
-Status (2026-12-27): **Step 2 staging is complete.** Branch `001` only.
-`main` is untouched at `f34cfc3d2e37c0b73c74af0a822c41ce9ee048a4`.
-No archive file was changed.
+Status (2026-12-28): **all 496 missing archive questions are staged under `Grade 9th/`.**
+Branch `001` only. `main` is untouched at
+`f34cfc3d2e37c0b73c74af0a822c41ce9ee048a4`. No archive file was changed.
 
 ## Counts
 
 | Item | Count |
 |---|---:|
 | Missing archive records reviewed | 496 |
-| Staged into existing main sets | 92 |
-| Staged into new sets inside existing chapters | 374 |
-| **Placed staged files under `main_integration/Grade 9th/`** | **466** |
-| Staged in `main_integration/UNPLACED/` (could not place) | 16 |
-| **All staged files (placed + unplaced)** | **482** |
-| Held in `REVIEW_DUPLICATES.csv` | 14 |
-| **Total accounted for** | **496** |
+| Staged into existing main sets | 103 |
+| Staged into new Assignment sets | 393 |
+| **Staged question files under `main_integration/Grade 9th/`** | **496** |
+| Figure image files staged beside their questions | 3 |
+| **All staged files (496 question files + 3 figure images)** | **499** |
+| Unplaced | 0 |
+| Held back for duplicate review | 0 |
+| **Total records accounted for** | **496** |
 
-`482 staged files + 14 duplicate-review rows = 496`.
+`496 question files = 496 records`. The 16 former unplaced records and the
+14 former duplicate-review records are now placed in the same chapter tree.
+The `UNPLACED/` folder is deleted.
 
 Missing set = 381 `NO_MATCH` records + 115 `AMBIGUOUS` records that
 `AMBIGUOUS_REVIEW.csv` marks `DISTINCT_QUESTION`.
 
 ### Counts by chapter
 
-| Chapter | Existing set | New set | Unplaced |
+| Chapter | Existing set | New Assignment set | Total |
 |---|---:|---:|---:|
-| Atomic Foundations of Matter | 2 | 36 | 0 |
-| Cell: The Building Block of Life | 3 | 18 | 0 |
-| Describing Motion Around Us | 14 | 37 | 0 |
-| Exploring Mixtures and their Separation | 1 | 93 | 0 |
-| How Forces Affect Motion | 17 | 10 | 0 |
-| Journey Inside the Atom | 1 | 38 | 0 |
-| Patterns in Life: Diversity and Classification | 0 | 25 | 0 |
-| Reproduction: How Life Continues | 39 | 77 | 0 |
-| Tissues in Action | 15 | 19 | 0 |
-| Work, Energy and Simple Machines | 0 | 21 | 0 |
-| Outside a chapter (`UNPLACED`) | 0 | 16 | 16 |
-| **Total** | **92** | **374** | **16** |
+| Atomic Foundations of Matter | 3 | 36 | 39 |
+| Cell: The Building Block of Life | 4 | 18 | 22 |
+| Describing Motion Around Us | 14 | 37 | 51 |
+| Exploring Mixtures and their Separation | 2 | 95 | 97 |
+| How Forces Affect Motion | 22 | 10 | 32 |
+| Journey Inside the Atom | 3 | 39 | 42 |
+| Patterns in Life: Diversity and Classification | 0 | 25 | 25 |
+| Reproduction: How Life Continues | 39 | 78 | 117 |
+| Tissues in Action | 16 | 19 | 35 |
+| Work, Energy and Simple Machines | 0 | 21 | 21 |
+| **Sound Waves: Characteristics and Applications** (new chapter) | 0 | 2 | 2 |
+| **Light: Mirrors and Lenses** (new chapter) | 0 | 2 | 2 |
+| **Health: The Ultimate Treasure** (new chapter) | 0 | 1 | 1 |
+| **Logical Reasoning** (new chapter) | 0 | 10 | 10 |
+| **Total** | **103** | **393** | **496** |
+
+### New chapters (4)
+
+The four topics that had no chapter in main now have a chapter folder under
+`Grade 9th/`, named in the same style as the other chapters:
+
+| New chapter | NCERT reference used | Records |
+|---|---|---:|
+| `Sound Waves: Characteristics and Applications` | Current NCERT *Exploration*, Grade 9, Chapter 10 "Sound Waves: Characteristics and Applications"; previous NCERT *Science*, Class IX, Chapter 12 "Sound". | 2 |
+| `Light: Mirrors and Lenses` | Current NCERT *Curiosity*, Grade 8, Chapter 10 "Light: Mirrors and Lenses" (plane mirrors, laws of reflection); previous NCERT *Science*, Class X, Chapter 10 "Light – Reflection and Refraction". | 2 |
+| `Health: The Ultimate Treasure` | Current NCERT *Curiosity*, Grade 8, Chapter 3 "Health: The Ultimate Treasure" (communicable diseases); previous NCERT *Science*, Class IX, Chapter 13 "Why Do We Fall Ill" (bacterial diseases, contaminated food and water). | 1 |
+| `Logical Reasoning` | No NCERT Science chapter covers logical reasoning. The chapter is named after the SOF ISO Set-A Level-1 paper section `LOGICAL REASONING` (page 1, Q1-Q10). | 10 |
+
+Every one of the 16 former unplaced records has the NCERT book, chapter and
+topic written in the `ncert_reference` column of `MANIFEST.csv`.
+
+- The two sound questions are together in
+  `Sound Waves: Characteristics and Applications/Assignment One` (Q13, Q18).
+- The two light questions are together in `Light: Mirrors and Lenses/Assignment One`
+  (Q21, Q22).
+- The diseases question is in `Health: The Ultimate Treasure/Assignment One` (Q44).
+- The ten SOF logical-reasoning questions Q1-Q10 are together in
+  `Logical Reasoning/Assignment One`.
+- The isolated non-metals textbook question (`N1-img-2643cc5737f6-Q14`) is in
+  `Exploring Mixtures and their Separation/Previous Year Chapter/Assignment One/Question 40.md`.
+  That chapter already holds metals and non-metals questions (Previous Year
+  Chapter/Assignment One Q13 and Assignment Two Q37-Q38). Evidence: previous
+  NCERT *Science*, Class IX, Chapter 2 "Is Matter Around Us Pure?" (metals and
+  non-metals); current NCERT *Curiosity*, Grade 7, Chapter 4 "The World of
+  Metals and Non-metals" (properties of metals and non-metals); current Grade 9
+  chapter successor: *Exploring Mixtures and their Separation*, Chapter 5.
+
+## New Assignment sets naming
+
+Every new set uses the chapter's Assignment naming style and continues after
+the highest Assignment number already on main. The order of the new sets in
+each chapter is unchanged. Old source-based set names are gone from the folder
+tree. `NEW_SETS.md` lists all 33 new sets and the source each one came from.
+
+| Chapter | New sets (files) |
+|---|---|
+| Atomic Foundations of Matter | Assignment Four (3), Assignment Five (4), Assignment Six (24), Assignment Seven (3), Assignment Eight (2) |
+| Cell: The Building Block of Life | Assignment Five (3), Assignment Six (15) |
+| Describing Motion Around Us | Assignment One (2), Assignment Two (35) |
+| Exploring Mixtures and their Separation | Assignment Four (14), Assignment Five (52), Assignment Six (9), Assignment Seven (3), Assignment Eight (17) |
+| How Forces Affect Motion | Assignment One (6), Assignment Two (4) |
+| Journey Inside the Atom | Assignment Six (4), Assignment Seven (24), Assignment Eight (11) |
+| Patterns in Life: Diversity and Classification | Assignment Seven (4), Assignment Eight (21) |
+| Reproduction: How Life Continues | Assignment Five (42), Assignment Six (12), Assignment Seven (22), Assignment Eight (2) |
+| Tissues in Action | Assignment Five (14), Assignment Six (5) |
+| Work, Energy and Simple Machines | Assignment One (2), Assignment Two (19) |
+| Sound Waves: Characteristics and Applications | Assignment One (2) |
+| Light: Mirrors and Lenses | Assignment One (2) |
+| Health: The Ultimate Treasure | Assignment One (1) |
+| Logical Reasoning | Assignment One (10) |
+
+Starting numbers come from main at `f34cfc3`:
+
+- Atomic Foundations has Assignment One-Three → new sets start at Four.
+- Cell has Assignment One-Four → starts at Five.
+- Exploring Mixtures has Assignment One-Three → starts at Four.
+- Journey has Assignment One-Five (including the `- Source Copy` sets) → starts at Six.
+- Patterns has Assignment One-Three and Self Assignment One-Six → starts at Seven.
+- Reproduction has Assignment One-Four → starts at Five.
+- Tissues has Assignment One-Four → starts at Five.
+- Describing Motion and How Forces have only an unnumbered
+  `Important Questions Assignment`; Work Energy has none → their new sets start
+  at Assignment One.
 
 ## Placement method
 
 - The tool is `tools/stage_main_integration.py`; it can be re-run.
-- Chapters use main's real folder names under `Grade 9th/` (for example
-  `Cell: The Building Block of Life`, `Tissues in Action`,
-  `Work, Energy and Simple Machines`).
+- Chapters use main's real folder names under `Grade 9th/`.
 - A record goes into an existing set only when the source paper/sheet/page
-  matches records already in that set. For example:
-  - `1785577608795_ANIMAL TISSUE.pdf` → `Tissues in Action/Assignment Three`
-    (29 of 48 page records already match there).
-  - `Class 9 - Physics - Motion - Class Notes.pdf` → `Describing Motion Around
-    Us/Chapter 4 Question Bank/` by page section (MCQs, Short Answer, Numericals).
-  - `Chapter - 8  Force and Laws of Motion.pdf` → `How Forces Affect Motion/Chapter
-    6 Question Bank/` by page section (MCQs, Assertion Reason, Theory,
-    Numericals, Additional Numericals), and page 21 PYQs → `Previous Year
-    Questions`.
-  - `ch9.pdf` → `Atomic Foundations of Matter/Textbook Questions and
-    Activities/` (Don't Miss Out, Activity 9.2); pages 39-42 are the missing
-    Activity 9.3 and Activity 9.4 sets.
-  - `New Doc 09-25-2026 16.02.pdf` page 1 → `Tissues/Half-Yearly Examination
-    Set One`; page 3 → `Exploring Mixtures/Half-Yearly Examination Set One`.
-- Each placed file is `Question NN.md`, with NN taken as the next free number
-  in that set. No existing file was overwritten.
+  matches records already in that set, and numbering continues after the last
+  main file in that set.
+- Otherwise it goes into the next new Assignment set for the same chapter, or
+  for the four new chapters, into their Assignment One.
+- Each staged file is `Question NN.md`, with NN taken as the next free number
+  in that set. No existing main file was overwritten.
 - File body is prompt text only: no front matter, headings, source note,
-  answers, solutions or marks. Options use the style of the target set
-  (inline `(a) ... (b) ...` where that set uses inline options; separate lines
-  otherwise). Tables are Markdown tables. The separate `marks` field and
-  trailing mark labels in subparts are not written.
-- New sets are listed in `main_integration/NEW_SETS.md`, with their chapter,
-  why no existing set fits, and all record ids.
+  answers, solutions or marks. Options use the style of the target set.
 - Every row in `MANIFEST.csv` has: `record_id`, `sealed_page`, `chapter_path`,
   `set_path`, `new_file_name`, `evidence`, `placement`, `duplicate_check`,
-  `duplicate_main_path`.
+  `duplicate_main_path`, `duplicate_note`, `ncert_reference`.
 
-## New sets
+## Figure files
 
-These sets are new folders inside existing chapters. Full evidence and record
-ids are in `NEW_SETS.md`.
+Three figures were cropped from the archive source images at full resolution
+and saved beside their questions as `Question NN Figure.png`, matching main's
+convention. The text `Figure: ...` line was replaced with a Markdown image
+link in main's style.
 
-| New set | Chapter(s) | Files |
-|---|---|---:|
-| `Science at Advanced Level` | Describing Motion (35), Journey Inside the Atom (24), Atomic Foundations (24), Patterns in Life (21), Work Energy (19), Exploring Mixtures (17), Cell (15), How Forces (4) | 159 |
-| `SOF ISO Set-A Level-1` | How Forces (6), Tissues (5), Journey (4), Atomic (4), Patterns (4), Cell (3), Exploring Mixtures (3), Describing Motion (2), Reproduction (2), Work Energy (2) | 35 |
-| `Pradeep Textbook MCQs` | Exploring Mixtures and their Separation | 50 |
-| `Assignment Five - Reproduction MCQs` | Reproduction: How Life Continues | 41 |
-| `MTG Question Bank` | Reproduction: How Life Continues | 22 |
-| `Problems for Practice` | Exploring Mixtures and their Separation | 9 |
-| `End-of-Chapter Questions` | Tissues (14), Exploring Mixtures (14), Reproduction (12) | 40 |
-| `Textbook Questions/Multiple Choice Questions` | Journey Inside the Atom | 10 |
-| `Textbook Questions and Activities/Activities/Activity 9.3` | Atomic Foundations of Matter | 3 |
-| `Practice Exercise 3A` | Atomic Foundations of Matter | 3 |
-| `Textbook Questions and Activities/Activities/Activity 9.4` | Atomic Foundations of Matter | 2 |
-| **Total in new sets** | | **374** |
+| Question file | Figure file | Source |
+|---|---|---|
+| `Grade 9th/Reproduction: How Life Continues/Assignment Seven/Question 10.md` | `Question 10 Figure.png` | `archives/src/needed3/IMG-20261211-WA0003.jpg` (MTG page 144, Q25 diagram of reproductive parts with labels A-F and Embryo sac) |
+| `Grade 9th/Reproduction: How Life Continues/Assignment Seven/Question 11.md` | `Question 11 Figure.png` | `archives/src/needed3/IMG-20261211-WA0003.jpg` (MTG page 144, Q26 seed diagram with labels A, B, C) |
+| `Grade 9th/Reproduction: How Life Continues/Textbook Additional Questions/Question 64.md` | `Question 64 Figure.png` | `archives/src/needed3/IMG-20261202-WA0004.jpg` (Pradeep Biology page 3/53, Q19 seed diagram with labels A, B, C) |
 
-## Duplicate guard and matcher
+The fourth figure question is
+`Grade 9th/Exploring Mixtures and their Separation/Assignment Four/Question 14.md`
+(Fig. 5.26 distillation apparatus and Table 5.5, record
+`N1-pdf-1bcf5a296b5b-p022-Q15`). Its source is `iesc105_copy.pdf` page 22,
+SHA-12 `1bcf5a296b5b`. That PDF is **not present in the workspace**
+(`archives/src` does not contain it; the page ledger also records
+`not present in archives/src`). No source page image exists here, so no image
+file was created and the file keeps its text `Figure:` description.
+Table 5.5 is already in the question as a Markdown table.
 
-- Before writing a file, the tool takes the first six distinctive words of the
-  prompt (stop words removed), searches that phrase as a token sequence in
-  every main question file at `f34cfc3`, and records the result in
-  `MANIFEST.csv` (`clean` or a possible duplicate with the main path).
-- Any hit goes to `REVIEW_DUPLICATES.csv` and is not placed. Seven reworded
-  duplicates found by reading both sides are also held (see that file).
-- 14 records are held. Most are exact/reworded duplicates; one
-  (`N1-img-23b5db12e320-Q60`) is held because its six-word phrase occurs in
-  main even though it is a different MCQ.
-- Matcher re-run command:
-  `python3 tools/check_staged_against_main.py`
-  Result: `ref=f34cfc3 ... main_files=1942 staged_files=482`,
-  `MATCHED(duplicate)=0 AMBIGUOUS(mid)=108 NO_MATCH=374`,
+The duplicate-review record `N1-pdf-328598681de2-p005-Q39` also had a figure
+line. It is now in `How Forces Affect Motion/Half-Yearly Examination Set One/Question 07.md`
+and uses the same existing main asset link as main's Q05:
+`![Acceleration-mass graph](../../Assets/Half-Yearly-Exam-Page-5.jpg)`.
+
+## Duplicate-review records now placed (14)
+
+All 14 records from `REVIEW_DUPLICATES.csv` are placed as separate question
+files by owner ruling. Main still holds the older question, so both remain.
+Each row is marked `duplicate_check = duplicate-review placed` in
+`MANIFEST.csv`, keeps the main path and reason in `duplicate_main_path` and
+`duplicate_note`, and has its new path in `REVIEW_DUPLICATES.csv`.
+
+| Record id | New path |
+|---|---|
+| `N1-img-23b5db12e320-Q60` | `Grade 9th/Journey Inside the Atom/Assignment Eight/Question 01.md` |
+| `N1-img-23b5db12e320-Q71` | `Grade 9th/Journey Inside the Atom/Textbook Questions/Higher Order Thinking Skills/Question 76.md` |
+| `N1-img-51eb12d9be02-Q43` | `Grade 9th/Exploring Mixtures and their Separation/Assignment Five/Question 41.md` |
+| `N1-img-a910200a2986-Q12` | `Grade 9th/Cell: The Building Block of Life/PA-01 2026-27 Set B/Question 09.md` |
+| `N1-img-d24e07afc605-Q08` | `Grade 9th/Exploring Mixtures and their Separation/Assignment Five/Question 06.md` |
+| `N1-pdf-328598681de2-p004-Q29` | `Grade 9th/Journey Inside the Atom/Half-Yearly Examination Set One/Question 06.md` |
+| `N1-pdf-328598681de2-p005-Q39` | `Grade 9th/How Forces Affect Motion/Half-Yearly Examination Set One/Question 07.md` |
+| `N1-pdf-d588c71178ea-p022-Q15` | `Grade 9th/Atomic Foundations of Matter/Textbook Questions and Activities/Exercise/Question 16.md` |
+| `N1-pdf-e4836138d271-p001-Q22` | `Grade 9th/Tissues in Action/Assignment Three/Question 57.md` |
+| `N2-pdf-d5a6f7def893-p021-Q02` | `Grade 9th/How Forces Affect Motion/Previous Year Chapter/Previous Year Questions/Question 08.md` |
+| `N2-pdf-d5a6f7def893-p021-Q05` | `Grade 9th/How Forces Affect Motion/Previous Year Chapter/Previous Year Questions/Question 09.md` |
+| `N2-pdf-d5a6f7def893-p021-Q15` | `Grade 9th/How Forces Affect Motion/Previous Year Chapter/Previous Year Questions/Question 11.md` |
+| `N2-pdf-d5a6f7def893-p021-Q19` | `Grade 9th/How Forces Affect Motion/Previous Year Chapter/Previous Year Questions/Question 12.md` |
+| `N3-img-56b3d5124c21-Q39` | `Grade 9th/Reproduction: How Life Continues/Assignment Five/Question 32.md` |
+
+## Checks
+
+- `python3 work001/validate_archive.py` → `pages=269 records=2140`,
+  `statuses={"AI_VERIFIED_COMPLETE": 2045, "DUPLICATE_OF_N1": 95}`,
+  `PASS: all checks passed`.
+- `python3 tools/sealed_checksums.py --check` → `OK: 814 files match
+  work001/SEALED_SHA256SUMS.txt`.
+- `python3 tools/check_staged_against_main.py` → `ref=f34cfc3`,
+  `main_files=1942 staged_files=496`,
+  `MATCHED(duplicate)=0 AMBIGUOUS(mid)=114 NO_MATCH=382`,
   `PASS: duplicate count is 0`.
-- The 108 mid-score matches are same-topic questions (similar wording, values
-  or options); none reaches the matcher's HIGH threshold and none is an exact
-  duplicate.
-
-## Unplaced records (16)
-
-These files are staged under `main_integration/UNPLACED/` and are not copied to
-main. They are listed in `MANIFEST.csv` with `placement = unplaced`.
-
-- 10 SOF ISO logical-reasoning questions (Q1-Q10): main has no logical
-  reasoning chapter.
-- 4 SOF ISO sound/light questions (Q13, Q18 sound; Q21, Q22 light): main has no
-  sound or light chapter.
-- 1 SOF ISO diseases question (Q44): no main chapter covers diseases/health.
-- 1 isolated textbook non-metals question (`N1-img-2643cc5737f6-Q14`): no
-  source-matching set exists, and a one-question new set is not allowed.
-
-## Judgement calls
-
-- **Pradeep Biology pages 3/53-3/54** (`N3-img-3d036b9c7cbc`,
-  `N3-img-e9a99443ae51`, `N3-img-aa9b4978c42c`, 39 records) are placed in the
-  existing `Reproduction: How Life Continues/Textbook Additional Questions`
-  set. They are from the same book and chapter as the pages 3/37-3/38 that
-  already fill that set; the page range differs.
-- **Science at Advanced Level** (159 records) is split by page topic into the
-  matching existing chapters, each with a new `Science at Advanced Level` set.
-  Page assignments: units/motion/gravity → Describing Motion; pseudo force →
-  How Forces; torque/gears/pulleys/energy → Work Energy; atomic models/spectra
-  → Journey Inside the Atom; bonding/metallic bonding → Atomic Foundations;
-  distillation/chromatography → Exploring Mixtures; microscopes/cells → Cell;
-  biotechnology/microbes → Patterns in Life.
-- **SOF ISO Set-A Level-1** is split by question topic into chapters; the
-  non-chapter questions are unplaced (above).
-- **Pradeep Chemistry pages 2/45-2/48** (50 staged records; 2 page records are
-  duplicate-review) go to a new `Pradeep Textbook MCQs` set in Exploring
-  Mixtures. No existing set comes from this source.
-- **How Forces page 21 Q12** is placed in existing `Previous Year Chapter/
-  Previous Year Questions`: the page is the PYQ page and 8 page records already
-  match there. Its four page companions are held as duplicates.
-- **New Doc page 4 Q29 and page 5 Q39** are held as reworded duplicates of
-  `Journey.../Half-Yearly Examination Set One/Question 05.md` and
-  `How Forces.../Half-Yearly Examination Set One/Question 05.md`.
-- **Figures:** the 4 staged records with a `figure_reference` carry only a text
-  description in the sealed archive; no figure image file exists in the
-  archive or repository. Their files show `Figure: <sealed description>` and do
-  not use a broken Markdown image link. The owner should add the image file and
-  link if the figure is needed.
-- **Marks:** the sealed `marks` field and trailing mark values in subparts are
-  not copied, following the "no marks" rule.
+- Path collision check against main `f34cfc3`: all 499 staged paths
+  (496 question files + 3 figure images) checked; **0 collisions**.
 
 ## Apply steps for the owner (when approved)
 
-Do these on `main` only after review. Do not copy `UNPLACED/`,
-`MANIFEST.csv`, `REVIEW_DUPLICATES.csv`, `NEW_SETS.md`, `README.md` or `tools/`
-into `Grade 9th/`.
+Do these on `main` only after review. Do not copy `MANIFEST.csv`,
+`REVIEW_DUPLICATES.csv`, `NEW_SETS.md`, `README.md` or `tools/` into
+`Grade 9th/`.
 
 1. Start from current `main` (`f34cfc3` or later):
    ```bash
@@ -175,8 +213,9 @@ into `Grade 9th/`.
    ```bash
    cp -R main_integration/"Grade 9th"/. "Grade 9th"/
    ```
-   This adds only new `Question NN.md` files under existing chapter folders and
-   the new sets listed in `NEW_SETS.md`. No file is overwritten.
+   This adds the new `Question NN.md` files, the new Assignment set folders,
+   the four new chapter folders, and the three `Question NN Figure.png` files.
+   No main file is overwritten.
 3. Check what will be committed:
    ```bash
    git status --short "Grade 9th"
@@ -190,19 +229,20 @@ into `Grade 9th/`.
 5. Commit the applied files on main:
    ```bash
    git add "Grade 9th"
-   git commit -m "Add 466 staged Grade 9 archive questions to existing and new sets"
+   git commit -m "Add 496 staged Grade 9 archive questions to existing and Assignment sets"
    ```
-6. Review the 14 rows in `REVIEW_DUPLICATES.csv` separately. Copy none of them
-   unless the owner decides one is distinct and gives it a place.
 
 ## Files
 
-- `MANIFEST.csv` — 482 rows: record id, sealed page, chapter path, set path,
-  new file name, evidence, placement, duplicate check.
-- `REVIEW_DUPLICATES.csv` — 14 held records with main path and reason.
-- `NEW_SETS.md` — 29 new set folders, their chapters, evidence and record ids.
-- `Grade 9th/` — 466 placed files at the relative paths they will have in main.
-- `UNPLACED/` — 16 records that could not be placed, with reason in MANIFEST.
+- `MANIFEST.csv` — 496 rows: record id, sealed page, chapter path, set path,
+  new file name, evidence, placement, duplicate check, duplicate main path,
+  duplicate note, NCERT reference.
+- `REVIEW_DUPLICATES.csv` — the 14 reviewed records with main path, reason,
+  new path and status `placed by owner ruling`.
+- `NEW_SETS.md` — 33 new Assignment sets, their source names, evidence and
+  record ids.
+- `Grade 9th/` — 496 question files and 3 figure images at the relative paths
+  they will have in main.
 - `archive_vs_main.csv`, `AMBIGUOUS_REVIEW.csv` — Step 1 comparison and review.
 - `tools/stage_main_integration.py` — repeatable staging tool.
 - `tools/check_staged_against_main.py` — matcher check on staged files.

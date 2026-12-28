@@ -12,8 +12,8 @@ Branch `001` only. `main` is untouched at
 | Staged into existing main sets | 103 |
 | Staged into new Assignment sets | 393 |
 | **Staged question files under `main_integration/Grade 9th/`** | **496** |
-| Figure image files staged beside their questions | 3 |
-| **All staged files (496 question files + 3 figure images)** | **499** |
+| Figure image files staged beside their questions | 4 |
+| **All staged files (496 question files + 4 figure images)** | **500** |
 | Unplaced | 0 |
 | Held back for duplicate review | 0 |
 | **Total records accounted for** | **496** |
@@ -132,8 +132,8 @@ Starting numbers come from main at `f34cfc3`:
 
 ## Figure files
 
-Three figures were cropped from the archive source images at full resolution
-and saved beside their questions as `Question NN Figure.png`, matching main's
+Four figures were cropped from the source pages at full resolution and saved
+beside their questions as `Question NN Figure.png`, matching main's
 convention. The text `Figure: ...` line was replaced with a Markdown image
 link in main's style.
 
@@ -142,16 +142,7 @@ link in main's style.
 | `Grade 9th/Reproduction: How Life Continues/Assignment Seven/Question 10.md` | `Question 10 Figure.png` | `archives/src/needed3/IMG-20261211-WA0003.jpg` (MTG page 144, Q25 diagram of reproductive parts with labels A-F and Embryo sac) |
 | `Grade 9th/Reproduction: How Life Continues/Assignment Seven/Question 11.md` | `Question 11 Figure.png` | `archives/src/needed3/IMG-20261211-WA0003.jpg` (MTG page 144, Q26 seed diagram with labels A, B, C) |
 | `Grade 9th/Reproduction: How Life Continues/Textbook Additional Questions/Question 64.md` | `Question 64 Figure.png` | `archives/src/needed3/IMG-20261202-WA0004.jpg` (Pradeep Biology page 3/53, Q19 seed diagram with labels A, B, C) |
-
-The fourth figure question is
-`Grade 9th/Exploring Mixtures and their Separation/Assignment Four/Question 14.md`
-(Fig. 5.26 distillation apparatus and Table 5.5, record
-`N1-pdf-1bcf5a296b5b-p022-Q15`). Its source is `iesc105_copy.pdf` page 22,
-SHA-12 `1bcf5a296b5b`. That PDF is **not present in the workspace**
-(`archives/src` does not contain it; the page ledger also records
-`not present in archives/src`). No source page image exists here, so no image
-file was created and the file keeps its text `Figure:` description.
-Table 5.5 is already in the question as a Markdown table.
+| `Grade 9th/Exploring Mixtures and their Separation/Assignment Four/Question 14.md` | `Question 14 Figure.png` | `iesc105.pdf` page 22 (printed p. 93), Fig. 5.26 distillation apparatus with labels S, A, B, C; downloaded from ncert.nic.in because `archives/src` does not hold the PDF |
 
 The duplicate-review record `N1-pdf-328598681de2-p005-Q39` also had a figure
 line. It is now in `How Forces Affect Motion/Half-Yearly Examination Set One/Question 07.md`
@@ -194,8 +185,8 @@ Each row is marked `duplicate_check = duplicate-review placed` in
   `main_files=1942 staged_files=496`,
   `MATCHED(duplicate)=0 AMBIGUOUS(mid)=114 NO_MATCH=382`,
   `PASS: duplicate count is 0`.
-- Path collision check against main `f34cfc3`: all 499 staged paths
-  (496 question files + 3 figure images) checked; **0 collisions**.
+- Path collision check against main `f34cfc3`: all 500 staged paths
+  (496 question files + 4 figure images) checked; **0 collisions**.
 
 ## Apply steps for the owner (when approved)
 
@@ -214,7 +205,7 @@ Do these on `main` only after review. Do not copy `MANIFEST.csv`,
    cp -R main_integration/"Grade 9th"/. "Grade 9th"/
    ```
    This adds the new `Question NN.md` files, the new Assignment set folders,
-   the four new chapter folders, and the three `Question NN Figure.png` files.
+   the four new chapter folders, and the four `Question NN Figure.png` files.
    No main file is overwritten.
 3. Check what will be committed:
    ```bash
@@ -241,7 +232,7 @@ Do these on `main` only after review. Do not copy `MANIFEST.csv`,
   new path and status `placed by owner ruling`.
 - `NEW_SETS.md` — 33 new Assignment sets, their source names, evidence and
   record ids.
-- `Grade 9th/` — 496 question files and 3 figure images at the relative paths
+- `Grade 9th/` — 496 question files and 4 figure images at the relative paths
   they will have in main.
 - `archive_vs_main.csv`, `AMBIGUOUS_REVIEW.csv` — Step 1 comparison and review.
 - `tools/stage_main_integration.py` — repeatable staging tool.

@@ -128,15 +128,6 @@ Every new set uses the chapter's Assignment naming style and continues after the
 - Files: 9
 - Record ids: N1-img-97d85b4315f7-Q01, N1-img-97d85b4315f7-Q02, N1-img-97d85b4315f7-Q03, N1-img-97d85b4315f7-Q04, N1-img-97d85b4315f7-Q05, N1-img-97d85b4315f7-Q08, N1-img-97d85b4315f7-Q09, N1-img-97d85b4315f7-Q10, N1-img-97d85b4315f7-Q11
 
-## Grade 9th/Health: The Ultimate Treasure/Assignment One
-
-- Chapter: `Grade 9th/Health: The Ultimate Treasure`
-- Set: `Assignment One`
-- Source: `SOF ISO Set-A Level-1`
-- Why no existing set fits: no main chapter holds diseases/health; the diseases question placed here
-- Files: 1
-- Record ids: N1-pdf-133b1ba52438-p005-Q44
-
 ## Grade 9th/How Forces Affect Motion/Assignment One
 
 - Chapter: `Grade 9th/How Forces Affect Motion`
@@ -181,24 +172,6 @@ Every new set uses the chapter's Assignment naming style and continues after the
 - Why no existing set fits: SOF ISO olympiad paper grouped by chapter into one Assignment set
 - Files: 4
 - Record ids: N1-pdf-133b1ba52438-p003-Q23, N1-pdf-133b1ba52438-p003-Q25, N1-pdf-133b1ba52438-p004-Q30, N1-pdf-133b1ba52438-p004-Q32
-
-## Grade 9th/Light: Mirrors and Lenses/Assignment One
-
-- Chapter: `Grade 9th/Light: Mirrors and Lenses`
-- Set: `Assignment One`
-- Source: `SOF ISO Set-A Level-1`
-- Why no existing set fits: no main chapter holds light; the two light questions grouped here
-- Files: 2
-- Record ids: N1-pdf-133b1ba52438-p003-Q21, N1-pdf-133b1ba52438-p003-Q22
-
-## Grade 9th/Logical Reasoning/Assignment One
-
-- Chapter: `Grade 9th/Logical Reasoning`
-- Set: `Assignment One`
-- Source: `SOF ISO Set-A Level-1`
-- Why no existing set fits: no main chapter holds logical reasoning; all 10 SOF logical reasoning questions grouped here
-- Files: 10
-- Record ids: N1-pdf-133b1ba52438-p001-Q01, N1-pdf-133b1ba52438-p001-Q02, N1-pdf-133b1ba52438-p001-Q03, N1-pdf-133b1ba52438-p001-Q04, N1-pdf-133b1ba52438-p001-Q05, N1-pdf-133b1ba52438-p001-Q06, N1-pdf-133b1ba52438-p001-Q07, N1-pdf-133b1ba52438-p001-Q08, N1-pdf-133b1ba52438-p001-Q09, N1-pdf-133b1ba52438-p001-Q10
 
 ## Grade 9th/Patterns in Life: Diversity and Classification/Assignment Eight
 
@@ -299,3 +272,11 @@ Every new set uses the chapter's Assignment naming style and continues after the
 - Files: 19
 - Record ids: N1-pdf-d677b1e84ed8-p025-Q01, N1-pdf-d677b1e84ed8-p025-Q02, N1-pdf-d677b1e84ed8-p025-Q03, N1-pdf-d677b1e84ed8-p025-Q04, N1-pdf-d677b1e84ed8-p025-Q05, N1-pdf-d677b1e84ed8-p025-Q06, N1-pdf-d677b1e84ed8-p025-Q07, N1-pdf-d677b1e84ed8-p027-Q01, N1-pdf-d677b1e84ed8-p027-Q02, N1-pdf-d677b1e84ed8-p030-Q01, N1-pdf-d677b1e84ed8-p030-Q02, N1-pdf-d677b1e84ed8-p030-Q03, N1-pdf-d677b1e84ed8-p030-Q04, N1-pdf-d677b1e84ed8-p030-Q05, N1-pdf-d677b1e84ed8-p032-Q01, N1-pdf-d677b1e84ed8-p032-Q02, N1-pdf-d677b1e84ed8-p032-Q03, N1-pdf-d677b1e84ed8-p032-Q04, N1-pdf-d677b1e84ed8-p032-Q05
 
+## SOF field — SOF/Assignment One
+
+- Field: `SOF` (not a chapter under `Grade 9th/`)
+- Set: `SOF/Assignment One`
+- Source: `SOF ISO Set-A Level-1` (SOF ISO.pdf, pages 1, 3 and 5)
+- Why here: these 13 SOF ISO paper questions belong to no Grade 9 NCERT chapter, so the owner placed them in the separate SOF field
+- Files: 13
+- Record ids: N1-pdf-133b1ba52438-p001-Q01, N1-pdf-133b1ba52438-p001-Q02, N1-pdf-133b1ba52438-p001-Q03, N1-pdf-133b1ba52438-p001-Q04, N1-pdf-133b1ba52438-p001-Q05, N1-pdf-133b1ba52438-p001-Q06, N1-pdf-133b1ba52438-p001-Q07, N1-pdf-133b1ba52438-p001-Q08, N1-pdf-133b1ba52438-p001-Q09, N1-pdf-133b1ba52438-p001-Q10, N1-pdf-133b1ba52438-p003-Q21, N1-pdf-133b1ba52438-p003-Q22, N1-pdf-133b1ba52438-p005-Q44

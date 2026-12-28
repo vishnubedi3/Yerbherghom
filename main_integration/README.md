@@ -1,6 +1,6 @@
 # main_integration — Step 2 staging on branch `001`
 
-Status (2026-12-28): **all 496 missing archive questions are staged under `Grade 9th/`.**
+Status (2026-12-28): **all 496 missing archive questions are staged: 483 under `Grade 9th/` and 13 in the separate `SOF/` field.**
 Branch `001` only. `main` is untouched at
 `f34cfc3d2e37c0b73c74af0a822c41ce9ee048a4`. No archive file was changed.
 
@@ -10,17 +10,21 @@ Branch `001` only. `main` is untouched at
 |---|---:|
 | Missing archive records reviewed | 496 |
 | Staged into existing main sets | 103 |
-| Staged into new Assignment sets | 393 |
-| **Staged question files under `main_integration/Grade 9th/`** | **496** |
+| Staged into new Assignment sets under `Grade 9th/` | 380 |
+| **Staged question files under `main_integration/Grade 9th/`** | **483** |
 | Figure image files staged beside their questions | 4 |
-| **All staged files (496 question files + 4 figure images)** | **500** |
+| **All staged files under `main_integration/Grade 9th/` (483 + 4)** | **487** |
+| **Staged question files in the `SOF/` field** | **13** |
+| **All staged files in all (487 + 13)** | **500** |
 | Unplaced | 0 |
 | Held back for duplicate review | 0 |
 | **Total records accounted for** | **496** |
 
-`496 question files = 496 records`. The 16 former unplaced records and the
-14 former duplicate-review records are now placed in the same chapter tree.
-The `UNPLACED/` folder is deleted.
+`483 question files under Grade 9th/ + 13 question files in SOF/ = 496 records`.
+The 16 former unplaced records are now placed: 1 in the Grade 9th tree, 2 in
+the Sound Waves chapter and 13 in the separate `SOF/` field. The 14 former
+duplicate-review records are placed in the same chapter tree. The `UNPLACED/`
+folder is deleted.
 
 Missing set = 381 `NO_MATCH` records + 115 `AMBIGUOUS` records that
 `AMBIGUOUS_REVIEW.csv` marks `DISTINCT_QUESTION`.
@@ -40,33 +44,37 @@ Missing set = 381 `NO_MATCH` records + 115 `AMBIGUOUS` records that
 | Tissues in Action | 16 | 19 | 35 |
 | Work, Energy and Simple Machines | 0 | 21 | 21 |
 | **Sound Waves: Characteristics and Applications** (new chapter) | 0 | 2 | 2 |
-| **Light: Mirrors and Lenses** (new chapter) | 0 | 2 | 2 |
-| **Health: The Ultimate Treasure** (new chapter) | 0 | 1 | 1 |
-| **Logical Reasoning** (new chapter) | 0 | 10 | 10 |
-| **Total** | **103** | **393** | **496** |
+| **Total** | **103** | **380** | **483** |
 
-### New chapters (4)
+### New chapter (1) and the SOF field
 
-The four topics that had no chapter in main now have a chapter folder under
-`Grade 9th/`, named in the same style as the other chapters:
+Only one new chapter is added under `Grade 9th/`. It is a Grade 9 NCERT chapter
+that is not yet in main:
 
 | New chapter | NCERT reference used | Records |
 |---|---|---:|
 | `Sound Waves: Characteristics and Applications` | Current NCERT *Exploration*, Grade 9, Chapter 10 "Sound Waves: Characteristics and Applications"; previous NCERT *Science*, Class IX, Chapter 12 "Sound". | 2 |
-| `Light: Mirrors and Lenses` | Current NCERT *Curiosity*, Grade 8, Chapter 10 "Light: Mirrors and Lenses" (plane mirrors, laws of reflection); previous NCERT *Science*, Class X, Chapter 10 "Light – Reflection and Refraction". | 2 |
-| `Health: The Ultimate Treasure` | Current NCERT *Curiosity*, Grade 8, Chapter 3 "Health: The Ultimate Treasure" (communicable diseases); previous NCERT *Science*, Class IX, Chapter 13 "Why Do We Fall Ill" (bacterial diseases, contaminated food and water). | 1 |
-| `Logical Reasoning` | No NCERT Science chapter covers logical reasoning. The chapter is named after the SOF ISO Set-A Level-1 paper section `LOGICAL REASONING` (page 1, Q1-Q10). | 10 |
+
+No new chapter was made for the remaining unplaced questions:
+
+- `Light: Mirrors and Lenses` is a Grade 8 NCERT *Curiosity* chapter, Chapter 10.
+  This is a Grade 9 archive, so that chapter is not created here.
+- `Health: The Ultimate Treasure` is a Grade 8 NCERT *Curiosity* chapter, Chapter 3.
+  This is a Grade 9 archive, so that chapter is not created here.
+- Logical Reasoning has no NCERT chapter.
+- All 15 of these questions come from the SOF ISO Set-A Level-1 paper
+  (record prefix `N1-pdf-133b1ba52438`). The two light questions (Q21, Q22),
+  the diseases question (Q44) and the ten logical-reasoning questions (Q1-Q10)
+  sit in the separate `SOF/` field at `SOF/Assignment One/`, ordered by SOF
+  paper question number. `SOF/` is beside `Grade 9th/`, not under it, and is
+  not a chapter.
 
 Every one of the 16 former unplaced records has the NCERT book, chapter and
 topic written in the `ncert_reference` column of `MANIFEST.csv`.
 
 - The two sound questions are together in
   `Sound Waves: Characteristics and Applications/Assignment One` (Q13, Q18).
-- The two light questions are together in `Light: Mirrors and Lenses/Assignment One`
-  (Q21, Q22).
-- The diseases question is in `Health: The Ultimate Treasure/Assignment One` (Q44).
-- The ten SOF logical-reasoning questions Q1-Q10 are together in
-  `Logical Reasoning/Assignment One`.
+- The 13 SOF-field questions are in `SOF/Assignment One/` (Question 01-13).
 - The isolated non-metals textbook question (`N1-img-2643cc5737f6-Q14`) is in
   `Exploring Mixtures and their Separation/Previous Year Chapter/Assignment One/Question 40.md`.
   That chapter already holds metals and non-metals questions (Previous Year
@@ -81,7 +89,9 @@ topic written in the `ncert_reference` column of `MANIFEST.csv`.
 Every new set uses the chapter's Assignment naming style and continues after
 the highest Assignment number already on main. The order of the new sets in
 each chapter is unchanged. Old source-based set names are gone from the folder
-tree. `NEW_SETS.md` lists all 33 new sets and the source each one came from.
+tree. `NEW_SETS.md` lists all 30 new sets and the source each one came from.
+The 13 SOF-field questions are listed there under a separate SOF field heading,
+not as a chapter.
 
 | Chapter | New sets (files) |
 |---|---|
@@ -96,9 +106,6 @@ tree. `NEW_SETS.md` lists all 33 new sets and the source each one came from.
 | Tissues in Action | Assignment Five (14), Assignment Six (5) |
 | Work, Energy and Simple Machines | Assignment One (2), Assignment Two (19) |
 | Sound Waves: Characteristics and Applications | Assignment One (2) |
-| Light: Mirrors and Lenses | Assignment One (2) |
-| Health: The Ultimate Treasure | Assignment One (1) |
-| Logical Reasoning | Assignment One (10) |
 
 Starting numbers come from main at `f34cfc3`:
 
@@ -121,7 +128,8 @@ Starting numbers come from main at `f34cfc3`:
   matches records already in that set, and numbering continues after the last
   main file in that set.
 - Otherwise it goes into the next new Assignment set for the same chapter, or
-  for the four new chapters, into their Assignment One.
+  for the new chapter, into its Assignment One. Questions that belong to no
+  Grade 9 NCERT chapter go into the separate SOF field.
 - Each staged file is `Question NN.md`, with NN taken as the next free number
   in that set. No existing main file was overwritten.
 - File body is prompt text only: no front matter, headings, source note,
@@ -185,8 +193,10 @@ Each row is marked `duplicate_check = duplicate-review placed` in
   `main_files=1942 staged_files=496`,
   `MATCHED(duplicate)=0 AMBIGUOUS(mid)=114 NO_MATCH=382`,
   `PASS: duplicate count is 0`.
-- Path collision check against main `f34cfc3`: all 500 staged paths
-  (496 question files + 4 figure images) checked; **0 collisions**.
+- Path collision check against main `f34cfc3`: all 487 staged paths under
+  `main_integration/Grade 9th/` (483 question files + 4 figure images) and all
+  13 `SOF/` question paths checked; **0 collisions**. No staged path under
+  `Grade 9th/` or `UNPLACED/` exists on main, and main is still `f34cfc3`.
 
 ## Apply steps for the owner (when approved)
 
@@ -205,8 +215,9 @@ Do these on `main` only after review. Do not copy `MANIFEST.csv`,
    cp -R main_integration/"Grade 9th"/. "Grade 9th"/
    ```
    This adds the new `Question NN.md` files, the new Assignment set folders,
-   the four new chapter folders, and the four `Question NN Figure.png` files.
-   No main file is overwritten.
+   the one new chapter folder, and the four `Question NN Figure.png` files.
+   No main file is overwritten. The `SOF/` field is separate and is not copied
+   into `Grade 9th/`.
 3. Check what will be committed:
    ```bash
    git status --short "Grade 9th"
@@ -230,10 +241,12 @@ Do these on `main` only after review. Do not copy `MANIFEST.csv`,
   duplicate note, NCERT reference.
 - `REVIEW_DUPLICATES.csv` — the 14 reviewed records with main path, reason,
   new path and status `placed by owner ruling`.
-- `NEW_SETS.md` — 33 new Assignment sets, their source names, evidence and
-  record ids.
-- `Grade 9th/` — 496 question files and 4 figure images at the relative paths
+- `NEW_SETS.md` — 30 new Assignment sets, their source names, evidence and
+  record ids, plus the SOF field.
+- `Grade 9th/` — 483 question files and 4 figure images at the relative paths
   they will have in main.
+- `SOF/` — separate SOF field: 13 SOF ISO paper questions that belong to no
+  Grade 9 NCERT chapter, in `SOF/Assignment One/`, plus `SOF/README.md`.
 - `archive_vs_main.csv`, `AMBIGUOUS_REVIEW.csv` — Step 1 comparison and review.
 - `tools/stage_main_integration.py` — repeatable staging tool.
 - `tools/check_staged_against_main.py` — matcher check on staged files.

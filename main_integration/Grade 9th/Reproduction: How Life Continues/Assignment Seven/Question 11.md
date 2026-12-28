@@ -3,4 +3,4 @@ Answer the following.
 (b) What is germination?
 (c) Identify the labelled parts A, B and C in the given figure.
 
-Figure: Seed diagram with parts labelled A, B and C
+![Seed diagram with parts labelled A, B and C](Question%2011%20Figure.png)

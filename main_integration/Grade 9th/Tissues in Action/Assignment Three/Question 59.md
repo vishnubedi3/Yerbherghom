@@ -1,1 +1,1 @@
-Where do we find cardiac tissues? What are the functions of cardiac tissues?
+What are identification marks of striated muscles when seen under microscope?

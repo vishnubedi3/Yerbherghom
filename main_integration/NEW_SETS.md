@@ -278,5 +278,5 @@ Every new set uses the chapter's Assignment naming style and continues after the
 - Set: `SOF/Assignment One`
 - Source: `SOF ISO Set-A Level-1` (SOF ISO.pdf, pages 1, 3 and 5)
 - Why here: these 13 SOF ISO paper questions belong to no Grade 9 NCERT chapter, so the owner placed them in the separate SOF field
-- Files: 13
+- Files: 13 question files + 11 figure images (`Question 02 Figure 1.png`, `Question 02 Figure 2.png`, `Question 04 Figure.png`, `Question 06 Figure 1.png`, `Question 06 Figure 2.png`, `Question 06 Figure 3.png`, `Question 08 Figure.png`, `Question 10 Figure 1.png`, `Question 10 Figure 2.png`, `Question 11 Figure.png`, `Question 12 Figure.png`)
 - Record ids: N1-pdf-133b1ba52438-p001-Q01, N1-pdf-133b1ba52438-p001-Q02, N1-pdf-133b1ba52438-p001-Q03, N1-pdf-133b1ba52438-p001-Q04, N1-pdf-133b1ba52438-p001-Q05, N1-pdf-133b1ba52438-p001-Q06, N1-pdf-133b1ba52438-p001-Q07, N1-pdf-133b1ba52438-p001-Q08, N1-pdf-133b1ba52438-p001-Q09, N1-pdf-133b1ba52438-p001-Q10, N1-pdf-133b1ba52438-p003-Q21, N1-pdf-133b1ba52438-p003-Q22, N1-pdf-133b1ba52438-p005-Q44

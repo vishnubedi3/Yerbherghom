@@ -12,10 +12,11 @@ Branch `001` only. `main` is untouched at
 | Staged into existing main sets | 103 |
 | Staged into new Assignment sets under `Grade 9th/` | 380 |
 | **Staged question files under `main_integration/Grade 9th/`** | **483** |
-| Figure image files staged beside their questions | 4 |
+| Figure image files staged beside their questions under `main_integration/Grade 9th/` | 4 |
 | **All staged files under `main_integration/Grade 9th/` (483 + 4)** | **487** |
 | **Staged question files in the `SOF/` field** | **13** |
-| **All staged files in all (487 + 13)** | **500** |
+| **Figure image files staged beside their questions in the `SOF/` field** | **11** |
+| **All staged files in all (487 + 13 + 11)** | **511** |
 | Unplaced | 0 |
 | Held back for duplicate review | 0 |
 | **Total records accounted for** | **496** |
@@ -140,10 +141,12 @@ Starting numbers come from main at `f34cfc3`:
 
 ## Figure files
 
-Four figures were cropped from the source pages at full resolution and saved
-beside their questions as `Question NN Figure.png`, matching main's
-convention. The text `Figure: ...` line was replaced with a Markdown image
-link in main's style.
+Fifteen figures were cropped from the source pages at full resolution with no
+redrawing and no retouching, and saved beside their questions as
+`Question NN Figure.png` (or `Question NN Figure 1.png`, `Question NN Figure 2.png`
+when one image cannot hold all parts cleanly). Printed letters and labels stay
+inside each crop, matching main's convention. For the Grade 9th figures, the
+text `Figure: ...` line was replaced with a Markdown image link in main's style.
 
 | Question file | Figure file | Source |
 |---|---|---|
@@ -151,6 +154,24 @@ link in main's style.
 | `Grade 9th/Reproduction: How Life Continues/Assignment Seven/Question 11.md` | `Question 11 Figure.png` | `archives/src/needed3/IMG-20261211-WA0003.jpg` (MTG page 144, Q26 seed diagram with labels A, B, C) |
 | `Grade 9th/Reproduction: How Life Continues/Textbook Additional Questions/Question 64.md` | `Question 64 Figure.png` | `archives/src/needed3/IMG-20261202-WA0004.jpg` (Pradeep Biology page 3/53, Q19 seed diagram with labels A, B, C) |
 | `Grade 9th/Exploring Mixtures and their Separation/Assignment Four/Question 14.md` | `Question 14 Figure.png` | `iesc105.pdf` page 22 (printed p. 93), Fig. 5.26 distillation apparatus with labels S, A, B, C; downloaded from ncert.nic.in because `archives/src` does not hold the PDF |
+
+### SOF field figures (11)
+
+Seven SOF questions name or show a printed figure. The figures were cut from
+the original scan pages of the SOF ISO paper (`N1-pdf-133b1ba52438` p001 and
+p003). Question text is unchanged; the existing `[figure]` markers and the
+"given figure" wording show where the figures belong. Q03 and Q13 keep their
+tables and boxes as text and have no figure file.
+
+| Question file | Figure file(s) | Source |
+|---|---|---|
+| `SOF/Assignment One/Question 02.md` | `Question 02 Figure 1.png` (given figure), `Question 02 Figure 2.png` (options A-D) | p001, Q2 |
+| `SOF/Assignment One/Question 04.md` | `Question 04 Figure.png` | p001, Q4 |
+| `SOF/Assignment One/Question 06.md` | `Question 06 Figure 1.png` (three dice), `Question 06 Figure 2.png` (options A, B), `Question 06 Figure 3.png` (options C, D) | p001, Q6 |
+| `SOF/Assignment One/Question 08.md` | `Question 08 Figure.png` (given figure and options A-D) | p001, Q8 |
+| `SOF/Assignment One/Question 10.md` | `Question 10 Figure 1.png` (given figure matrix), `Question 10 Figure 2.png` (options A-D) | p001, Q10 |
+| `SOF/Assignment One/Question 11.md` | `Question 11 Figure.png` | p003, Q21 |
+| `SOF/Assignment One/Question 12.md` | `Question 12 Figure.png` | p003, Q22 |
 
 The duplicate-review record `N1-pdf-328598681de2-p005-Q39` also had a figure
 line. It is now in `How Forces Affect Motion/Half-Yearly Examination Set One/Question 07.md`
@@ -194,9 +215,10 @@ Each row is marked `duplicate_check = duplicate-review placed` in
   `MATCHED(duplicate)=0 AMBIGUOUS(mid)=114 NO_MATCH=382`,
   `PASS: duplicate count is 0`.
 - Path collision check against main `f34cfc3`: all 487 staged paths under
-  `main_integration/Grade 9th/` (483 question files + 4 figure images) and all
-  13 `SOF/` question paths checked; **0 collisions**. No staged path under
-  `Grade 9th/` or `UNPLACED/` exists on main, and main is still `f34cfc3`.
+  `main_integration/Grade 9th/` (483 question files + 4 figure images), all
+  13 `SOF/` question paths and all 11 `SOF/` figure image paths checked;
+  **0 collisions**. No staged path under `Grade 9th/` or `UNPLACED/` exists on
+  main, and main is still `f34cfc3`.
 
 ## Apply steps for the owner (when approved)
 
@@ -215,9 +237,9 @@ Do these on `main` only after review. Do not copy `MANIFEST.csv`,
    cp -R main_integration/"Grade 9th"/. "Grade 9th"/
    ```
    This adds the new `Question NN.md` files, the new Assignment set folders,
-   the one new chapter folder, and the four `Question NN Figure.png` files.
-   No main file is overwritten. The `SOF/` field is separate and is not copied
-   into `Grade 9th/`.
+   the one new chapter folder, and the four Grade 9th `Question NN Figure.png`
+   files. No main file is overwritten. The `SOF/` field is separate and is not
+   copied into `Grade 9th/`; it holds 13 question files and 11 figure images.
 3. Check what will be committed:
    ```bash
    git status --short "Grade 9th"
@@ -246,7 +268,8 @@ Do these on `main` only after review. Do not copy `MANIFEST.csv`,
 - `Grade 9th/` — 483 question files and 4 figure images at the relative paths
   they will have in main.
 - `SOF/` — separate SOF field: 13 SOF ISO paper questions that belong to no
-  Grade 9 NCERT chapter, in `SOF/Assignment One/`, plus `SOF/README.md`.
+  Grade 9 NCERT chapter, in `SOF/Assignment One/`, with 11 figure images beside
+  them, plus `SOF/README.md`.
 - `archive_vs_main.csv`, `AMBIGUOUS_REVIEW.csv` — Step 1 comparison and review.
 - `tools/stage_main_integration.py` — repeatable staging tool.
 - `tools/check_staged_against_main.py` — matcher check on staged files.

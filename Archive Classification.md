@@ -16,7 +16,7 @@ Both archives were downloaded again and passed ZIP integrity checks. Native text
 
 ## Current repository
 
-The current `main` tree contains **1,932 numbered question Markdown files across 10 chapter folders**. No files remain under `Supplementary Original Practice`. The 100 assistant-authored supplementary questions remain deleted.
+The current `main` tree contains **2,425 numbered question Markdown files across 11 chapter folders**. The separate `SOF/` field holds **13 numbered question Markdown files** in `SOF/Assignment One/`; it is not a chapter. No files remain under `Supplementary Original Practice`. The 100 assistant-authored supplementary questions remain deleted.
 
 Current chapter counts and source-verification results are recorded in [Repository Audit.md](Repository%20Audit.md).
 

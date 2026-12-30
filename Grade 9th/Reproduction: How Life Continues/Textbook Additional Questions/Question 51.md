@@ -1,0 +1,1 @@
+The number of chromosomes in parents and offsprings of a particular species remains constant due to : (a) Doubling of chromosomes after zygote formation (b) Halving of chromosomes during gamete formation (c) Doubling of chromosomes after gamete formation (d) Halving of chromosomes after gamete formation

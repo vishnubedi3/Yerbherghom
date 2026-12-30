@@ -1,0 +1,1 @@
+The distance(S)-time(t) graph of a moving object consists of two straight line segments with different slopes. Using the information from the graph, determine the ratio of speed in first two seconds to the speed in next four seconds. (a) √2 : 1 (b) 3 : 1 (c) 2 : 1 (d) 1 : 2

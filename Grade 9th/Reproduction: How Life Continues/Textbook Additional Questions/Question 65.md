@@ -1,0 +1,1 @@
+Offsprings formed as a result of sexual reproduction exhibit more variations because : (a) Sexual reproduction is a lengthy process (b) Genetic material comes from two parents of the same species (c) Genetic material comes from two parents of different species (d) Genetic material comes from many parents

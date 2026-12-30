@@ -1,0 +1,1 @@
+Which is a correct statement? (a) Asexual reproduction produces variation (b) Sexual reproduction produces variation (c) Both types can produce identical offspring (d) Both types are important in nature

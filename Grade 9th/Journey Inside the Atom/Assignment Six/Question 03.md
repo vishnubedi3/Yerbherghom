@@ -1,0 +1,1 @@
+Consider the atomic structures of elements P and Q. Select the correct statement(s). I. Nucleon numbers of elements P and Q are 16 and 14 respectively. II. Atomic numbers of elements P and Q are 6 and 7 respectively. III. Elements P and Q are isotopes. (a) I only (b) II and III only (c) II only (d) I and III only

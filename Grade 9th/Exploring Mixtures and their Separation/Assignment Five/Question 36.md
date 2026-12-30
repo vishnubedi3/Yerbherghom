@@ -1,0 +1,1 @@
+Carbon burns in air to form carbon dioxide. Which of the following property of carbon dioxide is not correct ? (a) It is a pure substance (b) It contains carbon and oxygen in the ratio 3 : [cut at fold] mass (c) Its properties are similar to those of carbon and oxygen (d) Its properties are totally different from both carbon and oxygen

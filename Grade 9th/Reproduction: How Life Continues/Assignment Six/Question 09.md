@@ -1,0 +1,1 @@
+Suresh prepares slides with pollen grains in different sugar concentrations (0%, 2.5%, 5%, 7.5%, 10%) to study the germination of pollen. (i) What are the different hypotheses which can be tested using this set-up? (ii) What parameters should be kept the same in this set-up?

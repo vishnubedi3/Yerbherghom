@@ -4,8 +4,9 @@ A Grade 9 Science question bank containing teacher, school, examination, assignm
 
 ## Current inventory
 
-- **10 chapter folders** under `Grade 9th/`.
-- **1,932 individual numbered question Markdown files** in the current `main` tree.
+- **11 chapter folders** under `Grade 9th/`.
+- **2,425 individual numbered question Markdown files** in the current `main` tree.
+- **13 individual numbered question Markdown files** in the separate `SOF/` field (`SOF/Assignment One/`), beside `Grade 9th/` and not under it.
 - No files remain under `Supplementary Original Practice`; the 100 assistant-authored supplementary questions were deleted.
 
 ## Structure

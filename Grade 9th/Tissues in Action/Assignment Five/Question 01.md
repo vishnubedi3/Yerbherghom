@@ -1,0 +1,1 @@
+Meristematic tissues divide repeatedly. What property of their cells allows them to do this? (i) They have thick walls for protection. (ii) They contain large vacuoles that store nutrients. (iii) They have thin walls, dense cytoplasm and large prominent nucleus. (iv) They are functionally differentiated cells.

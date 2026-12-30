@@ -1,0 +1,1 @@
+Which of the following is not a physical change? (a) Glowing of a fluorescent tube (b) Burning of a magnesium wire (c) Adding water to anhydrous copper sulphate (d) Dissolving sulphur in carbon disulphide

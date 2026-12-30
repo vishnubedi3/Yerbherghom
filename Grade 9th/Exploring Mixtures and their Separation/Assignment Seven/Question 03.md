@@ -1,0 +1,1 @@
+A beam of light is passed through two beakers, P and Q, as shown. It is observed that the path of light is invisible in beaker P but it is clearly visible in beaker Q. Beakers P and Q respectively contain (a) Shaving cream and salt solution (b) Sugar solution and milk in water (c) Chalk powder in water and vinegar solution (d) Salt solution and sugar solution

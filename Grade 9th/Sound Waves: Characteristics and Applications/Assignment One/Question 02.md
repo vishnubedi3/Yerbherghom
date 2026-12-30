@@ -1,0 +1,1 @@
+A longitudinal sound wave is travelling through air as shown in the given figure. Here, P is located at the centre of a compression, while Q is located at the centre of the 5th rarefaction after P. Given that the sound wave has a frequency of 2250 Hz and a speed of 320 m s⁻¹. The distance between P and Q is (a) 0.90 m (b) 0.75 m (c) 0.64 m (d) 1.05 m

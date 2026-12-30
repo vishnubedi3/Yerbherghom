@@ -1,0 +1,1 @@
+In which of the following chemical changes, the physical state of the substance also undergoes change ? (I) Burning of magnesium ribbon (II) Heating of iron and sulphur together (III) Burning of carbon (IV) Electrolysis of water (V) Heating mercuric oxide (a) (I), (III), (V) (b) (I), (III), (IV) (c) (III), (IV), (V) (d) (II), (IV), (V)

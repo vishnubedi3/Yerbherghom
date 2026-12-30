@@ -1,0 +1,1 @@
+Which of the following options represent 0·01% (by mass) solution of sodium chloride in water ? (a) (a) 1·00 g of NaCl + 100 g of water (b) (b) 0·11 g of NaCl + 100 g of water (c) (c) 0·01 g of NaCl + 99·99 g of water (d) (d) 0·10 g of NaCl + 99·90 g of water

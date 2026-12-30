@@ -1,0 +1,1 @@
+Which of the following statements are correct for pure substances ? (i) Pure substances contain only one kind of particles (ii) All compounds are pure substances (iii) All metals, non-metals and metalloids are pure substances (iv) Pure substances have uniform composition throughout (a) (i), (iii) and (iv) (b) (i), (ii) and (iii) (c) (ii), (iii) and (iv) (d) (i), (ii) (iii), (iv)

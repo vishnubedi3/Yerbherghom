@@ -1,0 +1,1 @@
+Read the given characteristics regarding a cell organelle X and select the option that correctly identifies it. I. It provides extensive surface for the synthesis of proteins and lipids. II. It helps in the detoxification of harmful substances, especially in liver cells. Organelle X could be (a) Golgi apparatus (b) Mitochondria (c) Ribosome (d) Endoplasmic reticulum.

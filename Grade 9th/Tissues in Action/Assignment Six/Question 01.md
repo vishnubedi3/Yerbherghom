@@ -1,0 +1,1 @@
+Refer to the given relationship. Collenchyma : Mechanical support and elasticity. Select the option that satisfies the same relationship. (a) Meristem : Storage of waste products (b) Xylem : Conduction of starch along with water (c) Parenchyma : Growth and formation of new cells (d) Sclerenchyma : Mechanical support and rigidity

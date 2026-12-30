@@ -1,0 +1,1 @@
+That component of a mixture moves down the column at a faster rate which is (a) most attracted to the stationary phase. (b) having the highest boiling point. (c) The one most soluble in the mobile phase (solvent) (d) The one with the largest particle

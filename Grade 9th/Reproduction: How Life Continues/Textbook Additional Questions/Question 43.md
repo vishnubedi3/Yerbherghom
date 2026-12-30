@@ -1,0 +1,1 @@
+Which of the following is the correct sequence of events of sexual reproduction in a flower? (a) Pollination, fertilisation, seedling, embryo (b) Seedling, embryo, fertilisation, pollination (c) Pollination, fertilisation, embryo, seedling (d) Embryo, seedling, pollination, fertilisation

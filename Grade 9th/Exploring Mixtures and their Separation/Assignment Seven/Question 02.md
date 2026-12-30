@@ -1,0 +1,1 @@
+Refer to the given Venn diagram. Identify P, Q and R and select the correct option. (a) P–Fog, Q–Face cream, R–Smoke (b) P–Foam, Q–Jelly, R–Shaving cream (c) P–Smoke, Q–Shaving cream, R–Jelly (d) P–Shaving cream, Q–Fog, R–Foam

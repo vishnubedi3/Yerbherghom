@@ -22,7 +22,7 @@ Current repository inventory: **2,425 individual question files in 11 chapter fo
 - Each question is an individual `Question NN.md` file.
 - Teacher/school assignments, examination sets, and self assignments remain separate.
 - `Previous Year Chapter` holds older-edition material inside the corresponding current chapter folder.
-- The current tree contains 87 previous-year question files: 80 under Mixtures and seven under Forces.
+- The current tree contains 94 previous-year question files: 81 under Mixtures and 13 under Forces.
 - No assistant-authored supplementary practice questions remain.
 - Question files contain prompts only; answer keys and worked solutions are not included.
 

@@ -1,0 +1,1 @@
+The correct sequence of organs in the male reproductive system for transport of sperms is : (a) Testis → vas deferens → urethra (b) Testis → ureter → urethra (c) Testis → urethra → ureter (d) Testis → vas deferens → ureter

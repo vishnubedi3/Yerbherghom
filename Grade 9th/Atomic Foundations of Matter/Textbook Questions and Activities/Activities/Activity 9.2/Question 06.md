@@ -1,0 +1,1 @@
+Two conical flasks A and B are placed on a weighing balance and the balance is set to zero. About 10 mL of 1% m/v sodium sulfate solution is poured into Flask A and about 10 mL of 1% m/v barium chloride solution into Flask B, and the total mass is recorded. The solution in B is then mixed into A. What do you observe?

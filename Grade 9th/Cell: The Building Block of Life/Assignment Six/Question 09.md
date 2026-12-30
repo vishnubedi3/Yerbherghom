@@ -1,0 +1,1 @@
+Plan a brief investigation using a school light microscope to compare the purity of three water samples (tap water, RO-purified water, and pond water). Outline the main steps and predict your expected observations.

@@ -1,0 +1,1 @@
+Reproduction is essential for living organisms in order to : (a) Keep the individual organism alive (b) Fulfill their energy requirement (c) Maintain growth (d) Continue the species generation after generation

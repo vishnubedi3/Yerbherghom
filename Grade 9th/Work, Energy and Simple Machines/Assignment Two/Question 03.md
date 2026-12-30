@@ -1,0 +1,1 @@
+Two students apply the same force to open a gate. One pushes perpendicular to the gate at 20cm from the hinge. The other pushes perpendicular to the gate at 80 cm. Who produces greater torque? Justify

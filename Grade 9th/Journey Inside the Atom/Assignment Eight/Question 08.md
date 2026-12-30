@@ -1,0 +1,1 @@
+The number of electrons in the atom of an element X is 15 and the number of neutrons is 16. Which of the following is the correct representation of an atom of this element ? (a) 31/15 X (b) 31/16 X (c) 16/15 X (d) 15/16 X

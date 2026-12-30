@@ -1,0 +1,1 @@
+A flower’s anthers are removed before it matures. Later, pollen from another plant of the same species is dusted onto its stigma and seeds are produced. Which process has been ensured here? (i) Self-pollination (ii) Cross-pollination (iii) Fertilisation (iv) Tissue culture

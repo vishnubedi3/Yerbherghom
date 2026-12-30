@@ -1,0 +1,1 @@
+The boiling point of four samples of water was determined at one atmosphere pressure. Which of the following samples contains pure water ? (a) (a) Sea water (b) (b) Rain water (c) (c) Tap water (d) (d) River water

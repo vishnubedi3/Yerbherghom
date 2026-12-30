@@ -1,0 +1,1 @@
+A taxi driver noted the reading on the odometer fitted in the vehicle as 1052 km when he started the journey. After 30 minutes drive, he noted that the odometer reading was 1088 km.Find the average speed of the taxi.

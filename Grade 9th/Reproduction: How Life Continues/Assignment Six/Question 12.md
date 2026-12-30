@@ -1,0 +1,1 @@
+A student claims, “In humans, ovulation always happens on day 14 of the menstrual cycle”. Critically examine this claim and state whether the claim is correct or not. Give at least two reasons for your answer.

@@ -1,0 +1,1 @@
+Length of pollen tube depends on the distance between : (a) Pollen grain and upper surface of stigma (b) Pollen grain on upper surface of stigma and ovule (c) Pollen grain in anther and upper surface of stigma (d) Upper surface of stigma and lower part of style

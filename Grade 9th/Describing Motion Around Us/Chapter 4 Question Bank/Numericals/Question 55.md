@@ -1,0 +1,1 @@
+The velocity time graph of an ascending passenger lift is given below. What is the acceleration of the lift: (i) during the first two seconds (ii) between 2nd and 10th second (iii) during the last two seconds .

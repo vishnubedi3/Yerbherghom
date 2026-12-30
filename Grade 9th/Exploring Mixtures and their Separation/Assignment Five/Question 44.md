@@ -1,0 +1,1 @@
+A 10% mass/mass solution of sugar is prepared by dissolving (a) (a) 10 g of sugar in 90 g of H₂O (b) (b) 10 g of sugar in 100 g of H₂O (c) (c) 10 g of sugar in some water and making the total volume to 100 ml (d) (d) 10 g of sugar in 100 ml of water

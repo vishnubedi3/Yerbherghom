@@ -1,0 +1,1 @@
+The mass of glucose and mass of water required to make 250 g of 25% solution of glucose are (a) (a) 125 g of glucose and 250 g of water (b) (b) 62.5 g of glucose and 187.5 g of water (c) (c) 105 g of glucose and 150 g of water (d) (d) 65.5 g of glucose and 157 g of H₂O

@@ -1,0 +1,1 @@
+Which of the following is an example of traditional biotechnology? (a) Production of insulin using bacteria (b) Preparation of curd from milk (c) Development of disease-resistant crops (d) Gene transfer between organisms

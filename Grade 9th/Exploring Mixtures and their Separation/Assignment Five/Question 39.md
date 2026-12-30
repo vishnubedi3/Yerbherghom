@@ -1,0 +1,1 @@
+Which of the following is not a chemical change ? (a) Conversion of milk into cheese (b) Making of bread from wheat flour (c) Diluting sulphuric acid (d) Reacting zinc metal with dilute hydrochloric acid

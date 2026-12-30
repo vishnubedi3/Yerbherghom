@@ -4,8 +4,9 @@ A Grade 9 Science question bank containing teacher, school, examination, assignm
 
 ## Current inventory
 
-- **10 chapter folders** under `Grade 9th/`.
-- **1,932 individual numbered question Markdown files** in the current `main` tree.
+- **11 chapter folders** under `Grade 9th/`.
+- **2,425 individual numbered question Markdown files** in the current `main` tree.
+- **13 individual numbered question Markdown files** in the separate `SOF/` field (`SOF/Assignment One/`), beside `Grade 9th/` and not under it.
 - No files remain under `Supplementary Original Practice`; the 100 assistant-authored supplementary questions were deleted.
 
 ## Structure
@@ -14,6 +15,6 @@ A Grade 9 Science question bank containing teacher, school, examination, assignm
 
 Each question is stored in its own Markdown file. Teacher/school assignments, examination sets, self assignments, and previous-year chapter material remain separately grouped. Question files should preserve the complete source prompt, options, subparts, and relevant figure references; answers and worked solutions are not added as question prompts.
 
-Previous-year chapter material is grouped under `Previous Year Chapter` inside its corresponding current chapter folder. The current tree contains 87 previous-year question files: 80 in Mixtures and seven in Forces.
+Previous-year chapter material is grouped under `Previous Year Chapter` inside its corresponding current chapter folder. The current tree contains 94 previous-year question files: 81 in Mixtures and 13 in Forces.
 
 See [`Grade 9th/README.md`](Grade%209th/README.md), [`Repository Audit.md`](Repository%20Audit.md), and [`Archive Classification.md`](Archive%20Classification.md) for chapter counts and the source-verification boundary.

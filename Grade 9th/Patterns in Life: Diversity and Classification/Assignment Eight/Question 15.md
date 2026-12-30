@@ -1,0 +1,1 @@
+Design a simple biotechnology product that can help solve an environmental problem in your community. Describe:  The microorganism or enzyme you would use  The problem it solves  How it benefits society

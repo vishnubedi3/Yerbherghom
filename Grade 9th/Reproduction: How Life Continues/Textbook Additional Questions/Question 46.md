@@ -1,0 +1,1 @@
+Characters that are transmitted from parents to offspring during reproduction show : (a) Only similarities with parents (b) Only variations with parents (c) Both similarities and variations with parents (d) Neither similarities nor variations

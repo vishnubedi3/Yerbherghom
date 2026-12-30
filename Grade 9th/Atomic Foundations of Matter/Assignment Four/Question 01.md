@@ -1,0 +1,1 @@
+Silver nitrate reacts with sodium chloride to form sodium nitrate and silver chloride. It is found that 6.8 g of silver nitrate reacts with 2.4 g of sodium chloride and forms 3.4 g of sodium nitrate. Applying law of conservation of mass, calculate the weight of silver chloride formed.

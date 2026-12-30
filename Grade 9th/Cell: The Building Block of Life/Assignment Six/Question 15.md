@@ -1,0 +1,1 @@
+Why is it important to fix and dehydrate cheek cells before mounting in Canada Balsam for school laboratory storage? Predict the consequences if a student inadvertently skipped the fixation and dehydration steps before mounting the specimen in Canada Balsam.

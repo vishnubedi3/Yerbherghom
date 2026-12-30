@@ -1,0 +1,1 @@
+Vibha claims to her friend Neha that, “Meristematic cells are located only at the root and shoot apices”. What do you think about this statement? What question can Neha ask Vibha to help her understand further if the statement is incorrect?

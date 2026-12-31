@@ -19,3 +19,9 @@ NCERT Grade 9 Science — Chapter 11.
 - `Textbook Additional Questions` — 79 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Figures
+
+One question in `Assignment Six` has a printed figure cut from the official NCERT Grade 9 Science (Exploration) Chapter 11 PDF ("Reproduction: How Life Continues") with no redrawing and no retouching. Printed labels stay inside the crop. Question text is unchanged.
+
+- `Question 11 Figure.png` — printed graph cited as Fig. 11.24, beside `Question 11.md`

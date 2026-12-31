@@ -17,3 +17,11 @@ NCERT Grade 9 Science — Chapter 3.
 - `Tissue Questions Set Two` — 25 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Figures
+
+Three questions in `Assignment Five` have printed figures cut from the official NCERT Grade 9 Science (Exploration) Chapter 3 PDF ("Tissues in Action") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
+
+- `Question 04 Figure.png` — printed Fig. 3.21, beside `Question 04.md`
+- `Question 08 Figure.png` — printed Fig. 3.22, beside `Question 08.md`
+- `Question 10 Figure.png` — printed Fig. 3.23, beside `Question 10.md`

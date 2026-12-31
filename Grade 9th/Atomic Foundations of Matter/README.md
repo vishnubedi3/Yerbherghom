@@ -32,3 +32,10 @@ NCERT Grade 9 Science — Chapter 9.
 - `Practice Test Three` — 5 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Figures
+
+Two questions in `Assignment Seventeen` have printed figures cut from the official NCERT Grade 9 Science (Exploration) Chapter 9 PDF ("Atomic Foundations of Matter") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
+
+- `Question 06 Figure.png` — printed Fig. 9.18, beside `Question 06.md`
+- `Question 09 Table.png` — printed Table 9.3, beside `Question 09.md`

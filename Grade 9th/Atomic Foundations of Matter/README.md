@@ -2,11 +2,32 @@
 
 NCERT Grade 9 Science — Chapter 9.
 
-**Total: 16 individual question files.**
+**Total: 254 individual question files.**
 
 ## Assignment and question folders
 
 - `Assignment One` — 15 individual question files
+- `Assignment Two` — 10 individual question files
+- `Assignment Three` — 10 individual question files
+- `Assignment Four` — 3 individual question files
+- `Assignment Five` — 4 individual question files
+- `Assignment Six` — 24 individual question files
+- `Assignment Seven` — 3 individual question files
+- `Assignment Eight` — 2 individual question files
+- `Assignment Nine` — 11 individual question files
+- `Assignment Ten` — 11 individual question files
+- `Assignment Eleven` — 11 individual question files
+- `Assignment Twelve` — 11 individual question files
+- `Assignment Thirteen` — 11 individual question files
+- `Assignment Fourteen` — 11 individual question files
+- `Assignment Fifteen` — 10 individual question files
+- `Assignment Sixteen` — 10 individual question files
+- `Assignment Seventeen` — 10 individual question files
+- `Assignment Eighteen` — 10 individual question files
 - `Half-Yearly Examination Set One` — 1 individual question files
+- `Molecular Mass Practice` — 53 individual question files
+- `Practice Test One` — 9 individual question files
+- `Practice Test Two` — 9 individual question files
+- `Practice Test Three` — 5 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.

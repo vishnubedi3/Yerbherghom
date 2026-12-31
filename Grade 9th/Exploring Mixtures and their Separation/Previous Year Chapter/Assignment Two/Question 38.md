@@ -8,4 +8,4 @@ into two substances which belong to the same class of substances as Y .
 a. What type of substance could X be ? Name one substance like X .
 b. What type of substance could Y be ? Name one substance like Y .
 c. What type of substance could Z be ? Name one substance like Z .
-d. Whish process involves absorption or release of an appreciable amount of energy : formation of
+d. Whish process involves absorption or release of an appreciable amount of energy : formation of substance X or formation of substance Z?

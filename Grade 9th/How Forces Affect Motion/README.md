@@ -28,3 +28,12 @@ Five questions in `Half-Yearly Examination Set One` have printed figures cut fro
 - `Question 05 Figure.png` — printed acceleration-mass graph from page 5, beside `Question 05.md`
 - `Question 06 Figure.png` — printed velocity-time graph from page 4, beside `Question 06.md`
 - `Question 07 Figure.png` — printed acceleration-mass graph from page 5, beside `Question 07.md`
+
+## Missing figures
+
+The source page for these questions carries a figure that is not present in the archive or in any held source image, so it is not included. No figure was redrawn.
+
+- `Assignment One/Question 01.md` — the source page shows a ramp; the source image is not held.
+- `Assignment One/Question 02.md` — the source page shows a tank with outlets; the source image is not held.
+- `Assignment One/Question 03.md` — the source page shows a garden roller; the source image is not held.
+- `Assignment One/Question 04.md` — the source page shows a balloon and straw; the source image is not held.

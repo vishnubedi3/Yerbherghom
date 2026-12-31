@@ -27,3 +27,10 @@ One question in `Assignment Four` has two printed figures cut from the official 
 
 - `Question 10 Figure 1.png` — printed Fig. 5.25(a), beside `Question 10.md`
 - `Question 10 Figure 2.png` — printed Fig. 5.25(b), beside `Question 10.md`
+
+## Missing figures
+
+The source page for these questions carries a figure that is not present in the archive or in any held source image, so it is not included. No figure was redrawn.
+
+- `Assignment Seven/Question 02.md` — the source page shows a Venn diagram with P, Q and R; the source image is not held.
+- `Assignment Seven/Question 03.md` — the source page shows two beakers P and Q; the source image is not held.

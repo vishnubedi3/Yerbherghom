@@ -23,3 +23,9 @@ NCERT Grade 9 Science — Chapter 2.
 - `PA-01 2026-27 Set B` — 9 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Missing figures
+
+The source page for these questions carries a figure that is not present in the archive or in any held source image, so it is not included. No figure was redrawn.
+
+- `Assignment Two/Question 03.md` — the source page shows a labelled cell diagram, parts (a) to (g); the source image is not held.

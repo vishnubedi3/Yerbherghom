@@ -29,3 +29,10 @@ Two questions in `Assignment Nine` have printed figures cut from the official NC
 
 - `Question 09 Figure.png` — printed Fig. 8.17, beside `Question 09.md`
 - `Question 13 Table.png` — printed Table 8.5, beside `Question 13.md`
+
+## Missing figures
+
+The source page for these questions carries a figure that is not present in the archive or in any held source image, so it is not included. No figure was redrawn.
+
+- `Assignment Six/Question 02.md` — the source page shows a Rutherford schematic; the source image is not held.
+- `Assignment Six/Question 04.md` — the source page shows three electron-distribution diagrams; the source image is not held.

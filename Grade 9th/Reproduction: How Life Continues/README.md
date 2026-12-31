@@ -26,3 +26,9 @@ Two questions in `Assignment Six` have printed figures cut from the official NCE
 
 - `Question 10 Figure.png` — printed exercise picture (Tomato, Wheat, Papaya) on page 226, beside `Question 10.md`
 - `Question 11 Figure.png` — printed graph cited as Fig. 11.24, beside `Question 11.md`
+
+## Missing figures
+
+The source page for these questions carries a figure that is not present in the archive or in any held source image, so it is not included. No figure was redrawn.
+
+- `Assignment Eight/Question 01.md` — the source page shows a P to T flow chart; the source image is not held.

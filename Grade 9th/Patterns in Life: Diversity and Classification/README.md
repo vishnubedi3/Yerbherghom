@@ -2,11 +2,15 @@
 
 NCERT Grade 9 Science — Chapter 12.
 
-**Total: 75 individual question files.**
+**Total: 140 individual question files.**
 
 ## Assignment and question folders
 
+- `Assignment Eight` — 21 individual question files
 - `Assignment One` — 15 individual question files
+- `Assignment Seven` — 4 individual question files
+- `Assignment Three` — 15 individual question files
+- `Assignment Two` — 25 individual question files
 - `Self Assignment Five` — 10 individual question files
 - `Self Assignment Four` — 10 individual question files
 - `Self Assignment One` — 10 individual question files

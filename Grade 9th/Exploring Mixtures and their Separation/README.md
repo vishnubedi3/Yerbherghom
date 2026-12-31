@@ -20,3 +20,10 @@ NCERT Grade 9 Science — Chapter 5.
 - `Previous Year Chapter` — 81 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Figures
+
+One question in `Assignment Four` has two printed figures cut from the official NCERT Grade 9 Science (Exploration) Chapter 5 PDF ("Exploring Mixtures and their Separation") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
+
+- `Question 10 Figure 1.png` — printed Fig. 5.25(a), beside `Question 10.md`
+- `Question 10 Figure 2.png` — printed Fig. 5.25(b), beside `Question 10.md`

@@ -35,7 +35,8 @@ Each assignment folder contains individual `Question NN.md` files only. There ar
 
 ## Figures
 
-Two questions in `Assignment Seventeen` have printed figures cut from the official NCERT Grade 9 Science (Exploration) Chapter 9 PDF ("Atomic Foundations of Matter") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
+Three questions have printed figures cut from the official NCERT Grade 9 Science (Exploration) Chapter 9 PDF ("Atomic Foundations of Matter") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
 
+- `Assignment Twelve/Question 10 Figure.png` — printed Fig. 9.3(a), Activity 9.2 set-up, beside `Assignment Twelve/Question 10.md`
 - `Question 06 Figure.png` — printed Fig. 9.18, beside `Question 06.md`
 - `Question 09 Table.png` — printed Table 9.3, beside `Question 09.md`

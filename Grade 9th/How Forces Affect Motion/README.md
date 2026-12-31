@@ -18,3 +18,13 @@ NCERT Grade 9 Science — Chapter 6.
 - `Previous Year Chapter` — 12 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Figures
+
+Five questions in `Half-Yearly Examination Set One` have printed figures cut from `Grade 9th/Assets/Half-Yearly-Exam-Page-4.jpg` and `Grade 9th/Assets/Half-Yearly-Exam-Page-5.jpg` with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
+
+- `Question 01 Figure.png` — printed blocks P and Q diagram from page 4, beside `Question 01.md`
+- `Question 02 Figure.png` — printed sailor jumping from boat picture from page 4, beside `Question 02.md`
+- `Question 05 Figure.png` — printed acceleration-mass graph from page 5, beside `Question 05.md`
+- `Question 06 Figure.png` — printed velocity-time graph from page 4, beside `Question 06.md`
+- `Question 07 Figure.png` — printed acceleration-mass graph from page 5, beside `Question 07.md`

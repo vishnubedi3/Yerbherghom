@@ -1,1 +1,1 @@
-A textbook states, “Each plant tissue performs only one specific function”. What questions would you ask to critically examine the correctness of this statement? What examples of tissues would you take to find out the answers to these questions? (A) (B) Fig. 3.23
+A textbook states, “Each plant tissue performs only one specific function”. What questions would you ask to critically examine the correctness of this statement? What examples of tissues would you take to find out the answers to these questions?

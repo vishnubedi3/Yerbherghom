@@ -20,3 +20,9 @@ NCERT Grade 9 Science — Chapter 4.
 - `Practice Test Two` — 13 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
+
+## Figures
+
+One question in `Half-Yearly Examination Set One` has a printed figure cut from `Grade 9th/Assets/Half-Yearly-Exam-Page-4.jpg` with no redrawing and no retouching. Printed labels stay inside the crop. Question text is unchanged.
+
+- `Question 04 Figure.png` — printed position-time graphs for objects A, B, C and D, beside `Question 04.md`

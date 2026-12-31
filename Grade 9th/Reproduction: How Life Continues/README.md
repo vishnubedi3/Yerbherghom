@@ -22,6 +22,7 @@ Each assignment folder contains individual `Question NN.md` files only. There ar
 
 ## Figures
 
-One question in `Assignment Six` has a printed figure cut from the official NCERT Grade 9 Science (Exploration) Chapter 11 PDF ("Reproduction: How Life Continues") with no redrawing and no retouching. Printed labels stay inside the crop. Question text is unchanged.
+Two questions in `Assignment Six` have printed figures cut from the official NCERT Grade 9 Science (Exploration) Chapter 11 PDF ("Reproduction: How Life Continues") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged.
 
+- `Question 10 Figure.png` — printed exercise picture (Tomato, Wheat, Papaya) on page 226, beside `Question 10.md`
 - `Question 11 Figure.png` — printed graph cited as Fig. 11.24, beside `Question 11.md`

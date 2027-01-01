@@ -2,7 +2,7 @@
 
 NCERT Grade 9 Science — Chapter 8.
 
-**Total: 239 individual question files.**
+**Total: 269 individual question files.**
 
 ## Assignment and question folders
 
@@ -17,9 +17,14 @@ NCERT Grade 9 Science — Chapter 8.
 - `Assignment Two` — 20 individual question files
 - `Assignment Two - Source Copy` — 9 individual question files
 - `Half-Yearly Examination Set One` — 6 individual question files
-- `Textbook Exercise Questions` — 2 individual question files
 - `Textbook Questions/Higher Order Thinking Skills` — 6 individual question files
+- `Textbook Questions/Pause and Ponder` — 18 individual question files
 - `Textbook Questions/Revise, Reflect, Refine` — 15 individual question files
+- `Textbook Questions/Textbook Exercise Questions` — 2 individual question files
+- `Textbook Questions/The Journey Beyond` — 7 individual question files
+- `Textbook Questions/The Quest Continues` — 1 individual question files
+- `Textbook Questions/Think It Over` — 3 individual question files
+- `Textbook Questions/What If` — 1 individual question files
 
 Each assignment folder contains individual `Question NN.md` files only. There are no assignment-level README indexes or question-link lists. The question files preserve the prompt, options, numerical data and subparts available in the source.
 

@@ -1,0 +1,1 @@
+Solve this riddle: I am an atom with a mass number of 23 and 11 protons. I am a soft metal and react vigorously with water. Who am I and how many neutrons do I have? You can also create one such riddle.

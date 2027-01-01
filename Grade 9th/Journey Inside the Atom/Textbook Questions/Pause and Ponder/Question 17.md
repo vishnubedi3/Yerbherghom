@@ -1,0 +1,1 @@
+Two different atoms have 11 protons each, but one has 12 neutrons, and the other has 13 neutrons. How do their atomic numbers and mass numbers compare? Are they the same element or different elements?

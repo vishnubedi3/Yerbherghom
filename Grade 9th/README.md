@@ -1,6 +1,6 @@
 # Grade 9th
 
-Current repository inventory: **2,445 individual question files in 11 chapter folders**. The separate `SOF/` field (`SOF/Assignment One/`, 13 question files) sits beside `Grade 9th/` and is not a chapter.
+Current repository inventory: **2,474 individual question files in 11 chapter folders**. The separate `SOF/` field (`SOF/Assignment One/`, 13 question files) sits beside `Grade 9th/` and is not a chapter.
 
 | Chapter folder | Question files |
 |---|---:|
@@ -10,12 +10,12 @@ Current repository inventory: **2,445 individual question files in 11 chapter fo
 | Exploring Mixtures and their Separation | 259 |
 | How Forces Affect Motion | 246 |
 | Work, Energy and Simple Machines | 22 |
-| Journey Inside the Atom | 239 |
-| Atomic Foundations of Matter | 259 |
+| Journey Inside the Atom | 269 |
+| Atomic Foundations of Matter | 258 |
 | Reproduction: How Life Continues | 329 |
 | Patterns in Life: Diversity and Classification | 140 |
 | Sound Waves: Characteristics and Applications | 2 |
-| **Total** | **2,445** |
+| **Total** | **2,474** |
 
 ## Folder conventions
 

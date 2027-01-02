@@ -1,0 +1,1 @@
+Look at the picture given below (Fig. 3.17). Carefully observe the various poses of classical and folk dances of India. Can you identify which joints are involved? Also, what type of movement each joint allows?

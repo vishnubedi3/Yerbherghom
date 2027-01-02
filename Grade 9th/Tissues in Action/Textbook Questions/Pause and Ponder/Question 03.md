@@ -1,0 +1,1 @@
+Once water is absorbed by plant roots, it has to travel against gravity through xylem. How do the ‘dead’ cells of the xylem work together with the living cells of leaves at the top to keep the water moving?

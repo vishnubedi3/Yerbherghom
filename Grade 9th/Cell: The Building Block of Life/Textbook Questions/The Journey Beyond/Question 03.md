@@ -1,0 +1,1 @@
+Build a mitosis or meiosis model with your classmates for your science project or exhibition. How did teamwork contribute to the success of the activity? Did this activity change your perspective or understanding of the cell division topic in any way? If so, explain how?

@@ -1,0 +1,1 @@
+Study various dance forms of different tribal communities across the country. Each student learn and experience at least five steps. Observe the joint movements involved in performing these steps and then develop a dance or drama on the concept of joint movements. Perform this at the school’s annual function so that students from different grades can learn from it.

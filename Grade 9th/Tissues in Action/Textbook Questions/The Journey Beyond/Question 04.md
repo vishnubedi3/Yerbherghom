@@ -1,0 +1,1 @@
+Reflect on any gardening methods you know, such as pruning, grafting, irrigation or crop rotation. How does each practice support the healthy functioning of plant tissues like meristems, conducting tissues or supporting tissues?

@@ -1,0 +1,1 @@
+A scientist discovers a new organism with the characteristic features of locomotion and autotrophic nutrition. Which character(s) would help the scientist identify the organism belonging to Protista according to the five kingdom classification?

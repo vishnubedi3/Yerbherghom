@@ -1,0 +1,1 @@
+How does the curved design of ceilings and walls behind the stage in concert and conference halls improve the quality of sound for the audience compared to flat surfaces? You may consult an architect or search it on the internet.

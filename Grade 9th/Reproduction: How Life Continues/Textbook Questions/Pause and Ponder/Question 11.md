@@ -1,0 +1,1 @@
+In many animals, the young ones can walk or find food soon after birth but human babies are completely dependent on adults for a long time. What might be some advantages and disadvantages of this for humans as a species?

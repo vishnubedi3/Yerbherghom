@@ -1,0 +1,1 @@
+Viruses contain genetic material like living organisms but lack cellular organisation. Which features prevent them from fitting into the five kingdom system? What does this tell us about the limitations of classification systems?

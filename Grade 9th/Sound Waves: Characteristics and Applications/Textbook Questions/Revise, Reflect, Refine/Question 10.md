@@ -1,0 +1,1 @@
+A ship searching for a sunken ship sent a sonar signal and detected an echo after 5 s. If ultrasonic wave travels at 1525 m s–1 in seawater, approximately how far down in the ocean is the wreckage of the sunken ship located?

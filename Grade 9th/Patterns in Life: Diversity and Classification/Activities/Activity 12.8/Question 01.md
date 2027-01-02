@@ -1,0 +1,1 @@
+Collect different leaves from your surroundings, and observe their shape and venation. Group them as monocots or dicots. Discuss how their structures help them adapt in different conditions to survive.

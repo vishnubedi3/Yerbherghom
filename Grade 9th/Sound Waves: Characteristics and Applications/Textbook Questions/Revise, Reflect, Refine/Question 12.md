@@ -1,0 +1,1 @@
+The speed of sound in air is about 331 m s–1 at 0 ºC and nearly 344 m s–1 at 22 ºC. Roughly how much extra time will the sound of thunder take to travel a distance of 1720 m, if the air temperature changes from 22 ºC to 0 ºC? Assume that all other conditions remain unchanged.

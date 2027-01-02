@@ -1,0 +1,1 @@
+Collect and study the postal stamps of India and the world released over time on diversified flora and fauna. Based on your learning, make your own criteria and classify them. Organise a philately (collection of postage stamps) exhibition in your school and showcase your work in this exhibition.

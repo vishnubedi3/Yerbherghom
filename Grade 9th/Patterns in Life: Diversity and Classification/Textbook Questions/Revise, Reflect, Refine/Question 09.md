@@ -1,0 +1,1 @@
+If you were asked to revise the five kingdom classification, would you create a separate category for viruses or keep them outside the system? Justify your answer and explain what this indicates about the evolving nature of scientific classification.

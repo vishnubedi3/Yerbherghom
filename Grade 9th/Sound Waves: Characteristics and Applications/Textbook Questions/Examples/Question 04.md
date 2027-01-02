@@ -1,0 +1,1 @@
+Example 10.4: From the graphical representation of a sound wave propagating in steel (Fig. 10.22), find its wavelength. Calculate its frequency and time period if the speed of sound in steel is 5000 m s–1.

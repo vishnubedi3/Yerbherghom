@@ -1,0 +1,1 @@
+If a hot, saturated solution of copper sulfate is cooled rapidly in ice-cold water, smaller and less well-formed crystals will form than if it is cooled slowly at room temperature. How would you design and perform an experiment to test this hypothesis?

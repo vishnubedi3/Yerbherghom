@@ -1,0 +1,2 @@
+Consider water as the solvent, and compounds ‘A’ and ‘B’ as the solutes. Each substance has a different solubility. A graph of solubility versus temperature is called a solubility curve. The solubility curves for ‘A’ and ‘B’ as solutes are shown in Fig. 5.6. The x-axis shows temperature (°C), whereas the y-axis indicates the solubility of the solute in grams per 100 g of water.
+Based on the information from the above graph, predict which of the two compounds, ‘A’ or ‘B’, will dissolve more in a given amount of water at a given temperature?

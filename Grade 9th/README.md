@@ -1,13 +1,13 @@
 # Grade 9th
 
-Current repository inventory: **2,523 individual question files in 11 chapter folders**. The separate `SOF/` field (`SOF/Assignment One/`, 13 question files) sits beside `Grade 9th/` and is not a chapter.
+Current repository inventory: **2,602 individual question files in 11 chapter folders**. The separate `SOF/` field (`SOF/Assignment One/`, 13 question files) sits beside `Grade 9th/` and is not a chapter.
 
 | Chapter folder | Question files |
 |---|---:|
 | Cell: The Building Block of Life | 384 |
 | Tissues in Action | 342 |
-| Describing Motion Around Us | 272 |
-| Exploring Mixtures and their Separation | 259 |
+| Describing Motion Around Us | 312 |
+| Exploring Mixtures and their Separation | 298 |
 | How Forces Affect Motion | 246 |
 | Work, Energy and Simple Machines | 22 |
 | Journey Inside the Atom | 269 |
@@ -15,7 +15,7 @@ Current repository inventory: **2,523 individual question files in 11 chapter fo
 | Reproduction: How Life Continues | 329 |
 | Patterns in Life: Diversity and Classification | 140 |
 | Sound Waves: Characteristics and Applications | 2 |
-| **Total** | **2,523** |
+| **Total** | **2,602** |
 
 ## Folder conventions
 

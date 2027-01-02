@@ -1,0 +1,1 @@
+Your mother gives you a bottle of orange juice concentrate to mix with water and serve it to your visiting friends. She asks you to mix two tablespoons of the concentrate with water in a glass tumbler. If each tablespoon measures 15 mL and you make 150 mL of juice per person, what is the % v/v of orange juice concentrate in the mixture you prepared?

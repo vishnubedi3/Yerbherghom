@@ -1,0 +1,1 @@
+Demonstrate the Tyndall effect using different colloids. Create a series of experiments showcasing how light scatters in colloids making the beam visible. Use laser pointers (Safety first: Use it under the supervision of an adult), flashlights, or other light sources for your demonstrations.

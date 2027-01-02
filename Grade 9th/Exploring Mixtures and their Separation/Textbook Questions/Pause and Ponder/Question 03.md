@@ -1,0 +1,1 @@
+Vinegar, used as a food preservative and additive, contains 5 % v/v acetic acid. Glacial acetic acid is a liquid, i.e., 100% acetic acid. If you want to make vinegar from glacial acetic acid, how would you proceed?

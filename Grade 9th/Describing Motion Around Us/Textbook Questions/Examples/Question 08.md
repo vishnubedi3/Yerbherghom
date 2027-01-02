@@ -1,0 +1,1 @@
+Example 4.8: Suppose a car is moving on a highway and brakes are applied, which cause an acceleration of – 4 m s–2. How much will be the distance travelled by the car before coming to a stop, if the car was moving with a velocity of (i) 54 km h–1, and (ii) 108 km h–1 when the brakes were applied?

@@ -8,4 +8,4 @@ Examine Fig. 5.26.
 | Solvent | Water | Acetone | Alcohol | Chloroform | Benzene |
 | Temperature (°C) | 100 °C | 56 °C | 78 °C | 61 °C | 80 °C |
 
-![Fig. 5.26 distillation apparatus with labels S, A, B and C](Question%2014%20Figure.png)
+![Fig. 5.26 distillation apparatus with labels S, A, B and C](Question%2015%20Figure.png)

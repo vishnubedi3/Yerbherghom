@@ -1,0 +1,1 @@
+Example 4.1: Consider two postmen. They start walking towards each other from a distance of 210 yojanas (Yojana is a unit of distance used in ancient India). One travels 9 yojanas per day and the other covers 5 yojanas per day. Can you determine in how many days they will meet each other?

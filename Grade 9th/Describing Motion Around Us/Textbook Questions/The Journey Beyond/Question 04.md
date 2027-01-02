@@ -1,0 +1,1 @@
+Plot graphs for data given in Table 4.4, using different X and Y scales, on different graph papers. Compare the graphs to find how the appearance of graph is affected by the choice of scales and decide which scale is better and why. Now repeat this with any graph plotting app. Such apps generally automatically adjust the axes to fit the data well on the screen.

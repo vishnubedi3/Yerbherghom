@@ -1,0 +1,1 @@
+A bus is travelling at 36 km h–1 when the driver sees an obstacle 30 m ahead. The driver takes 0.5 seconds to react before pressing the brake. Once the brake is applied, the velocity of the bus reduces with constant acceleration of 2.5 m s–2. Will the bus be able to stop before reaching the obstacle?

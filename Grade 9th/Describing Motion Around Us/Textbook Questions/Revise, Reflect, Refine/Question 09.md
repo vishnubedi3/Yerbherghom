@@ -1,0 +1,1 @@
+A car starts from rest and accelerates uniformly to 20 m s–1 in 5 seconds. It then travels at 20 m s–1 for 10 seconds and finally applies the brake (with uniform acceleration) to stop in 6 seconds. Find the total distance travelled.

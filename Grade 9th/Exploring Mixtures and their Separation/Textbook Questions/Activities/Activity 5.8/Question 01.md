@@ -1,0 +1,1 @@
+Make your own centrifuge with a cardboard disc and thick thread. You will be able to see how the heavier particles move outwards. It is a fun and hands-on way to understand the science behind separation. Which mixture would you like to separate using this mini centrifuge?

@@ -1,0 +1,1 @@
+On entering a state highway, a car continues to move with a constant velocity of 6 m s–1 for 2 minutes and then accelerates with a constant acceleration 1 m s–2 for 6 seconds. Find the displacement of the car on the state highway in the 2 min 6 s time interval by drawing a velocity-time graph for its motion.

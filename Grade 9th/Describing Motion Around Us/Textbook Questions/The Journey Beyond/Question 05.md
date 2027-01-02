@@ -1,0 +1,1 @@
+Talk to a motor mechanic about how a vehicle’s braking or stopping distance is affected by: (i) wet roads, (ii) worn-out tyres, (iii) higher vehicle mass, (iv) driving at night, (v) fog, (vi) severe weather (rain, snow, storm), and (vii) driver reaction time. Using this information, design safety posters for your school and prepare a short skit to present it in the assembly.

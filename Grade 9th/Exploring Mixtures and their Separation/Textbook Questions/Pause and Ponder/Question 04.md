@@ -1,0 +1,1 @@
+Refer to the solubility curves given in Activity 5.2. If equal masses of hot, saturated solutions of compounds ‘A’ and ‘B’ are cooled from 80 °C to 60 °C, which solution is likely to deposit more solid?

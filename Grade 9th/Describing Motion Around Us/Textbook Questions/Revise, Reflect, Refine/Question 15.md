@@ -1,0 +1,1 @@
+Two cars A and B start moving with a constant acceleration from rest, in a straight line. Car A attains a velocity of 5 m s–1 in 5 s. Car B attains a velocity of 3 m s–1 in 10 s. Plot the velocity-time graphs for both the cars in the same graph. Using the graph, calculate the displacement in the two time intervals mentioned.

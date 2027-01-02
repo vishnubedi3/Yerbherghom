@@ -1,0 +1,1 @@
+A truck driver driving at the speed of 54 km h–1 notices a road sign with a speed limit of 40 km h–1 (Fig. 4.29) for trucks. He slows down to 36 km h–1 in 36 s. What was the distance travelled by him during this time? Assume the acceleration to be constant while slowing down.

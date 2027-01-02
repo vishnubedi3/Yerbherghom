@@ -21,11 +21,11 @@ NCERT Grade 9 Science — Chapter 2.
 - `Fundamental Unit of Life Question Bank` — 50 individual question files
 - `Half-Yearly Examination Set One` — 8 individual question files
 - `PA-01 2026-27 Set B` — 9 individual question files
-- `Textbook Questions/Activities/Activity 2.1` — 1 individual question file
-- `Textbook Questions/Activities/Activity 2.2` — 2 individual question files
-- `Textbook Questions/Activities/Activity 2.3` — 2 individual question files
-- `Textbook Questions/Activities/Activity 2.4` — 1 individual question file
-- `Textbook Questions/Activities/Activity 2.5` — 2 individual question files
+- `Activities/Activity 2.1` — 1 individual question file
+- `Activities/Activity 2.2` — 2 individual question files
+- `Activities/Activity 2.3` — 2 individual question files
+- `Activities/Activity 2.4` — 1 individual question file
+- `Activities/Activity 2.5` — 2 individual question files
 - `Textbook Questions/Pause and Ponder` — 7 individual question files
 - `Textbook Questions/Revise, Reflect, Refine` — 16 individual question files
 - `Textbook Questions/The Journey Beyond` — 4 individual question files
@@ -46,11 +46,11 @@ Eleven textbook questions and activities have printed figures or tables cut from
 - `Textbook Questions/Revise, Reflect, Refine/Question 08 Figure.png` — printed Fig. 2.21, beside `Textbook Questions/Revise, Reflect, Refine/Question 08.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 09 Table.png` — structure table in Question 9, beside `Textbook Questions/Revise, Reflect, Refine/Question 09.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 10 Figure.png` — printed Fig. 2.22, beside `Textbook Questions/Revise, Reflect, Refine/Question 10.md`
-- `Textbook Questions/Activities/Activity 2.2/Question 01 Figure.png` — printed Fig. 2.5, beside `Textbook Questions/Activities/Activity 2.2/Question 01.md`
-- `Textbook Questions/Activities/Activity 2.3/Question 01 Figure.png` — printed Fig. 2.8, beside `Textbook Questions/Activities/Activity 2.3/Question 01.md`
-- `Textbook Questions/Activities/Activity 2.4/Question 01 Figure.png` — printed Fig. 2.10, beside `Textbook Questions/Activities/Activity 2.4/Question 01.md`
-- `Textbook Questions/Activities/Activity 2.4/Question 01 Table.png` — printed Table 2.1, beside `Textbook Questions/Activities/Activity 2.4/Question 01.md`
-- `Textbook Questions/Activities/Activity 2.5/Question 02 Figure.png` — printed Fig. 2.17, beside `Textbook Questions/Activities/Activity 2.5/Question 02.md`
+- `Activities/Activity 2.2/Question 01 Figure.png` — printed Fig. 2.5, beside `Activities/Activity 2.2/Question 01.md`
+- `Activities/Activity 2.3/Question 01 Figure.png` — printed Fig. 2.8, beside `Activities/Activity 2.3/Question 01.md`
+- `Activities/Activity 2.4/Question 01 Figure.png` — printed Fig. 2.10, beside `Activities/Activity 2.4/Question 01.md`
+- `Activities/Activity 2.4/Question 01 Table.png` — printed Table 2.1, beside `Activities/Activity 2.4/Question 01.md`
+- `Activities/Activity 2.5/Question 02 Figure.png` — printed Fig. 2.17, beside `Activities/Activity 2.5/Question 02.md`
 
 ## Missing figures
 

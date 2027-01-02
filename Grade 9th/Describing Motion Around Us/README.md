@@ -18,11 +18,11 @@ NCERT Grade 9 Science — Chapter 4.
 - `Practice Questions One` — 10 individual question files
 - `Practice Test One` — 7 individual question files
 - `Practice Test Two` — 13 individual question files
-- `Textbook Questions/Activities/Activity 4.1` — 1 individual question file
-- `Textbook Questions/Activities/Activity 4.2` — 1 individual question file
-- `Textbook Questions/Activities/Activity 4.3` — 1 individual question file
-- `Textbook Questions/Activities/Activity 4.4` — 1 individual question file
-- `Textbook Questions/Activities/Activity 4.5` — 2 individual question files
+- `Activities/Activity 4.1` — 1 individual question file
+- `Activities/Activity 4.2` — 1 individual question file
+- `Activities/Activity 4.3` — 1 individual question file
+- `Activities/Activity 4.4` — 1 individual question file
+- `Activities/Activity 4.5` — 2 individual question files
 - `Textbook Questions/Examples` — 8 individual question files
 - `Textbook Questions/Pause and Ponder` — 5 individual question files
 - `Textbook Questions/Revise, Reflect, Refine` — 16 individual question files
@@ -46,14 +46,14 @@ Twenty-three textbook questions and activities have printed figures or tables cu
 - `Textbook Questions/Examples/Question 05 Table.png` — printed Table 4.4, beside `Textbook Questions/Examples/Question 05.md`
 - `Textbook Questions/Examples/Question 06 Figure.png` — printed Fig. 4.15, beside `Textbook Questions/Examples/Question 06.md`
 - `Textbook Questions/Examples/Question 07 Figure.png` — printed Fig. 4.16(a), beside `Textbook Questions/Examples/Question 07.md`
-- `Textbook Questions/Activities/Activity 4.1/Question 01 Figure.png` — printed Fig. 4.5, beside `Textbook Questions/Activities/Activity 4.1/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.1/Question 01 Table.png` — printed Table 4.1, beside `Textbook Questions/Activities/Activity 4.1/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.2/Question 01 Table.png` — printed Table 4.2, beside `Textbook Questions/Activities/Activity 4.2/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.3/Question 01 Table.png` — printed Table 4.3, beside `Textbook Questions/Activities/Activity 4.3/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.3/Question 01 Figure 1.png` — printed Fig. 4.11(a), beside `Textbook Questions/Activities/Activity 4.3/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.3/Question 01 Figure 2.png` — printed Fig. 4.11(b), beside `Textbook Questions/Activities/Activity 4.3/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.4/Question 01 Figure.png` — printed Fig. 4.14, beside `Textbook Questions/Activities/Activity 4.4/Question 01.md`
-- `Textbook Questions/Activities/Activity 4.5/Question 01 Figure.png` — printed Fig. 4.24, beside `Textbook Questions/Activities/Activity 4.5/Question 01.md`
+- `Activities/Activity 4.1/Question 01 Figure.png` — printed Fig. 4.5, beside `Activities/Activity 4.1/Question 01.md`
+- `Activities/Activity 4.1/Question 01 Table.png` — printed Table 4.1, beside `Activities/Activity 4.1/Question 01.md`
+- `Activities/Activity 4.2/Question 01 Table.png` — printed Table 4.2, beside `Activities/Activity 4.2/Question 01.md`
+- `Activities/Activity 4.3/Question 01 Table.png` — printed Table 4.3, beside `Activities/Activity 4.3/Question 01.md`
+- `Activities/Activity 4.3/Question 01 Figure 1.png` — printed Fig. 4.11(a), beside `Activities/Activity 4.3/Question 01.md`
+- `Activities/Activity 4.3/Question 01 Figure 2.png` — printed Fig. 4.11(b), beside `Activities/Activity 4.3/Question 01.md`
+- `Activities/Activity 4.4/Question 01 Figure.png` — printed Fig. 4.14, beside `Activities/Activity 4.4/Question 01.md`
+- `Activities/Activity 4.5/Question 01 Figure.png` — printed Fig. 4.24, beside `Activities/Activity 4.5/Question 01.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 06 Figure.png` — printed Fig. 4.27, beside `Textbook Questions/Revise, Reflect, Refine/Question 06.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 07 Figure.png` — printed Fig. 4.28, beside `Textbook Questions/Revise, Reflect, Refine/Question 07.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 08 Figure.png` — printed Fig. 4.29, beside `Textbook Questions/Revise, Reflect, Refine/Question 08.md`

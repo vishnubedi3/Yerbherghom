@@ -18,15 +18,15 @@ NCERT Grade 9 Science — Chapter 5.
 - `Half-Yearly Examination Set One` — 9 individual question files
 - `PA-01 2026-27 Set B` — 7 individual question files
 - `Previous Year Chapter` — 81 individual question files
-- `Textbook Questions/Activities/Activity 5.1` — 1 individual question file
-- `Textbook Questions/Activities/Activity 5.2` — 2 individual question files
-- `Textbook Questions/Activities/Activity 5.3` — 2 individual question files
-- `Textbook Questions/Activities/Activity 5.4` — 1 individual question file
-- `Textbook Questions/Activities/Activity 5.5` — 1 individual question file
-- `Textbook Questions/Activities/Activity 5.6` — 1 individual question file
-- `Textbook Questions/Activities/Activity 5.7` — 1 individual question file
-- `Textbook Questions/Activities/Activity 5.8` — 1 individual question file
-- `Textbook Questions/Activities/Activity 5.9` — 1 individual question file
+- `Activities/Activity 5.1` — 1 individual question file
+- `Activities/Activity 5.2` — 2 individual question files
+- `Activities/Activity 5.3` — 2 individual question files
+- `Activities/Activity 5.4` — 1 individual question file
+- `Activities/Activity 5.5` — 1 individual question file
+- `Activities/Activity 5.6` — 1 individual question file
+- `Activities/Activity 5.7` — 1 individual question file
+- `Activities/Activity 5.8` — 1 individual question file
+- `Activities/Activity 5.9` — 1 individual question file
 - `Textbook Questions/Examples` — 3 individual question files
 - `Textbook Questions/Pause and Ponder` — 10 individual question files
 - `Textbook Questions/Revise, Reflect, Refine` — 15 individual question files
@@ -43,15 +43,15 @@ Each assignment folder contains individual `Question NN.md` files only, except `
 
 Sixteen textbook questions, activities and tables use printed figures or tables cut from the official NCERT Grade 9 Science (Exploration) Chapter 5 PDF ("Exploring Mixtures and their Separation") with no redrawing and no retouching. Printed labels stay inside each crop. Question text is unchanged. Three figures moved unchanged from `Assignment Four`; thirteen new crops were added.
 
-- `Textbook Questions/Activities/Activity 5.1/Question 01 Figure.png` — printed Fig. 5.3, beside `Textbook Questions/Activities/Activity 5.1/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.2/Question 01 Figure.png` — printed Fig. 5.6, beside `Textbook Questions/Activities/Activity 5.2/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.2/Question 02 Figure.png` — printed Fig. 5.6, beside `Textbook Questions/Activities/Activity 5.2/Question 02.md`
-- `Textbook Questions/Activities/Activity 5.3/Question 01 Figure.png` — printed Fig. 5.8, beside `Textbook Questions/Activities/Activity 5.3/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.4/Question 01 Figure.png` — printed Fig. 5.9, beside `Textbook Questions/Activities/Activity 5.4/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.5/Question 01 Figure.png` — printed Fig. 5.15, beside `Textbook Questions/Activities/Activity 5.5/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.6/Question 01 Figure.png` — printed Fig. 5.16, beside `Textbook Questions/Activities/Activity 5.6/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.7/Question 01 Figure.png` — printed Fig. 5.17, beside `Textbook Questions/Activities/Activity 5.7/Question 01.md`
-- `Textbook Questions/Activities/Activity 5.9/Question 01 Table.png` — printed Table 5.1, beside `Textbook Questions/Activities/Activity 5.9/Question 01.md`
+- `Activities/Activity 5.1/Question 01 Figure.png` — printed Fig. 5.3, beside `Activities/Activity 5.1/Question 01.md`
+- `Activities/Activity 5.2/Question 01 Figure.png` — printed Fig. 5.6, beside `Activities/Activity 5.2/Question 01.md`
+- `Activities/Activity 5.2/Question 02 Figure.png` — printed Fig. 5.6, beside `Activities/Activity 5.2/Question 02.md`
+- `Activities/Activity 5.3/Question 01 Figure.png` — printed Fig. 5.8, beside `Activities/Activity 5.3/Question 01.md`
+- `Activities/Activity 5.4/Question 01 Figure.png` — printed Fig. 5.9, beside `Activities/Activity 5.4/Question 01.md`
+- `Activities/Activity 5.5/Question 01 Figure.png` — printed Fig. 5.15, beside `Activities/Activity 5.5/Question 01.md`
+- `Activities/Activity 5.6/Question 01 Figure.png` — printed Fig. 5.16, beside `Activities/Activity 5.6/Question 01.md`
+- `Activities/Activity 5.7/Question 01 Figure.png` — printed Fig. 5.17, beside `Activities/Activity 5.7/Question 01.md`
+- `Activities/Activity 5.9/Question 01 Table.png` — printed Table 5.1, beside `Activities/Activity 5.9/Question 01.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 03 Table.png` — printed Table 5.2, beside `Textbook Questions/Revise, Reflect, Refine/Question 03.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 07 Table.png` — printed Table 5.3, beside `Textbook Questions/Revise, Reflect, Refine/Question 07.md`
 - `Textbook Questions/Revise, Reflect, Refine/Question 11 Figure 1.png` — printed Fig. 5.25(a), beside `Textbook Questions/Revise, Reflect, Refine/Question 11.md`

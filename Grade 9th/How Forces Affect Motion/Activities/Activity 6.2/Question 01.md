@@ -1,0 +1,5 @@
+1. Take a spring balance and a wooden block.
+2. Place the spring balance in a horizontal position on one of the surfaces used in Activity 6.1 and check that its scale reading is zero. Attach the wooden block to the hook of the spring balance as shown in Fig. 6.14.
+3. Pull the spring balance with gradually increasing force and note down the reading on it when the block just starts moving. What does this reading indicate? The forces acting on the block are the force applied by the spring on it and the force of friction. If the velocity of the block is neither increasing nor decreasing, what can you say about the net force acting on the block? Does the reading of the spring balance indicate the magnitude of the force of friction acting on the wooden block?
+4. Now repeat step 3 on the remaining three surfaces from Activity 6.1.
+5. Compare the readings of the spring balance for all surfaces. Are the readings different? Is the reading smallest for the surface on which the stack of coins travelled the largest distance? Is the reading largest for which the distance travelled was the smallest?

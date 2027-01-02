@@ -1,0 +1,1 @@
+It is often instructive to examine how scientific ideas develop over time. If you are interested, explore how Newton formulated the laws of motion by reading excerpts from his original work, the Principia. Both the original text and commentaries are available online.

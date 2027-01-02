@@ -1,0 +1,1 @@
+The gravitational attraction on the surface of the Moon (lunar surface) is about 1/6 th of that on the surface of the Earth. An astronaut can throw a ball up to a height of 8 m from the surface of the Earth. How far up will the ball thrown with the same upward velocity travel from the surface of the Moon?

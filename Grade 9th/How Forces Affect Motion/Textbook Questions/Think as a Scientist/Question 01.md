@@ -1,0 +1,1 @@
+Suppose, you find an object and a horizontal floor having such smooth surfaces that the force of friction between them is zero. Imagine, what will happen if you repeat steps 3 and 4 of Activity 6.1 with such an object and a horizontal floor? Will the velocity of the object decrease? Will the object ever come to rest or continue moving forever?

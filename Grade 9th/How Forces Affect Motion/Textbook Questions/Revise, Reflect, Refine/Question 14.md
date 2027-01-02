@@ -1,0 +1,1 @@
+An object of mass 2 kg moving with a constant velocity of 10 m s–1 encounters a rough patch where the force of friction on the object is 7 N. At the same time, an additional constant force of 3 N opposing the motion is applied on the object. After entering the rough patch, how much distance does the object travel before coming to rest?

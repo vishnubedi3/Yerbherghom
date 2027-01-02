@@ -1,0 +1,1 @@
+Example 7.2: While saving a goal (Fig. 7.7b), a goalkeeper’s hand moved back by 15 cm as she stopped a ball while applying a force of 200 N. How much work did the goalkeeper do on the ball in stopping it?

@@ -1,0 +1,1 @@
+Example 7.5: In one of their fastest deliveries, an Indian cricketer bowled a cricket ball with an approximate mass of 0.2 kg at a velocity of about 154.8 km h–1. Calculate the kinetic energy of the ball at the time of its delivery.

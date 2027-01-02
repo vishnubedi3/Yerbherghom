@@ -1,0 +1,1 @@
+A bullet of mass 50 g moving with a speed of 100 m s–1 enters a heavy stationary wooden block and stops after penetrating a distance of 50 cm. Estimate the stopping force acting on the bullet (assume that the bullet undergoes constant acceleration within the block).

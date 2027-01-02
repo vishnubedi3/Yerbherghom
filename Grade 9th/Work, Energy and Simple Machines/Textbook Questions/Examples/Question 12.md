@@ -1,0 +1,1 @@
+Example 7.12: A person uses an inclined ramp to raise an object over a step 30 cm high. The ramp has a width of 40 cm. What is the mechanical advantage of the ramp that helps the person achieve the task?

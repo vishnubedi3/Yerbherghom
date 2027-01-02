@@ -1,0 +1,1 @@
+Example 6.4: A weight lifter is holding a barbell with mass of 10 kg fixed on each side of the bar (Fig. 6.8). The mass of the bar itself is 10 kg. How much force is she applying to keep the barbell steady?

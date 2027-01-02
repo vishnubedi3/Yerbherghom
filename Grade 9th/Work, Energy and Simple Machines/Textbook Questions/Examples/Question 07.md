@@ -1,0 +1,1 @@
+Example 7.7: After taking a catch, a fielder threw the cricket ball of mass 200 g high up in the air about 10 m above the ground in celebration. How much potential energy does the ball have when the ball reaches its maximum height? Assume g = 10 m s–2.

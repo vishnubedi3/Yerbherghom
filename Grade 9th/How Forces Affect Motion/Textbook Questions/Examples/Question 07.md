@@ -1,0 +1,1 @@
+Example 6.7: As shown in Fig. 6.33, the Earth and the fruit apply equal and opposite gravitational forces on each other. Then why does the fruit move towards the Earth while the Earth doesn’t seem to move towards the fruit?

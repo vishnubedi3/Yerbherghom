@@ -1,0 +1,1 @@
+The potential energy-displacement graph of a 0.5 kg ball moving along a frictionless track is shown in Fig. 7.39. At O, the velocity of the ball is 0 m s–1 and potential energy is 30 J. Calculate the velocity of the ball at P, Q and R.

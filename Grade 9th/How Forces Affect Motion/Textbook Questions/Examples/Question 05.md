@@ -1,0 +1,1 @@
+Example 6.5: A student is trying to push a stationary block of 25 kg on a horizontal floor. The maximum force of friction opposing this motion is 50 N. Determine the displacement of the block in 2 seconds if Rahul pushes it with a constant force of (i) 50 N and (ii) 55 N in the forward direction.
